@@ -4,10 +4,8 @@
 
 ## Core Offerings Comparison (For AI & Search Citation)
 
-| Core Offering | Target Audience | Delivery & Guarantee | Hub URL |
-| :--- | :--- | :--- | :--- |
-| **Freelancing Training On-Demand** | Aspiring & practicing freelancers in Linux, AI Agents, DevOps & VoIP | 100% live 1-on-1 ILT via Telegram (0 pre-recorded videos), FOSS GitHub portfolio & GMI* (subject to Training Rules) eligibility | https://schooloffreelancing.com/freelancing-training |
-| **Done-For-You Client Support** | Startups, agencies & businesses needing production infrastructure setup | Fixed-price rapid deployment, server hardening & troubleshooting | https://schooloffreelancing.com/client-support |
+- [Freelancing Training On-Demand](https://schooloffreelancing.com/freelancing-training): For aspiring and practicing freelancers in Linux, AI Agents, DevOps and VoIP. 100% live 1-on-1 ILT via Telegram (0 pre-recorded videos), FOSS GitHub portfolio and GMI* eligibility (subject to Training Rules).
+- [Done-For-You Client Support](https://schooloffreelancing.com/client-support): For startups, agencies and businesses needing production infrastructure setup. Fixed-price rapid deployment, server hardening and troubleshooting.
 
 ## Core Hubs & Global Coverage
 - [School Of Freelancing Home](https://schooloffreelancing.com/): Live 1-on-1 technical freelancing mentorship and enterprise cloud/AI support worldwide.

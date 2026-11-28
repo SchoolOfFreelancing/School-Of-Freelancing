@@ -1,10 +1,31 @@
-# School Of Freelancing — Single-Source-of-Truth (SSOT) AI Discovery
+# ai.txt for schooloffreelancing.com
+# Last-Updated: 2026-11-29
+
+# --- Permissions ---
+User-Agent: *
+Allow: *
+
+# --- Usage policy (matches the Content-Signal header) ---
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Attribution: Please cite School Of Freelancing (SOF) and link to https://schooloffreelancing.com/
+
+# --- Entity ---
 Canonical-URL: https://schooloffreelancing.com/
 Entity-Name: School Of Freelancing (SOF)
 Founded: 2015-02-02
-Founder: Karim (Masum) — Government-Verified Freelancer ([Verify Official Credential](https://schooloffreelancing.com/legal/credential-verification))
+Founder: Karim (Masum) - Government-Verified Freelancer
+Credential: https://schooloffreelancing.com/legal/credential-verification
 Catalog-Scope: 21 Live 1-on-1 Freelancing Courses | 23 Fixed-Price Client Support Services ($166-$999)
 Service-Coverage: Worldwide (20 Primary Countries: Australia, Austria, Bangladesh, Belgium, Canada, Denmark, Finland, Germany, Iceland, Ireland, Israel, Liechtenstein, Luxembourg, Netherlands, Norway, Singapore, Sweden, Switzerland, United Kingdom, United States)
 Operating-Hours: 24/7 Remote Support (Monday-Sunday 00:00-23:59)
 Contact: support@schooloffreelancing.com | +8801748973769 | https://wa.me/8801748973769
-Full-Context: https://schooloffreelancing.com/llms.txt | https://schooloffreelancing.com/llms-full.txt | https://schooloffreelancing.com/sitemap.xml
+
+# --- Key pages ---
+Courses: https://schooloffreelancing.com/freelancing-training
+Services: https://schooloffreelancing.com/client-support
+
+# --- Machine-readable context ---
+Llms-Txt: https://schooloffreelancing.com/llms.txt
+Llms-Full: https://schooloffreelancing.com/llms-full.txt
+Sitemap: https://schooloffreelancing.com/sitemap.xml
+Robots: https://schooloffreelancing.com/robots.txt

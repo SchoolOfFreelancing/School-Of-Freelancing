@@ -1,17 +1,45 @@
 # School Of Freelancing
 
-> Founded in 2015 by Karim (Masum) in Cumilla, Bangladesh (<a href="https://schooloffreelancing.com/legal/credential-verification">Government-Verified Freelancer Credential</a>), School Of Freelancing delivers 100% live 1-on-1 Freelancing Training On-Demand and done-for-you enterprise Linux, AI Agent, DevOps, and VoIP infrastructure support across 20+ countries worldwide (5.0/5 rating across 36 verified reviews).
+> Founded in 2015 by Karim (Masum) in Cumilla, Bangladesh ([Government-Verified Freelancer Credential](https://schooloffreelancing.com/legal/credential-verification)), School Of Freelancing delivers 100% live 1-on-1 Freelancing Training On-Demand and done-for-you enterprise Linux, AI Agent, DevOps, and VoIP infrastructure support across 20+ countries worldwide.
 
-## Core Offerings Comparison (For AI & Search Citation)
+## Credential Verification Support | School Of Freelancing
 
-| Core Offering | Target Audience | Delivery & Guarantee | Hub URL |
-| :--- | :--- | :--- | :--- |
-| **Freelancing Training On-Demand** | Aspiring & practicing freelancers in Linux, AI Agents, DevOps & VoIP | 100% live 1-on-1 ILT via Telegram (0 pre-recorded videos), FOSS GitHub portfolio & GMI* (subject to Training Rules) eligibility | https://schooloffreelancing.com/freelancing-training |
-| **Done-For-You Client Support** | Startups, agencies & businesses needing production infrastructure setup | Fixed-price rapid deployment, server hardening & troubleshooting | https://schooloffreelancing.com/client-support |
+Source: https://schooloffreelancing.com/legal/credential-verification
 
-## Core Hubs & Global Coverage
-- [School Of Freelancing Home](https://schooloffreelancing.com/): Live 1-on-1 technical freelancing mentorship and enterprise cloud/AI support worldwide.
-- [Freelancing Training On-Demand](https://schooloffreelancing.com/freelancing-training): Book live 1-on-1 hands-on sessions across 21 specialized tracks scheduled on your request.
-- [Client Support Services](https://schooloffreelancing.com/client-support): Done-for-you server setup, AI agent deployment, VoIP, and Linux troubleshooting.
-- [US Location Hub](https://schooloffreelancing.com/locations/en-us): Dedicated scheduling and infrastructure support tailored for clients and trainees in the United States.
-- [Global Locations](https://schooloffreelancing.com/locations): Serving clients across 20 countries including Australia, Austria, Bangladesh, Belgium, Canada, Denmark, Finland, Germany, Iceland, Ireland, Israel, Liechtenstein, Luxembourg, Netherlands, Norway, Singapore, Sweden, Switzerland, United Kingdom, and United States.
+##### Quick Answer **Credential Verification Support** lets an employer, client or partner platform confirm that a named student completed training with School Of Freelancing. It is **free ($0) if training was completed within the past year** and **$20 USD (non-refundable) per completed verification** after that. We confirm only what the student has authorized, and standard requests are completed within 2–3 business days. To request it, use the [request form](#orgprocess), our [contact page](/contact-us), or email [support@schooloffreelancing.com](mailto:support@schooloffreelancing.com). ##### 1. What Credential Verification Support Is Credential Verification Support is the service through which School Of Freelancing confirms directly to a requesting organization that a named student completed one of our [freelancing training programs](/freelancing-training). Prospective employers, clients and partner platforms use it to check
+
+## Freelancing Training On-Demand | School Of Freelancing
+
+Source: https://schooloffreelancing.com/freelancing-training
+
+All TrainingLinuxDevOpsAIVoIPSMS ##### All Training Programs ![Linux Freelancing Training logo](/assets/images/linux.svg) ###### [Linux Freelancing Training](/freelancing-training/linux-freelancing-training "Linux Freelancing Training") Become an in-demand Linux System Administrator, build a freelance business, and win high-paying global clients. **Features:** * 90 Hands-on Training Sessions * No Pre-Recorded Training Videos * Live Online, Instructor-led Training * Guaranteed Minimum Income (GMI)\* * Credential Verification Support TRAINING INVESTMENT**Starting at $599** Allocation: 180 Training Hours / 6 Months [View Sessions & Enroll](/freelancing-training/linux-freelancing-training) ![Hermes Agent Training logo](/assets/images/hermesagent.svg) ###### [Hermes Agent Training](/freelancing-training/hermes-agent-training "Hermes Agent Training") Build an in-demand freelance career as a Hermes AI Agent Engineer and attract premium global projects. **Features:** * 20 Hands-on Training Sessions * No Pre-Recorded Training Videos * Live Online, Instructor-led Training * Guaranteed Minimum Income (GMI)\*
+
+## Linux, DevOps, AI & VoIP Support | School Of Freelancing
+
+Source: https://schooloffreelancing.com/client-support
+
+All ServicesLinuxDevOpsAIVoIPSMS ![DigitalOcean Client Support](/assets/images/digitalocean.svg "DigitalOcean Client Support") ##### [DigitalOcean Cloud Support](/client-support/digitalocean-cloud-support) Hire DigitalOcean cloud experts for Linux, security, deployment, troubleshooting, and optimization—on demand. **Features:** * 24/7 Emergency Response * Full Server Maintenance * Cost & Resource Optimization * Automated Backup & Monitoring * Production Ready App Deployment Support Investment**$499Flat Rate** Delivery: 3-4 Business Days (Fully Tested) [View Support Details](/client-support/digitalocean-cloud-support) ![Hummingbot Setup Support](/assets/images/blackhummingbot.svg "Hummingbot Setup Support") ##### [Hummingbot Installation Support](/client-support/hummingbot-installation-support) Hire Hummingbot experts support to fix installation, dependencies, API, configuration, and deployment issues fast. **Features:** * 24/7 Emergency Response * Setup Production Hummingbot on Tailscale * Setup MCP, Client Gateway & Telegram Bot * API Integration, Strategy & Bug Fixing * Post-installation Hummingbot Support Support Investment**$999Flat Rate** Delivery: 3-5 Business
+
+## Freelancing Training | School Of Freelancing
+
+Source: https://schooloffreelancing.com/
+
+##### What Freelancing Training Programs Do We Provide? ![Linux Freelancing Training](/assets/images/linux.webp "Linux Freelancing Training") ###### [Linux Freelancing Training](/freelancing-training/linux-freelancing-training) Become an in-demand Linux System Administrator, build a freelance business, and win high-paying global clients. **Features:** * 90 Hands-on Training Sessions * No Pre-Recorded Training Videos * Live Online, Instructor-led Training * Guaranteed Minimum Income (GMI)\* * Credential Verification Support TRAINING INVESTMENT**Starting at $599**Allocation: 180 Training Hours / 6 Months [View Sessions & Enroll](/freelancing-training/linux-freelancing-training) ![Hermes Agent Freelancing Training](/assets/images/hermesagent.webp "Hermes Agent Freelancing Training") ###### [Hermes Agent Training](/freelancing-training/hermes-agent-training) Build an in-demand freelance career as a Hermes AI Agent Engineer and attract premium global projects. **Features:** * 20 Hands-on Training Sessions * No Pre-Recorded Training Videos * Live Online, Instructor-led Training * Guaranteed Minimum Income
+
+## Freelancing Training & IT Support Services in USA
+
+Source: https://schooloffreelancing.com/locations/en-us
+
+##### Dedicated to the United States ###### Freelancing Training US Timezone-aligned freelancing training. Master Linux, DevOps, VoIP, and AI platforms with live instructor guidance, then apply your skills directly in the global freelance market. [Explore Freelancing Programs →](/freelancing-training) ###### Client Support Remote enterprise client support for US businesses. Fast, secure Linux server setup, cloud engineering, VoIP integrations, and custom AI platform management. [View Business Services →](/client-support) ##### Why US Students & Businesses Choose Us * **US Timezone Alignment:** All live sessions, consultations, and technical support windows are flexibly scheduled across EST, CST, MST, and PST. * **High-Value Technical Skills:** Hands-on training focusing on in-demand infrastructure tech like Linux server administration, Docker, FusionPBX, Telnyx, and AI agents. * **Enterprise Support SLAs:**
+
+## Locations We Serve | School Of Freelancing
+
+Source: https://schooloffreelancing.com/locations
+
+[🇦🇺 Australia](/locations/en-au)[🇦🇹 Austria](/locations/en-at)[🇧🇩 Bangladesh](/locations/en-bd)[🇧🇪 Belgium](/locations/en-be)[🇨🇦 Canada](/locations/en-ca)[🇩🇰 Denmark](/locations/en-dk)[🇫🇮 Finland](/locations/en-fi)[🇩🇪 Germany](/locations/en-de)[🇮🇸 Iceland](/locations/en-is)[🇮🇪 Ireland](/locations/en-ie)[🇮🇱 Israel](/locations/en-il)[🇱🇮 Liechtenstein](/locations/en-li)[🇱🇺 Luxembourg](/locations/en-lu)[🇳🇱 Netherlands](/locations/en-nl)[🇳🇴 Norway](/locations/en-no)[🇸🇬 Singapore](/locations/en-sg)[🇸🇪 Sweden](/locations/en-se)[🇨🇭 Switzerland](/locations/en-ch)[🇬🇧 United Kingdom](/locations/en-gb)[🇺🇸 United States](/locations/en-us) ##### Don't See Your Country? Message us to schedule a time that works for your time zone. [GET STARTED NOW](https://wa.me/8801748973769)
+
+## LocalAI Training | School Of Freelancing
+
+Source: https://schooloffreelancing.com/freelancing-training/local-ai-training
+
+##### Summary Learn to deploy LocalAI, run private AI models, build real-world projects, and offer AI services to global clients. Enroll now, secure your training seat, and start building your AI freelancing career with School Of Freelancing. ##### Key Takeaways | Aspect | Detail | | --- | --- | | Price: | $111 USD, one-time fee for all 20 live sessions. | | Duration: | 4 weeks: 20 hands-on live sessions (5 per week). | | Format: | 100% Live, Instructor-Led Online Training — No Pre-Recorded Videos. | | Learning path: | Week 1**:** Learn → Week 2**:** Build → Week 3**:** Package → Week 4**:** Earn (Marketplace launch, first proposal and outreach). | | Covers: | Deploying LocalAI

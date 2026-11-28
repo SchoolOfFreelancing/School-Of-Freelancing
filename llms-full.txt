@@ -1,547 +1,1287 @@
-# School Of Freelancing — Single-Source-of-Truth (SSOT) AI Discovery
-Canonical-URL: https://schooloffreelancing.com/
-Entity-Name: School Of Freelancing (SOF)
-Founded: 2015-02-02
-Founder: Karim (Masum) — Government-Verified Freelancer ([Verify Official Credential](https://schooloffreelancing.com/legal/credential-verification))
-Catalog-Scope: 21 Live 1-on-1 Freelancing Courses | 23 Fixed-Price Client Support Services ($166-$999)
-Service-Coverage: Worldwide (20 Primary Countries: Australia, Austria, Bangladesh, Belgium, Canada, Denmark, Finland, Germany, Iceland, Ireland, Israel, Liechtenstein, Luxembourg, Netherlands, Norway, Singapore, Sweden, Switzerland, United Kingdom, United States)
-Operating-Hours: 24/7 Remote Support (Monday-Sunday 00:00-23:59)
-Contact: support@schooloffreelancing.com | +8801748973769 | https://wa.me/8801748973769
-Full-Context: https://schooloffreelancing.com/llms.txt | https://schooloffreelancing.com/llms-full.txt | https://schooloffreelancing.com/sitemap.xml
+# School Of Freelancing
+
+> Founded in 2015 by Karim (Masum) in Cumilla, Bangladesh ([Government-Verified Freelancer Credential](https://schooloffreelancing.com/legal/credential-verification)), School Of Freelancing delivers 100% live 1-on-1 Freelancing Training On-Demand and done-for-you enterprise Linux, AI Agent, DevOps, and VoIP infrastructure support across 20+ countries worldwide.
 
 ---
 
-# School Of Freelancing — Complete Site Documentation
+## Credential Verification Support | School Of Freelancing
 
-> Live Linux & AI Freelancing Training and Elite Client Support Services. Founded 2015, based in Bangladesh, delivering remote, instructor-led online training and hands-on IT engineering worldwide. All billing in USD.
+Source: https://schooloffreelancing.com/legal/credential-verification
 
----
+##### Quick Answer
 
-## 1. Executive Summary & Organizational Profile
+**Credential Verification Support** lets an employer, client or partner platform confirm that a named student completed training with School Of Freelancing. It is **free ($0) if training was completed within the past year** and **$20 USD (non-refundable) per completed verification** after that. We confirm only what the student has authorized, and standard requests are completed within 2–3 business days. To request it, use the [request form](#orgprocess), our [contact page](/contact-us), or email [support@schooloffreelancing.com](mailto:support@schooloffreelancing.com).
 
-- **Organization**: School Of Freelancing
-- **Website**: https://schooloffreelancing.com/
-- **Founded**: 2015-02-02
-- **Founder & Lead Mentor**: Karim (Masum), Government-Verified Freelancer (Bangladesh Freelancer ID: Verified via /legal/credential-verification)
-- **LinkedIn**: https://www.linkedin.com/in/anythinglinux/
-- **Google Reviews Rating**: 5.0 / 5.0
-- **Headquarters**: Dhaka, Bangladesh (Operating 100% Remotely Worldwide)
-- **Primary Channels**:
-  - WhatsApp: https://wa.me/8801748973769 (+8801748973769)
-  - Telegram: https://t.me/SchoolOfFreelancingTraining (@SchoolOfFreelancingTraining)
-  - Email: support@schooloffreelancing.com
-  - GitHub: https://github.com/SchoolOfFreelancing
-  - YouTube: https://www.youtube.com/@SchoolOfFreelancing
-  - LinkedIn: https://www.linkedin.com/company/SchoolOfFreelancing
-  - Facebook: https://www.facebook.com/SchoolOfFreelancing
-  - X (Twitter): https://x.com/SchoolOfFreelan
-- **Payment Methods**: Bank Wire, Remitly, Wise, and Cryptocurrency.
-- **Billing Policy**: Full upfront payment required for training enrollment; milestone-based billing for client support and infrastructure projects.
+##### 1. What Credential Verification Support Is
 
----
+Credential Verification Support is the service through which School Of Freelancing confirms directly to a requesting organization that a named student completed one of our [freelancing training programs](/freelancing-training). Prospective employers, clients and partner platforms use it to check a candidate's training record with the school itself.
 
-## 2. Core Site Pages
+School Of Freelancing was founded in 2015 by Karim (Masum), a Government-Verified Freelancer (Bangladesh, ID: F126196700864). Learn more [about us](/about-us), or read what graduates say on our [testimonials](/resource-center/testimonials) page.
 
-### Home: Linux & AI Freelancing Training
-- **URL**: https://schooloffreelancing.com/
-- **Overview**: Join live, instructor-led freelancing training, or hire hands-on Linux technical support for businesses worldwide. Offers live, instructor-led training tracks with real-world FOSS projects, profile optimization, Guaranteed Minimum Income (GMI* (subject to Training Rules)) career assurance, and credential verification support.
+##### 2. What We Confirm and What We Don't
 
-### About Us
-- **URL**: https://schooloffreelancing.com/about-us
-- **Overview**: Founded in 2015 by Karim (Masum), School Of Freelancing bridges the gap between theoretical computing and production-level freelance execution. The platform teaches aspiring freelancers how to deploy, manage, and troubleshoot Linux, AI, VoIP, and cloud systems while providing fixed-scope engineering support to international businesses.
+We confirm training completion status with School Of Freelancing, limited to what the student has authorized for that request.
 
-### Contact Us
-- **URL**: https://schooloffreelancing.com/contact-us
-- **Overview**: Immediate 24/7 direct communication channels for training inquiries, student enrollment, and urgent technical support.
-  - WhatsApp: +8801748973769
-  - Telegram: @SchoolOfFreelancingTraining
-  - Email: support@schooloffreelancing.com
-  - Response Time: Average response time is approximately 1 hour.
+| We can confirm (if authorized by the student) | We do not provide |
+| --- | --- |
+| Enrollment and successful completion of training | A full transcript, performance review, or reference letter |
+| Training dates and completion status | Training content beyond what the student has authorized |
+| — | Personal contact details, payment history, or unrelated training records |
 
----
+##### 3. Eligibility & Fees
 
-## 3. Freelancing Training Programs
+| Time since training completion | Fee |
+| --- | --- |
+| Within 1 year of completing training | Free ($0) |
+| More than 1 year after completing training | $20 USD, non-refundable, per completed verification |
 
-School Of Freelancing provides live, instructor-led online training (ILT) via real-time audio and chat on Telegram. Every program utilizes Free and Open-Source Software (FOSS) to ensure students build verifiable, public GitHub portfolios with zero proprietary licensing costs.
+Students who completed training within the past year receive Credential Verification Support at no cost. Once more than one year has passed since a student's training completion date, a $20 non-refundable fee applies for us to process and complete a verification request.
 
-### Freelancing Training Directory
-- **URL**: https://schooloffreelancing.com/freelancing-training
-- **Overview**: Complete directory of all hands-on technical training programs designed to take students from practitioners to high-earning freelancers on platforms like Upwork, Freelancer, and direct client contracts.
+##### 4. How an Organization Requests Verification
 
-### Linux Freelancing Training
-- **URL**: https://schooloffreelancing.com/freelancing-training/linux-freelancing-training
-- **Price**: $599 USD (Full upfront payment)
-- **Duration**: 180 hours / 6 months (90 comprehensive modules)
-- **Key Modules**:
-  1. Linux fundamentals, shell navigation, user and group management, permissions, and system architecture.
-  2. Bash scripting, regular expressions, automation, cron scheduling, and process lifecycle management.
-  3. Network configuration, DNS, DHCP, firewalls (UFW/iptables), SSH key-based hardening, and fail2ban.
-  4. Web server stacks: LEMP (Linux, Nginx, MySQL/MariaDB, PHP) and LAMP (Apache).
-  5. Application deployment: Django, Node.js, Next.js, Hadoop, and CRM/ERP platforms (Odoo, Vtiger).
-  6. Docker containerization, multi-stage builds, Docker Compose, and persistent volumes.
-  7. Freelance business development: Upwork/Freelancer proposal writing, client communications, project estimation, and GMI* (subject to Training Rules) career assurance.
+1. Complete the request form below, or contact us through our [contact page](/contact-us) or at [support@schooloffreelancing.com](mailto:support@schooloffreelancing.com), stating that you are requesting Credential Verification Support.
+2. Provide the student's full name and any identifying details the student gave you (for example, an enrollment ID or approximate training dates) so we can locate the correct record.
+3. If the request falls outside the free 1-year window, arrange payment of the $20 verification fee before we begin processing.
+4. We confirm training completion status directly with your organization, limited to the information the student has authorized us to disclose.
 
-- **90-Day Learning Progression (within 6-Month Program)**: Days 1–25 Ubuntu Server & CLI Foundation -> Days 26–50 Production Server Hardening -> Days 51–75 Web, Mail & Container Deployment -> Days 76–90 Capstone Delivery & Marketplace Pitching
-- **Related Done-For-You Services**: [Linux Server Support](https://schooloffreelancing.com) and [Ubuntu Linux Support](https://schooloffreelancing.com)
+###### Verification Request Form
 
-### Hermes Agent Training
-- **URL**: https://schooloffreelancing.com/freelancing-training/hermes-agent-training
-- **Price**: $149 USD
-- **Duration**: 20 hours / 4 weeks (20 live practical sessions)
-- **Key Modules**:
-  1. Hermes AI agent architecture, tool-calling protocols, and server automation capabilities.
-  2. Integrating Hermes with local LLMs and cloud APIs for remote server administration.
-  3. Building autonomous chat workflows, Telegram bots, and automated customer triage agents.
-  4. Packaging and offering Hermes Agent deployment services to global clients.
+##### 5. The Student's Role
 
-### Telnyx SMS API Training
-- **URL**: https://schooloffreelancing.com/freelancing-training/telnyx-sms-api-training
-- **Price**: $799 USD
-- **Duration**: 40 hours / 1–4 weeks (40 production modules)
-- **Key Modules**:
-  1. Telnyx REST v2 API, phone number purchasing, 10DLC campaign registration, and brand vetting.
-  2. Building scalable SMS/MMS broadcasting applications with CSV upload and bulk processing.
-  3. Webhook handling, inbound SMS auto-responders, delivery status callbacks, and retry queues.
-  4. Client proposal templates and recurring maintenance packaging for business messaging.
+Students should tell us which organization will be contacting us and what information they are comfortable with us confirming, for example dates of training or completion status. We only share what the student has indicated should be provided to the requesting organization.
 
-### Twilio SMS API Training
-- **URL**: https://schooloffreelancing.com/freelancing-training/twilio-sms-api-training
-- **Price**: $811 USD
-- **Key Modules**: Twilio REST API, Messaging Services, phone number provisioning, A2P 10DLC compliance, webhook handlers in Node.js/Python, automated notifications, and freelance project bidding.
+##### 6. What Information We Share
 
-### Bulk SMS Setup Training
-- **URL**: https://schooloffreelancing.com/freelancing-training/bulk-sms-setup-training
-- **Price**: $849 USD
-- **Key Modules**: Enterprise SMS architecture, SMPP protocol, Jasmin SMS Gateway setup, bulk throughput optimization, carrier routing, and client billing system deployment.
+We share only the information the student has authorized for that specific request, typically limited to confirming enrollment and successful completion of training with School Of Freelancing. We do not disclose a student's personal contact details, payment history, or unrelated training records to a requesting organization without the student's direction. See our [Privacy Policy](/legal/privacy-policy) for how we handle personal information more broadly.
 
-### Call Center Setup Training
-- **URL**: https://schooloffreelancing.com/freelancing-training/call-center-setup-training
-- **Price**: $611 USD
-- **Key Modules**: Complete call center deployment, predictive dialers (VICIdial, GOautodial), Asterisk PBX, SIP trunking, agent web interfaces, CRM integrations, and campaign lead management.
+##### 7. Fees Are Non-Refundable
 
-### GOautodial Freelancing Training
-- **URL**: https://schooloffreelancing.com/freelancing-training/goautodial-training
-- **Price**: $549 USD
-- **Key Modules**: GOautodial v4 installation, Asterisk configuration, WebRTC phone integration, predictive/manual/blended dialing campaigns, inbound IVR routing, and troubleshooting.
+The $20 verification fee is non-refundable once a Credential Verification Support request has been submitted and processed, regardless of the outcome of the organization's own hiring or engagement decision.
 
-### FusionPBX VoIP Training
-- **URL**: https://schooloffreelancing.com/freelancing-training/fusionpbx-training
-- **Price**: $519 USD
-- **Key Modules**: FreeSWITCH telephony engine, FusionPBX web GUI, SIP extension provisioning, multi-tenant PBX architecture, call queues, IVR routing, call recording, and SIP trunk interconnects.
+##### 8. Turnaround Time
 
-### Jasmin SMS Gateway Training
-- **URL**: https://schooloffreelancing.com/freelancing-training/jasmin-sms-gateway-training
-- **Price**: $349 USD
-- **Key Modules**: Jasmin SMS Gateway architecture, RabbitMQ/Redis messaging queues, SMPP connectors, HTTP API integration, rate limiting, and carrier routing tables on Ubuntu Linux.
+Standard verification requests are completed within 2–3 business days once required student authorization and any applicable $20 USD fee are received. Older or archived records may take up to 5 business days.
 
-### GitHub Freelancing Training
-- **URL**: https://schooloffreelancing.com/freelancing-training/github-training
-- **Price**: $249 USD
-- **Key Modules**: Advanced Git workflows, branching strategies, GitHub Actions CI/CD pipelines, secret management, package registries, repository security, and building an employer-grade portfolio.
+##### Frequently Asked Questions
 
-### GitLab Training for Freelancers
-- **URL**: https://schooloffreelancing.com/freelancing-training/gitlab-training
-- **Price**: $239 USD
-- **Key Modules**: Self-hosted GitLab CE installation on Ubuntu, custom GitLab Runner configuration, DevSecOps pipelines, automated testing, container registry, and enterprise maintenance services.
+###### What is Credential Verification Support?
 
-### Claude AI Freelancing Training
-- **URL**: https://schooloffreelancing.com/freelancing-training/claude-training
-- **Price**: $185 USD
-- **Key Modules**: Anthropic Claude API (Claude 3.5 Sonnet / Haiku / Opus), prompt engineering, system prompt structuring, prompt caching, tool use / function calling, Model Context Protocol (MCP) clients, and multi-agent workflows.
+It is School Of Freelancing's service for confirming to an employer, client or partner platform that a named student completed our training. We confirm directly with the requesting organization and share only what the student has authorized.
 
-### OpenAI Freelancing Training
-- **URL**: https://schooloffreelancing.com/freelancing-training/openai-training
-- **Price**: $179 USD
-- **Key Modules**: OpenAI API, GPT-4o integration, Function Calling, Assistants API, Retrieval Augmented Generation (RAG) with vector databases, custom agent development, and production token management.
+###### Who can request a verification?
 
-### CentOS Linux Training
-- **URL**: https://schooloffreelancing.com/freelancing-training/centos-linux-training
-- **Price**: $181 USD
-- **Key Modules**: RHEL/CentOS system administration, YUM/DNF package management, SELinux policies, firewall-cmd, systemd unit files, LEMP stack deployment, and client migration strategies.
+Prospective employers, clients and partner platforms can request it. Contact us through the contact page or at support@schooloffreelancing.com, and provide the student's full name and any identifying details the student gave you, such as an enrollment ID or approximate training dates.
 
-### Debian Linux Training
-- **URL**: https://schooloffreelancing.com/freelancing-training/debian-linux-training
-- **Price**: $169 USD
-- **Key Modules**: Debian stable server management, APT repositories, compiling from source, LEMP stacks, Vtiger CRM, Odoo ERP, Attendize ticketing, security hardening, and performance tuning.
+###### How much does verification cost?
 
-### Ubuntu Linux Training
-- **URL**: https://schooloffreelancing.com/freelancing-training/ubuntu-linux-training
-- **Price**: $165 USD
-- **Key Modules**: Ubuntu Server LTS setup, Netplan networking, UFW, Nginx virtual hosts, Let's Encrypt SSL/TLS automation, unattended security updates, and client web hosting maintenance.
+It is free if the student completed training within the past year. After more than one year, a $20 USD non-refundable fee applies per completed verification.
 
-### Docker Freelancing Training
-- **URL**: https://schooloffreelancing.com/freelancing-training/docker-training
-- **Price**: $159 USD
-- **Key Modules**: Docker daemon, container lifecycle, Dockerfile optimization, multi-stage builds, Docker Compose, internal networking, volume persistence, security hardening, and containerized client deliveries.
+###### What information do you confirm?
 
-### OpenClaw Freelancing Training
-- **URL**: https://schooloffreelancing.com/freelancing-training/openclaw-training
-- **Price**: $129 USD
-- **Key Modules**: Deploying OpenClaw self-hosted AI agent infrastructure on Linux, autonomous server administration, chat-driven server actions, and client automation workflows.
+Typically enrollment and successful completion of training with School Of Freelancing, limited to what the student has authorized for that request, such as training dates and completion status.
 
-### Odysseus AI Training
-- **URL**: https://schooloffreelancing.com/freelancing-training/odysseus-ai-training
-- **Price**: $121 USD
-- **Key Modules**: Deploying Odysseus private AI workspace, local LLM integration, self-hosted autonomous agent pipelines, document chat, and privacy-first AI contracting.
+###### Is this a transcript or reference letter?
 
-### ZeroClaw Freelancing Training
-- **URL**: https://schooloffreelancing.com/freelancing-training/zeroclaw-training
-- **Price**: $115 USD
-- **Key Modules**: ZeroClaw lightweight agent framework, executing automated Linux tasks, bash automation hooks, and delivering autonomous server monitoring bots.
+No. It confirms training completion status only. It is not a full transcript, performance review, or reference letter.
 
-### LocalAI Freelancing Training
-- **Format & Fee**: 4 weeks, 20 live instructor-led sessions (5 sessions/week), $111 USD one-time fee (no prerecorded videos)
-- **URL**: https://schooloffreelancing.com/freelancing-training/local-ai-training
-- **Price**: $111 USD
-- **Key Modules**: Self-hosted LocalAI on consumer/server hardware, running open-source LLMs (Llama 3, Mistral, Qwen), vision, voice (TTS/STT), OpenAI API drop-in compatibility, and GPU/CPU optimization.
+###### Is the verification fee refundable?
+
+No. Once a request has been submitted and processed, the $20 fee is non-refundable, regardless of the organization's hiring or engagement decision.
+
+###### How long does verification take?
+
+Standard verification requests are completed within 2–3 business days once required student authorization and any applicable $20 USD fee are received. Older or archived records may take up to 5 business days.
+
+###### What should a student do before an organization contacts you?
+
+Tell us which organization will reach out and what information you are comfortable with us confirming, for example training dates or completion status.
+
+##### 10. Changes to This Policy
+
+We may update this Credential Verification Support policy from time to time. Continued use of this service after changes are posted constitutes acceptance of the revised policy.
+
+##### 11. Contact Us
+
+Send questions or verification requests to [support@schooloffreelancing.com](mailto:support@schooloffreelancing.com) or use our [contact page](/contact-us).
 
 ---
 
-## 4. Client Support Services
+## Freelancing Training On-Demand | School Of Freelancing
 
-School Of Freelancing provides rapid, fixed-scope remote engineering support for companies, startups, and agencies. Work is billed on a clear milestone basis with guaranteed turnaround times.
+Source: https://schooloffreelancing.com/freelancing-training
 
-### Client Support Directory
-- **URL**: https://schooloffreelancing.com/client-support
-- **Overview**: 24/7 on-demand remote systems engineering for Linux, Cloud, VoIP, and AI platforms.
+All TrainingLinuxDevOpsAIVoIPSMS
 
-### Hummingbot Installation Support
-- **URL**: https://schooloffreelancing.com/client-support/hummingbot-installation-support
-- **Starting Price**: $999 USD | ETA: 20 hours / 4 days
-- **Scope**: Hummingbot API & Condor setup on Ubuntu, Tailscale secure mesh networking, Model Context Protocol (MCP) integration, Client Gateway deployment, Telegram notification bot, exchange API keys security hardening, and live trading strategy test runs.
+##### All Training Programs
 
-### Twilio SMS Setup Support
-- **URL**: https://schooloffreelancing.com/client-support/twilio-sms-setup
-- **Starting Price**: $990 USD
-- **Scope**: Twilio account configuration, A2P 10DLC campaign vetting, messaging service setup, inbound webhook handler deployment, delivery callback logging, and CRM integration.
+![Linux Freelancing Training logo](/assets/images/linux.svg)
 
-### Telnyx SMS Setup Support
-- **URL**: https://schooloffreelancing.com/client-support/telnyx-sms-setup
-- **Starting Price**: $985 USD
-- **Scope**: Telnyx Messaging Profile configuration, 10DLC brand & campaign approvals, phone number routing, REST v2 API integration, webhook endpoints, and automated bulk broadcast scripts.
+###### [Linux Freelancing Training](/freelancing-training/linux-freelancing-training "Linux Freelancing Training")
 
-### Jasmin SMS Gateway Setup
-- **URL**: https://schooloffreelancing.com/client-support/jasmin-sms-gateway-setup
-- **Starting Price**: $599 USD
-- **Scope**: Jasmin SMS Gateway installation on dedicated Ubuntu server, SMPP server connection to SMS aggregators, HTTP API endpoints, billing/routing rules, and delivery report (DLR) tracking.
+Become an in-demand Linux System Administrator, build a freelance business, and win high-paying global clients.
 
-### Voice AI Agent Setup
-- **URL**: https://schooloffreelancing.com/client-support/voice-ai-agent-setup
-- **Starting Price**: $569 USD | ETA: 30 hours / 5 days
-- **Scope**: Custom voice agent development using Vapi / Bland.ai platforms, STT (Deepgram), LLM (Claude/GPT), TTS (ElevenLabs), SIP trunk interconnects, telephony call routing, webhook handlers, and CRM sync.
+**Features:**
 
-### Twilio VoIP Setup Support
-- **URL**: https://schooloffreelancing.com/client-support/twilio-voip-setup
-- **Starting Price**: $539 USD
-- **Scope**: Elastic SIP Trunking configuration, termination/origination URIs, IP access control lists (ACL), credential lists, FreeSWITCH/Asterisk interconnect, call routing, and codec optimization.
+* 90 Hands-on Training Sessions
+* No Pre-Recorded Training Videos
+* Live Online, Instructor-led Training
+* Guaranteed Minimum Income (GMI)\*
+* Credential Verification Support
 
-### FusionPBX VoIP Setup
-- **URL**: https://schooloffreelancing.com/client-support/fusionpbx-voip-setup
-- **Starting Price**: $529 USD
-- **Scope**: FusionPBX installation on Debian/Ubuntu with FreeSWITCH, SIP trunk configuration, DID inbound routing, multi-level IVRs, ring groups, call recording, and remote extension provisioning.
+TRAINING INVESTMENT**Starting at $599**
+Allocation: 180 Training Hours / 6 Months
 
-### GOautodial VoIP Setup
-- **URL**: https://schooloffreelancing.com/client-support/goautodial-voip-setup
-- **Starting Price**: $525 USD
-- **Scope**: GOautodial v4 server deployment, Asterisk SIP trunking, campaign configuration, audio recording storage, WebRTC softphone validation, and agent dashboard setup.
+[View Sessions & Enroll](/freelancing-training/linux-freelancing-training)
 
-### Telnyx VoIP Setup Support
-- **URL**: https://schooloffreelancing.com/client-support/telnyx-voip-setup
-- **Starting Price**: $519 USD
-- **Scope**: Telnyx SIP Trunking, SIP connection credentials, FQDN routing, outbound profile configuration, E.164 number formatting, and PBX integration.
+![Hermes Agent Training logo](/assets/images/hermesagent.svg)
 
-### DigitalOcean Cloud Support
-- **URL**: https://schooloffreelancing.com/client-support/digitalocean-cloud-support
-- **Starting Price**: $499 USD | ETA: 15 hours / 3 days
-- **Scope**: DigitalOcean Droplets, Kubernetes (DOKS), Cloud Firewalls, VPC peering, Managed Databases (PostgreSQL/MySQL), Spaces object storage, AI Launchpad, and security hardening.
+###### [Hermes Agent Training](/freelancing-training/hermes-agent-training "Hermes Agent Training")
 
-### Linux Server Support
-- **URL**: https://schooloffreelancing.com/client-support/linux-server-support
-- **Starting Price**: $399 USD
-- **Scope**: Complete Linux server administration (Ubuntu, Debian, CentOS, AlmaLinux, Rocky Linux), LEMP/LAMP setup, security audits, firewall configuration, performance tuning, and 24/7 monitoring.
+Build an in-demand freelance career as a Hermes AI Agent Engineer and attract premium global projects.
 
-### Docker Job Support
-- **URL**: https://schooloffreelancing.com/client-support/docker-job-support
-- **Starting Price**: $329 USD
-- **Scope**: Containerizing legacy web applications, writing production Dockerfiles, Docker Compose multi-container orchestrations, volume data persistence, and CI/CD deployment pipelines.
+**Features:**
 
-### CentOS Linux Support
-- **URL**: https://schooloffreelancing.com/client-support/centos-linux-support
-- **Starting Price**: $321 USD
-- **Scope**: CentOS/RHEL/Rocky/AlmaLinux server setup, YUM/DNF package management, SELinux policy tuning, firewall-cmd rules, systemd troubleshooting, and server migrations.
+* 20 Hands-on Training Sessions
+* No Pre-Recorded Training Videos
+* Live Online, Instructor-led Training
+* Guaranteed Minimum Income (GMI)\*
+* Credential Verification Support
 
-### GitHub Installation Support
-- **URL**: https://schooloffreelancing.com/client-support/github-installation-support
-- **Starting Price**: $319 USD
-- **Scope**: Enterprise GitHub organization setup, self-hosted runner configuration, GitHub Actions workflow automation, branch protection rules, secret management, and code deployment.
+TRAINING INVESTMENT**Starting at $149**
+Allocation: 20 Training Hours / 1 Month
 
-### GitLab Installation Support
-- **URL**: https://schooloffreelancing.com/client-support/gitlab-installation-support
-- **Starting Price**: $319 USD
-- **Scope**: GitLab CE/EE self-hosted installation on Ubuntu, SSL certificate integration, GitLab Runner scaling, CI/CD pipeline authoring, backup automation, and DevSecOps tooling.
+[View Sessions & Enroll](/freelancing-training/hermes-agent-training)
 
-### Ubuntu Linux Support
-- **URL**: https://schooloffreelancing.com/client-support/ubuntu-linux-support
-- **Starting Price**: $311 USD
-- **Scope**: Ubuntu Server LTS administration, kernel updates, SSH hardening, Fail2ban, UFW, Nginx/Apache configuration, PHP-FPM optimization, MySQL/MariaDB tuning, and automated backups.
+![Telnyx SMS API Training logo](/assets/images/telnyx.svg)
 
-### Claude Platform Support
-- **URL**: https://schooloffreelancing.com/client-support/claude-platform-support
-- **Starting Price**: $241 USD
-- **Scope**: Anthropic Claude API integration, prompt design, prompt caching implementation, tool use / function calling architecture, token cost optimization, and error handling.
+###### [Telnyx SMS API Training](/freelancing-training/telnyx-sms-api-training "Telnyx SMS API Training")
 
-### OpenAI Platform Support
-- **URL**: https://schooloffreelancing.com/client-support/openai-platform-support
-- **Starting Price**: $235 USD
-- **Scope**: OpenAI GPT-4o integration, Assistants API, Function Calling, vector embeddings, RAG pipeline setup, webhook handlers, and token rate-limit management.
+Learn how to develop a bulk SMS system using Telnyx SMS API and attract premium global clients now!
 
-### Hermes Agent Setup Support
-- **URL**: https://schooloffreelancing.com/client-support/hermes-agent-setup
-- **Starting Price**: $199 USD fixed | ETA: 2 days
-- **Scope**: Hermes AI agent production setup on client Linux server: task automation, chat-based server operations, code execution control, and messaging tool integrations.
+**Features:**
 
-### OpenClaw Setup Support
-- **URL**: https://schooloffreelancing.com/client-support/openclaw-setup-support
-- **Starting Price**: $189 USD
-- **Scope**: OpenClaw self-hosted AI agent infrastructure setup on dedicated Linux VPS, chat interface integration, autonomous workflow triggers, and security isolation.
+* 30 Hands-on Training Sessions
+* No Pre-Recorded Training Videos
+* Live Online, Instructor-Led Training
+* Guaranteed Minimum Income (GMI)\*
+* Credential Verification Support
 
-### Odysseus AI Setup
-- **URL**: https://schooloffreelancing.com/client-support/odysseus-ai-setup
-- **Starting Price**: $185 USD
-- **Scope**: Deploying Odysseus self-hosted private AI workspace, local LLM backend integration, custom chat workflows, and document grounding.
+TRAINING INVESTMENT**Starting at $799**
+Allocation: 30 Training Hours / 1 Month
 
-### LocalAI Setup Support
-- **URL**: https://schooloffreelancing.com/client-support/localai-setup-support
-- **Starting Price**: $169 USD
-- **Scope**: LocalAI deployment on client server/workstation, open-source model download (Llama 3, Mistral, Whisper), OpenAI API compatibility validation, and CPU/CUDA GPU acceleration setup.
+[View Sessions & Enroll](/freelancing-training/telnyx-sms-api-training)
 
-### ZeroClaw Setup Support
-- **URL**: https://schooloffreelancing.com/client-support/zeroclaw-setup-support
-- **Starting Price**: $166 USD
-- **Scope**: ZeroClaw autonomous agent installation, lightweight server maintenance scripts, cron integration, Telegram/Discord alert webhooks, and automated health checks.
+![Odysseus AI Training logo](/assets/images/odysseus.svg)
+
+###### [Odysseus AI Training](/freelancing-training/odysseus-ai-training "Odysseus AI Training")
+
+Set up Odysseus on Linux, optimize AI synergy, and build service portfolios across marketplaces.
+
+**Features:**
+
+* 20 Hands-on Training Sessions
+* No Pre-Recorded Training Videos
+* Live Online, Instructor-Led Training
+* Service Portfolio Development
+* Credential Verification Support
+
+TRAINING INVESTMENT**Starting at $121**
+Allocation: 20 Training Hours / 2 Weeks
+
+[View Sessions & Enroll](/freelancing-training/odysseus-ai-training)
+
+![OpenClaw Freelancing Training logo](/assets/images/openclaw.svg)
+
+###### [OpenClaw Freelancing Training](/freelancing-training/openclaw-training "OpenClaw Freelancing Training")
+
+Learn to deploy OpenClaw Linux servers for AI agents, build your service portfolio, and get hired freelance.
+
+**Features:**
+
+* 20 Hands-on Training Sessions
+* No Pre-Recorded Training Videos
+* Live Online, Instructor-Led Training
+* Guaranteed Minimum Income (GMI)\*
+* Credential Verification Support
+
+TRAINING INVESTMENT**Starting at $129**
+Allocation: 20 Training Hours / 1 Month
+
+[View Sessions & Enroll](/freelancing-training/openclaw-training)
+
+![LocalAI Freelancing Training logo](/assets/images/localai.svg)
+
+###### [LocalAI Freelancing Training](/freelancing-training/local-ai-training "LocalAI Freelancing Training")
+
+Deploy LocalAI on your own server, run private AI models, and win freelance clients with a proven service portfolio.
+
+**Features:**
+
+* 20 Hands-on Training Sessions
+* No Pre-Recorded Training Videos
+* Live Online, Instructor-Led Training
+* Service Portfolio Development
+* Credential Verification Support
+
+TRAINING INVESTMENT**Starting at $111**
+Allocation: 20 Training Hours / 4 Weeks
+
+[View Sessions & Enroll](/freelancing-training/local-ai-training)
+
+![ZeroClaw Freelancing Training logo](/assets/images/zeroc.svg)
+
+###### [ZeroClaw Freelancing Training](/freelancing-training/zeroclaw-training "ZeroClaw Freelancing Training")
+
+A hands-on training covering ZeroClaw fundamentals, production deployment, and building a profitable service around it.
+
+**Features:**
+
+* 20 Hands-on Training Sessions
+* No Pre-Recorded Training Videos
+* Live Online, Instructor-Led Training
+* Service Portfolio Development
+* Credential Verification Support
+
+TRAINING INVESTMENT**Starting at $115**
+Allocation: 20 Training Hours / 2 Weeks
+
+[View Sessions & Enroll](/freelancing-training/zeroclaw-training)
+
+![GitLab Freelancing Training logo](/assets/images/gitlab.svg)
+
+###### [GitLab Freelancing Training](/freelancing-training/gitlab-training "GitLab Freelancing Training")
+
+Learn GitLab production setup, migration, version control, CI/CD, & project management to secure freelance jobs.
+
+**Features:**
+
+* 20 Hands-on Training Sessions
+* No Pre-Recorded Training Videos
+* Live Online, Instructor-Led Training
+* Guaranteed Minimum Income (GMI)\*
+* Credential Verification Support
+
+TRAINING INVESTMENT**Starting at $239**
+Allocation: 20 Training Hours / 1 Month
+
+[View Sessions & Enroll](/freelancing-training/gitlab-training)
+
+![GitHub Freelancing Training logo](/assets/images/github.svg)
+
+###### [GitHub Freelancing Training](/freelancing-training/github-training "GitHub Freelancing Training")
+
+Learn GitHub Enterprise Server deployment, Actions CI/CD, migration, and building a profitable freelance service.
+
+**Features:**
+
+* 20 Hands-on Training Sessions
+* No Pre-Recorded Training Videos
+* Live Online, Instructor-Led Training
+* Guaranteed Minimum Income (GMI)\*
+* Credential Verification Support
+
+TRAINING INVESTMENT**Starting at $249**
+Allocation: 20 Training Hours / 1 Month
+
+[View Sessions & Enroll](/freelancing-training/github-training)
+
+![Docker Freelancing Training logo](/assets/images/docker.svg)
+
+###### [Docker Freelancing Training](/freelancing-training/docker-training "Docker Freelancing Training")
+
+Hands-on Docker training covering three production deployments, building a freelance service, and client acquisition.
+
+**Features:**
+
+* 20 Hands-on Training Sessions
+* No Pre-Recorded Training Videos
+* Live Online, Instructor-Led Training
+* Guaranteed Minimum Income (GMI)\*
+* Credential Verification Support
+
+TRAINING INVESTMENT**Starting at $159**
+Allocation: 20 Training Hours / 1 Month
+
+[View Sessions & Enroll](/freelancing-training/docker-training)
+
+![FusionPBX Freelancing Training logo](/assets/images/fusionpbx.svg)
+
+###### [FusionPBX Freelancing Training](/freelancing-training/fusionpbx-training "FusionPBX Freelancing Training")
+
+Learn FusionPBX VoIP deployment, advanced configuration, and call routing, then build a profitable freelance service.
+
+**Features:**
+
+* 20 Hands-on Training Sessions
+* No Pre-Recorded Training Videos
+* Live Online, Instructor-Led Training
+* Guaranteed Minimum Income (GMI)\*
+* Credential Verification Support
+
+TRAINING INVESTMENT**Starting at $519**
+Allocation: 20 Training Hours / 1 Month
+
+[View Sessions & Enroll](/freelancing-training/fusionpbx-training)
+
+![GOautodial Freelancing Training logo](/assets/images/goautodial.svg)
+
+###### [GOautodial Freelancing Training](/freelancing-training/goautodial-training "GOautodial Freelancing Training")
+
+Learn GOautodial Freelancing Training for VoIP setup, call testing, freelance portfolio creation, and landing clients.
+
+**Features:**
+
+* 20 Hands-on Training Sessions
+* No Pre-Recorded Training Videos
+* Live Online, Instructor-Led Training
+* Guaranteed Minimum Income (GMI)\*
+* Credential Verification Support
+
+TRAINING INVESTMENT**Starting at $549**
+Allocation: 20 Training Hours / 1 Month
+
+[View Sessions & Enroll](/freelancing-training/goautodial-training)
+
+![Call Center Freelancing Training logo](/assets/images/callcenter.svg)
+
+###### [Call Center Freelancing Training](/freelancing-training/call-center-setup-training "Call Center Freelancing Training")
+
+Learn enterprise call center setup, for SIP trunking, IVR, predictive dialers, and CRM integration, to work as a freelancer.
+
+**Features:**
+
+* 20 Hands-on Training Sessions
+* No Pre-Recorded Training Videos
+* Live Online, Instructor-Led Training
+* Guaranteed Minimum Income (GMI)\*
+* Credential Verification Support
+
+TRAINING INVESTMENT**Starting at $611**
+Allocation: 20 Training Hours / 1 Month
+
+[View Sessions & Enroll](/freelancing-training/call-center-setup-training)
+
+![Ubuntu Linux Freelancing Training logo](/assets/images/ubuntu.svg)
+
+###### [Ubuntu Linux Freelancing Training](/freelancing-training/ubuntu-linux-training "Ubuntu Linux Freelancing Training")
+
+Learn Ubuntu Linux: setup web servers, CRMs & harden security. Build a portfolio for freelance clients for Ubuntu support.
+
+**Features:**
+
+* 20 Hands-on Training Sessions
+* No Pre-Recorded Training Videos
+* Live Online, Instructor-Led Training
+* Guaranteed Minimum Income (GMI)\*
+* Credential Verification Support
+
+TRAINING INVESTMENT**Starting at $165**
+Allocation: 20 Training Hours / 1 Month
+
+[View Sessions & Enroll](/freelancing-training/ubuntu-linux-training)
+
+![Debian Linux Freelancing Training logo](/assets/images/debian.svg)
+
+###### [Debian Linux Freelancing Training](/freelancing-training/debian-linux-training "Debian Linux Freelancing Training")
+
+Learn Debian Linux admin: Set up LEMP, deploy Vtiger/Odoo/Attendize, fix errors, build portfolio & land clients.
+
+**Features:**
+
+* 20 Hands-on Training Sessions
+* No Pre-Recorded Training Videos
+* Live Online, Instructor-Led Training
+* Guaranteed Minimum Income (GMI)\*
+* Credential Verification Support
+
+TRAINING INVESTMENT**Starting at $169**
+Allocation: 20 Training Hours / 1 Month
+
+[View Sessions & Enroll](/freelancing-training/debian-linux-training)
+
+![CentOS Linux Freelancing Training logo](/assets/images/centos.svg)
+
+###### [CentOS Linux Freelancing Training](/freelancing-training/centos-linux-training "CentOS Linux Freelancing Training")
+
+Learn CentOS Linux admin — set up LEMP stacks, deploy Django, Hadoop, MEAN, Next.js, troubleshoot, and land clients.
+
+**Features:**
+
+* 20 Hands-on Training Sessions
+* No Pre-Recorded Training Videos
+* Live Online, Instructor-Led Training
+* Guaranteed Minimum Income (GMI)\*
+* Credential Verification Support
+
+TRAINING INVESTMENT**Starting at $181**
+Allocation: 20 Training Hours / 1 Month
+
+[View Sessions & Enroll](/freelancing-training/centos-linux-training)
+
+![OpenAI Freelancing Training logo](/assets/images/openai.svg)
+
+###### [OpenAI Freelancing Training](/freelancing-training/openai-training "OpenAI Freelancing Training")
+
+OpenAI Developer Training: Build real-world AI applications, then find and apply for freelance jobs on Upwork.
+
+**Features:**
+
+* 20 Hands-on Training Sessions
+* No Pre-Recorded Training Videos
+* Live Online, Instructor-Led Training
+* Guaranteed Minimum Income (GMI)\*
+* Credential Verification Support
+
+TRAINING INVESTMENT**Starting at $179**
+Allocation: 20 Training Hours / 1 Month
+
+[View Sessions & Enroll](/freelancing-training/openai-training)
+
+![Claude Freelancing Training logo](/assets/images/claudelogo.svg)
+
+###### [Claude Freelancing Training](/freelancing-training/claude-training "Claude Freelancing Training")
+
+Learn Claude API & AI agent engineering — prompt engineering, tool use, RAG, agent orchestration. Land freelance clients.
+
+**Features:**
+
+* 20 Hands-on Training Sessions
+* No Pre-Recorded Training Videos
+* Live Online, Instructor-Led Training
+* Guaranteed Minimum Income (GMI)\*
+* Credential Verification Support
+
+TRAINING INVESTMENT**Starting at $185**
+Allocation: 20 Training Hours / 1 Month
+
+[View Sessions & Enroll](/freelancing-training/claude-training)
+
+![Twilio SMS API Freelancing Training logo](/assets/images/twilio.svg)
+
+###### [Twilio SMS API Freelancing Training](/freelancing-training/twilio-sms-api-training "Twilio SMS API Freelancing Training")
+
+Learn Twilio SMS API setup, integration, automation, troubleshooting, and real-world freelancing skills.
+
+**Features:**
+
+* 30 Hands-on Training Sessions
+* No Pre-Recorded Training Videos
+* Live Online, Instructor-Led Training
+* Guaranteed Minimum Income (GMI)\*
+* Credential Verification Support
+
+TRAINING INVESTMENT**Starting at $811**
+Allocation: 30 Training Hours / 1 Month
+
+[View Sessions & Enroll](/freelancing-training/twilio-sms-api-training)
+
+![Jasmin SMS Gateway Freelancing Training logo](/assets/images/jasmin.svg)
+
+###### [Jasmin SMS Gateway Freelancing Training](/freelancing-training/jasmin-sms-gateway-training "Jasmin SMS Gateway Freelancing Training")
+
+Learn Jasmin SMS Gateway — deploy bulk SMS on Ubuntu, integrate SMPP/HTTP APIs, troubleshoot, land freelance clients.
+
+**Features:**
+
+* 20 Hands-on Training Sessions
+* No Pre-Recorded Training Videos
+* Live Online, Instructor-Led Training
+* Guaranteed Minimum Income (GMI)\*
+* Credential Verification Support
+
+TRAINING INVESTMENT**Starting at $349**
+Allocation: 20 Training Hours / 2 Weeks
+
+[View Sessions & Enroll](/freelancing-training/jasmin-sms-gateway-training)
+
+![Bulk SMS Freelancing Training logo](/assets/images/bulksms.svg)
+
+###### [Bulk SMS Freelancing Training](/freelancing-training/bulk-sms-setup-training "Bulk SMS Freelancing Training")
+
+Build bulk SMS systems with SMS APIs — automate CSV messaging, deploy production workflows, land freelance clients.
+
+**Features:**
+
+* 20 Hands-on Training Sessions
+* No Pre-Recorded Training Videos
+* Live Online, Instructor-Led Training
+* Guaranteed Minimum Income (GMI)\*
+* Credential Verification Support
+
+TRAINING INVESTMENT**Starting at $849**
+Allocation: 20 Training Hours / 2 Weeks
+
+[View Sessions & Enroll](/freelancing-training/bulk-sms-setup-training)
 
 ---
 
-## 5. Resource Center 
+## Linux, DevOps, AI & VoIP Support | School Of Freelancing
 
-### Resource Center Hub
-- **URL**: https://schooloffreelancing.com/resource-center
-- **Overview**: Central knowledge repository containing free how-to technical resources, FAQs, case studies, introductory video, linux deployment guide, docker containerize guide, voip setup guide, ai chatbot guide, task automation guide and client testimonials.
+Source: https://schooloffreelancing.com/client-support
 
-### Guide: Deploy a Linux Server from Zero to Production
-- **URL**: https://schooloffreelancing.com/resource-center/linux-deployment
-- **Summary**: Comprehensive walkthrough for deploying a secure, production-ready Ubuntu Linux server:
-  1. Initial server provisioning, non-root sudo user creation, and SSH key pair enforcement.
-  2. Disabling password authentication and root SSH access (`/etc/ssh/sshd_config`).
-  3. Configuring Uncomplicated Firewall (`ufw`) allowing only ports 22, 80, and 443.
-  4. Installing Fail2ban for automated brute-force protection.
-  5. Setting up Nginx web server with optimized worker processes and TLS 1.3 configuration.
-  6. Automated SSL/TLS certificates via Certbot Let's Encrypt with daily cron renewal.
-  7. Automated daily backups with rsync and cron, systemd unit health monitoring, and logrotate.
+All ServicesLinuxDevOpsAIVoIPSMS
 
-### Guide: Containerize a Legacy Web Application with Docker
-- **URL**: https://schooloffreelancing.com/resource-center/docker-containerize
-- **Summary**: Step-by-step strategy for migrating legacy monolithic applications into modern containers:
-  1. Analyzing application dependencies, environment variables, and filesystem state.
-  2. Authoring a multi-stage `Dockerfile` to separate build tooling from minimal production runtime.
-  3. Orchestrating application and database containers using `docker-compose.yml`.
-  4. Configuring Docker named volumes for database persistence and shared static assets.
-  5. Creating isolated internal Docker bridge networks with strict external port binding.
-  6. Health checks, restart policies, and production deployment automation.
+![DigitalOcean Client Support](/assets/images/digitalocean.svg "DigitalOcean Client Support")
 
-### Guide: Create Your First AI Chatbot with Claude API
-- **URL**: https://schooloffreelancing.com/resource-center/ai-chatbot
-- **Summary**: Practical guide to building and deploying a production-ready AI chatbot:
-  1. Obtaining Anthropic API keys and securely storing credentials in environment variables.
-  2. Implementing conversational memory and message history using the Messages API.
-  3. Writing effective system prompts for domain-specific knowledge and personality.
-  4. Utilizing Claude prompt caching to reduce latency by up to 80% and decrease API costs.
-  5. Implementing tool calling / function calling to retrieve live database records.
-  6. Deploying the bot with a Python FastAPI backend and lightweight frontend UI.
+##### [DigitalOcean Cloud Support](/client-support/digitalocean-cloud-support)
 
-### Guide: Automate Your First Repetitive Task with Python & Cron
-- **URL**: https://schooloffreelancing.com/resource-center/automation
-- **Summary**: Hands-on tutorial for identifying and automating repetitive manual business workflows:
-  1. Auditing recurring operations (file processing, database backups, email notifications).
-  2. Writing a robust Python script using standard libraries (`os`, `csv`, `smtplib`, `logging`).
-  3. Adding structured exception handling, retry logic, and Telegram/email alert notifications.
-  4. Scheduling recurring automated execution via Linux system `crontab`.
-  5. Validating cron environment variables, log aggregation, and verification checks.
+Hire DigitalOcean cloud experts for Linux, security, deployment, troubleshooting, and optimization—on demand.
 
-### Guide: Set Up Your Own VoIP Phone System with FusionPBX
-- **URL**: https://schooloffreelancing.com/resource-center/voip-setup
-- **Summary**: Complete architectural guide for deploying a professional multi-line VoIP system:
-  1. Installing Debian Linux and deploying FreeSWITCH telephony engine with FusionPBX web GUI.
-  2. Configuring SIP domain profiles, external gateways, and SIP trunk authentication.
-  3. Creating extensions and configuring softphones (Linphone / Zoiper) using secure TLS/SRTP.
-  4. Building interactive multi-level IVRs (Auto-Attendants) with custom voice prompts.
-  5. Setting up ring groups, call queues, call recording, and inbound DID routing rules.
-  6. Hardening SIP security with fail2ban iptables regex to block unauthorized SIP scanners.
+**Features:**
 
-### Frequently Asked Questions (FAQs)
-- **URL**: https://schooloffreelancing.com/resource-center/faqs
-- **Questions & Verbatim Answers**:
-  1. **What is Online Instructor-Led Training (ILT) at School Of Freelancing?**
-     *Answer*: It's a live virtual classroom—not pre-recorded video—with real-time interaction from expert freelancers and hands-on practice, using Telegram for chat and voice calls during sessions.
-  2. **What is the Guaranteed Minimum Income (GMI* (subject to Training Rules))* program?**
-     *Answer*: A career assurance initiative guaranteeing a baseline freelance income to graduates who maintain full attendance and independently purchase required marketplace bids/connects.
-  3. **What is Client Acquisition Service Development?**
-     *Answer*: A practical training phase where trainees build professional portfolios and optimize profiles to land high-paying marketplace jobs or direct international clients.
-  4. **What is Credential Verification Support?**
-     *Answer*: It is a service where School Of Freelancing directly confirms a trainee's technical skills and training credentials to any inquiring organization or client.
-  5. **How are training prices and durations determined?**
-     *Answer*: Training prices and durations are not random; they are structured logically based on the complexity of the technical skill, the depth of the curriculum, and the nature of the training framework.
-  6. **Can I pay in installments to join a training program?**
-     *Answer*: No, all training programs require full upfront payment prior to enrollment to secure dedicated mentor resources and efforts.
-  7. **What kind of projects are used in the training pipeline?**
-     *Answer*: We exclusively use Free and Open-Source Software (FOSS) projects, ensuring students build transparent, publicly verifiable repositories on GitHub with zero licensing overhead.
-  8. **When is a project eligible to be included in the training pipeline?**
-     *Answer*: A project is eligible only when it becomes a functional, secure, production-ready, and high-demand solution that matches active real-world client demands.
-  9. **What technical support do you provide?**
-     *Answer*: We offer Linux server administration, cloud deployment, VoIP, DevOps, security, troubleshooting, and ongoing technical support for businesses worldwide.
-  10. **Can you start technical support immediately?**
-      *Answer*: Yes, in most cases we can begin as soon as the project requirements are confirmed by both parties.
-  11. **Do you provide remote support?**
-      *Answer*: Yes. We provide secure remote support for servers, cloud infrastructure, and applications worldwide through secure channels.
-  12. **How long does it take to complete a project?**
-      *Answer*: The timeline depends on the project's complexity. Small tasks can often be completed within hours. Complex infrastructure projects may take days or weeks.
-  13. **Do you offer ongoing maintenance and support?**
-      *Answer*: Yes. We provide one-time fixes as well as monthly maintenance and support plans tailored to your business needs.
-  14. **Can I pay in installments?**
-      *Answer*: No, technical support and infrastructure projects are billed on a milestone basis rather than fixed installments.
-  15. **What is the mode of Payment and How?**
-      *Answer*: For joining training you will need to pay full payment before joining training and for tech support you will need to pay milestone basis payment using Bank, Remitly, Wise & Crypto.
+* 24/7 Emergency Response
+* Full Server Maintenance
+* Cost & Resource Optimization
+* Automated Backup & Monitoring
+* Production Ready App Deployment
 
-### Linux & AI Freelancing Case Studies
-- **URL**: https://schooloffreelancing.com/resource-center/case-studies
-- **Overview**: Real-world case studies demonstrating client infrastructure transformations: high-availability Docker migrations, AI chatbot integrations, carrier-grade VoIP deployments, and algorithmic trading bot infrastructure on Hummingbot.
+Support Investment**$499Flat Rate**
+Delivery: 3-4 Business Days (Fully Tested)
 
-### Promotional Video Watch Page
-- **URL**: https://schooloffreelancing.com/resource-center/intro-video
-- **Overview**: Official promotional video introducing the School Of Freelancing methodology, live instructor-led virtual classes, and career path from beginner to high-income Linux freelancer.
+[View Support Details](/client-support/digitalocean-cloud-support)
 
-### Testimonials & Reviews
-- **URL**: https://schooloffreelancing.com/resource-center/testimonials
-- **Overview**: Verified feedback and reviews from students and international business clients highlighting career breakthroughs, high-value client contracts won, and reliable emergency server support.
+![Hummingbot Setup Support](/assets/images/blackhummingbot.svg "Hummingbot Setup Support")
+
+##### [Hummingbot Installation Support](/client-support/hummingbot-installation-support)
+
+Hire Hummingbot experts support to fix installation, dependencies, API, configuration, and deployment issues fast.
+
+**Features:**
+
+* 24/7 Emergency Response
+* Setup Production Hummingbot on Tailscale
+* Setup MCP, Client Gateway & Telegram Bot
+* API Integration, Strategy & Bug Fixing
+* Post-installation Hummingbot Support
+
+Support Investment**$999Flat Rate**
+Delivery: 3-5 Business Days (Fully Tested)
+
+[View Support Details](/client-support/hummingbot-installation-support)
+
+##### [Voice AI Agent Setup](/client-support/voice-ai-agent-setup)
+
+Hire Voice AI Agent experts for Vapi, STT, LLM, TTS, telephony, API integration, and deployment.
+
+**Features:**
+
+* Custom STT, LLM & TTS Integration
+* Real-Time Latency & Audio Optimization
+* Multi-Language & Dialect Support Setup
+* Advanced Function Calling Configurations
+* Detailed Analytics & Call Analytics Setup
+
+Support Investment**$569Flat Rate**
+Delivery: 3-5 Business Days (Fully Tested)
+
+[View Support Details](/client-support/voice-ai-agent-setup)
+
+![Linux Server Support](/assets/images/linux.svg "Linux Server Support")
+
+##### [Linux Server Support](/client-support/linux-server-support)
+
+Get elite Linux server support for seamless setup, airtight security, and high-performance deployment.
+
+**Features:**
+
+* 24/7 Emergency Response
+* Production App Deploy
+* Troubleshooting & Monitoring
+* Post-Installation Optimization
+* Comprehensive Security Auditing
+
+Support Investment**$399Flat Rate**
+Delivery:3 Business Days (Fully Tested)
+
+[View Support Details](/client-support/linux-server-support)
+
+![Hermes Agent Setup](/assets/images/hermesagent.svg "Hermes Agent Setup Support")
+
+##### [Hermes Agent Setup](/client-support/hermes-agent-setup)
+
+Production-ready Hermes Agent for seamless task automation, chat workflows, custom coding, and remote messaging control.
+
+**Features:**
+
+* Full Hermes Agent Setup
+* Custom Workflow Automation
+* LLM & Model Integration
+* Dynamic Multi-Profile System
+* Secure Sandboxed Environment
+
+Support Investment**$199Flat Rate**
+Delivery: 2 Business Days (Fully Tested)
+
+[View Support Details](/client-support/hermes-agent-setup)
+
+![Odysseus AI Setup](/assets/images/odysseus.svg "Odysseus AI Setup Support")
+
+##### [Odysseus AI Setup](/client-support/odysseus-ai-setup)
+
+Hire Odysseus AI production setup to run private AI chats, autonomous agents, and productivity tools on your own hardware.
+
+**Features:**
+
+* Production-Grade AI Deployment
+* Enterprise LLM Integration
+* Custom Fine-Tuning Scripts
+* Collaborative Web UI Access
+* Privacy & Security Hardening
+
+Support Investment**$185Flat Rate**
+Delivery: 2 Business Days (Fully Tested)
+
+[View Support Details](/client-support/odysseus-ai-setup)
+
+![OpenClaw Setup Support](/assets/images/openclaw.svg "OpenClaw Setup Support")
+
+##### [OpenClaw Setup Support](/client-support/openclaw-setup-support)
+
+Get a production-grade, self-hosted OpenClaw setup to run autonomous workflows and real-world computer tasks via chat.
+
+**Features:**
+
+* Self-Hosted Infrastructure Deployment
+* Tool-Calling API Integration
+* Secure Workflow Automation
+* Chat Platform Connectivity
+* Autonomous Agent Configuration
+
+Support Investment**$189Flat Rate**
+Delivery: 2 Business Days (Fully Tested)
+
+[View Support Details](/client-support/openclaw-setup-support)
+
+![LocalAI Setup Support](/assets/images/localai.svg "LocalAI Setup Support")
+
+##### [LocalAI Setup Support](/client-support/localai-setup-support)
+
+Get LocalAI Self-Hosted LLM setup to run open-source LLMs, vision, voice, and video engines locally on your existing hardware.
+
+**Features:**
+
+* Production-Grade LocalAI Installation
+* Model Gallery & YAML Configuration
+* Optimized Models Directory Setup
+* OpenAI-Compatible API Endpoint
+* Multimodal Engine Configuration
+
+Support Investment**$169Flat Rate**
+Delivery: 2 Business Days (Fully Tested)
+
+[View Support Details](/client-support/localai-setup-support)
+
+![ZeroClaw Setup Support](/assets/images/zeroc.svg "ZeroClaw Setup Support")
+
+##### [ZeroClaw Setup Support](/client-support/zeroclaw-setup-support)
+
+Deploy ZeroClaw for your personal AI runtime, secure multi-LLM API routing, and low-latency language models.
+
+**Features:**
+
+* Production-Grade ZeroClaw Installation
+* Multi-LLM Provider Endpoint Setup
+* Secure API Routing Integration
+* Low-Latency Architecture Optimization
+* Post-Installation Infrastructure Support
+
+Support Investment**$166Flat Rate**
+Delivery: 2 Business Days (Fully Tested)
+
+[View Support Details](/client-support/zeroclaw-setup-support)
+
+![GitLab Setup Support](/assets/images/gitlab.svg "GitLab Setup Support")
+
+##### [GitLab Installation Support](/client-support/gitlab-installation-support)
+
+GitLab Self-Managed setup support for teams to plan, code, secure, test, deploy & monitor apps from one UI.
+
+**Features:**
+
+* On-Premise Secure Installation
+* Seamless Code Repository Migration
+* Robust Automated Backup Configurations
+* Optimized CI/CD Runners Configuration
+* User Access Control & Security Hardening
+
+Support Investment**$315Flat Rate**
+Delivery: 2 Business Days (Fully Tested)
+
+[View Support Details](/client-support/gitlab-installation-support)
+
+![GitHub Installation Support](/assets/images/github.svg "GitHub Installation Support")
+
+##### [GitHub Installation Support](/client-support/github-installation-support)
+
+Hire GitHub Installation Support for secure setup, configuration, troubleshooting, and repo management.
+
+**Features:**
+
+* On-Premise Server Deployment
+* Enterprise Repository Migration
+* Secure Development Workflows
+* Optimized Actions Pipelines Configuration
+* Advanced Monitoring & Diagnostics
+
+Support Investment**$319Flat Rate**
+Delivery: 2 Business Days (Fully Tested)
+
+[View Support Details](/client-support/github-installation-support)
+
+![Docker Engineer Support](/assets/images/docker.svg "Docker Engineer Support")
+
+##### [Docker Job Support](/client-support/docker-job-support)
+
+Hire Docker Job Support for deployment, troubleshooting, Docker Compose, containers, networking, and CI/CD.
+
+**Features:**
+
+* Production Docker Application Setup
+* Optimized Dockerfile Builds Management
+* Hardened Non-Root Images Configuration
+* Secure Secrets Management Deployment
+* Container Networking & Volume Setup
+
+Support Investment**$329Flat Rate**
+Delivery: 2 Business Days (Fully Tested)
+
+[View Support Details](/client-support/docker-job-support)
+
+![Telnyx VoIP Setup Support](/assets/images/telnyx.svg "Telnyx VoIP Setup")
+
+##### [Telnyx VoIP Setup](/client-support/telnyx-voip-setup)
+
+Telnyx VoIP installation support for SIP trunking, private IP routing, and global call center integrations.
+
+**Features:**
+
+* Full Infrastructure Setup & Call Testing
+* Secure Call Center API Integrations
+* Private IP Network Routing Configuration
+* High-Availability SIP Trunking Integration
+* Advanced Quality of Service Optimization
+
+Support Investment**$519Flat Rate**
+Delivery: 3 Business Days (Fully Tested)
+
+[View Support Details](/client-support/telnyx-voip-setup)
+
+![Twilio VoIP Setup Support](/assets/images/twilio.svg "Twilio VoIP Setup")
+
+##### [Twilio VoIP Setup](/client-support/twilio-voip-setup)
+
+Hire Twilio VoIP Setup support for SIP trunking, call routing, phone numbers, and call center integration.
+
+**Features:**
+
+* Full Infrastructure Setup & Call Testing
+* Elastic SIP Trunking Configuration
+* Custom Programmable Call Routing Logic
+* Phone Numbers Provisioning Management
+* Real-Time Voice Insights & Diagnostics
+
+Support Investment**$539Flat Rate**
+Delivery: 3 Business Days (Fully Tested)
+
+[View Support Details](/client-support/twilio-voip-setup)
+
+![FusionPBX VoIP Setup](/assets/images/fusionpbx.svg "FusionPBX VoIP Setup Support")
+
+##### [FusionPBX VoIP Setup](/client-support/fusionpbx-voip-setup)
+
+Hire FusionPBX VoIP Setup support for SIP, call routing, extensions, IVR, and call center integration.
+
+**Features:**
+
+* FusionPBX VoIP Setup and Test.
+* Advanced dialplan configuration setup.
+* Secure carrier trunking integration.
+* High-availability FreeSWITCH tuning.
+* Custom IVR & Multi-Level Auto-Attendant
+
+Support Investment**$529Flat Rate**
+Delivery: 3 Business Days (Fully Tested)
+
+[View Support Details](/client-support/fusionpbx-voip-setup)
+
+![GOAutoDial VoIP Setup](/assets/images/goautodial.svg "GOAutoDial VoIP Setup Support")
+
+##### [GOAutoDial VoIP Setup](/client-support/goautodial-voip-setup)
+
+Hire GOAutoDial VoIP Setup support for SIP, dialers, call routing, IVR, and call center integration.
+
+**Features:**
+
+* Complete GOautodial platform installation
+* Advanced Asterisk routing configuration.
+* Scalable enterprise lead management.
+* High-performance Kamailio engine tuning.
+* Interactive Voice & Campaign Setup
+
+Support Investment**$525Flat Rate**
+Delivery: 3 Business Days (Fully Tested)
+
+[View Support Details](/client-support/goautodial-voip-setup)
+
+![Ubuntu Linux Support](/assets/images/ubuntu.svg "Ubuntu Linux Support")
+
+##### [Ubuntu Linux Support](/client-support/ubuntu-linux-support)
+
+Hire Ubuntu Linux Support for server setup, troubleshooting, security, optimization, and system administration.
+
+**Features:**
+
+* Production Application Environment Setup
+* Kernel Optimization & Performance Tuning
+* Custom Security Hardening Protocols
+* Automated DevOps Node Troubleshooting
+* System Monitoring & Log Management
+
+Support Investment**$311Flat Rate**
+Delivery: 3 Business Days (Fully Tested)
+
+[View Support Details](/client-support/ubuntu-linux-support)
+
+![CentOS Linux Support](/assets/images/centos.svg "CentOS Linux Support")
+
+##### [CentOS Linux Support](/client-support/centos-linux-support)
+
+Hire CentOS Linux Support for server setup, troubleshooting, security, optimization, and system administration.
+
+**Features:**
+
+* Production Application Environment Setup
+* Proactive Security Hardening & Firewalling
+* System Optimization & Kernel Tuning
+* Modern Enterprise Migration Strategies
+* 24-Hour Post-Installation Support
+
+Support Investment**$321Flat Rate**
+Delivery: 3 Business Days (Fully Tested)
+
+[View Support Details](/client-support/centos-linux-support)
+
+![OpenAI Platform Support](/assets/images/openai.svg "OpenAI Platform Support")
+
+##### [OpenAI Platform Support](/client-support/openai-platform-support)
+
+Hire OpenAI Support for API setup, integrations, agents, troubleshooting, and production deployment.
+
+**Features:**
+
+* Enterprise OpenAI API Integration
+* Secure API Key Infrastructure Optimization
+* Structured Data Formatting Setup
+* Custom Autonomous Agent Architecture
+* 24-Hour Post-Installation Support
+
+Support Investment**$235Flat Rate**
+Delivery: 1-2 Business Days (Fully Tested)
+
+[View Support Details](/client-support/openai-platform-support)
+
+![Claude Platform Support](/assets/images/claudelogo.svg "Claude Platform Support")
+
+##### [Claude Platform Support](/client-support/claude-platform-support)
+
+Deploy Claude apps: optimize Anthropic pipelines, track large contexts, implement tool-calling, and secure middleware.
+
+**Features:**
+
+* Anthropic Claude API Integration
+* Context Window Optimization Management
+* Structured Tool-Calling Architecture
+* Secure Enterprise Middleware Deployment
+* 24-Hour Post-Installation Support
+
+Support Investment**$241Flat Rate**
+Delivery: 2 Business Days (Fully Tested)
+
+[View Support Details](/client-support/claude-platform-support)
+
+![Telnyx SMS Setup](/assets/images/telnyx.svg "Telnyx SMS Setup Support")
+
+##### [Telnyx SMS Setup](/client-support/telnyx-sms-setup)
+
+Hire Telnyx SMS Setup support for messaging APIs, webhooks, phone numbers, and business SMS integration.
+
+**Features:**
+
+* SMS Messaging Inbox Delivery Setup
+* A2P 10DLC Brand Registration Management
+* Bulk Campaign Setup Optimization
+* Inbound/Outbound Webhook Testing Support
+* Alphanumeric Sender ID Configuration
+
+Support Investment**$985Flat Rate**
+Delivery: 1-2 Weeks (Fully Tested)
+
+[View Support Details](/client-support/telnyx-sms-setup)
+
+![Twilio SMS Setup](/assets/images/twilio.svg "Twilio SMS Setup Support")
+
+##### [Twilio SMS Setup](/client-support/twilio-sms-setup)
+
+Hire Twilio SMS Setup support for messaging APIs, webhooks, phone numbers, and business SMS integration.
+
+**Features:**
+
+* Twilio Messaging Service Environment Setup
+* Automated Bulk Text Messaging Optimization
+* Enterprise A2P 10DLC Compliance Management
+* Production-grade Communication Setup.
+* Alphanumeric Sender ID & Short Code Setup
+
+Support Investment**$990Flat Rate**
+Delivery:1-2 Weeks (Fully Tested)
+
+[View Support Details](/client-support/twilio-sms-setup)
+
+![Jasmin SMS Gateway Support](/assets/images/jasmin.svg "Jasmin SMS Gateway Support")
+
+##### [Jasmin SMS Gateway Setup](/client-support/jasmin-sms-gateway-setup)
+
+Hire Jasmin SMS Gateway Setup support for SMPP, routing, APIs, delivery, and enterprise SMS integration.
+
+**Features:**
+
+* Production-Grade Jasmin SMS Gateway Setup
+* SMPP & REST API Integration
+* Message Routing Logic Setup
+* 2-Way Bulk SMS Testing Verification
+* Traffic Monitoring & Telnet CLI Setup
+
+Support Investment**$599Flat Rate**
+Delivery: 3 Business Days (Fully Tested)
+
+[View Support Details](/client-support/jasmin-sms-gateway-setup)
 
 ---
 
-## 6. Legal Documents & Operating Policies
+## Freelancing Training | School Of Freelancing
 
-### Legal Hub
-- **URL**: https://schooloffreelancing.com/legal
-- **Overview**: Central directory for all legal agreements, privacy declarations, ground rules, and credential verification procedures.
+Source: https://schooloffreelancing.com/
 
-### Credential Verification Support
-- **URL**: https://schooloffreelancing.com/legal/credential-verification
-- **Overview**: Official verification protocol for employers, agencies, and prospective clients seeking to verify a student's graduation credentials. Verification is completely free within 1 year of course completion and billed at $20 USD thereafter. Only student-authorized records are disclosed.
+##### What Freelancing Training Programs Do We Provide?
 
-### Privacy Policy
-- **URL**: https://schooloffreelancing.com/legal/privacy-policy
-- **Overview**: Strict data protection policy governing how School Of Freelancing collects, processes, and protects personal data across training and tech support services. No personal information is sold or leased to third parties.
+![Linux Freelancing Training](/assets/images/linux.webp "Linux Freelancing Training")
 
-### Refund Policy
-- **URL**: https://schooloffreelancing.com/legal/refund-policy
-- **Overview**: Transparent refund conditions for training tracks and client technical support services. Outlines terms under which refunds are eligible and procedures for requesting a review.
+###### [Linux Freelancing Training](/freelancing-training/linux-freelancing-training)
 
-### Terms and Conditions
-- **URL**: https://schooloffreelancing.com/legal/terms-and-conditions
-- **Overview**: Master terms governing website usage, enrollment agreements, technical support milestones, client obligations, intellectual property, and dispute resolution.
+Become an in-demand Linux System Administrator, build a freelance business, and win high-paying global clients.
 
-### Training Rules (Ground Rules)
-- **URL**: https://schooloffreelancing.com/legal/training-rules
-- **Overview**: Strict operational code of conduct for enrolled students: mandatory live attendance, preparation requirements, respectful communication, ethical freelancing standards, and compliance required to retain Guaranteed Minimum Income (GMI* (subject to Training Rules)) qualification.
+**Features:**
+
+* 90 Hands-on Training Sessions
+* No Pre-Recorded Training Videos
+* Live Online, Instructor-led Training
+* Guaranteed Minimum Income (GMI)\*
+* Credential Verification Support
+
+TRAINING INVESTMENT**Starting at $599**Allocation: 180 Training Hours / 6 Months
+
+[View Sessions & Enroll](/freelancing-training/linux-freelancing-training)
+
+![Hermes Agent Freelancing Training](/assets/images/hermesagent.webp "Hermes Agent Freelancing Training")
+
+###### [Hermes Agent Training](/freelancing-training/hermes-agent-training)
+
+Build an in-demand freelance career as a Hermes AI Agent Engineer and attract premium global projects.
+
+**Features:**
+
+* 20 Hands-on Training Sessions
+* No Pre-Recorded Training Videos
+* Live Online, Instructor-led Training
+* Guaranteed Minimum Income (GMI)\*
+* Credential Verification Support
+
+TRAINING INVESTMENT**Starting at $149**Allocation: 20 Training Hours / 1 Month
+
+[View Sessions & Enroll](/freelancing-training/hermes-agent-training)
+
+![Telnyx SMS API Freelancing Training](/assets/images/telnyx.webp "Telnyx SMS API Freelancing Training")
+
+###### [Telnyx SMS API Training](/freelancing-training/telnyx-sms-api-training)
+
+Learn how to develop a bulk SMS system using Telnyx SMS API and attract premium global clients now!
+
+**Features:**
+
+* 30 Hands-on Training Sessions
+* No Pre-Recorded Training Videos
+* Live Online, Instructor-Led Training
+* Guaranteed Minimum Income (GMI)\*
+* Credential Verification Support
+
+TRAINING INVESTMENT**Starting at $799**Allocation: 30 Training Hours / 1 Month
+
+[View Sessions & Enroll](/freelancing-training/telnyx-sms-api-training)
+
+[View All Training →](/freelancing-training)
+
+##### Student Reviews
+
+★★★★★5.0[36 Google Reviews](https://search.google.com/local/reviews?placeid=ChIJhz5k1Dt_VDcRBCCQGjDjw8I)
+
+“
+
+"I did join School Of Freelancing and completed successfully my training and complete more than 12 projects and $1000+ during training. Thanks"
+
+MD RAKIBUL ISLAM RAKIB
+
+★★★★★ Google Review
+
+“
+
+"I have compleded my training here and earn my first income 860 usd doing training here. To be honest this is my best experience join training at School Of Freelancing was great. My first job landed direct client form Germany."
+
+Imran Hossain
+
+★★★★★ Google Review
+
+“
+
+"On this day, when I check my profile on Freelancing platforms, I can see more than 15 projects, all are completed with 5 star ratings, which would never be possible without the training and guidance, that I have received from School Of Freelancing."
+
+Alamin Sheikh
+
+★★★★★ Google Review
+
+[Read All Reviews →](/resource-center/testimonials)
+
+##### What Technical Support Do We Provide?
+
+![DigitalOcean 24/7 Tech Support](/assets/images/digitalocean.webp "DigitalOcean 24/7 Tech Support")
+
+###### [DigitalOcean Cloud Support](/client-support/digitalocean-cloud-support)
+
+DigitalOcean cloud support for Linux servers, AI workloads, Kubernetes, VPS networking, and production automation.
+
+**Features:**
+
+* 24/7 Emergency Response
+* Full Server Maintenance
+* Cost & Resource Optimization
+* Automated Backup & Monitoring
+* Production Ready App Deployment
+
+SUPPORT INVESTMENT**Starting at $499**SLA: 3-4 Business Days
+
+[View Support Details](/client-support/digitalocean-cloud-support)
+
+![Hummingbot Setup Support](/assets/images/blackhummingbot.webp "Hummingbot Setup Support")
+
+###### [Hummingbot Setup Support](/client-support/hummingbot-installation-support)
+
+Can't get Hummingbot running? Get expert help fixing installation, dependency, API, and configuration bugs.
+
+**Features:**
+
+* 24/7 Emergency Response
+* Setup Production Hummingbot on Tailscale
+* Setup MCP, Client Gateway & Telegram Bot
+* API Integration, Strategy & Bug Fixing
+* Post-installation Hummingbot Support
+
+SUPPORT INVESTMENT**Starting at $999**SLA: 5-6 Business Days
+
+[View Support Details](/client-support/hummingbot-installation-support)
+
+###### [Voice AI Agent Setup Support](/client-support/voice-ai-agent-setup)
+
+Total control over your voice agents. Build, deploy, and improve voice agents as fast as you ship.
+
+**Features:**
+
+* Custom STT, LLM & TTS Integration
+* Real-Time Latency & Audio Optimization
+* Multi-Language & Dialect Support Setup
+* Advanced Function Calling Configurations
+* Detailed Analytics & Call Analytics Setup
+
+SUPPORT INVESTMENT**Starting at $569**SLA: 4-5 Business Days
+
+[View Support Details](/client-support/voice-ai-agent-setup)
+
+[View All Support →](/client-support)
 
 ---
 
-## 7. Global Location Services
+## Freelancing Training & IT Support Services in USA
 
-School Of Freelancing serves students, professionals, and businesses across 20+ countries through remote delivery. All consultations, sessions, and server interventions occur securely via encrypted channels.
+Source: https://schooloffreelancing.com/locations/en-us
 
-### Global Locations Hub
-- **URL**: https://schooloffreelancing.com/locations
-- **Overview**: International service index for worldwide Linux, VoIP, cloud, and AI training and remote technical support.
+##### Dedicated to the United States
 
-### Regional Endpoints
-- **United States**: https://schooloffreelancing.com/locations/en-us
-- **United Kingdom**: https://schooloffreelancing.com/locations/en-gb
-- **Australia**: https://schooloffreelancing.com/locations/en-au
-- **Germany**: https://schooloffreelancing.com/locations/en-de
-- **Canada**: https://schooloffreelancing.com/locations/en-ca
-- **Singapore**: https://schooloffreelancing.com/locations/en-sg
-- **Austria**: https://schooloffreelancing.com/locations/en-at
-- **Bangladesh**: https://schooloffreelancing.com/locations/en-bd
-- **Belgium**: https://schooloffreelancing.com/locations/en-be
-- **Switzerland**: https://schooloffreelancing.com/locations/en-ch
-- **Denmark**: https://schooloffreelancing.com/locations/en-dk
-- **Finland**: https://schooloffreelancing.com/locations/en-fi
-- **Ireland**: https://schooloffreelancing.com/locations/en-ie
-- **Israel**: https://schooloffreelancing.com/locations/en-il
-- **Iceland**: https://schooloffreelancing.com/locations/en-is
-- **Liechtenstein**: https://schooloffreelancing.com/locations/en-li
-- **Luxembourg**: https://schooloffreelancing.com/locations/en-lu
-- **Netherlands**: https://schooloffreelancing.com/locations/en-nl
-- **Norway**: https://schooloffreelancing.com/locations/en-no
-- **Sweden**: https://schooloffreelancing.com/locations/en-se
+###### Freelancing Training
+
+US Timezone-aligned freelancing training. Master Linux, DevOps, VoIP, and AI platforms with live instructor guidance, then apply your skills directly in the global freelance market.
+
+[Explore Freelancing Programs →](/freelancing-training)
+
+###### Client Support
+
+Remote enterprise client support for US businesses. Fast, secure Linux server setup, cloud engineering, VoIP integrations, and custom AI platform management.
+
+[View Business Services →](/client-support)
+
+##### Why US Students & Businesses Choose Us
+
+* **US Timezone Alignment:** All live sessions, consultations, and technical support windows are flexibly scheduled across EST, CST, MST, and PST.
+* **High-Value Technical Skills:** Hands-on training focusing on in-demand infrastructure tech like Linux server administration, Docker, FusionPBX, Telnyx, and AI agents.
+* **Enterprise Support SLAs:** Dedicated infrastructure troubleshooting, server security hardening, and proactive system maintenance for US businesses.
+
+##### Frequently Asked Questions
+
+Do you have a local office in the United States? +
+
+No. School Of Freelancing delivers all training and support remotely online — there is no local physical office anywhere, including the United States.
+
+What currency is training and support priced in for the United States? +
+
+Everything is priced and billed in USD regardless of your location, matching the prices shown on our training and support pages.
+
+Can training and client support be scheduled around time zones in the United States? +
+
+Yes. Training and client support sessions are scheduled flexibly to overlap natively with your local US business hours.
+
+How do I get started from the United States? +
+
+Message us directly on Telegram or WhatsApp to pick a training program or client support plan, and we'll confirm scheduling immediately.
+
+###### Ready for a freelance career or secure tech support?
+
+Book a free 10-minute consultation to scope your training or tech support.
+
+[Telegram](https://t.me/SchoolOfFreelancingTraining)[WhatsApp](https://wa.me/8801748973769)
 
 ---
 
-## 8. AI Discovery, Browser Tools & Machine-Readable Documentation
+## Locations We Serve | School Of Freelancing
 
-School Of Freelancing publishes public website information and discovery documents for search engines, language models, and browser-based assistants. These documents describe the website and its available browser-side tools. They do not imply that a remote MCP server, A2A service, or OAuth authorization server is running.
+Source: https://schooloffreelancing.com/locations
 
-### Public AI Discovery Documents
-- **AI Discovery Manifest**: https://schooloffreelancing.com/ai.txt
-- **Well-Known AI Discovery Document**: https://schooloffreelancing.com/.well-known/ai.txt
-- **LLM Summary**: https://schooloffreelancing.com/llms.txt
-- **Extended LLM Documentation**: https://schooloffreelancing.com/llms-full.txt
-- **XML Sitemap**: https://schooloffreelancing.com/sitemap.xml
-- **Video Sitemap**: https://schooloffreelancing.com/video-sitemap.xml
-- **Security Policy**: https://schooloffreelancing.com/.well-known/security.txt
+[🇦🇺 Australia](/locations/en-au)[🇦🇹 Austria](/locations/en-at)[🇧🇩 Bangladesh](/locations/en-bd)[🇧🇪 Belgium](/locations/en-be)[🇨🇦 Canada](/locations/en-ca)[🇩🇰 Denmark](/locations/en-dk)[🇫🇮 Finland](/locations/en-fi)[🇩🇪 Germany](/locations/en-de)[🇮🇸 Iceland](/locations/en-is)[🇮🇪 Ireland](/locations/en-ie)[🇮🇱 Israel](/locations/en-il)[🇱🇮 Liechtenstein](/locations/en-li)[🇱🇺 Luxembourg](/locations/en-lu)[🇳🇱 Netherlands](/locations/en-nl)[🇳🇴 Norway](/locations/en-no)[🇸🇬 Singapore](/locations/en-sg)[🇸🇪 Sweden](/locations/en-se)[🇨🇭 Switzerland](/locations/en-ch)[🇬🇧 United Kingdom](/locations/en-gb)[🇺🇸 United States](/locations/en-us)
 
-These are public information and discovery resources. Their availability does not mean that every protocol or API described by older discovery metadata is implemented.
+##### Don't See Your Country?
 
-### Agent Discovery
-- **Agent Discovery Manifest**: https://schooloffreelancing.com/.well-known/agents.json
-- **Documentation**: https://schooloffreelancing.com/auth.md
+Message us to schedule a time that works for your time zone.
 
-The agent discovery manifest identifies the School Of Freelancing website and links to its public information resources. It does not advertise an operational remote A2A or MCP endpoint.
+[GET STARTED NOW](https://wa.me/8801748973769)
 
-### WebMCP Browser-Side Tools
+---
 
-School Of Freelancing provides browser-side tools through its website JavaScript integration. These tools are intended for compatible browser environments and operate on the website's pages.
+## LocalAI Training | School Of Freelancing
 
-The documented tools are:
+Source: https://schooloffreelancing.com/freelancing-training/local-ai-training
 
-- `list_site_sections`: Lists the main website sections and useful public documentation links.
-- `get_contact_form_options`: Retrieves the available contact-form subject options.
-- `fill_contact_registration_form`: Fills the contact form using user-provided details after validating the selected subject against the available options.
+##### Summary
 
-**Human confirmation is required.** The form-filling tool does not submit the form. The user must review the populated fields and manually press the website's Send Message control to continue through WhatsApp. An agent must not claim that a message, enrollment, or payment has been submitted merely because the form was filled.
+Learn to deploy LocalAI, run private AI models, build real-world projects, and offer AI services to global clients. Enroll now, secure your training seat, and start building your AI freelancing career with School Of Freelancing.
 
-- **WebMCP and tool-use documentation**: https://schooloffreelancing.com/auth.md
-- **Browser-side tool implementation**: https://schooloffreelancing.com/assets/js/tools.js
+##### Key Takeaways
 
-These are browser-side tools, not a remotely accessible MCP server API.
+| Aspect | Detail |
+| --- | --- |
+| Price: | $111 USD, one-time fee for all 20 live sessions. |
+| Duration: | 4 weeks: 20 hands-on live sessions (5 per week). |
+| Format: | 100% Live, Instructor-Led Online Training — No Pre-Recorded Videos. |
+| Learning path: | Week 1**:** Learn → Week 2**:** Build → Week 3**:** Package → Week 4**:** Earn (Marketplace launch, first proposal and outreach). |
+| Covers: | Deploying LocalAI into production to offer freelance services and land clients on Upwork, Guru, Freelancer, and LinkedIn. |
+| Best for: | Freelancers and IT professionals who want to specialize in privacy-focused, self-hosted AI deployments and launch a freelance career around them. |
+| Prerequisites: | An Ubuntu Linux VPS (no GPU required), a domain or subdomain, and verified freelance marketplace profiles. |
+| Instructor: | Karim (Masum), Founder & Principal Linux/AI Mentor. |
 
-### API Documentation Status
+##### 4-Week Plan: From Learning to Your First Earning
 
-- **API Catalog document**: https://schooloffreelancing.com/.well-known/api-catalog.json
-- **OpenAPI document**: https://schooloffreelancing.com/openapi.json
+Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-These URLs publish machine-readable API documentation. The documented operations must not be treated as working live API endpoints unless their corresponding routes are implemented and verified. In the current audited deployment, the documented `/api/courses`, `/api/services`, and `/api/resources` routes returned HTTP 404. Do not use them as live data APIs.
+Week 1 · LEARN
 
-### Protocol and Authentication Limitations
+###### Deploy your first LocalAI server
 
-The following server-side capabilities are **not confirmed as operational** in the audited deployment and must not be represented as available services:
+- A working LocalAI instance on your own Linux server, answering OpenAI-compatible API requests.
 
-- Remote Model Context Protocol (MCP) server transports, including SSE, WebSocket, HTTP, or stdio.
-- Agent-to-Agent (A2A) JSON-RPC service endpoints.
-- Remote skills API endpoints.
-- OAuth 2.0 authorization, token, revocation, and userinfo endpoints.
-- OpenID Connect authentication or signed identity tokens.
-- A functioning JSON Web Key Set (JWKS) for token verification.
+Week 2 · BUILD
 
-Static discovery or metadata documents at `/.well-known/` are not proof that the corresponding runtime services exist. Do not send credentials, request tokens, or attempt remote MCP/A2A calls based only on the presence of those documents.
+###### Run private AI models
 
-For current website information, use the public pages, sitemap, `llms.txt`, `llms-full.txt`, and the browser-side tools documented in `auth.md`.
+- A quantized LLM and text-to-image generation served through your own API.
+
+Week 3 · PACKAGE
+
+###### Make it multimodal and secure
+
+- Vision and speech services behind authentication, a reverse proxy and SSL.
+
+Week 4 · EARN
+
+###### Deliver, launch and pitch
+
+Sessions 16–20
+
+A client-ready portfolio project, optimized marketplace profiles, and live review of your first proposal and outreach message.
+
+Note: This training prepares you to offer LocalAI services as a freelancer. See [Training Rules](/legal/training-rules).
+
+##### You'll leave with
+
+1
+
+Hands-on experience in live, self-hosted LocalAI deployment
+
+2
+
+Marketplace portfolio proving real support and Freelance-ready LocalAI agent skills
+
+3
+
+Stronger habits for deploying, troubleshooting, and reviewing LocalAI projects
+
+##### Training Modules
+
+20 live sessions in 4 weeks: Learn, Build, Package, Earn.
+
+| Week | Session | Topic | Content |
+| --- | --- | --- | --- |
+| **1** Learn | 1 | LocalAI Fundamentals | What LocalAI is and the OpenAI-compatible API |
+| 2 | Why No GPU Is Needed | Why no GPU is needed |
+| 3 | Docker/Binary Install | Docker/binary install on a Linux VPS |
+| 4 | CLI & Configuration | CLI basics, config files, model gallery |
+| 5 | First API Call | Lab: install and run your first prompt via the API |
+| **2** Build | 6 | LLM Backends | Downloading and configuring LLM backends (llama.cpp-based, quantized GGUF) |
+| 7 | Prompt Templates | Prompt templates and context size tuning |
+| 8 | Quantization & Chat Endpoints | Quantization tradeoffs and OpenAI-compatible chat endpoint |
+| 9 | Quantized LLM Lab | Lab: deploy a quantized LLM and query it via curl/Postman |
+| 10 | Image Generation | Stable Diffusion-compatible backends for text-to-image generation |
+| **3** Package | 11 | Vision Models | Image captioning and analysis |
+| 12 | Video Models | Video generation basics |
+| 13 | Images & Captions Lab | Lab: generate images and captions through LocalAI's REST API |
+| 14 | Speech Models | Speech-to-text and text-to-speech backends |
+| 15 | API Security | Authentication, reverse proxy, SSL |
+| **4** Earn | 16 | Client Integration | Integrating LocalAI into a client-facing app |
+| 17 | STT/TTS Proxy Lab | Lab: wire up STT/TTS behind an SSL reverse proxy |
+| 18 | End-to-End Deployment | Full task: fresh VPS → LocalAI install → multi-modal models → domain → SSL |
+| 19 | Marketplace Launch | Upwork/Freelancer/Guru profiles & portfolios, pricing |
+| 20 | Outreach & Final Assessment | LinkedIn outreach — Final Assessment: submit 1 proposal + 1 outreach message (reviewed live) |
+
+##### Frequently Asked Questions
+
+###### What is LocalAI Training, and who is it for?
+
+A live, instructor-led 4-week course (20 sessions, $111 one-time) where freelancers and IT professionals learn to deploy LocalAI, a self-hosted AI server, on their own Linux server and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum), at Beginner to Intermediate level.
+
+###### What do I need before I start, and do I need a GPU?
+
+You need an Ubuntu Linux server, any domain or subdomain, and verified Upwork, Freelancer or Guru profiles. No GPU is required: the course uses quantized GGUF models and teaches you to size them to your server. See the [Training Rules](/legal/training-rules). Need done-for-you deployment instead? Explore our [LocalAI Setup Support](/client-support/localai-setup-support) service.
+
+###### How does the course take me to my first earning, and are clients guaranteed?
+
+Week 1 deploys LocalAI, Week 2 runs private models, Week 3 secures multimodal services, and Week 4 delivers a client-ready project, launches your profiles and sends your first proposal for live review. Clients and earnings are not guaranteed. Ask your mentor on [Telegram](https://t.me/SchoolOfFreelancingTraining) or read the [Refund Policy](/legal/refund-policy) before enrolling.
+
+##### Secure Your Seat Now
+
+20 live sessions · 4 weeks · $111 one-time. See the [Refund Policy](/legal/refund-policy).
+
+[Ask your mentor](https://t.me/SchoolOfFreelancingTraining)[Technical Docs](https://github.com/SchoolOfFreelancing/LocalAI-Training)
