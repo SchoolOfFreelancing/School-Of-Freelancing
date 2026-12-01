@@ -1,4 +1,0 @@
-{"at":"2026-12-01T19:44:05.806687724Z","level":"info","component":"runtime","event":"session_start","instance":"pid-21893-20261201t194405.760576235","text":"Spynel runtime session started"}
-{"at":"2026-12-01T19:44:05.806833361Z","level":"info","component":"process","event":"process_started","instance":"pid-21893-20261201t194405.760576235","text":"pid=21893 run=pid-21893-20261201t194405.760576235 version=0.16.6 revision=527a15e6b0b9cbaf72a36f1c63bfcee69ecb8e46"}
-{"at":"2026-12-01T19:56:25.064052649Z","level":"info","component":"process","event":"process_end","instance":"pid-21893-20261201t194405.760576235","text":"pid=21893 run=pid-21893-20261201t194405.760576235 version=0.16.6 revision=527a15e6b0b9cbaf72a36f1c63bfcee69ecb8e46 boundary=server reason=normal_quit result=success"}
-{"at":"2026-12-01T19:56:25.064223142Z","level":"info","component":"runtime","event":"session_end","instance":"pid-21893-20261201t194405.760576235","text":"Spynel runtime session stopped"}
