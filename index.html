@@ -533,13 +533,13 @@
   <link rel="alternate" type="text/markdown" href="https://schooloffreelancing.com/index.md">
   <link rel="llms" href="https://schooloffreelancing.com/llms.txt">
   <script src="/assets/js/tools.js" defer></script>
-  
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": ["Organization", "EducationalOrganization"],
+      "@type": ["EducationalOrganization", "ProfessionalService"],
       "@id": "https://schooloffreelancing.com/#organization",
       "name": "School Of Freelancing",
       "alternateName": ["SOF", "স্কুল অফ ফ্রিল্যান্সিং"],
@@ -565,6 +565,12 @@
         "postalCode": "3500",
         "addressCountry": "BD"
       },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 23.45811172108798,
+        "longitude": 91.1877223670198
+      },
+      "priceRange": "$149-$999",
       "contactPoint": {
         "@type": "ContactPoint",
         "@id": "https://schooloffreelancing.com/#customer-support",
@@ -587,14 +593,12 @@
           "closes": "23:59"
         }
       },
-      "founder": {
-        "@id": "https://schooloffreelancing.com/#founder"
-      },
+      "founder": { "@id": "https://schooloffreelancing.com/#founder" },
       "sameAs": [
         "https://github.com/SchoolOfFreelancing",
         "https://gitlab.com/AnythingLinux/school-of-freelancing",
         "https://huggingface.co/SchoolOfFreelancing/School-Of-Freelancing",
-        "https://www.linkedin.com/company/schooloffreelancing",
+        "https://www.linkedin.com/company/SchoolOfFreelancing",
         "https://www.youtube.com/@SchoolOfFreelancing",
         "https://www.facebook.com/SchoolOfFreelancing",
         "https://www.pinterest.com/schooloffreelancing/",
@@ -634,7 +638,116 @@
         "Freelancing",
         "Technical Training",
         "Business Technical Support"
-      ]
+      ],
+      "makesOffer": [
+        { "@id": "https://schooloffreelancing.com/#offer-digitalocean-support" },
+        { "@id": "https://schooloffreelancing.com/#offer-hummingbot-support" },
+        { "@id": "https://schooloffreelancing.com/#offer-voice-ai-support" }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "@id": "https://schooloffreelancing.com/#offer-catalog",
+        "name": "Freelancing Training & Technical Support",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "Freelancing Training",
+            "url": "https://schooloffreelancing.com/freelancing-training"
+          },
+          {
+            "@type": "OfferCatalog",
+            "@id": "https://schooloffreelancing.com/#support-catalog",
+            "name": "Technical Support Services",
+            "url": "https://schooloffreelancing.com/client-support",
+            "itemListElement": [
+              { "@id": "https://schooloffreelancing.com/#service-digitalocean-support" },
+              { "@id": "https://schooloffreelancing.com/#service-hummingbot-support" },
+              { "@id": "https://schooloffreelancing.com/#service-voice-ai-support" }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://schooloffreelancing.com/#service-digitalocean-support",
+      "name": "DigitalOcean Cloud Support",
+      "serviceType": "Cloud Infrastructure Support",
+      "url": "https://schooloffreelancing.com/client-support/digitalocean-cloud-support",
+      "description": "DigitalOcean cloud support for Linux servers, AI workloads, Kubernetes, VPS networking and production automation. Includes 24/7 emergency response, full server maintenance, cost and resource optimization, automated backup and monitoring, and production-ready app deployment. SLA: 3-4 business days.",
+      "provider": { "@id": "https://schooloffreelancing.com/#organization" },
+      "areaServed": "Worldwide",
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceUrl": "https://schooloffreelancing.com/client-support/digitalocean-cloud-support",
+        "availableLanguage": ["English", "Bengali"]
+      },
+      "offers": {
+        "@type": "Offer",
+        "@id": "https://schooloffreelancing.com/#offer-digitalocean-support",
+        "url": "https://schooloffreelancing.com/client-support/digitalocean-cloud-support",
+        "priceCurrency": "USD",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": 499,
+          "priceCurrency": "USD"
+        },
+        "seller": { "@id": "https://schooloffreelancing.com/#organization" }
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://schooloffreelancing.com/#service-hummingbot-support",
+      "name": "Hummingbot Setup Support",
+      "serviceType": "Trading Bot Setup Support",
+      "url": "https://schooloffreelancing.com/client-support/hummingbot-setup-support",
+      "description": "Expert help fixing Hummingbot installation, dependency, API and configuration bugs. Includes 24/7 emergency response, production Hummingbot setup on Tailscale, MCP, Client Gateway and Telegram bot setup, API integration, strategy and bug fixing, and post-installation Hummingbot support. SLA: 5-6 business days.",
+      "provider": { "@id": "https://schooloffreelancing.com/#organization" },
+      "areaServed": "Worldwide",
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceUrl": "https://schooloffreelancing.com/client-support/hummingbot-setup-support",
+        "availableLanguage": ["English", "Bengali"]
+      },
+      "offers": {
+        "@type": "Offer",
+        "@id": "https://schooloffreelancing.com/#offer-hummingbot-support",
+        "url": "https://schooloffreelancing.com/client-support/hummingbot-setup-support",
+        "priceCurrency": "USD",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": 999,
+          "priceCurrency": "USD"
+        },
+        "seller": { "@id": "https://schooloffreelancing.com/#organization" }
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://schooloffreelancing.com/#service-voice-ai-support",
+      "name": "Voice AI Agent Setup Support",
+      "serviceType": "Voice AI Agent Setup",
+      "url": "https://schooloffreelancing.com/client-support/voice-ai-agent-setup-support",
+      "description": "Build, deploy and improve voice agents. Includes custom STT, LLM and TTS integration, real-time latency and audio optimization, multi-language and dialect support setup, advanced function calling configurations, and detailed analytics and call analytics setup. SLA: 4-5 business days.",
+      "provider": { "@id": "https://schooloffreelancing.com/#organization" },
+      "areaServed": "Worldwide",
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceUrl": "https://schooloffreelancing.com/client-support/voice-ai-agent-setup-support",
+        "availableLanguage": ["English", "Bengali"]
+      },
+      "offers": {
+        "@type": "Offer",
+        "@id": "https://schooloffreelancing.com/#offer-voice-ai-support",
+        "url": "https://schooloffreelancing.com/client-support/voice-ai-agent-setup-support",
+        "priceCurrency": "USD",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": 569,
+          "priceCurrency": "USD"
+        },
+        "seller": { "@id": "https://schooloffreelancing.com/#organization" }
+      }
     },
     {
       "@type": "Person",
@@ -642,12 +755,8 @@
       "name": "Karim (Masum)",
       "jobTitle": "Principal Linux, VoIP, DevOps & AI Infrastructure Mentor",
       "url": "https://schooloffreelancing.com/legal/credential-verification",
-      "sameAs": [
-        "https://www.linkedin.com/in/anythinglinux/"
-      ],
-      "worksFor": {
-        "@id": "https://schooloffreelancing.com/#organization"
-      },
+      "sameAs": ["https://www.linkedin.com/in/anythinglinux/"],
+      "worksFor": { "@id": "https://schooloffreelancing.com/#organization" },
       "knowsAbout": [
         "Linux Administration",
         "Linux Infrastructure",
@@ -662,9 +771,7 @@
       "url": "https://schooloffreelancing.com/",
       "name": "School Of Freelancing",
       "alternateName": ["SOF"],
-      "publisher": {
-        "@id": "https://schooloffreelancing.com/#organization"
-      },
+      "publisher": { "@id": "https://schooloffreelancing.com/#organization" },
       "inLanguage": "en"
     },
     {
@@ -673,18 +780,10 @@
       "url": "https://schooloffreelancing.com/",
       "name": "Freelancing Training | School Of Freelancing",
       "description": "Join live, instructor-led Linux, Cloud, VoIP, plus AI freelancing training, or hire hands-on technical support for businesses worldwide.",
-      "isPartOf": {
-        "@id": "https://schooloffreelancing.com/#website"
-      },
-      "about": {
-        "@id": "https://schooloffreelancing.com/#organization"
-      },
-      "mainEntity": {
-        "@id": "https://schooloffreelancing.com/#organization"
-      },
-      "publisher": {
-        "@id": "https://schooloffreelancing.com/#organization"
-      },
+      "isPartOf": { "@id": "https://schooloffreelancing.com/#website" },
+      "about": { "@id": "https://schooloffreelancing.com/#organization" },
+      "mainEntity": { "@id": "https://schooloffreelancing.com/#organization" },
+      "publisher": { "@id": "https://schooloffreelancing.com/#organization" },
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://schooloffreelancing.com/assets/images/og-home.jpg",
@@ -693,11 +792,129 @@
         "height": 630
       },
       "inLanguage": "en",
-      "dateModified": "2026-11-30"
+      "dateModified": "2026-12-03"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://schooloffreelancing.com/#faq",
+      "url": "https://schooloffreelancing.com/",
+      "isPartOf": { "@id": "https://schooloffreelancing.com/#webpage" },
+      "about": { "@id": "https://schooloffreelancing.com/#organization" },
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does School Of Freelancing offer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "School Of Freelancing offers live, instructor-led freelancing training in Linux, AI agents (Hermes Agent), Telnyx SMS API and other technical skills, plus professional technical support for freelancers, startups and businesses worldwide, including DigitalOcean cloud support, Hummingbot setup support and Voice AI agent setup."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the training sessions live or pre-recorded?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "All training is live, online and instructor-led. School Of Freelancing does not use pre-recorded training videos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does the training cost and how long does it take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Linux Freelancing Training starts at $599 for 90 sessions (180 training hours over 6 months). Hermes Agent Training starts at $149 for 20 sessions (20 training hours over 1 month). Telnyx SMS API Training starts at $799 for 30 sessions (30 training hours over 1 month)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What technical support services does School Of Freelancing provide?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "School Of Freelancing provides three technical support services: DigitalOcean Cloud Support (starting at $499, SLA 3-4 business days), Hummingbot Setup Support (starting at $999, SLA 5-6 business days) and Voice AI Agent Setup Support (starting at $569, SLA 4-5 business days)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does DigitalOcean Cloud Support include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "DigitalOcean Cloud Support covers Linux servers, AI workloads, Kubernetes, VPS networking and production automation. It includes 24/7 emergency response, full server maintenance, cost and resource optimization, automated backup and monitoring, and production-ready app deployment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does Hummingbot Setup Support include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hummingbot Setup Support helps fix installation, dependency, API and configuration bugs. It includes 24/7 emergency response, production Hummingbot setup on Tailscale, MCP, Client Gateway and Telegram bot setup, API integration, strategy and bug fixing, and post-installation Hummingbot support."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does Voice AI Agent Setup Support include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Voice AI Agent Setup Support helps you build, deploy and improve voice agents. It includes custom STT, LLM and TTS integration, real-time latency and audio optimization, multi-language and dialect support setup, advanced function calling configurations, and detailed analytics and call analytics setup."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://schooloffreelancing.com/#courses",
+      "name": "Featured Training Programs",
+      "numberOfItems": 3,
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Linux Freelancing Training",
+          "url": "https://schooloffreelancing.com/freelancing-training/linux-freelancing-training"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Hermes Agent Training",
+          "url": "https://schooloffreelancing.com/freelancing-training/hermes-agent-training"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Telnyx SMS API Training",
+          "url": "https://schooloffreelancing.com/freelancing-training/telnyx-sms-api-training"
+        }
+      ]
+    },
+    {
+      "@type": "Review",
+      "@id": "https://schooloffreelancing.com/#review-rakib",
+      "itemReviewed": { "@id": "https://schooloffreelancing.com/#organization" },
+      "author": { "@type": "Person", "name": "MD Rakibul Islam Rakib" },
+      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+      "reviewBody": "I did join School Of Freelancing and completed successfully my training and complete more than 12 projects and $1000+ during training. Thanks"
+    },
+    {
+      "@type": "Review",
+      "@id": "https://schooloffreelancing.com/#review-imran",
+      "itemReviewed": { "@id": "https://schooloffreelancing.com/#organization" },
+      "author": { "@type": "Person", "name": "Imran Hossain" },
+      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+      "reviewBody": "I have compleded my training here and earn my first income 860 usd doing training here. To be honest this is my best experience join training at School Of Freelancing was great. My first job landed direct client form Germany."
+    },
+    {
+      "@type": "Review",
+      "@id": "https://schooloffreelancing.com/#review-alamin",
+      "itemReviewed": { "@id": "https://schooloffreelancing.com/#organization" },
+      "author": { "@type": "Person", "name": "Alamin Sheikh" },
+      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+      "reviewBody": "On this day, when I check my profile on Freelancing platforms, I can see more than 15 projects, all are completed with 5 star ratings, which would never be possible without the training and guidance, that I have received from School Of Freelancing."
     }
   ]
 }
-</script>
+</script>  
+
   
   <script type="speculationrules">{"prerender":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/legal/*"}},{"not":{"href_matches":"/*.xml"}},{"not":{"href_matches":"/*.txt"}},{"not":{"href_matches":"/*.json"}}]},"eagerness":"conservative"}]}</script>
 </head>
