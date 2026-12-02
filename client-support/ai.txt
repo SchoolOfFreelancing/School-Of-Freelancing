@@ -2,5 +2,5 @@
 Canonical-URL: https://schooloffreelancing.com/client-support
 Markdown-Version: https://schooloffreelancing.com/client-support/index.md
 Entity: School Of Freelancing (Founded 2015 by Karim / Masum)
-Packages: 23 Fixed-Price Packages (Starting at $166)
+Packages: 24 Fixed-Price Packages (Starting at $166)
 Rating: 5.0/5.0 (36 Verified Reviews)

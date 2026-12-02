@@ -1,0 +1,6 @@
+# AI Discovery — Custom Software Development Support
+Canonical-URL: https://schooloffreelancing.com/client-support/software-development
+Markdown-Version: https://schooloffreelancing.com/client-support/software-development/index.md
+Pricing: $1,599 USD flat rate
+Delivery: 10 business days, including testing, for the agreed scope
+Service: Software architecture, bug fixing, code optimization, API integration, database management, CI/CD, production deployment, and maintenance

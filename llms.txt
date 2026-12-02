@@ -11,6 +11,7 @@
 - [School Of Freelancing Home](https://schooloffreelancing.com/): Live 1-on-1 technical freelancing mentorship and enterprise cloud/AI support worldwide.
 - [Freelancing Training On-Demand](https://schooloffreelancing.com/freelancing-training): Book live 1-on-1 hands-on sessions across 21 specialized tracks scheduled on your request.
 - [Client Support Services](https://schooloffreelancing.com/client-support): Done-for-you server setup, AI agent deployment, VoIP, and Linux troubleshooting.
+- [Custom Software Development Support](https://schooloffreelancing.com/client-support/software-development): Fixed-price development help for architecture, bug fixes, optimization, integrations, CI/CD, and deployment ($1,599; 10 business days for the agreed scope).
 - [US Location Hub](https://schooloffreelancing.com/locations/en-us): Dedicated scheduling and infrastructure support tailored for clients and trainees in the United States.
 - [Global Locations](https://schooloffreelancing.com/locations): Serving clients across 20 countries including Australia, Austria, Bangladesh, Belgium, Canada, Denmark, Finland, Germany, Iceland, Ireland, Israel, Liechtenstein, Luxembourg, Netherlands, Norway, Singapore, Sweden, Switzerland, United Kingdom, and United States.
 
