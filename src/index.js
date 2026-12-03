@@ -545,6 +545,9 @@ function setClientCacheHeaders(response, url) {
     if (STATIC_ASSET_PATTERN.test(url.pathname)) {
       /* Static assets: 30 days, immutable (needs versioned filenames). */
       headers.set("Cache-Control", "public, max-age=2592000, immutable");
+    } else if (url.pathname === "/client-support") {
+      /* Revalidate this page so its banner and versioned image URL update promptly. */
+      headers.set("Cache-Control", "no-cache, max-age=0, must-revalidate");
     } else {
       /* HTML pages: browser revalidates after 5 min, edge caches 24 hours. */
       headers.set("Cache-Control", "public, max-age=300, s-maxage=86400");
