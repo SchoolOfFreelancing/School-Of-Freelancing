@@ -263,20 +263,20 @@
 <style>
 .terms-wrap{max-width:820px; margin:0 auto; padding:120px 20px 96px;}
 .terms-wrap header.page{margin-bottom:32px; border-bottom:1px solid rgba(0,255,65,0.15); padding-bottom:24px;}
-.terms-wrap h1{font-size:28px; margin:0 0 8px; color:#e6edf3;}
-.terms-wrap .updated{color:#9fb0c3; font-size:14px;}
-.terms-wrap h2{font-size:19px; color:#22d3ee; margin-top:36px; margin-bottom:10px;}
-.terms-wrap p, .terms-wrap li{color:#dbe4ec; font-size:15.5px; line-height:1.65;}
+.terms-wrap h1{font-size:28px; margin:0 0 8px; color:#ffffff;}
+.terms-wrap .updated{color:#ffffff; font-size:14px;}
+.terms-wrap h2{font-size:19px; color:#ffffff; margin-top:36px; margin-bottom:10px;}
+.terms-wrap p, .terms-wrap li{color:#ffffff; font-size:15.5px; line-height:1.65;}
 .terms-wrap ul{padding-left:20px;}
-.terms-wrap a{color:#22d3ee;}
+.terms-wrap a{color:#ffffff;}
 .terms-wrap .toc{background:#111826; border:1px solid rgba(0,255,65,0.15); border-radius:10px; padding:18px 22px; margin-bottom:8px;}
-.terms-wrap .toc a{display:block; padding:3px 0; color:#9fb0c3; text-decoration:none; font-size:14px;}
-.terms-wrap .toc a:hover{color:#22d3ee;}
+.terms-wrap .toc a{display:block; padding:3px 0; color:#ffffff; text-decoration:none; font-size:14px;}
+.terms-wrap .toc a:hover{color:#ffffff;}
 
 :root {
   --text-primary: #ffffff;
-  --text-secondary: #e0e0e0;
-  --text-muted: #cccccc;
+  --text-secondary: #ffffff;
+  --text-muted: #ffffff;
 }
 body {
   background:
@@ -456,6 +456,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 .faq-section{padding-bottom:0 !important}
 .faq-body .faq-direct{background:none !important;border:0 !important;border-radius:0 !important;padding:0 !important;margin:0 !important}
 </style>
+<style>
+/* Heading scale: h1 > h2 > h3 */
+#main h1 { font-size: clamp(1.75rem, 5vw, 2.25rem) !important; line-height: 1.25; }
+#main h2 { font-size: clamp(1.25rem, 3vw, 1.5rem) !important; line-height: 1.35; }
+#main h3, #main h3.faq-q { font-size: 1.1rem !important; line-height: 1.5; }
+/* All text white (overrides style.css) */
+body *, body *::before, body *::after, body li::marker { color: #ffffff !important; -webkit-text-fill-color: #ffffff !important; }
+</style>
 </head>
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K52NJCLQ" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -586,7 +594,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <section aria-labelledby="faq-title" class="section faq-section" style="padding-top:16px !important; padding-bottom:0 !important; margin-bottom:0 !important;">
   <div class="container detail-wrap" style=\"padding-bottom:0 !important; margin-bottom:0 !important;\">
-    <h2 id="faq-title" style="font-size: 1.5rem; margin-bottom: 16px;">Frequently Asked Questions</h2>
+    <h2 id="faq-title" style="margin-bottom: 16px;">Frequently Asked Questions</h2>
     <div class="faq-list" style=\"margin-bottom:0;\">
       <details class="faq-acc">
         <summary><h3 class="faq-q">Who does Terms and Conditions apply to at School Of Freelancing?</h3><span aria-hidden="true" class="faq-ico"></span></summary>
