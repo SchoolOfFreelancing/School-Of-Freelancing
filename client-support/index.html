@@ -1373,7 +1373,7 @@
       "serviceType": "Software Development and Technical Support",
       "description": "Custom software architecture and tech stack setup, bug fixing, code optimization, API integration, database management, CI/CD pipeline setup, production deployment, and maintenance.",
       "url": "https://schooloffreelancing.com/client-support/software-development",
-      "image": "https://schooloffreelancing.com/assets/images/software.svg",
+      "image": "https://schooloffreelancing.com/assets/images/software.svg?v=20261203",
       "provider": {"@id": "https://schooloffreelancing.com/#organization"},
       "areaServed": "Worldwide",
       "availableChannel": {
@@ -1593,14 +1593,22 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   width: min(160px, 100%);
   height: 110px;
 }
+#services-grid .support-banner:has(img[src*="software.svg"]) {
+  height: 150px;
+  min-height: 150px;
+  padding: 0;
+}
 #services-grid .support-banner img[src*="software.svg"] {
   display: block;
-  width: min(160px, 100%);
-  height: 120px;
-  max-width: 100%;
-  object-fit: contain;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
   object-position: center;
-  flex: 0 1 auto;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
 }
 </style>
 
@@ -2046,7 +2054,7 @@ Telnyx VoIP installation support for SIP trunking, private IP routing, and globa
 ><meta itemprop="serviceType" content="Software Development and Technical Support"><meta itemprop="areaServed" content="Worldwide"><div itemprop="provider" itemscope itemtype="https://schema.org/Organization"><meta itemprop="name" content="School Of Freelancing"><link itemprop="url" href="https://schooloffreelancing.com/"></div><div class="support-banner training-banner" style="background: linear-gradient(135deg, #2b1f0d, #4a3a1a); "><img 
  width="300" height="160" loading="lazy" 
  decoding="async" 
- src="/assets/images/software.svg" 
+ src="/assets/images/software.svg?v=20261203"
  alt="Custom Software Development Support" title="Custom Software Development Support"
  itemprop="image"></div><div class="support-body training-body service-card-body"><h2 class="support-title training-title"><a href="/client-support/software-development" itemprop="url" class="support-link"><span itemprop="name" style="font-size:13px">Custom Software Development Support</span></a></h2><p class="support-desc training-desc">
 <span itemprop="description">Get custom software development support tailored to your business requirements with the right tech stack.</span>
