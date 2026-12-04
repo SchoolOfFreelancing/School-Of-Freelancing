@@ -150,11 +150,6 @@
  }
  .trust-strip-link:hover{ border-color:var(--border-active); color:#fff; box-shadow:0 0 15px var(--green-glow2); }
 
-  /* Cloudflare AI Search Chat Bubble styling */
-  chat-bubble-snippet {
-    --search-snippet-primary-color: #f6821f;
-    --search-snippet-border-radius: 12px;
-  }
 </style><script>
  (function(c,l,a,r,i,t,y){
  c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
@@ -320,10 +315,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 }
 </script>
 
-<script
-  type="module"
-  src="https://ns-ec60bad8-8124-4434-96d5-87a76b428902.search.ai.cloudflare.com/assets/v0.0.40/search-snippet.es.js"
-></script>
+
 
 <style>
 @font-face { font-display: swap;
@@ -510,13 +502,6 @@ height="0" width="100%" style="display:none;visibility:hidden;max-width:100%;"><
  }, true);
  });
 </script>
-
-<!-- Cloudflare AI Search Chat Bubble -->
-<chat-bubble-snippet
-  api-url="https://ns-ec60bad8-8124-4434-96d5-87a76b428902.search.ai.cloudflare.com/"
-  placeholder="Ask School Of Freelancing..."
-  theme="dark"
-></chat-bubble-snippet>
 
 <script>
  document.getElementById('contact-form').addEventListener('submit', function (e) {
