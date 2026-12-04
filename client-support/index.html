@@ -1594,8 +1594,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   height: 110px;
 }
 #services-grid .support-banner:has(img[src*="software.svg"]) {
-  height: 150px;
-  min-height: 150px;
+  height: 160px;
+  min-height: 160px;
   padding: 0;
 }
 #services-grid .support-banner img[src*="software.svg"] {
@@ -1609,6 +1609,39 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   border: 0;
   border-radius: 0;
   background: transparent;
+}
+#services-grid .support-card[data-category="software"] .service-card-body .training-desc {
+  flex: 0 0 auto;
+  margin-bottom: 8px;
+}
+#services-grid .support-card[data-category="software"] .service-card-body .support-features-label {
+  margin-top: 0;
+}
+#services-grid .support-card[data-category="sms"] .service-card-body,
+#services-grid .support-card[data-category="software"] .service-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+}
+#services-grid .support-card[data-category="sms"] .service-card-body .training-desc,
+#services-grid .support-card[data-category="software"] .service-card-body .training-desc {
+  flex: 0 0 auto;
+  min-height: 3.8em;
+}
+#services-grid .support-card[data-category="sms"] .service-card-body .support-features-label,
+#services-grid .support-card[data-category="software"] .service-card-body .support-features-label {
+  margin-top: 0;
+}
+#services-grid .support-card[data-category="sms"] .service-card-body .training-meta,
+#services-grid .support-card[data-category="software"] .service-card-body .training-meta {
+  margin-top: auto;
+}
+@media (min-width: 769px) {
+  #services-grid .support-card[data-category="sms"]:has(a[href="/client-support/twilio-sms-setup"]),
+  #services-grid .support-card[data-category="sms"]:has(a[href="/client-support/jasmin-sms-gateway-setup"]),
+  #services-grid .support-card[data-category="software"] {
+    min-height: 666px;
+  }
 }
 </style>
 
@@ -2058,7 +2091,7 @@ Jasmin SMS Gateway setup with RESTful API, HTTP API, and SMPP server integration
  alt="Custom Software Development Support" title="Custom Software Development Support"
  itemprop="image"></div><div class="support-body training-body service-card-body"><h2 class="support-title training-title"><a href="/client-support/software-development" itemprop="url" class="support-link"><span itemprop="name" style="font-size:13px">Custom Software Development</span></a></h2><p class="support-desc training-desc">
 <span itemprop="description">Software development support tailored to your business needs and tech stack.</span>
- </p><p class="support-features-label"><strong>Features:</strong></p><ul class="service-features-list"><li>Custom Software Development</li><li>API & Third-Party Integration</li><li>Bug Fixing & Code Optimization</li><li>Database Design & Management</li><li>CI/CD & Production Deployment</li></ul><div itemprop="offers" itemscope itemtype="https://schema.org/Offer" itemid="https://schooloffreelancing.com/client-support/software-development#offer"><meta itemprop="price" content="1599"><meta itemprop="priceCurrency" content="USD"><meta itemprop="url" content="https://schooloffreelancing.com/client-support/software-development"><div class="price-container"><span class="price-label"></span><strong class="support-price training-price"><span>$1,599</span><span class="flat-rate-label">Flat Rate</span></strong><link itemprop="availability" href="https://schema.org/InStock"><span class="delivery-time">
+ </p><p class="support-features-label"><strong>Features:</strong></p><ul class="service-features-list"><li>Custom Software Development</li><li>API & Third-Party Integration</li><li>Bug Fixing & Code Optimization</li><li>Database Design & Management</li><li>CI/CD & Production Deployment</li></ul><div class="support-meta training-meta" itemprop="offers" itemscope itemtype="https://schema.org/Offer" itemid="https://schooloffreelancing.com/client-support/software-development#offer"><meta itemprop="price" content="1599"><meta itemprop="priceCurrency" content="USD"><meta itemprop="url" content="https://schooloffreelancing.com/client-support/software-development"><div class="price-container"><span class="price-label">Support Investment</span><strong class="support-price training-price"><span>$1,599</span><span class="flat-rate-label">Flat Rate</span></strong><link itemprop="availability" href="https://schema.org/InStock"><span class="delivery-time">
  Delivery: <time datetime="P10D">10 Business Days (Fully Tested)</time></span></div></div><a href="/client-support/software-development" class="btn btn-primary btn-block">
  View Support Details
  </a></div></article>
