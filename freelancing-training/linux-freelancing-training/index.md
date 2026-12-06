@@ -1,48 +1,147 @@
 ---
 title: "Linux Freelancing Training | School Of Freelancing"
 author: "Karim (Masum)"
-date: 2026-11-26
-description: "Learn Linux system administration through 90 live, hands-on sessions over 6 months. Deploy, secure and manage production servers while building practical freelance skills."
+date: 2026-12-07
+description: "Learn Linux system administration in 100% live, freelancer-led training. Build a portfolio and win high-value international clients."
 ---
 
 # Linux Freelancing Training
 
+Learn Linux. Run Production Servers. Freelance Globally.
+
 ## Summary
 
-**Linux Freelancing Training** is a live, instructor-led online course (90 sessions over 6 months, 180 hours, $599 one-time) that teaches you to deploy, secure, and maintain production Ubuntu Linux servers and turn that skill into freelance client work.
-
-Join live, hands-on Ubuntu Linux freelancing training. Learn server deployment, application production setup, security, troubleshooting, automation, monitoring, backups, and migrations through real projects—backed by the same standards as our [Linux Server Support](https://schooloffreelancing.com) and [Ubuntu Linux Support](https://schooloffreelancing.com) teams—then deliver client work with confidence.
+Build an international freelancing career in Linux System Administration with 100% live, freelancer-led training. Over six months, deploy open-source apps, secure and maintain production-ready Ubuntu servers, and create a project portfolio with screenshots and videos to showcase your skills. Learn to market your services, win international clients, and secure high-value projects via freelance marketplaces, LinkedIn, and tech company career pages.
 
 ## Key Takeaways
 
 | Aspect | Detail |
 | --- | --- |
-| Price | $599 USD, one-time fee for all 90 live sessions (Lifetime Value). |
+| Price | $599 USD, one-time fee for all 90 live sessions. |
 | Duration | 6 months: 90 hands-on live sessions (180 training hours). |
-| Format | 100% Live, Instructor-Led Online Training — No Pre-Recorded Videos. |
-| Learning path | Days 1–25: Foundation -> Days 26–50: Security -> Days 51–75: Hosting & DevOps -> Days 76–90: Earn (Marketplace launch, first proposal and outreach). |
-| Covers | Deploying real-world Ubuntu Linux server projects to production and winning premium clients on Upwork, Freelancer, Guru, LinkedIn, and YouTube. |
-| Best for | Beginners comfortable with any operating system who want hands-on, project-based Linux system administration and a freelance career around it. |
-| Prerequisites | Ubuntu Desktop PC (24.04/26.04 LTS), [DigitalOcean VPS](https://digitalocean.com), a domain or subdomain, and verified freelance marketplace profiles. |
-| Instructor | Karim (Masum), Founder & Principal Linux/AI Mentor. |
-| GMI* (Training Rules) | Guaranteed Minimum Income secured with 100% training attendance and active marketplace engagement (purchasing bids/connects to apply for jobs). |
+| Format | 100% live, freelancer-led online training. No pre-recorded videos. |
+| Learning path | Sessions 1–25: Foundation → 26–50: Security → 51–75: Hosting & DevOps → 76–90: Marketplace launch, first proposal and outreach. |
+| Covers | Deploying real-world Ubuntu Linux server projects, building a portfolio, and marketing your services to win high-value international clients through freelance marketplaces, LinkedIn, and tech company career pages. |
+| Best for | Beginners comfortable with any operating system who want hands-on Linux system administration skills and a freelance career. |
+| Prerequisites | Participants need an Ubuntu Desktop PC (24.04/26.04 LTS), a [DigitalOcean VPS](https://digitalocean.com), a domain, and verified freelance marketplace, LinkedIn, and GitHub profiles. |
+| Instructor | Karim (Masum), Founder & Lead Instructor, Government-Verified Freelancer. |
+| GMI Eligibility | Guaranteed Minimum Income (GMI) applies only with 100% attendance, active participation, and purchase of the bids/connects needed to apply for projects. See [Training Rules](https://schooloffreelancing.com/legal/training-rules). |
 
-## 90-Day Plan: From Learning to Your First Earning
+## You'll leave with
 
-Structured as a 90-day core learning progression within the 6-month program, each phase ends with a hands-on production server milestone before marketplace positioning and proposal practice—mirroring our production [Linux Server Support](https://schooloffreelancing.com) and [Ubuntu Linux Support](https://schooloffreelancing.com) engagements.
+1. Hands-on experience deploying, hardening, and maintaining production Linux server environments.
+2. A strong project portfolio proving your deployment and system administration skills.
+3. Professional habits for server troubleshooting, routine maintenance, and client support.
 
-1. **Days 1–25 · FOUNDATION — Learn Ubuntu Server & CLI:** Filesystem hierarchy, permissions, systemd services, Bash scripting, and package management.
-2. **Days 26–50 · NETWORK & SECURITY — Harden Production Servers:** SSH key hardening, UFW/nftables firewalls, Fail2Ban, SSL/TLS, and automated backups.
-3. **Days 51–75 · HOSTING & DEVOPS — Deploy Web, Mail & Containers:** Nginx/Apache reverse proxies, Docker containers, DNS/mail servers, and monitoring stacks.
-4. **Days 76–90 · EARN — Deliver, Launch & Pitch:** End-to-end client VPS deployment, Upwork/Freelancer/Guru profiles, and live proposal reviews.
+## Training Modules
+
+90 live sessions over 6 months (2 hours each, 180 training hours).
+
+[Session 01](https://docs.google.com/document/d/17XTxh_9XgJ4--37dLbIe8ZNkr416ThnypsMwPjbb_nU/edit?usp=sharing) |
+[Session 02](https://docs.google.com/document/d/13iPvZZvilKKCK0To08sWtHG2O1IZgIOpVZP-erq8UR0/edit?usp=sharing) |
+[Session 03](https://docs.google.com/document/d/1Kk92VyZVxz9zrBzhluFVAceUDpKaYLnVV40WmMZvh7M/edit?usp=sharing) |
+[Session 04](https://docs.google.com/document/d/1PVCZK948WGCmmNzrNNn_xdFUgvMRF-ZP2JBksvbrPRA/edit?usp=sharing) |
+[Session 05](https://docs.google.com/document/d/1Jrb2prwEBlkotss_Xv09hI83W_Z9XP0tIrAoLYNmKnw/edit?usp=sharing) |
+[Session 06](https://docs.google.com/document/d/1kUpBhSco_fw-lS-yKOLJNwU4DH5UZBfSPo4prfX3bQE/edit?usp=sharing) |
+[Session 07](https://docs.google.com/document/d/1O7OMhgAMd88gTBgWKj4m6Hn6HdhyBkoPB-6upS7G_Iw/edit?usp=sharing) |
+[Session 08](https://docs.google.com/document/d/1pfzpxxqv8_bfmn5YZ7evcLxmjR2_9WQzUsaxrYImg-Y/edit?usp=sharing) |
+[Session 09](https://docs.google.com/document/d/1a7YUcV_b3kxSz7_egMOh6e2VcM9cE0X4q8Rw7CRwNsQ/edit?usp=sharing) |
+[Session 10](https://docs.google.com/document/d/1RxQ2RRDnRac60MnZEFUkenbNvyHG9sMv2IrVajtRIm4/edit?usp=sharing) |
+[Session 11](https://docs.google.com/document/d/1A9YpgJVa1AuSIRCjOW6QvdEBZzmB9HQKgPrANSsz1H8/edit?usp=sharing) |
+[Session 12](https://docs.google.com/document/d/15wrZuqa7j2YOOT6YRqwCj33IcIvYrCHktiOIP0SI_P8/edit?usp=sharing) |
+[Session 13](https://docs.google.com/document/d/1yvnSm3bSsmBMBqimPHdh-9qBadA5Pj5zZ1qvKjU2epU/edit?usp=sharing) |
+[Session 14](https://docs.google.com/document/d/1iCH40SqEKg4MsadrEjlK2QdkZjYGSsP_EFTxDi7CPEc/edit?usp=sharing) |
+[Session 15](https://docs.google.com/document/d/1uuHGpmp01bla2fUSlblfqA9AQUJJeBAp3BL2-yESkMY/edit?usp=sharing) |
+[Session 16](https://docs.google.com/document/d/1nZn95BbcOTpgJlQNGCMWICGLdXojm3DEdG2aZOrYCxk/edit?usp=sharing) |
+[Session 17](https://docs.google.com/document/d/1qhr9CE262__1SWRIE6l3kIbiOSIU2QyGjCYjU85rLiQ/edit?usp=sharing) |
+[Session 18](https://docs.google.com/document/d/1TOfdEsGbqxzrzRc9gchotJZE0ejshFNR41QmR3iSETY/edit?usp=sharing) |
+[Session 19](https://docs.google.com/document/d/1M0-EQnZDd7fVZIWDfzL_BGkTr5lrHIHcTOzTZ458bf8/edit?usp=sharing) |
+[Session 20](https://docs.google.com/document/d/1IPgWvP10jpPyLa06olLULmmI7A0NOMnNnsODDETpx7k/edit?usp=sharing) |
+[Session 21](https://docs.google.com/document/d/1zKDerKzduabg4_zI88HcMxsWd_qwmiHkmFjHsmitEXo/edit?usp=sharing) |
+[Session 22](https://docs.google.com/document/d/1hTaQSo6MWSDQDwTLitAXc3z9TpZvC_EVnCqMeCh5w8M/edit?usp=sharing) |
+[Session 23](https://docs.google.com/document/d/1BerFJvhUNjZTWZ1SkeicG28U34u-cDQKEr-uab7qJGc/edit?usp=sharing) |
+[Session 24](https://docs.google.com/document/d/1E8MozrUWp6YzHvsozv7foVX2SjK-0q6janYdmyActdM/edit?usp=sharing) |
+[Session 25](https://docs.google.com/document/d/1rraVirPpjjj1hPzygWf9hBv9-0d1Dm-zBc8XQ5J80nc/edit?usp=sharing) |
+[Session 26](https://docs.google.com/document/d/1_l-CnyePn6zHd08xoyEi2jGsaAPDXptCzj3jJn9-BE0/edit?usp=sharing) |
+[Session 27](https://docs.google.com/document/d/19J49vklobxM3ITNyiag-vWpkzNcpVZQ--RgG6V4lLHk/edit?usp=sharing) |
+[Session 28](https://docs.google.com/document/d/1kJC9AHz8h3U-4q7Z3ezFFmDMhbtVr9f-DK0INrgU0Nw/edit?usp=sharing) |
+[Session 29](https://docs.google.com/document/d/1YkK40WR5AGZkhyLpvrUKh-K6zwEz7cU8AjAiMmVoGho/edit?usp=sharing) |
+[Session 30](https://docs.google.com/document/d/1RLgm0bXpuYGctXw6ceC4fvgr7mBhRVj0AquwhWNhxLE/edit?usp=sharing) |
+[Session 31](https://docs.google.com/document/d/1frq_8LVLuJqwT4O5MzeMpuaPKx2NDTAT65sJrvje6iI/edit?usp=sharing) |
+[Session 32](https://docs.google.com/document/d/13Beb2WhCJkCB7JHi37830dWvuTT1-aSaiMGz5nvwctM/edit?usp=sharing) |
+[Session 33](https://docs.google.com/document/d/19OzGrJbEFiRyZ-ULDRc343vjZv3T6qovLMUDPWg1WyQ/edit?usp=sharing) |
+[Session 34](https://docs.google.com/document/d/1p6g5F7-S2W2jI6WEvH_wxj1vYkA8jbl0v9cuYpYUfTQ/edit?usp=sharing) |
+[Session 35](https://docs.google.com/document/d/1Xd6Op7Ru604vOr2fwtS154xivJ6bVH3UNUKPQgW8y60/edit?usp=sharing) |
+[Session 36](https://docs.google.com/document/d/1IFki_c0atrgsDmw4_oQe8z-hP9pDsyYZrvjvlKD9q_I/edit?usp=sharing) |
+[Session 37](https://docs.google.com/document/d/15bednCwtjWudLk2V9ePlJeINnFIXiYOzfrJHdrxvskE/edit?usp=sharing) |
+[Session 38](https://docs.google.com/document/d/1ef2Tg4pFVAsGdbm2QRpTAqvVYL4jZFPAVkyl5m_EBfo/edit?usp=sharing) |
+[Session 39](https://docs.google.com/document/d/1qZklM7C8_ZTAN5l347FI63ctT_NZo2pP_yVZCOQykoc/edit?usp=sharing) |
+[Session 40](https://docs.google.com/document/d/1DRZxQD0Ovq9PhdbyIPZjD7HVoMpKproldPmbbRF8B74/edit?usp=sharing) |
+[Session 41](https://docs.google.com/document/d/1V0OkBO9XWV4-hN9Q-XtsYSxKjC__SNkpPcFXgKnBdMM/edit?usp=sharing) |
+[Session 42](https://docs.google.com/document/d/1dJGjdk3p1eVF7KXe6oiWzeNJDD64gKCK0RfnJ4gI3Qs/edit?usp=sharing) |
+[Session 43](https://docs.google.com/document/d/18sQR2-JsWdxo5XreFbAkoxrmKuflq8VmmutNhe-ewAo/edit?usp=sharing) |
+[Session 44](https://docs.google.com/document/d/1lQbPCB9GXFLqoQTSOURuHV_bV76QWmxBxUJMEg6zHW0/edit?usp=sharing) |
+[Session 45](https://docs.google.com/document/d/1YW67fmdooqWk1YhMCiSMUosaPVcCcxKYnFwqf3lF1ac/edit?usp=sharing) |
+[Session 46](https://docs.google.com/document/d/1ndLTPm922fQIrbylqdQGwHeZPbCwDZ_pmMbL3qzBIaY/edit?usp=sharing) |
+[Session 47](https://docs.google.com/document/d/12f4jPqZuwxZ_Ka2G06bE0EhKyQssKKenuWp-upeGRbA/edit?usp=sharing) |
+[Session 48](https://docs.google.com/document/d/1R8ZspSfmLFrGkQqyFzIsQ3RJ5FeLntwWrtIYxO_fdUI/edit?usp=sharing) |
+[Session 49](https://docs.google.com/document/d/1KtPAw7T32gH3O2G-joRxhzWtZhtHauLpX8WVfrPFk1g/edit?usp=sharing) |
+[Session 50](https://docs.google.com/document/d/1V-F6J_VGxj_TIHuxCCVFuiow7rY5hGRMxHGMiVI24sE/edit?usp=sharing) |
+[Session 51](https://docs.google.com/document/d/1RR776TIxnEvK2G7f_H68mGxOsuLrxxWsIfuePKHjd30/edit?usp=sharing) |
+[Session 52](https://docs.google.com/document/d/1dzIeC3d05buSzMB_HIjS8J6cYx7EQz3Nd5aJnSAskSU/edit?usp=sharing) |
+[Session 53](https://docs.google.com/document/d/1WMXYVJ7S6b131GYYKFwZlS6mXDpFM0ln_wpCrJcHkr8/edit?usp=sharing) |
+[Session 54](https://docs.google.com/document/d/1v8KUnAoE_dLSDGhm4cqNrZgvxMZcz2224Bmpqckl3Gc/edit?usp=sharing) |
+[Session 55](https://docs.google.com/document/d/1APLXATdBfQUjDg3c0JUPP86DQ1xxhn6U-mcYX8v9o1w/edit?usp=sharing) |
+[Session 56](https://docs.google.com/document/d/1hbSu7iRs6y8B7_fax8U4pm856XWMzQLn_x0kUEGE_NY/edit?usp=sharing) |
+[Session 57](https://docs.google.com/document/d/12L8WLMEt-ouXaXmqW37aIhK9fm5oWyWlJv37WXSK5wU/edit?usp=sharing) |
+[Session 58](https://docs.google.com/document/d/1sCGktjwKLVI10NcYk13qxSwA0HxFPoGeS-i3y5u_EQg/edit?usp=sharing) |
+[Session 59](https://docs.google.com/document/d/1AH36RV-E2aLUq2zJKRTFYjM0s4a8CV3cddD49u3a20E/edit?usp=sharing) |
+[Session 60](https://docs.google.com/document/d/1EFjYI6URniN20EM3sszQZmOCrDG8aiS8TRggqAnvFHY/edit?usp=sharing) |
+[Session 61](https://docs.google.com/document/d/18azs1XQ6u9CwJDm_Cw-1acIrjgT57LwHtTpVA-9_puM/edit?usp=sharing) |
+[Session 62](https://docs.google.com/document/d/1kV6H972MmdH78H7mmmnevBIn7DxOvRIPuNRU1yiA_Ck/edit?usp=sharing) |
+[Session 63](https://docs.google.com/document/d/1tjp2txX6lLwJka9Cp7ieRhUwv9PAKJm4Bx9vWVbNXq4/edit?usp=sharing) |
+[Session 64](https://docs.google.com/document/d/1e4mbrTOD2GqceGGrR_bHmZ2DNCLF2MgVnsjbZeywi8k/edit?usp=sharing) |
+[Session 65](https://docs.google.com/document/d/18HdeVZO-Yj0LTWhL_xcDoQWtw7p5aubdUsx1hqbQugg/edit?usp=sharing) |
+[Session 66](https://docs.google.com/document/d/125HohqUjeJwf0oQtGmeWNER4ABr1Xv-yjqqHvqKq5GY/edit?usp=sharing) |
+[Session 67](https://docs.google.com/document/d/1Od4Kdxmc-mNIS-itvF5fGuxKDiy3BEXxnbkxMuH5Neo/edit?usp=sharing) |
+[Session 68](https://docs.google.com/document/d/1Squz9N45zwkH5feWUPPGBU7gB8xOmOOyZRQcZAQG3AY/edit?usp=sharing) |
+[Session 69](https://docs.google.com/document/d/1oR1nsZqwaFQ3jjQ5Tp48VWnUZ-VQAneiLKsZ0DGKj3E/edit?usp=sharing) |
+[Session 70](https://docs.google.com/document/d/1T8bK7xKfd7ytKLmyFZ5_kGCFpD-Egh6R8wM6eFitaQU/edit?usp=sharing) |
+[Session 71](https://docs.google.com/document/d/1YY3GEPwyj8a7ymjrZemLg-d2y2hjPbsD4Ns7Z4i8YLs/edit?usp=sharing) |
+[Session 72](https://docs.google.com/document/d/1Y_jOdJ-IN2BFGLaNcnSgUCHjEAK7l_4HJK0PgehSdwA/edit?usp=sharing) |
+[Session 73](https://docs.google.com/document/d/1cWM73B3klwjLVzURPV7a5tufCsb3QkgA3RCMyrMOids/edit?usp=sharing) |
+[Session 74](https://docs.google.com/document/d/1eu1RSQNK6xTtUecHROorExgoPFb0KyYsVQBBcSB8aYI/edit?usp=sharing) |
+[Session 75](https://docs.google.com/document/d/1kXCmFfBfS3tpf_j77KCXWTMUkAXDKU0fnk62HMGyfIs/edit?usp=sharing) |
+[Session 76](https://docs.google.com/document/d/1cNuvN4iDoMoN7XMzDGQXqnzfqx0XlatUYyVgP-UBBt0/edit?usp=sharing) |
+[Session 77](https://docs.google.com/document/d/1sGfybGBh8a9G1cBIPIMbdFlKmebnDVvUXA37B-d5KAo/edit?usp=sharing) |
+[Session 78](https://docs.google.com/document/d/1GoehAJp-KHohj0Izx85hc_7Nuwy6ICyD7EF9Qq9GKTk/edit?usp=sharing) |
+[Session 79](https://docs.google.com/document/d/1jXujRKcXV7z53shUcEooAHC15JnE_GK1xDKW6HdUWAw/edit?usp=sharing) |
+[Session 80](https://docs.google.com/document/d/15XKuF6bBkrVPlEz0T106zYgo_q1FLKcyweVO25DlhyQ/edit?usp=sharing) |
+[Session 81](https://docs.google.com/document/d/1D2NNVxQY15ZAm9bqRCCcG7lCsloNQIh4sqCnTCqQqp4/edit?usp=sharing) |
+[Session 82](https://docs.google.com/document/d/1LLr0dIceY9jXM9TsLwsEabFEY3pDXHPqxgOFAu_J0u8/edit?usp=sharing) |
+[Session 83](https://docs.google.com/document/d/10aC7qNwXqL7dr_UwDdUftee-y7kJ40m5rXJAidf1S5c/edit?usp=sharing) |
+[Session 84](https://docs.google.com/document/d/1GhA6hZbIojORlcLw8bnREzKdCHY-3fTgcIZiK-3Cw5Y/edit?usp=sharing) |
+[Session 85](https://docs.google.com/document/d/1p8wjNs2_5LPyK0da3g-41B4_qCw3n8apirtNYGH9QoY/edit?usp=sharing) |
+[Session 86](https://docs.google.com/document/d/1kSMYwm86SYfre_yjUwjEU9bg8QR-cRdV2MIb7AkYDTg/edit?usp=sharing) |
+[Session 87](https://docs.google.com/document/d/15OqgWmAY6X7eM9brkKxul9v9es27gxxsTIVhhzQUUZo/edit?usp=sharing) |
+[Session 88](https://docs.google.com/document/d/1ZdEwBOcLgHhbj4c793m9ZesQ0G7tOKn7yjNqr6C2eDs/edit?usp=sharing) |
+[Session 89](https://docs.google.com/document/d/1Odd0vGlzsbvofGBQAuPaWqYHAQ93_uBx1jtWGfgeTbI/edit?usp=sharing) |
+[Session 90](https://docs.google.com/document/d/1-s46iGGrjwTVECCoF-6sgV8sobj_Ql1Aj5_h2VziSl0/edit?usp=sharing)
 
 ## Frequently Asked Questions
 
-### What is Linux Freelancing Training, and who is it for?
-A live, instructor-led 6-month course (90 sessions, 180 training hours, $599 one-time) where aspiring sysadmins and IT professionals learn to deploy, secure, and manage production Ubuntu Linux servers and win global freelance clients on Upwork, Freelancer, and Guru.
+### What is this training, who is it for, and what does it cost?
 
-### What hardware and prerequisites do I need before starting?
-You need a PC running Ubuntu Desktop (24.04 or 26.04 LTS) with at least a 64-bit 4 GHz dual-core processor, 8 GB RAM (16 GB recommended), 200 GB free disk space, and fiber-optic internet with Real IP or cloud VPS access for live labs.
+It is a 100% live, freelancer-led online course with no pre-recorded videos: 90 hands-on sessions over 6 months (180 training hours) for $599 USD, one-time. Beginners comfortable with any operating system learn to deploy, secure, and maintain production Ubuntu Linux servers and win high-value international clients through freelance marketplaces, LinkedIn, and tech company career pages. Taught by Karim (Masum), Founder & Lead Instructor of School Of Freelancing. See the [Refund Policy](https://schooloffreelancing.com/legal/refund-policy) for refund terms.
 
-### How does the 90-day learning roadmap fit into the 6-month training program?
-The 90-day roadmap breaks core technical mastery into four progressive stages—Ubuntu CLI foundation, server security hardening, web/mail/container deployment, and freelance marketplace launch—while the full 6-month schedule gives you 90 live, instructor-led sessions (180 hours) to complete real server projects and build technical documentation.
+### What do I need before starting?
+
+You need a PC running Ubuntu Desktop (24.04 or 26.04 LTS) with at least a 64-bit 4 GHz dual-core processor, 8 GB RAM (16 GB recommended), 200 GB free disk space, and fiber-optic internet. You also need a DigitalOcean VPS, a domain or subdomain, and verified freelance marketplace, LinkedIn, and GitHub profiles.
+
+### What will I learn?
+
+The 90 live sessions follow four stages: Sessions 1–25 Ubuntu Server and command-line mastery; Sessions 26–50 production server security and hardening; Sessions 51–75 web hosting, containers, and infrastructure stacks (Nginx, Docker, DNS, mail, monitoring); Sessions 76–90 freelance launch and client acquisition, including your first marketplace proposals. You finish with hands-on production experience and a project portfolio that proves it.
+
+## Secure Your Seat Now
+
+90 live sessions · 6 months · $599 one-time. See the [Refund Policy](https://schooloffreelancing.com/legal/refund-policy). [Enroll via Telegram](https://t.me/SchoolOfFreelancingTraining) · [Ask a question on WhatsApp](https://wa.me/8801748973769) · [Technical Docs](https://github.com/SchoolOfFreelancing/Linux-Freelancing-Training)
