@@ -1,4 +1,4 @@
-# Linux, DevOps, AI, VoIP & SMS Client Support
+# Linux and Cloud Client Support
 
 > School Of Freelancing provides 24/7 done-for-you remote technical infrastructure support across 24 fixed-price packages covering Enterprise Linux, DevOps & CI/CD, AI Agents & Local LLMs, VoIP & Call Centers (FusionPBX, GOAutoDial, Twilio, Telnyx), and Bulk SMS Gateways (Jasmin SMPP, Twilio, Telnyx A2P 10DLC).
 

@@ -5,7 +5,7 @@ date: 2026-11-11
 description: "Join live, instructor-led Linux, Cloud, VoIP, plus AI freelancing training, or hire hands-on technical support for businesses worldwide."
 ---
 
-# Linux and AI Freelancing Training | School Of Freelancing
+# Freelancing Training Plus Technical Support
 
 ## Freelancing Training
 

@@ -5,7 +5,7 @@ date: 2026-11-11
 description: "GitLab training for freelancers. Gain practical skills with self-hosted setup, code hosting, migration, CI/CD, plus DevSecOps for client work."
 ---
 
-# GitLab — Freelancing Training | Setup, CI/CD & Jobs
+# GitLab Training for Freelancers
 
 ## Overview
 

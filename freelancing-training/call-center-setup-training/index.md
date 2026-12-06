@@ -5,7 +5,7 @@ date: 2026-11-11
 description: "Learn call center deployment, predictive dialers, IVR, SIP trunking, and CRM integration, then build a profitable freelance business."
 ---
 
-# Call Center Setup — Freelancing Training
+# Call Center Setup Freelancing Training
 
 ## Overview
 

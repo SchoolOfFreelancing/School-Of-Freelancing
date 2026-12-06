@@ -5,7 +5,7 @@ date: 2026-11-11
 description: "Learn hands-on Hermes Agent deployment on Ubuntu Linux VPS, Nginx/SSL setup, Ollama, cloud LLM integration, Telegram/Discord bots, and freelance client."
 ---
 
-# Hermes Agent Training | School Of Freelancing
+# Hermes Agent Training
 
 ## Overview
 

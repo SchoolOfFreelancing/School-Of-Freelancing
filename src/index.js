@@ -661,14 +661,23 @@ async function fetchWithFallback(request, ctx, env) {
  * Requires run_worker_first = true in wrangler.toml [assets], otherwise
  * requests matching a static asset never reach this code.
  */
+const MTA_STS_POLICY = `version: STSv1
+mode: enforce
+mx: route1.mx.cloudflare.net
+mx: route2.mx.cloudflare.net
+mx: route3.mx.cloudflare.net
+max_age: 86400
+`;
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
 
-    /*
+    /**
      * Dedicated handling for mta-sts subdomain:
      * - /robots.txt -> 200 OK text/plain (User-agent: *\nDisallow: /)
-     * - all other paths (including /.well-known/mta-sts.txt) -> 404 Not Found
+     * - /.well-known/mta-sts.txt -> 200 OK text/plain (MTA-STS policy)
+     * - all other paths -> 404 Not Found
      */
     if (url.hostname === "mta-sts.schooloffreelancing.com") {
       if (url.pathname === "/robots.txt") {
@@ -680,6 +689,15 @@ export default {
           },
         });
       }
+      if (url.pathname === "/.well-known/mta-sts.txt") {
+        return new Response(MTA_STS_POLICY, {
+          status: 200,
+          headers: {
+            "Content-Type": "text/plain; charset=utf-8",
+            "Cache-Control": "public, max-age=300",
+          },
+        });
+      }
       return new Response("Not Found\n", {
         status: 404,
         headers: {
@@ -688,6 +706,7 @@ export default {
         },
       });
     }
+
 
     const isRead = request.method === "GET" || request.method === "HEAD";
 

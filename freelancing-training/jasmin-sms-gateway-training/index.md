@@ -5,7 +5,7 @@ date: 2026-11-11
 description: "Learn Jasmin SMS Gateway — deploy bulk SMS on Ubuntu, integrate SMPP/HTTP APIs, troubleshoot delivery, land freelance clients."
 ---
 
-# Jasmin SMS Gateway — Freelancing Training
+# Jasmin SMS Gateway Freelancing Training
 
 ## Overview
 

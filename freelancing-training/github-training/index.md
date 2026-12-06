@@ -5,7 +5,7 @@ date: 2026-11-11
 description: "Learn GitHub production setup, migration, version control, CI/CD, & project management to secure freelance jobs."
 ---
 
-# GitHub Freelancing Training | Setup, CI/CD & Jobs
+# GitHub Freelancing Training
 
 ## Overview
 

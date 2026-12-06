@@ -5,7 +5,7 @@ date: 2026-11-11
 description: "Comprehensive Docker Freelancing Training designed to take you from a Docker practitioner to a high-earning freelancer."
 ---
 
-# Docker Freelancing Training | Learn & Get Support
+# Docker Freelancing Training
 
 ## Overview
 

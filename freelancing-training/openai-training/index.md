@@ -5,7 +5,7 @@ date: 2026-11-11
 description: "Learn OpenAI APIs, GPT apps, AI automation, RAG pipelines,, autonomous agents with live mentorship to build your portfolio and win clients."
 ---
 
-# OpenAI: Freelancing Training | School Of Freelancing
+# OpenAI Freelancing Training
 
 ## Overview
 

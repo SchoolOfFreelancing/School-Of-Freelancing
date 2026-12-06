@@ -5,7 +5,7 @@ date: 2026-11-11
 description: "Learn to deploy OpenClaw Linux servers for AI agents, build your service portfolio, and get hired freelance."
 ---
 
-# OpenClaw Training | School Of Freelancing
+# OpenClaw Freelancing Training
 
 ## Overview
 

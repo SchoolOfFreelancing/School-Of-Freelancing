@@ -5,7 +5,7 @@ date: 2026-11-26
 description: "Learn Linux system administration through 90 live, hands-on sessions over 6 months. Deploy, secure and manage production servers while building practical freelance skills."
 ---
 
-# Linux Freelancing Training | School Of Freelancing
+# Linux Freelancing Training
 
 ## Summary
 

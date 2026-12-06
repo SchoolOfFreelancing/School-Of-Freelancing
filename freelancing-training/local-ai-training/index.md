@@ -5,7 +5,7 @@ date: 2026-11-11
 description: "Learn LocalAI deployment on Ubuntu Linux VPS, configure GGUF models, secure AI APIs and build practical self-hosted AI projects for freelance clients."
 ---
 
-# LocalAI Training | School Of Freelancing
+# LocalAI Training
 
 ## Overview
 

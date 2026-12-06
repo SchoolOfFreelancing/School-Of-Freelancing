@@ -5,7 +5,7 @@ date: 2026-11-11
 description: "Learn how to build bulk SMS systems with SMS APIs — automate CSV messaging, deploy production workflows, land freelance clients."
 ---
 
-# Bulk SMS - Setup Training | School Of Freelancing
+# Bulk SMS Setup Training
 
 ## Overview
 

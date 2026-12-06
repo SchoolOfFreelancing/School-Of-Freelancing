@@ -1,4 +1,4 @@
-# About Us: Expert Linux Training &amp; Global Support
+# About Us : Expert Linux Training & Global Support
 
 > School Of Freelancing offers live Linux, AI training with global technical support for freelancers, startups, businesses worldwide.
 

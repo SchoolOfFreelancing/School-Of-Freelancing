@@ -17,3 +17,7 @@
 
 ## Freelancing Training
 - [LocalAI Training](https://schooloffreelancing.com/freelancing-training/local-ai-training): Live 4-week instructor-led course (20 sessions, $111 USD) teaching Ubuntu Linux VPS deployment of LocalAI, GGUF models, and SSL APIs for freelancers.
+## Machine-Readable Catalogs
+- [Full page content](https://schooloffreelancing.com/llms-full.txt): complete Markdown content for all site pages.
+- [Compact page summaries](https://schooloffreelancing.com/llms-small.txt): concise discovery version.
+- [Sitemap](https://schooloffreelancing.com/sitemap.xml): canonical URL inventory.

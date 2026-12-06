@@ -5,7 +5,7 @@ date: 2026-11-11
 description: "Learn Twilio SMS API setup, integration, automation, troubleshooting, and real-world freelancing skills through hands-on project-based training."
 ---
 
-# Twilio SMS — Freelancing Training
+# Twilio SMS API Freelancing Training
 
 ## Overview
 

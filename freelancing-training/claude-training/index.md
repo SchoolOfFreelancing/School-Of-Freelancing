@@ -5,7 +5,7 @@ date: 2026-11-11
 description: "Learn Claude AI development — build AI agents, automate workflows, integrate Claude API. Build a portfolio to land direct and marketplace freelance."
 ---
 
-# Claude AI - Freelancing Training | School Of Freelancing
+# Claude AI Freelancing Training
 
 ## Overview
 

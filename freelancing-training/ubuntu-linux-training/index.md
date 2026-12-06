@@ -5,7 +5,7 @@ date: 2026-11-11
 description: "Learn Ubuntu Linux admin: setup web servers, CRMs & harden security. Build a portfolio for freelance clients for Ubuntu support."
 ---
 
-# Ubuntu Linux — Training
+# Ubuntu Linux Training
 
 ## Overview
 

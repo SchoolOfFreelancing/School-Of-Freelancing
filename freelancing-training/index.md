@@ -5,7 +5,7 @@ date: 2026-11-24
 description: "Join Freelancing Training On-Demand at School Of Freelancing. Book live 1-on-1 hands-on sessions in Linux, AI, and VoIP scheduled on your request."
 ---
 
-# Freelancing Training On-Demand | School Of Freelancing
+# Linux and AI Freelancing Training
 
 ## All Training Programs
 

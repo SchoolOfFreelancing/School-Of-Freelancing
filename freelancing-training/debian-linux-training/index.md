@@ -5,7 +5,7 @@ date: 2026-11-11
 description: "Learn Debian Linux admin — set up LEMP stacks, deploy Vtiger CRM, Odoo ERP & Attendize, troubleshoot LEMP stack errors, build portfolios, land clients."
 ---
 
-# Debian Linux - Freelancing Training | School Of Freelancing
+# Debian Linux Freelancing Training
 
 ## Overview
 

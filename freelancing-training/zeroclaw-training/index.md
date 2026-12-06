@@ -5,7 +5,7 @@ date: 2026-11-11
 description: "Learn ZeroClaw deployment, build AI agents, and develop practical skills to win global freelance projects."
 ---
 
-# ZeroClaw Freelancing Training | School Of Freelancing
+# ZeroClaw Freelancing Training
 
 ## Overview
 

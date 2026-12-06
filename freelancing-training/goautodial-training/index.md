@@ -5,7 +5,7 @@ date: 2026-11-11
 description: "Learn GOautodial, Asterisk,, VICIdial call center setup, predictive dialers, SIP trunking, and CRM integration for freelancing."
 ---
 
-# GOautodial — Freelancing Training
+# GOautodial Freelancing Training
 
 ## Overview
 
