@@ -22,8 +22,24 @@ The owner confirms that GMI was fully removed from the production website on 7 D
 | Linux course page | Previous audit snapshot showed GMI wording alongside 90 sessions, six months, $599 and 180 training hours | GMI removal reported deployed; recheck live page. Reconfirm course structure and align workstation prerequisites |
 | Training Rules | Contains 25% and 50% readmission charges, 90 business-day wording, first-income conditions, 24/7 responsiveness language and a post-training $300/year membership | Replace these terms only after owner confirms new attendance, support and post-training terms |
 | Training Rules | Says Windows/dual boot use is not permitted, but does not clearly define the agreed dedicated native Linux setup | Rewrite with a clear physical-computer native Linux requirement and approved release/hardware baseline |
-| Terms and Conditions | Disclaims guaranteed employment/income/client outcomes, but uses office@schooloffreelancing.com in contact section | Align contact address with current official contact details; retain no-guarantee wording |
+| Terms and Conditions | Repository page snapshot uses the current support@schooloffreelancing.com contact address and disclaims guaranteed employment/income/client outcomes | Keep the support email and no-guarantee wording consistent |
 | FAQ | Previous audit snapshot defined GMI as a career assurance initiative | GMI removal reported deployed; verify live FAQ and search for residual references. Separately confirm payment terms against current enrollment checkout / written offer |
+
+## Website menu and catalogue revalidation — 7 December 2026
+
+The homepage and catalogue source files in the repository were inspected alongside `sitemap.xml`.
+
+- Primary menu: Home (logo), Freelancing Training, Client Support, Testimonials, About Us and Contact Us.
+- The primary navigation markup contains no dropdown submenu items.
+- Footer groups: Freelancing Training (six featured links plus View All), Client Support (six featured links plus View All), and Legal & Resources (seven links).
+- Training catalogue: 21 program detail pages.
+- Client Support catalogue: 24 service detail pages. The prior Wiki list had 23; **Custom Software Development Support** at `/client-support/software-development` was missing and has now been added.
+- Resource Center: FAQs, Testimonials, Intro Video, Case Studies and five guides.
+- The full label-to-URL inventory is in [Website Navigation and Page Directory](Website-Navigation.md). The indexes now link each of the 21 training programs and 24 support services to their detail pages.
+
+### Source/deployment consistency note
+
+The repository's `freelancing-training/linux-freelancing-training/index.html` snapshot still contains one GMI-related reference and one first-income phrase. The owner reports the production website was updated and GMI removed on 7 December 2026. The repository copy may therefore be stale or not yet synchronized with the deployed artifact. This finding is **not** a claim that the live production page still displays the wording. Do not copy either claim into Wiki policies; reconcile the source snapshot before a future deployment.
 
 ## Findings requiring action
 
@@ -99,4 +115,4 @@ Inspect context rather than relying on text search alone. Check visible copy, FA
 
 ## Audit limitation
 
-The owner reports that GMI was removed from the production website and the updated site deployed through Cloudflare on 7 Dec 2026. This audit has not independently verified every production URL, cache, metadata field, structured-data block, downloadable asset or historical page after that deployment. Recheck these surfaces and confirm program-specific terms immediately before publication.
+This menu and catalogue audit is based on the repository's homepage, catalogue and Resource Center HTML snapshots plus its sitemap; it is not a live-browser crawl of every production URL. The owner reports that GMI was removed from the production website and the updated site deployed through Cloudflare on 7 Dec 2026. The repository's Linux course HTML still contains a stale GMI/first-income reference, so reconcile the source copy with the deployed artifact before future releases. Independently verify live URLs, caches, metadata, structured data and downloadable assets before making a claim that every production surface is clean.
