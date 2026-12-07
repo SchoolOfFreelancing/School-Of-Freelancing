@@ -98,6 +98,35 @@
  padding-top: 115px;
  padding-bottom: 10px;
  }
+ /* Keep the first homepage section close to the hero call to action. */
+ .hero + #trainings {
+ padding-top: 32px;
+ }
+ #trainings .section-header {
+ margin-bottom: 32px;
+ }
+ #trainings .text-center {
+ margin-top: 24px !important;
+ }
+ #testimonials {
+ padding-top: 32px;
+ }
+ #testimonials .section-header {
+ margin-bottom: 32px;
+ }
+ #testimonials > .container > .text-center {
+ margin-top: 24px !important;
+ }
+ #services {
+ padding-top: 32px;
+ }
+ #services .section-header {
+ margin-bottom: 32px;
+ }
+ /* Let training and support cards shrink to the available phone width. */
+ .trainings-grid {
+ grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+ }
  .hero-title {
  background: linear-gradient(180deg, #fff 55%, #b9c6ff 100%);
  -webkit-background-clip: text;
