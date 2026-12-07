@@ -11,11 +11,12 @@ This directory contains the structured content source for the School Of Freelanc
 
 ## Wiki structure
 
-### Main navigation
+### Main Wiki navigation
 1. [Home](Home.md)
-2. [Training Programs](Training-Programs.md)
-3. [Client Support Services](Client-Support-Services.md)
-4. [Training Agreement and Student Policies](Training-Agreement-and-Policies.md)
+2. [Website Navigation and Page Directory](Website-Navigation.md)
+3. [Training Programs](Training-Programs.md)
+4. [Client Support Services](Client-Support-Services.md)
+5. [Training Agreement and Student Policies](Training-Agreement-and-Policies.md)
 
 ### Featured training pages
 - [Linux Freelancing Training](Linux-Freelancing-Training.md)
@@ -27,6 +28,13 @@ This directory contains the structured content source for the School Of Freelanc
 - [Migration Plan](Migration-Plan.md)
 - [Policy Audit](Policy-Audit.md)
 - [Website–Wiki Consistency](Website-Wiki-Consistency.md)
+
+## Website navigation and sources of truth
+
+- Website primary navigation and footer link map: [Website Navigation](Website-Navigation.md)
+- Main website navigation has Home, Freelancing Training, Client Support, Testimonials, About Us and Contact Us. The inspected primary menu has no dropdowns; catalogue entries and footer links are documented separately.
+- The training catalogue currently contains 21 detail pages.
+- The client-support catalogue currently contains 24 detail pages, including Custom Software Development Support.
 
 ## Website sources of truth
 
