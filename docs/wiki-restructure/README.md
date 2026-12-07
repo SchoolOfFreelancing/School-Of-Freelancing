@@ -1,29 +1,41 @@
-# School Of Freelancing Wiki Restructuring
+# School Of Freelancing Wiki Content
 
-This directory contains a review draft for the School Of Freelancing GitHub Wiki restructuring.
+This directory contains the structured content source for the School Of Freelancing GitHub Wiki.
 
-## Decisions confirmed by the owner
+## Confirmed owner decisions
 
-- Replace outdated policies rather than preserve their wording.
-- Remove the first-income / guaranteed-income policy entirely.
-- Require a dedicated native Linux installation for Linux system administration training.
-- Keep educational career guidance and mentorship, but do not promise employment, clients, project awards or income.
+- Replace outdated policies rather than preserve legacy wording.
+- Remove all first-income and guaranteed-income policies.
+- Do not promise employment, client acquisition, freelance projects, marketplace awards or earnings.
+- Require a dedicated native Linux installation on the trainee's physical computer for Linux system administration training. VM, WSL and container environments are supplementary only when approved.
 
-## Draft documents
+## Wiki structure
 
-1. [Proposed Wiki Home](Home.md)
-2. [Training Agreement and Student Policies](Training-Agreement-and-Policies.md)
-3. [Migration Plan](Migration-Plan.md)
-4. [Policy Audit and Open Decisions](Policy-Audit.md)
+### Main navigation
+1. [Home](Home.md)
+2. [Training Programs](Training-Programs.md)
+3. [Client Support Services](Client-Support-Services.md)
+4. [Training Agreement and Student Policies](Training-Agreement-and-Policies.md)
 
-## Review status
+### Featured training pages
+- [Linux Freelancing Training](Linux-Freelancing-Training.md)
+- [Hermes Agent Training](Hermes-Agent-Training.md)
+- [Telnyx SMS API Training](Telnyx-SMS-API-Training.md)
+- [Linux Workstation Requirements](Linux-Workstation-Requirements.md)
 
-These files are drafts for owner review. They are not yet the live GitHub Wiki, an enrollment contract, or a legally reviewed policy set. Do not treat proposed prices, dates, refund terms, cohort schedules or technical compatibility as confirmed until the owner approves them.
+### Governance and migration
+- [Migration Plan](Migration-Plan.md)
+- [Policy Audit](Policy-Audit.md)
+- [Website–Wiki Consistency](Website-Wiki-Consistency.md)
 
-## Publishing approach
+## Website sources of truth
 
-- Review and approve the policy language.
-- Verify all program-specific commercial details.
-- Reconcile the website, enrollment materials and training repositories.
-- Publish the approved pages to the GitHub Wiki.
-- Archive superseded pages with clear links to their replacements; do not silently erase useful historical records.
+- Training catalogue: https://schooloffreelancing.com/freelancing-training
+- Client support catalogue: https://schooloffreelancing.com/client-support
+- General website: https://schooloffreelancing.com/
+
+Use live pages for current availability, prices, session schedules, delivery estimates and service scope. Do not hard-code commercial details that may change.
+
+## Publication note
+
+The GitHub Wiki is separate from this source repository. Committing Markdown files here does **not** automatically create, edit or move GitHub Wiki pages. Publish approved Markdown to the Wiki repository separately and verify page links after publication.
