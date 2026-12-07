@@ -1,87 +1,101 @@
 # School Of Freelancing Wiki — Policy Audit
 
-**Audit status:** Preliminary content audit and restructuring draft  
-**Owner decisions recorded:** 7 December 2026  
-**Policy approach:** Replace outdated policies  
-**First-income policy:** Remove  
-**Linux environment:** Dedicated native Linux installation
+**Audit status:** Preliminary audit with live website cross-check  
+**Audit date:** 7 December 2026  
+**Owner decisions:** Replace outdated policies; remove first-income guarantees; require a dedicated native Linux installation.
 
-## Confirmed decisions
+## Confirmed owner decisions
 
-1. Existing outdated policies are to be replaced, not merely lightly edited.
-2. All first-income guarantees and income-dependent completion conditions are to be removed.
-3. Linux system administration training will require a dedicated native Linux installation on the trainee's physical computer. A VM or WSL may be used only as a supplementary lab where specifically instructed, not as the primary workstation.
+1. Replace outdated policies rather than lightly edit legacy wording.
+2. Remove first-income / guaranteed-income policies and all income-dependent completion conditions.
+3. Require a dedicated native Linux installation on the trainee's physical computer for Linux system administration training. VM/WSL/container/browser Linux may be supplementary lab tools only when specifically approved.
+4. Retain career guidance and mentorship as educational support, without promising employment, clients, project awards or income.
 
-Career guidance, portfolio feedback and freelancing mentorship may remain as educational support, but must not imply guaranteed employment, client acquisition, project awards or income.
+## Live website conflicts identified
+
+The public website currently contains statements that conflict with the owner's newer decisions. The Wiki must not reproduce these legacy claims as policy. The website needs a coordinated content update before the Wiki can be considered fully consistent.
+
+| Website location | Current public statement observed | Conflict / required action |
+|---|---|---|
+| Homepage | Linux, Hermes Agent and Telnyx training cards display “Guaranteed Minimum Income (GMI)” | Remove GMI claim and any linked guarantee explanation after owner-approved website update |
+| Training catalogue | Program cards currently show session counts, training-hour allocations, durations and starting prices | Treat as current public listing snapshot, but recheck at publication; do not duplicate all dynamic prices in Wiki |
+| Linux course page | Lists 90 sessions, six months, $599 and 180 training hours; also includes GMI wording | Preserve program structure only while current; remove GMI language and align workstation prerequisites |
+| Training Rules | Contains 25% and 50% readmission charges, 90 business-day wording, first-income conditions, 24/7 responsiveness language and a post-training $300/year membership | Replace these terms only after owner confirms new attendance, support and post-training terms |
+| Training Rules | Says Windows/dual boot use is not permitted, but does not clearly define the agreed dedicated native Linux setup | Rewrite with a clear physical-computer native Linux requirement and approved release/hardware baseline |
+| Terms and Conditions | Disclaims guaranteed employment/income/client outcomes, but uses office@schooloffreelancing.com in contact section | Align contact address with current official contact details; retain no-guarantee wording |
+| FAQ | Defines GMI as a career assurance initiative and says full upfront payment is required for training | Remove GMI FAQ and verify payment terms against current enrollment checkout / written offer |
 
 ## Findings requiring action
 
-| Topic | Audit finding / risk | Proposed action |
-|---|---|---|
-| Income guarantee | Guarantee language can create unrealistic expectations and disputes | Remove all guarantee wording and income-dependent completion conditions |
-| Completion | Training completion appears connected to first income in legacy wording | Base completion on attendance, assignments, practical competencies and assessments |
-| Attendance | Pause, absence, deadline and readmission provisions overlap | Replace with one clear attendance and leave policy |
-| Readmission fees | Historical percentage-based charges are not sufficiently verified | Do not carry forward automatically; approve a transparent rule |
-| Linux environment | Legacy rules and training resources may describe VM or dual-boot approaches inconsistently | Publish dedicated native Linux requirements and update repository instructions |
-| Fees | Old wiki pricing and payment instructions may be stale | Confirm current price, currency, tax, payment recipient and receipt process |
-| Refunds | Refund wording needs to be reconciled with actual enrollment terms | Publish one clear policy after owner approval and legal review |
-| Mentor support | First-project assistance and availability may be interpreted as unlimited commitments | Define included scope, duration, hours and exclusions |
-| Communication | A blanket 24-hour availability expectation is unreasonable and unclear | Publish official channels and reasonable support hours |
-| Remote access | Remote desktop, identity and evidence-submission practices need safeguards | Require informed authorization, task limitation and secure handling |
-| Privacy | Identity documents, public Gists, videos and external tools may expose personal or client data | Document purpose, access, retention, deletion and consent |
-| Reviews | Public reviews should not be a condition of training completion | Make reviews voluntary and independent |
-| Career resources | Older marketplace and Bangladesh Freelancer ID instructions may be obsolete | Verify official sources and update dates before publication |
-| Policy updates | Unclear change procedures can undermine trust | Add versioning, effective dates and notice of material changes |
+| Topic | Proposed action |
+|---|---|
+| Income guarantee | Remove all GMI / first-income / guaranteed-earning claims from website, Wiki, FAQs, course pages, schema, metadata, promotional copy and enrollment materials |
+| Completion | Define completion by educational requirements, not income |
+| Attendance | Replace overlapping absence, pause, deadline and readmission provisions with one clear policy |
+| Readmission fees | Do not carry forward historical 25% / 50% charges without an owner-approved replacement |
+| Linux environment | Publish dedicated native Linux requirements; specify tested Ubuntu LTS release and minimum hardware before enforcing |
+| Fees | Use the current program page / enrollment offer as the live price reference; verify fees, taxes and payment details at enrollment |
+| Refunds | Reconcile website Terms, Refund Policy, enrollment offer and applicable law |
+| Mentor support | Define scope, duration, hours and exclusions; avoid blanket 24/7 trainee availability |
+| Communication | Publish official channels and reasonable response expectations |
+| Remote access | Require informed authorization, task limitation and secure handling |
+| Privacy | State actual collection, access, retention and deletion practices; never request public posting of IDs, credentials or client secrets |
+| Reviews | Make testimonials/reviews voluntary and independent of completion |
+| Post-training support | Verify the current membership offer, fee and inclusions before repeating it in Wiki |
+| Contact details | Use the current official support email consistently; check Terms, FAQ, footer, structured data and Wiki |
 
 ## Required owner confirmations before publication
 
-The following are deliberately not assumed in this draft:
+- Confirm the current Linux course's 90-session / six-month / 180-hour structure and $599 starting price remain active.
+- Confirm whether all other course catalogue prices and durations are still current.
+- Confirm current training payment terms (full upfront payment or another method) from the actual enrollment process.
+- Approve new attendance, leave, pause, extension and re-enrollment terms.
+- Confirm whether any post-training membership remains available and its current price/scope.
+- Confirm support hours and response targets.
+- Approve the exact supported Ubuntu LTS release and hardware baseline.
+- Confirm whether a dedicated physical machine is required or whether native Linux on the trainee's existing computer is acceptable.
+- Verify refund eligibility, deadlines, deductions and processing times.
+- Confirm actual privacy practices, identity-verification needs and retention periods.
+- Confirm complaint contact and response timeframe.
 
-- Current training program names and availability.
-- Whether the standard Linux course still has 90 sessions.
-- Whether the standard program duration remains six months.
-- How session counts and business days are calculated.
-- Current fee, currency, taxes and installment schedule for each program.
-- Current refund eligibility, deadlines, deductions and processing times.
-- Whether any pause or extension is included and its maximum duration.
-- Whether re-enrollment carries a fee and how it is calculated.
-- Current post-training membership or annual support offer and price.
-- Mentor support hours, response targets and first-project assistance scope.
-- Exact Ubuntu LTS release and minimum hardware baseline for each cohort.
-- Whether any exception to the dedicated Linux requirement is permitted.
-- Actual privacy practices, identity-verification needs and retention periods.
-- Complaint contact and response timeframe.
+## Website and repository alignment checklist
 
-## Website and repository alignment
+Search and inspect the full website and relevant repositories for:
 
-The Wiki is not the only place where policies may be published. After approval, check the official website's Training Rules and Refund Policy, enrollment materials, and the README/prerequisite documents in the Linux, Ubuntu and Debian training repositories.
+- GMI, guaranteed income, first income, first earning, first job, guaranteed client, earn within.
+- 24 hours, always online, continuous communication.
+- VM required, VirtualBox, VMware, WSL, dual boot, Windows.
+- 25%, 50%, old readmission charges and old payment instructions.
+- office@schooloffreelancing.com and other outdated contact addresses.
 
-Search all relevant content for phrases and variants such as:
-
-- guaranteed income, first income, first earning, earn within
-- income requirement, first job, guaranteed client
-- 24 hours, always online
-- VM required, VirtualBox, VMware, WSL, dual boot
-- old readmission percentages and old payment details
-
-Do not assume a text search alone proves a policy has been fully removed; inspect the surrounding context and all published versions.
+Inspect context rather than relying on text search alone. Check visible copy, FAQs, metadata, JSON-LD, downloadable documents, old landing pages, redirects, and social/promotional content.
 
 ## Publication acceptance checklist
 
-- [ ] Owner approves the complete replacement agreement.
-- [ ] No first-income or earnings guarantee remains in active policy pages.
+- [ ] Owner approves replacement agreement and commercial terms.
+- [ ] GMI / income guarantee removed from active public content.
 - [ ] No completion condition depends on earning money.
-- [ ] Dedicated native Linux workstation requirement is consistent across training pages.
-- [ ] Exact supported Ubuntu release is tested and published per cohort.
+- [ ] Website, Wiki, FAQs, schema and promotional content agree.
+- [ ] Dedicated native Linux requirement is consistent across training pages.
+- [ ] Exact supported Ubuntu release is tested and published.
 - [ ] Attendance, leave and re-enrollment rules are complete.
 - [ ] Current prices and payment details are verified.
-- [ ] Refund and cancellation terms are approved and reviewed for legal compliance.
+- [ ] Refund and cancellation terms are approved and legally reviewed.
 - [ ] Privacy and remote-access procedures reflect actual operations.
-- [ ] Mentor and post-training support scope is accurately described.
-- [ ] Old pages link to their approved replacements or are clearly archived.
-- [ ] Website, Wiki, repositories and enrollment materials are consistent.
-- [ ] All links and page navigation are tested.
+- [ ] Mentor and post-training support scope is accurate.
+- [ ] Contact details are consistent.
+- [ ] Superseded Wiki pages are archived or redirected with clear notices.
+- [ ] Links and navigation are tested.
+
+## Sources reviewed
+
+- Homepage: https://schooloffreelancing.com/
+- Training catalogue: https://schooloffreelancing.com/freelancing-training
+- Linux course: https://schooloffreelancing.com/freelancing-training/linux-freelancing-training
+- Training Rules: https://schooloffreelancing.com/legal/training-rules/
+- Terms and Conditions: https://schooloffreelancing.com/legal/terms-and-conditions
+- FAQ: https://schooloffreelancing.com/resource-center/faqs
 
 ## Audit limitation
 
-This document records a preliminary audit and proposed remediation plan. It does not certify that every live Wiki page, external link, website policy, repository README or legal obligation has been fully verified. Recheck the live sources before publishing the replacement policy set.
+This is a public-page review, not a complete crawl of every URL, checkout flow, private enrollment message or legal obligation. Website content can change. Recheck the live pages and confirm program-specific terms immediately before publication.
