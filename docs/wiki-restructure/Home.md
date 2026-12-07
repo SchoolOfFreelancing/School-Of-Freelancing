@@ -1,53 +1,60 @@
 # School Of Freelancing — Official Wiki
 
-Welcome to the official documentation of **School Of Freelancing**.
+Welcome to the documentation hub for **School Of Freelancing**.
 
 School Of Freelancing provides two distinct offerings:
 
-1. **Freelancing Training** — live, instructor-led, hands-on education.
+1. **Freelancing Training** — live, instructor-led, hands-on technical education.
 2. **Client Support** — professional remote technical services for freelancers, startups and businesses.
 
 Founded in 2015. Founder and Lead Instructor: Karim (Masum).
 
-## Start here
+## Website-aligned navigation
 
-- [Training Programs](Training-Programs) — browse the training catalogue.
-- [Client Support Services](Client-Support-Services) — browse technical services customers can hire.
-- [Training Agreement and Student Policies](Training-Agreement-and-Policies)
-- [Linux Workstation Requirements](Linux-Workstation-Requirements)
-- [Frequently Asked Questions](FAQ)
+The website's primary navigation links to Freelancing Training, Client Support, Testimonials, About Us and Contact Us. The inspected primary navigation has no dropdown menus. Footer groups and catalogue detail links are documented separately.
 
-## Training Programs
+- [Website Navigation and Page Directory](Website-Navigation) — primary menu, footer link groups, every training/service detail page, Resource Center, legal links and location directory.
+- [Official website home](https://schooloffreelancing.com/)
+- [About Us](https://schooloffreelancing.com/about-us)
+- [Testimonials](https://schooloffreelancing.com/resource-center/testimonials)
+- [Contact Us](https://schooloffreelancing.com/contact-us)
+
+## Main website offerings
+
+- [Freelancing Training catalogue](https://schooloffreelancing.com/freelancing-training) — [Wiki Training Programs index](Training-Programs), covering all 21 catalogue programs.
+- [Client Support catalogue](https://schooloffreelancing.com/client-support) — [Wiki Client Support Services index](Client-Support-Services), covering all 24 catalogue services.
+
+## Featured training documentation
 
 - [Linux Freelancing Training](Linux-Freelancing-Training)
 - [Hermes Agent Training](Hermes-Agent-Training)
 - [Telnyx SMS API Training](Telnyx-SMS-API-Training)
-- [Full Training Catalogue](https://schooloffreelancing.com/freelancing-training)
+- [Linux Workstation Requirements](Linux-Workstation-Requirements)
 
-## Client Support Services
-
-- Cloud, Linux and infrastructure support
-- AI agent and self-hosted AI deployment
-- GitLab, GitHub and Docker support
-- VoIP, telephony and call-center systems
-- SMS gateways and messaging integrations
-
-See the [Client Support Services index](Client-Support-Services) and the [official service catalogue](https://schooloffreelancing.com/client-support).
-
-## Training principles
-
-- Training is educational and based on practical learning, assigned work and instructor guidance.
-- Linux system administration training requires a dedicated native Linux installation on the trainee's physical computer. Virtual machines, WSL and containers are supplementary tools only when approved.
-- Completion is based on educational requirements, not freelance income.
-- School Of Freelancing does not guarantee employment, clients, projects, marketplace awards or earnings.
-- Current schedules, fees, availability and service scope must be confirmed from the live website and written enrollment or service offer.
-
-## Policies and contact
+## Policies and learner requirements
 
 - [Training Agreement and Student Policies](Training-Agreement-and-Policies)
-- [Migration Plan](Migration-Plan)
-- [Policy Audit](Policy-Audit)
+- [Linux Workstation Requirements](Linux-Workstation-Requirements)
+- Training completion is based on educational requirements and assessed work, not freelance income.
+- School Of Freelancing does not guarantee employment, clients, projects, marketplace awards or earnings.
+- Linux system administration training requires a dedicated native Linux installation on the trainee's physical computer. VM, WSL and containers are supplementary only when approved.
+- Current fees, schedules, availability, program details and service scope must be confirmed from the live website and the applicable written enrollment or service offer.
+
+## Website help and legal links
+
+- [Frequently Asked Questions](https://schooloffreelancing.com/resource-center/faqs)
+- [Refund Policy](https://schooloffreelancing.com/legal/refund-policy)
+- [Privacy Policy](https://schooloffreelancing.com/legal/privacy-policy)
+- [Terms and Conditions](https://schooloffreelancing.com/legal/terms-and-conditions)
+- [Credential Verification](https://schooloffreelancing.com/legal/credential-verification)
+- [Locations](https://schooloffreelancing.com/locations)
 - Website: https://schooloffreelancing.com/
 - Email: support@schooloffreelancing.com
 
-*This repository directory contains the approved Wiki content source. The GitHub Wiki is a separate publishing surface; changes to these repository files do not automatically publish Wiki pages.*
+## Governance and maintenance
+
+- [Migration Plan](Migration-Plan)
+- [Policy Audit](Policy-Audit)
+- [Website–Wiki Consistency](Website-Wiki-Consistency)
+
+*These Markdown files are the repository source for the proposed Wiki content. The GitHub Wiki is a separate publishing surface; changes here do not automatically publish Wiki pages.*
