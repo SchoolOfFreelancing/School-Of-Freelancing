@@ -13,23 +13,23 @@
 
 ## Live website conflicts identified
 
-The public website currently contains statements that conflict with the owner's newer decisions. The Wiki must not reproduce these legacy claims as policy. The website needs a coordinated content update before the Wiki can be considered fully consistent.
+The owner confirms that GMI was fully removed from the production website on 7 December 2026 using Codex, and the updated site was deployed to production on Cloudflare. This is an owner-reported production change; the previous public-page findings below are retained as historical audit findings, not as a claim that GMI remains live. A fresh crawl and source/code search should still verify that no residual GMI references remain in hidden metadata, structured data, cached pages, downloadable materials or older URLs.
 
 | Website location | Current public statement observed | Conflict / required action |
 |---|---|---|
-| Homepage | Linux, Hermes Agent and Telnyx training cards display “Guaranteed Minimum Income (GMI)” | Remove GMI claim and any linked guarantee explanation after owner-approved website update |
+| Homepage | Previous audit snapshot showed GMI on selected training cards; owner now confirms removal from production on 7 Dec 2026 | Historical issue reported resolved; independently re-crawl and check metadata/cache/older URLs |
 | Training catalogue | Program cards currently show session counts, training-hour allocations, durations and starting prices | Treat as current public listing snapshot, but recheck at publication; do not duplicate all dynamic prices in Wiki |
-| Linux course page | Lists 90 sessions, six months, $599 and 180 training hours; also includes GMI wording | Preserve program structure only while current; remove GMI language and align workstation prerequisites |
+| Linux course page | Previous audit snapshot showed GMI wording alongside 90 sessions, six months, $599 and 180 training hours | GMI removal reported deployed; recheck live page. Reconfirm course structure and align workstation prerequisites |
 | Training Rules | Contains 25% and 50% readmission charges, 90 business-day wording, first-income conditions, 24/7 responsiveness language and a post-training $300/year membership | Replace these terms only after owner confirms new attendance, support and post-training terms |
 | Training Rules | Says Windows/dual boot use is not permitted, but does not clearly define the agreed dedicated native Linux setup | Rewrite with a clear physical-computer native Linux requirement and approved release/hardware baseline |
 | Terms and Conditions | Disclaims guaranteed employment/income/client outcomes, but uses office@schooloffreelancing.com in contact section | Align contact address with current official contact details; retain no-guarantee wording |
-| FAQ | Defines GMI as a career assurance initiative and says full upfront payment is required for training | Remove GMI FAQ and verify payment terms against current enrollment checkout / written offer |
+| FAQ | Previous audit snapshot defined GMI as a career assurance initiative | GMI removal reported deployed; verify live FAQ and search for residual references. Separately confirm payment terms against current enrollment checkout / written offer |
 
 ## Findings requiring action
 
 | Topic | Proposed action |
 |---|---|
-| Income guarantee | Remove all GMI / first-income / guaranteed-earning claims from website, Wiki, FAQs, course pages, schema, metadata, promotional copy and enrollment materials |
+| Income guarantee | Production website GMI removal reported complete by owner on 7 Dec 2026; verify no residual GMI / first-income / guaranteed-earning claims in website, Wiki, FAQs, schema, metadata, promotional copy and enrollment materials |
 | Completion | Define completion by educational requirements, not income |
 | Attendance | Replace overlapping absence, pause, deadline and readmission provisions with one clear policy |
 | Readmission fees | Do not carry forward historical 25% / 50% charges without an owner-approved replacement |
@@ -73,7 +73,8 @@ Inspect context rather than relying on text search alone. Check visible copy, FA
 ## Publication acceptance checklist
 
 - [ ] Owner approves replacement agreement and commercial terms.
-- [ ] GMI / income guarantee removed from active public content.
+- [x] Owner reports GMI removed from production website and deployed via Cloudflare on 7 Dec 2026.
+- [ ] Independently verify no residual GMI / income-guarantee references remain in live pages, metadata, structured data, caches, downloadable materials and older URLs.
 - [ ] No completion condition depends on earning money.
 - [ ] Website, Wiki, FAQs, schema and promotional content agree.
 - [ ] Dedicated native Linux requirement is consistent across training pages.
@@ -98,4 +99,4 @@ Inspect context rather than relying on text search alone. Check visible copy, FA
 
 ## Audit limitation
 
-This is a public-page review, not a complete crawl of every URL, checkout flow, private enrollment message or legal obligation. Website content can change. Recheck the live pages and confirm program-specific terms immediately before publication.
+The owner reports that GMI was removed from the production website and the updated site deployed through Cloudflare on 7 Dec 2026. This audit has not independently verified every production URL, cache, metadata field, structured-data block, downloadable asset or historical page after that deployment. Recheck these surfaces and confirm program-specific terms immediately before publication.
