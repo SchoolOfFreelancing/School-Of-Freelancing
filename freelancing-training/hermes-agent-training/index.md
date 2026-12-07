@@ -25,7 +25,6 @@ Launch a global freelancing career in AI automation with 100% live, freelancer-l
 | Best for | Developers, freelancers, and agency owners ready to build practical Hermes Agent and AI infrastructure skills for global client work. |
 | Prerequisites | You need an Ubuntu Linux [DigitalOcean VPS](https://digitalocean.com), a domain or subdomain, and verified freelance marketplace profiles. |
 | Instructor | Karim (Masum), Founder & Principal Linux/AI Mentor and Government-Verified Freelancer. |
-| GMI Eligibility | Guaranteed Minimum Income (GMI) is available only to students with perfect attendance and active participation who also buy the bids/connects needed to apply for projects. Details are in the [Training Rules](https://schooloffreelancing.com/legal/training-rules). |
 
 ## You'll leave with
 

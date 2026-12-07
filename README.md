@@ -42,7 +42,7 @@ license: gpl-3.0
 
 ## Freelancing Training Courses
 
-All courses are live 1-on-1 on real Linux cloud servers. Guaranteed Minimum Income (GMI) terms apply only as stated in the [Training Rules](https://schooloffreelancing.com/legal/training-rules).
+All courses are live 1-on-1 on real Linux cloud servers.
 
 - [Bulk SMS - Setup Training](https://schooloffreelancing.com/freelancing-training/bulk-sms-setup-training)
 - [Call Center Setup](https://schooloffreelancing.com/freelancing-training/call-center-setup-training)

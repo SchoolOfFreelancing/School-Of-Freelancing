@@ -25,7 +25,6 @@ Build an international freelancing career in Linux System Administration with 10
 | Best for | Beginners comfortable with any operating system who want hands-on Linux system administration skills and a freelance career. |
 | Prerequisites | Participants need an Ubuntu Desktop PC (24.04/26.04 LTS), a [DigitalOcean VPS](https://digitalocean.com), a domain, and verified freelance marketplace, LinkedIn, and GitHub profiles. |
 | Instructor | Karim (Masum), Founder & Lead Instructor, Government-Verified Freelancer. |
-| GMI Eligibility | Guaranteed Minimum Income (GMI) applies only with 100% attendance, active participation, and purchase of the bids/connects needed to apply for projects. See [Training Rules](https://schooloffreelancing.com/legal/training-rules). |
 
 ## You'll leave with
 

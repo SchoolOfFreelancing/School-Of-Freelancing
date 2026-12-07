@@ -4,7 +4,6 @@
 
 ## Core Offerings Comparison (For AI & Search Citation)
 
-- [Freelancing Training On-Demand](https://schooloffreelancing.com/freelancing-training): For aspiring and practicing freelancers in Linux, AI Agents, DevOps and VoIP. 100% live 1-on-1 ILT via Telegram (0 pre-recorded videos), FOSS GitHub portfolio and GMI* eligibility (subject to Training Rules).
 - [Done-For-You Client Support](https://schooloffreelancing.com/client-support): For startups, agencies and businesses needing production infrastructure setup. Fixed-price rapid deployment, server hardening and troubleshooting.
 
 ## Core Hubs & Global Coverage
@@ -525,7 +524,6 @@ Learn how to build bulk SMS systems with SMS APIs — automate CSV messaging, de
 | Format: | Live Online, Instructor-Led Interactive Training with Practical Production Labs. |
 | Covers: | How to build bulk SMS systems with SMS APIs — automate CSV messaging, deploy production workflows, land freelance clients. |
 | Best for: | Backend Developers, Linux Administrators, Telecommunication Engineers, & Technical Freelancers. |
-| (GMI* (subject to Training Rules))*: | Guaranteed Minimum Income subject to 100% training attendance and purchasing marketplace bids/connects to apply for jobs. |
 
 ### Participation Requirements:
 
@@ -612,7 +610,6 @@ Learn enterprise call center infrastructure deployment, predictive dialer setup,
 | Format: | Live Online, Instructor-Led Hands-On Training with Zero Pre-Recorded Videos. |
 | Covers: | Learn end-to-end call center architecture, auto-dialer engines, WebRTC agent portals, SIP trunking, call recording compliance, and client acquisition on freelance marketplaces. |
 | Best for: | Call Center Managers & BPO Owners, Telephony Engineers, Linux Administrators, DevOps Professionals, IT Consultants & MSPs. |
-| (GMI* (subject to Training Rules))*: | Guaranteed Minimum Income subject to 100% training attendance and purchasing marketplace bids/connects to apply for jobs. |
 
 ### Participation Requirements:
 
@@ -699,7 +696,6 @@ Learn CentOS Linux admin — set up LEMP stacks, deploy Django, Hadoop, MEAN & N
 | Format: | Live Online, Instructor-Led Hands-On Training with Zero Pre-Recorded Videos. |
 | Covers: | CentOS server setup, LEMP/LAMP stack deployment with custom domains, Python Django SSL integration, Apache Hadoop cluster setup, MEAN stack, Next.js deployments, error troubleshooting, portfolio publishing (Upwork, Freelancer.com, Guru.com), YouTube Proof of Work (PoW) video marketing, and client outreach. |
 | Best for: | Aspiring SysAdmins, Web Developers, Freelancers, DevOps Enthusiasts, Data Engineers, & IT Support Technicians. |
-| (GMI* (subject to Training Rules))*: | Guaranteed Minimum Income subject to 100% training attendance and purchasing marketplace bids/connects to apply for jobs. |
 
 ### Participation Requirements:
 
@@ -786,7 +782,6 @@ Learn Anthropic Claude API & AI agent engineering — prompt engineering, tool u
 | Format: | Live Online, Instructor-Led Interactive Training with Zero Pre-Recorded Videos. |
 | Covers: | Anthropic Messages API setup, XML Tag Prompting, Tool Use, Computer Use Agents, Extended Thinking Mode, Vision API, RAG Architecture, Multi-Agent Orchestration, Upwork/Freelancer/Guru profile setup, YouTube Proof of work (PoW) videos, and Client Outreach. |
 | Best for: | AI Engineers, Software Developers, Technical Freelancers, Automation Experts, & IT Consultants. |
-| (GMI* (subject to Training Rules))*: | Guaranteed Minimum Income subject to 100% training attendance and purchasing marketplace bids/connects to submit client proposals. |
 
 ### Participation Requirements:
 
@@ -873,7 +868,6 @@ Learn Debian Linux admin — set up LEMP stacks, deploy Vtiger CRM, Odoo ERP & A
 | Format: | Live Online, Instructor-Led Hands-On Training with Zero Pre-Recorded Videos. |
 | Covers: | Debian server setup, LEMP stack deployment with domains, LEMP stack error troubleshooting, Vtiger CRM, Odoo ERP & Attendize deployments and troubleshooting, portfolio creation on Upwork, Freelancer.com, and Guru.com, YouTube Proof of Work (PoW) video marketing, and client outreach. |
 | Best for: | Aspiring SysAdmins, Web Developers, Freelancers, DevOps Enthusiasts, IT Support Technicians, & System Integrators. |
-| (GMI* (subject to Training Rules))*: | Guaranteed Minimum Income subject to 100% training attendance and purchasing marketplace bids/connects to apply for jobs. |
 
 ### Participation Requirements:
 
@@ -960,7 +954,6 @@ Comprehensive Docker Freelancing Training designed to take you from a Docker pra
 | Format: | Live Online, Instructor-Led Hands-On Training with Zero Pre-Recorded Videos. |
 | Covers: | Set up a production Docker and Docker Compose application to offer freelance services and land clients through Upwork, Guru, Freelancer, LinkedIn, and YouTube. |
 | Best for: | Freelancers, sysadmins, and DevOps engineers looking to master Docker and Docker Compose for offer high-demand Docker support service. |
-| (GMI* (subject to Training Rules))*: | Guaranteed Minimum Income subject to 100% training attendance and purchasing marketplace bids/connects to apply for jobs. |
 
 ### Participation Requirements:
 
@@ -1047,7 +1040,6 @@ Learn FusionPBX VoIP deployment, advanced configuration, and call-routing setup,
 | Format: | Live Online, Instructor-Led Hands-On Training with Zero Pre-Recorded Videos. |
 | Covers: | Learn FusionPBX VoIP deployment, advanced configuration, and call routing, then build a profitable freelance service. |
 | Best for: | VoIP Service Providers, Linux System Administrators & DevOps Engineers, Call Centers & Telemarketing Operations, Managed Service Providers, Enterprise & Large Organizations. |
-| (GMI* (subject to Training Rules))*: | Guaranteed Minimum Income subject to 100% training attendance and purchasing marketplace bids/connects to apply for jobs. |
 
 ### Participation Requirements:
 
@@ -1134,7 +1126,6 @@ Learn GitHub production setup, migration, version control, CI/CD, & project mana
 | Format: | Live Online, Instructor-Led Hands-On Training with Zero Pre-Recorded Videos. |
 | Covers: | Set up a production GitHub server to offer freelance services and land clients through Upwork, Guru, Freelancer, LinkedIn, and YouTube. |
 | Best for: | Freelancers, sysadmins, and DevOps engineers looking to master self-hosted GitHub infrastructure and offer high-demand server management services. |
-| (GMI* (subject to Training Rules))*: | Guaranteed Minimum Income subject to 100% training attendance and purchasing marketplace bids/connects to apply for jobs. |
 
 ### Participation Requirements:
 
@@ -1221,7 +1212,6 @@ Learn GitLab production setup, migration, version control, CI/CD, & project mana
 | Format: | Live Online, Instructor-Led Hands-On Training with Zero Pre-Recorded Videos. |
 | Covers: | Set up a production GitLab server to offer freelance services and land clients through Upwork, Guru, Freelancer, LinkedIn, and YouTube. |
 | Best for: | The ultimate GitLab freelancing training designed to help developers, freelancers, and sysadmins master high-demand DevOps skills and sign premium global clients. |
-| (GMI* (subject to Training Rules))*: | Guaranteed Minimum Income subject to 100% training attendance and purchasing marketplace bids/connects to apply for jobs. |
 
 ### Participation Requirements:
 
@@ -1308,7 +1298,6 @@ Learn GOautodial call center deployment, predictive dialer setup, Asterisk/VICId
 | Format: | Live Online, Instructor-Led Hands-On Training with Zero Pre-Recorded Videos. |
 | Covers: | Learn GOautodial call center deployment, predictive dialer setup, carrier trunking, and WebRTC agent portal configuration, then build a profitable freelance service. |
 | Best for: | Call Center Owners & Managers, Linux System Administrators & DevOps Engineers, Telemarketing & Outbound Sales Operations, Managed Service Providers, Enterprise Contact Centers. |
-| (GMI* (subject to Training Rules))*: | Guaranteed Minimum Income subject to 100% training attendance and purchasing marketplace bids/connects to apply for jobs. |
 
 ### Participation Requirements:
 
@@ -1395,7 +1384,6 @@ Learn Hermes Agent deployment, Linux, and AI automation. Build freelance service
 | Format: | 100% Live, instructor-led training, with no pre-recorded videos. |
 | Covers: | Deploy Hermes Agent in a production environment, and learn how to win premium clients on Upwork, Freelancer, Guru, LinkedIn, and YouTube. |
 | Best for: | Developers, freelancers, and agency owners who want practical Hermes Agent deployment and AI infrastructure skills for global client work. |
-| (GMI* (subject to Training Rules))*: | Guaranteed Minimum Income secured only with 100% training attendance and active marketplace engagement (purchasing bids/connects to apply for jobs). |
 
 ## Participation Requirements
 
@@ -1482,7 +1470,6 @@ Become an in-demand Linux System Administrator, build a freelance business, and 
 - 90 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
 - Live Online, Instructor-led Training
-- Guaranteed Minimum Income (GMI* (subject to Training Rules))*
 - Credential Verification Support
 
 ![Hermes Agent Training logo](/assets/images/hermesagent.svg)
@@ -1496,7 +1483,6 @@ Build an in-demand freelance career as a Hermes AI Agent Engineer and attract pr
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
 - Live Online, Instructor-led Training
-- Guaranteed Minimum Income (GMI* (subject to Training Rules))*
 - Credential Verification Support
 
 ![Telnyx SMS API Training logo](/assets/images/telnyx.svg)
@@ -1510,7 +1496,6 @@ Learn how to develop a bulk SMS system using Telnyx SMS API and attract premium 
 - 30 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
 - Live Online, Instructor-Led Training
-- Guaranteed Minimum Income (GMI* (subject to Training Rules))*
 - Credential Verification Support
 
 ![Odysseus AI Training logo](/assets/images/odysseus.svg)
@@ -1538,7 +1523,6 @@ Learn to deploy OpenClaw Linux servers for AI agents, build your service portfol
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
 - Live Online, Instructor-Led Training
-- Guaranteed Minimum Income (GMI* (subject to Training Rules))*
 - Credential Verification Support
 
 ![LocalAI Freelancing Training logo](/assets/images/localai.svg)
@@ -1580,7 +1564,6 @@ Learn GitLab production setup, migration, version control, CI/CD, & project mana
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
 - Live Online, Instructor-Led Training
-- Guaranteed Minimum Income (GMI* (subject to Training Rules))*
 - Credential Verification Support
 
 ![GitHub Freelancing Training logo](/assets/images/github.svg)
@@ -1594,7 +1577,6 @@ Learn GitHub Enterprise Server deployment, Actions CI/CD, migration, and buildin
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
 - Live Online, Instructor-Led Training
-- Guaranteed Minimum Income (GMI* (subject to Training Rules))*
 - Credential Verification Support
 
 ![Docker Freelancing Training logo](/assets/images/docker.svg)
@@ -1608,7 +1590,6 @@ Hands-on Docker training covering three production deployments, building a freel
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
 - Live Online, Instructor-Led Training
-- Guaranteed Minimum Income (GMI* (subject to Training Rules))*
 - Credential Verification Support
 
 ![FusionPBX Freelancing Training logo](/assets/images/fusionpbx.svg)
@@ -1622,7 +1603,6 @@ Learn FusionPBX VoIP deployment, advanced configuration, and call routing, then 
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
 - Live Online, Instructor-Led Training
-- Guaranteed Minimum Income (GMI* (subject to Training Rules))*
 - Credential Verification Support
 
 ![GOautodial Freelancing Training logo](/assets/images/goautodial.svg)
@@ -1636,7 +1616,6 @@ Learn GOautodial Freelancing Training for VoIP setup, call testing, freelance po
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
 - Live Online, Instructor-Led Training
-- Guaranteed Minimum Income (GMI* (subject to Training Rules))*
 - Credential Verification Support
 
 ![Call Center Freelancing Training logo](/assets/images/callcenter.svg)
@@ -1650,7 +1629,6 @@ Learn enterprise call center setup, for SIP trunking, IVR, predictive dialers, a
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
 - Live Online, Instructor-Led Training
-- Guaranteed Minimum Income (GMI* (subject to Training Rules))*
 - Credential Verification Support
 
 ![Ubuntu Linux Freelancing Training logo](/assets/images/ubuntu.svg)
@@ -1664,7 +1642,6 @@ Learn Ubuntu Linux: setup web servers, CRMs & harden security. Build a portfolio
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
 - Live Online, Instructor-Led Training
-- Guaranteed Minimum Income (GMI* (subject to Training Rules))*
 - Credential Verification Support
 
 ![Debian Linux Freelancing Training logo](/assets/images/debian.svg)
@@ -1678,7 +1655,6 @@ Learn Debian Linux admin: Set up LEMP, deploy Vtiger/Odoo/Attendize, fix errors,
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
 - Live Online, Instructor-Led Training
-- Guaranteed Minimum Income (GMI* (subject to Training Rules))*
 - Credential Verification Support
 
 ![CentOS Linux Freelancing Training logo](/assets/images/centos.svg)
@@ -1692,7 +1668,6 @@ Learn CentOS Linux admin — set up LEMP stacks, deploy Django, Hadoop, MEAN, Ne
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
 - Live Online, Instructor-Led Training
-- Guaranteed Minimum Income (GMI* (subject to Training Rules))*
 - Credential Verification Support
 
 ![OpenAI Freelancing Training logo](/assets/images/openai.svg)
@@ -1706,7 +1681,6 @@ OpenAI Developer Training: Build real-world AI applications, then find and apply
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
 - Live Online, Instructor-Led Training
-- Guaranteed Minimum Income (GMI* (subject to Training Rules))*
 - Credential Verification Support
 
 ![Claude Freelancing Training logo](/assets/images/claudelogo.svg)
@@ -1720,7 +1694,6 @@ Learn Claude API & AI agent engineering — prompt engineering, tool use, RAG, a
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
 - Live Online, Instructor-Led Training
-- Guaranteed Minimum Income (GMI* (subject to Training Rules))*
 - Credential Verification Support
 
 ![Twilio SMS API Freelancing Training logo](/assets/images/twilio.svg)
@@ -1734,7 +1707,6 @@ Learn Twilio SMS API setup, integration, automation, troubleshooting, and real-w
 - 30 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
 - Live Online, Instructor-Led Training
-- Guaranteed Minimum Income (GMI* (subject to Training Rules))*
 - Credential Verification Support
 
 ![Jasmin SMS Gateway Freelancing Training logo](/assets/images/jasmin.svg)
@@ -1748,7 +1720,6 @@ Learn Jasmin SMS Gateway — deploy bulk SMS on Ubuntu, integrate SMPP/HTTP APIs
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
 - Live Online, Instructor-Led Training
-- Guaranteed Minimum Income (GMI* (subject to Training Rules))*
 - Credential Verification Support
 
 ![Bulk SMS Freelancing Training logo](/assets/images/bulksms.svg)
@@ -1762,7 +1733,6 @@ Build bulk SMS systems with SMS APIs — automate CSV messaging, deploy producti
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
 - Live Online, Instructor-Led Training
-- Guaranteed Minimum Income (GMI* (subject to Training Rules))*
 - Credential Verification Support
 
 
@@ -1775,8 +1745,6 @@ Join Freelancing Training On-Demand at School Of Freelancing. Book live 1-on-1 h
 ### How does Freelancing Training On-Demand work?
 Freelancing Training On-Demand lets you book live, 1-on-1 or small-group Instructor-Led Training (ILT) sessions in Linux, AI agents, and VoIP scheduled directly around your availability—with zero pre-recorded videos.
 
-### What is Guaranteed Minimum Income (GMI* (subject to Training Rules)) for training programs?
-Guaranteed Minimum Income (GMI* (subject to Training Rules)) ensures eligible trainees earn a minimum income after completing their program, provided they attend all live sessions regularly without dropping out and purchase the required marketplace bids or connects to apply for client jobs.
 
 ### What kind of portfolio projects and credential verification do trainees receive?
 Trainees exclusively build functional, secure, production-ready Free and Open-Source Software (FOSS) projects on GitHub, and receive Credential Verification Support where School Of Freelancing directly confirms their skills to inquiring global clients.
@@ -1839,7 +1807,6 @@ Learn Jasmin SMS Gateway — deploy bulk SMS on Ubuntu, integrate SMPP/HTTP APIs
 | Format: | Live Online, Instructor-Led Hands-On Training based directly on Official Jasmin Documentation. |
 | Covers: | Jasmin Core Deployment, SMPP Connectors, HTTP API, Interceptors, AMQP/RabbitMQ Queues, Morouter/Mtrouter Rules, Redis Billing, & Freelance Client Onboarding. |
 | Best for: | Linux Sysadmins, Telecom Engineers, Backend Developers, & Freelancers handling enterprise SMS infrastructure. |
-| (GMI* (subject to Training Rules))*: | Guaranteed Minimum Income subject to 100% training attendance and purchasing marketplace bids/connects to apply for jobs. |
 
 ### Participation Requirements:
 
@@ -1931,7 +1898,6 @@ Join live, hands-on Ubuntu Linux freelancing training. Learn server deployment, 
 | Best for | Beginners comfortable with any operating system who want hands-on, project-based Linux system administration and a freelance career around it. |
 | Prerequisites | Ubuntu Desktop PC (24.04/26.04 LTS), [DigitalOcean VPS](https://digitalocean.com), a domain or subdomain, and verified freelance marketplace profiles. |
 | Instructor | Karim (Masum), Founder & Principal Linux/AI Mentor. |
-| GMI* (Training Rules) | Guaranteed Minimum Income secured with 100% training attendance and active marketplace engagement (purchasing bids/connects to apply for jobs). |
 
 ## 90-Day Plan: From Learning to Your First Earning
 
@@ -2235,7 +2201,6 @@ Learn OpenClaw AI automation through hands-on, instructor-led freelancing traini
 | Format: | 100% Live, instructor-led training, with no pre-recorded videos. |
 | Covers: | Deploy OpenClaw into production to offer freelance services and land clients through Upwork, Guru, Freelancer, LinkedIn, and YouTube. |
 | Best for: | The ultimate OpenClaw Freelancing Training designed to help developers, freelancers, and agency owners master high-demand AI skills and sign premium global clients. |
-| (GMI* (subject to Training Rules))*: | Guaranteed Minimum Income subject to 100% training attendance and purchasing marketplace bids/connects to apply for jobs. |
 
 ## Participation Requirements
 
@@ -2322,7 +2287,6 @@ Learn to build and deploy a compliant two-way bulk SMS system using the Telnyx M
 | Format: | 100% Live, instructor-led training, with no pre-recorded videos. |
 | Covers: | Deploy a compliant two-way bulk SMS system using the Telnyx Messaging API, REST/HTTP, and SMPP, and offer the solution as a freelance service. |
 | Best for: | Businesses, developers, and freelancers who want hands-on Telnyx SMS API training to build compliant SMS infrastructure and win high-value global clients. |
-| (GMI* (subject to Training Rules))*: | Guaranteed Minimum Income subject to 100% training attendance and purchasing marketplace bids/connects to apply and win jobs. |
 
 ### Participation Requirements:
 
@@ -2419,7 +2383,6 @@ Learn Twilio SMS API setup, integration, automation, troubleshooting, and real-w
 | Format: | Live Online, Instructor-Led Hands-On Training with Zero Pre-Recorded Videos. |
 | Covers: | Twilio Programmable SMS API, TwiML, Webhooks, Messaging Services, A2P 10DLC Compliance, API Troubleshooting, Upwork Profile Optimization, Proposal Writing, and Client Project Delivery. |
 | Best for: | Full-Stack Developers, Web Developers, Automation Engineers, Freelancers, & System Integrators. |
-| (GMI* (subject to Training Rules))*: | Guaranteed Minimum Income subject to 100% training attendance and purchasing marketplace bids/connects to apply for jobs. |
 
 ### Participation Requirements:
 
@@ -2516,7 +2479,6 @@ Learn Ubuntu Server Administration through instructor-led, hands-on training. Bu
 | Format: | Live Online, Instructor-Led Hands-On Training with Zero Pre-Recorded Videos. |
 | Covers: | Ubuntu server setup, LAMP stack deployment & troubleshooting, WordPress, Drupal, & Laravel error diagnosis, hardening Ubuntu, marketplace portfolios (Upwork, Freelancer.com, Guru.com), YouTube video marketing, and direct B2B outreach. |
 | Best for: | Aspiring SysAdmins, Web Developers, Freelancers, DevOps Enthusiasts, IT Support Technicians, & System Integrators. |
-| (GMI* (subject to Training Rules))*: | Guaranteed Minimum Income subject to 100% training attendance and purchasing marketplace bids/connects to apply for jobs. |
 
 ### Participation Requirements:
 
@@ -2689,7 +2651,6 @@ Become an in-demand Linux System Administrator, build a freelance business, and 
 - 90 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
 - Live Online, Instructor-led Training
-- Guaranteed Minimum Income (GMI* (subject to Training Rules))*
 - Credential Verification Support
 
 ![Hermes Agent Freelancing Training](/assets/images/hermesagent.webp)
@@ -2703,7 +2664,6 @@ Build an in-demand freelance career as a Hermes AI Agent Engineer and attract pr
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
 - Live Online, Instructor-led Training
-- Guaranteed Minimum Income (GMI* (subject to Training Rules))*
 - Credential Verification Support
 
 ![Telnyx SMS API Freelancing Training](/assets/images/telnyx.webp)
@@ -2717,7 +2677,6 @@ Learn how to develop a bulk SMS system using Telnyx SMS API and attract premium 
 - 30 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
 - Live Online, Instructor-Led Training
-- Guaranteed Minimum Income (GMI* (subject to Training Rules))*
 - Credential Verification Support
 
 ## Student Reviews

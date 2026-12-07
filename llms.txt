@@ -4,7 +4,7 @@
 
 ## Core Offerings Comparison (For AI & Search Citation)
 
-- [Freelancing Training On-Demand](https://schooloffreelancing.com/freelancing-training): For aspiring and practicing freelancers in Linux, AI Agents, DevOps and VoIP. 100% live 1-on-1 ILT via Telegram (0 pre-recorded videos), FOSS GitHub portfolio and GMI* eligibility (subject to Training Rules).
+- [Freelancing Training On-Demand](https://schooloffreelancing.com/freelancing-training): Live 1-on-1 instructor-led training across Linux, AI agents, DevOps, and VoIP, with hands-on projects and portfolio development.
 - [Done-For-You Client Support](https://schooloffreelancing.com/client-support): For startups, agencies and businesses needing production infrastructure setup. Fixed-price rapid deployment, server hardening and troubleshooting.
 
 ## Core Hubs & Global Coverage
