@@ -710,6 +710,28 @@ export default {
 
     const isRead = request.method === "GET" || request.method === "HEAD";
 
+    /*
+     * The Pages assets layer normalizes /404.html to /404 (307), then serves
+     * that route as a normal 200 page. Keep the branded 404 document available
+     * at /404.html while preserving a real 404 status for both paths.
+     */
+    if (isRead && (url.pathname === "/404" || url.pathname === "/404.html")) {
+      const notFoundResponse = await env.ASSETS.fetch(
+        new Request(new URL("/404.html", url.origin).href, {
+          method: request.method,
+          headers: request.headers,
+        })
+      );
+      const headers = new Headers(notFoundResponse.headers);
+      headers.set("Cache-Control", "public, max-age=60");
+      headers.set("X-Robots-Tag", "noindex, nofollow");
+      return new Response(request.method === "HEAD" ? null : notFoundResponse.body, {
+        status: 404,
+        statusText: "Not Found",
+        headers,
+      });
+    }
+
     /* Path without trailing slashes ("/" stays "/"). */
     const cleanPath = url.pathname.replace(/\/+$/, "") || "/";
 

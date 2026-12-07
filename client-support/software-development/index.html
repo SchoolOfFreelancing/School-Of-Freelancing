@@ -42,58 +42,85 @@
   <meta name="twitter:description" content="Custom software development support for architecture, optimization, integrations, deployment, and maintenance.">
   <meta name="twitter:image" content="https://schooloffreelancing.com/assets/images/og-home.jpg">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "@id": "https://schooloffreelancing.com/client-support/software-development#webpage",
-        "url": "https://schooloffreelancing.com/client-support/software-development",
-        "name": "Custom Software Development Support",
-        "description": "Custom software development support covering architecture, bug fixing, code optimization, API integration, database work, CI/CD, deployment, and maintenance.",
-        "isPartOf": {"@id": "https://schooloffreelancing.com/#website"},
-        "mainEntity": {"@id": "https://schooloffreelancing.com/client-support/software-development#service"},
-        "breadcrumb": {"@id": "https://schooloffreelancing.com/client-support/software-development#breadcrumb"},
-        "dateModified": "2026-12-03",
-        "inLanguage": "en"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://schooloffreelancing.com/client-support/software-development#webpage",
+      "url": "https://schooloffreelancing.com/client-support/software-development",
+      "name": "Custom Software Development Support",
+      "description": "Custom software development support covering architecture, bug fixing, code optimization, API integration, database work, CI/CD, deployment, and maintenance.",
+      "isPartOf": {
+        "@id": "https://schooloffreelancing.com/#website"
       },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://schooloffreelancing.com/client-support/software-development#breadcrumb",
-        "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://schooloffreelancing.com/"},
-          {"@type": "ListItem", "position": 2, "name": "Client Support", "item": "https://schooloffreelancing.com/client-support"},
-          {"@type": "ListItem", "position": 3, "name": "Software Development Support", "item": "https://schooloffreelancing.com/client-support/software-development"}
+      "mainEntity": {
+        "@id": "https://schooloffreelancing.com/client-support/software-development#service"
+      },
+      "breadcrumb": {
+        "@id": "https://schooloffreelancing.com/client-support/software-development#breadcrumb"
+      },
+      "dateModified": "2026-12-07",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://schooloffreelancing.com/client-support/software-development#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://schooloffreelancing.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Client Support",
+          "item": "https://schooloffreelancing.com/client-support"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Software Development Support",
+          "item": "https://schooloffreelancing.com/client-support/software-development"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://schooloffreelancing.com/client-support/software-development#service",
+      "name": "Custom Software Development Support",
+      "serviceType": "Software Development and Technical Support",
+      "description": "Custom software architecture and tech stack setup, bug fixing, code optimization, API integration, database management, CI/CD pipeline setup, production deployment, and ongoing maintenance.",
+      "url": "https://schooloffreelancing.com/client-support/software-development",
+      "image": "https://schooloffreelancing.com/assets/images/software.svg",
+      "provider": {
+        "@id": "https://schooloffreelancing.com/#organization"
+      },
+      "areaServed": "Worldwide",
+      "mainEntityOfPage": {
+        "@id": "https://schooloffreelancing.com/client-support/software-development#webpage"
+      },
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceUrl": "https://schooloffreelancing.com/client-support/software-development",
+        "availableLanguage": [
+          "English"
         ]
       },
-      {
-        "@type": "Service",
-        "@id": "https://schooloffreelancing.com/client-support/software-development#service",
-        "name": "Custom Software Development Support",
-        "serviceType": "Software Development and Technical Support",
-        "description": "Custom software architecture and tech stack setup, bug fixing, code optimization, API integration, database management, CI/CD pipeline setup, production deployment, and ongoing maintenance.",
-        "url": "https://schooloffreelancing.com/client-support/software-development",
-        "image": "https://schooloffreelancing.com/assets/images/software.svg",
-        "provider": {"@id": "https://schooloffreelancing.com/#organization"},
-        "areaServed": "Worldwide",
-        "mainEntityOfPage": {"@id": "https://schooloffreelancing.com/client-support/software-development#webpage"},
-        "availableChannel": {
-          "@type": "ServiceChannel",
-          "serviceUrl": "https://schooloffreelancing.com/client-support/software-development",
-          "availableLanguage": ["English" ]
-        },
-        "offers": {
-          "@type": "Offer",
-          "@id": "https://schooloffreelancing.com/client-support/software-development#offer",
-          "price": "1599",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "url": "https://schooloffreelancing.com/client-support/software-development"
-        }
+      "offers": {
+        "@type": "Offer",
+        "@id": "https://schooloffreelancing.com/client-support/software-development#offer",
+        "price": "1599",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://schooloffreelancing.com/client-support/software-development"
       }
-    ]
-  }
-  </script>
+    }
+  ]
+}
+</script>
   <style>
     .direct-answer, .faq-direct { background: rgba(255,255,255,.08); border-left: 4px solid #ffffff; border-radius: 0 8px 8px 0; padding: 14px 18px; line-height: 1.7; margin: 0 0 16px; color: #fff; }
     .faq-list { display: flex; flex-direction: column; gap: 12px; }
