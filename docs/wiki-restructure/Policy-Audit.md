@@ -1,6 +1,6 @@
 # School Of Freelancing Wiki — Policy Audit
 
-**Audit status:** Preliminary audit with live website cross-check  
+**Audit status:** Repository-source revalidation of homepage navigation, catalogue pages and sitemap; production deployment status is owner-reported  
 **Audit date:** 7 December 2026  
 **Owner decisions:** Replace outdated policies; remove first-income guarantees; require a dedicated native Linux installation.
 
