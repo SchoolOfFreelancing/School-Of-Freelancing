@@ -2,5 +2,12 @@
 Canonical-URL: https://schooloffreelancing.com/client-support/software-development
 Markdown-Version: https://schooloffreelancing.com/client-support/software-development/index.md
 Pricing: $1,599 USD flat rate
-Delivery: 10 business days, including testing, for the agreed scope
-Service: Software architecture, bug fixing, code optimization, API integration, database management, CI/CD, production deployment, and maintenance
+Delivery: 10-business-day target, including testing, for the scope agreed after review
+Format: Remote delivery, available worldwide
+Service: Software architecture and tech stack, bug fixing, code optimization, API and database work, CI/CD, production deployment, testing and handover
+Best-For: Founders with a product idea, teams improving a live codebase, owners needing one reproducible problem solved or a release deployed
+Client-Provides: Project brief, repository or code access, reproduction steps for defects, scoped development or deployment access
+Client-Receives: Tested code changes, deployed result for the agreed scope, handover notes
+Consultation: Free 10-minute consultation via https://wa.me/8801748973769
+Refund-Policy: https://schooloffreelancing.com/legal/refund-policy
+Last-Modified: 2026-12-08
