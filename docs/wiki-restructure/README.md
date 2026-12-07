@@ -47,3 +47,7 @@ Use live pages for current availability, prices, session schedules, delivery est
 ## Publication note
 
 The GitHub Wiki is separate from this source repository. Committing Markdown files here does **not** automatically create, edit or move GitHub Wiki pages. Publish approved Markdown to the Wiki repository separately and verify page links after publication.
+
+## Contact
+
+For current enrollment and service inquiries, use [Contact Us](https://schooloffreelancing.com/contact-us) or email **support@schooloffreelancing.com**.
