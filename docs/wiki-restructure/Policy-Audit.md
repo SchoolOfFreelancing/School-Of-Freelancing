@@ -82,7 +82,6 @@ Search and inspect the full website and relevant repositories for:
 - 24 hours, always online, continuous communication.
 - VM required, VirtualBox, VMware, WSL, dual boot, Windows.
 - 25%, 50%, old readmission charges and old payment instructions.
-- office@schooloffreelancing.com and other outdated contact addresses.
 
 Inspect context rather than relying on text search alone. Check visible copy, FAQs, metadata, JSON-LD, downloadable documents, old landing pages, redirects, and social/promotional content.
 

@@ -6,7 +6,7 @@ School Of Freelancing provides remote technical implementation, installation, co
 
 This page documents **all 24 client-support services** shown in the official catalogue at the time of review. The entries below summarize each service's published features, starting investment and estimated delivery window. Each service name links to its individual website detail page. Prices and delivery estimates are catalogue snapshots, not quotations or service-level guarantees; confirm the current listing and obtain a written scope before ordering.
 
-## Service catalogue — all 23 services
+## Service catalogue — all 24 services
 
 ### Cloud, Linux and infrastructure
 
