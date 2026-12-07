@@ -9,19 +9,19 @@
 
 - The live website is the reference for currently advertised program names, descriptions, session counts, duration and displayed starting prices.
 - The owner's explicit policy decisions govern the replacement policy draft: no income guarantee and dedicated native Linux as the primary workstation for Linux system administration training.
-- When current website copy conflicts with those decisions, treat the website wording as legacy content requiring correction. Do not repeat the conflicting wording in the Wiki.
+- The owner reports that GMI was fully removed from the production website on 7 December 2026 using Codex and the updated site was deployed to production on Cloudflare. Treat earlier GMI findings in this register as historical audit observations, not current live policy. Do not repeat GMI wording in the Wiki.
 - Where commercial or operational details are unclear, mark them for confirmation instead of inventing a replacement.
 
 ## Public pages reviewed
 
 | Page | URL | Public information observed | Wiki handling |
 |---|---|---|---|
-| Homepage | https://schooloffreelancing.com/ | Promotes training and technical support; program cards display GMI claims for selected programs | Use for organization positioning and service categories; remove GMI from Wiki and flag website update |
+| Homepage | https://schooloffreelancing.com/ | Promotes training and technical support; previous audit snapshot showed GMI claims on selected program cards | Owner reports GMI removed from production; re-crawl to verify deployment and check for residual references |
 | Training catalogue | https://schooloffreelancing.com/freelancing-training | Lists multiple programs, session counts, hours, durations and starting prices | Link to catalogue; do not hard-code the full changing price list in Wiki |
-| Linux training | https://schooloffreelancing.com/freelancing-training/linux-freelancing-training | Lists 90 sessions, six months, $599, 180 training hours, live instructor-led delivery and GMI | Preserve verified course structure only after reconfirmation; remove GMI; align prerequisites |
+| Linux training | https://schooloffreelancing.com/freelancing-training/linux-freelancing-training | Previous audit snapshot listed 90 sessions, six months, $599, 180 training hours, live instructor-led delivery and GMI | GMI removal reported deployed; verify live page. Reconfirm course structure and align prerequisites |
 | Training Rules | https://schooloffreelancing.com/legal/training-rules/ | Includes 25% / 50% readmission charges, first-income outcome, communication expectations, and $300/year post-training support | Replace legacy terms after owner approval |
 | Terms and Conditions | https://schooloffreelancing.com/legal/terms-and-conditions | States no guaranteed employment/income/client outcomes; includes office@ contact address | Retain no-guarantee principle; confirm and align current contact address |
-| FAQ | https://schooloffreelancing.com/resource-center/faqs | Defines GMI as career assurance; says training requires full upfront payment | Remove GMI FAQ; verify payment requirement against current enrollment checkout |
+| FAQ | https://schooloffreelancing.com/resource-center/faqs | Previous audit snapshot defined GMI as career assurance; said training requires full upfront payment | GMI removal reported deployed; verify live FAQ and residual references. Confirm payment requirement against current enrollment checkout |
 
 ## Confirmed facts suitable for cautious reuse
 
@@ -31,11 +31,11 @@
 - The catalogue is a dynamic listing and should be linked rather than copied wholesale into static Wiki pages.
 - The Terms and Conditions already state that specific employment, freelance income and client outcomes are not guaranteed. This is consistent with the owner's decision to remove GMI promises.
 
-## Conflicts requiring coordinated correction
+## Historical conflicts and remaining verification
 
 | Priority | Conflict | Required correction |
 |---|---|---|
-| Critical | GMI claims on homepage, course cards, Linux page and FAQ | Remove guarantee claims across website and Wiki |
+| Resolved per owner report | GMI claims previously observed on homepage, course pages and FAQ | Owner confirms removal from production on 7 Dec 2026; independently re-crawl and verify no residual references |
 | High | Training Rules first-income completion condition | Replace with educational completion criteria |
 | High | Training Rules 25% / 50% readmission terms | Replace after owner confirms new attendance and re-enrollment policy |
 | High | Linux workstation rules are not explicit enough for the newly agreed dedicated native Linux requirement | Publish exact OS/workstation prerequisites and update relevant site copy |
@@ -55,7 +55,8 @@
 
 ## Final consistency check before publishing
 
-- [ ] Website GMI wording removed from visible copy, FAQ, metadata, structured data and promotional pages.
+- [x] Owner reports GMI removed from production website and deployed through Cloudflare on 7 Dec 2026.
+- [ ] Independently verify no residual GMI wording in visible copy, FAQ, metadata, structured data, cached pages, downloadable materials and promotional pages.
 - [ ] No Wiki page promises income, employment, client acquisition or project awards.
 - [ ] Linux course page and Wiki agree on session count, duration and training hours.
 - [ ] Price references link to the current live offer or are reconfirmed at publication.
@@ -64,4 +65,4 @@
 - [ ] Current contact details are consistent.
 - [ ] All source pages are rechecked immediately before release.
 
-*This register is a dated public-page snapshot, not a guarantee that the pages remain unchanged. Revalidate the live website before publication.*
+*This register is a dated public-page snapshot. The owner reports the GMI removal has been deployed to production; that deployment has not yet been independently verified across every URL, cache and metadata surface. Revalidate the live website before publication.*
