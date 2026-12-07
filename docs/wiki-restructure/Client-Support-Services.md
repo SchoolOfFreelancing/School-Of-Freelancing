@@ -294,6 +294,8 @@ This page documents **all 24 client-support services** shown in the official cat
 
 **Scope summary:** Jasmin SMS Gateway deployment, SMPP/REST connectivity, routing, two-way messaging tests and traffic monitoring.
 
+### Custom software development
+
 #### 24. [Custom Software Development Support](https://schooloffreelancing.com/client-support/software-development)
 **Catalogue investment:** $1,599 flat rate  
 **Published delivery estimate:** 10 business days (fully tested)  
