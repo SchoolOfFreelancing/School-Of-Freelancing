@@ -4,13 +4,13 @@ School Of Freelancing provides remote technical implementation, installation, co
 
 **Official live service catalogue:** https://schooloffreelancing.com/client-support
 
-This page documents **all 23 client-support services** shown in the official catalogue at the time of review. The entries below summarize each service's published features, starting investment and estimated delivery window. Prices and delivery estimates are catalogue snapshots, not quotations or service-level guarantees; confirm the current listing and obtain a written scope before ordering.
+This page documents **all 24 client-support services** shown in the official catalogue at the time of review. The entries below summarize each service's published features, starting investment and estimated delivery window. Each service name links to its individual website detail page. Prices and delivery estimates are catalogue snapshots, not quotations or service-level guarantees; confirm the current listing and obtain a written scope before ordering.
 
 ## Service catalogue — all 23 services
 
 ### Cloud, Linux and infrastructure
 
-#### 1. DigitalOcean Cloud Support
+#### 1. [DigitalOcean Cloud Support](https://schooloffreelancing.com/client-support/digitalocean-cloud-support)
 **Catalogue investment:** $499 flat rate  
 **Published delivery estimate:** 3–4 business days  
 **Published features:**
@@ -22,7 +22,7 @@ This page documents **all 23 client-support services** shown in the official cat
 
 **Scope summary:** DigitalOcean cloud and Linux server support, including security, deployment, troubleshooting, ongoing maintenance and optimization.
 
-#### 2. Linux Server Support
+#### 2. [Linux Server Support](https://schooloffreelancing.com/client-support/linux-server-support)
 **Catalogue investment:** $399 flat rate  
 **Published delivery estimate:** 3 business days  
 **Published features:**
@@ -34,7 +34,7 @@ This page documents **all 23 client-support services** shown in the official cat
 
 **Scope summary:** Production Linux server setup, application deployment, diagnostics, security review, monitoring and performance improvements.
 
-#### 3. Ubuntu Linux Support
+#### 3. [Ubuntu Linux Support](https://schooloffreelancing.com/client-support/ubuntu-linux-support)
 **Catalogue investment:** $311 flat rate  
 **Published delivery estimate:** 3 business days  
 **Published features:**
@@ -46,7 +46,7 @@ This page documents **all 23 client-support services** shown in the official cat
 
 **Scope summary:** Ubuntu server administration, production application environments, hardening, performance tuning and operational troubleshooting.
 
-#### 4. CentOS Linux Support
+#### 4. [CentOS Linux Support](https://schooloffreelancing.com/client-support/centos-linux-support)
 **Catalogue investment:** $321 flat rate  
 **Published delivery estimate:** 3 business days  
 **Published features:**
@@ -60,7 +60,7 @@ This page documents **all 23 client-support services** shown in the official cat
 
 ### AI agents, private AI and developer platforms
 
-#### 5. Hummingbot Installation Support
+#### 5. [Hummingbot Installation Support](https://schooloffreelancing.com/client-support/hummingbot-installation-support)
 **Catalogue investment:** $999 flat rate  
 **Published delivery estimate:** 3–5 business days  
 **Published features:**
@@ -72,7 +72,7 @@ This page documents **all 23 client-support services** shown in the official cat
 
 **Scope summary:** Hummingbot installation and production configuration, dependencies, API connectivity, strategy setup, integrations and troubleshooting.
 
-#### 6. Voice AI Agent Setup
+#### 6. [Voice AI Agent Setup](https://schooloffreelancing.com/client-support/voice-ai-agent-setup)
 **Catalogue investment:** $569 flat rate  
 **Published delivery estimate:** 3–5 business days  
 **Published features:**
@@ -84,7 +84,7 @@ This page documents **all 23 client-support services** shown in the official cat
 
 **Scope summary:** Voice AI agent implementation involving Vapi or compatible components, speech pipelines, telephony/API integration, deployment and optimization.
 
-#### 7. Hermes Agent Setup
+#### 7. [Hermes Agent Setup](https://schooloffreelancing.com/client-support/hermes-agent-setup)
 **Catalogue investment:** $199 flat rate  
 **Published delivery estimate:** 2 business days  
 **Published features:**
@@ -96,7 +96,7 @@ This page documents **all 23 client-support services** shown in the official cat
 
 **Scope summary:** Production Hermes Agent installation, model configuration, profiles, workflow automation and sandboxing.
 
-#### 8. Odysseus AI Setup
+#### 8. [Odysseus AI Setup](https://schooloffreelancing.com/client-support/odysseus-ai-setup)
 **Catalogue investment:** $185 flat rate  
 **Published delivery estimate:** 2 business days  
 **Published features:**
@@ -108,7 +108,7 @@ This page documents **all 23 client-support services** shown in the official cat
 
 **Scope summary:** Private AI chat and agent deployment on customer-controlled infrastructure, including model integration, user interface and security configuration.
 
-#### 9. OpenClaw Setup Support
+#### 9. [OpenClaw Setup Support](https://schooloffreelancing.com/client-support/openclaw-setup-support)
 **Catalogue investment:** $189 flat rate  
 **Published delivery estimate:** 2 business days  
 **Published features:**
@@ -120,7 +120,7 @@ This page documents **all 23 client-support services** shown in the official cat
 
 **Scope summary:** Self-hosted OpenClaw installation, tool integration, chat connectivity, agent configuration and workflow automation.
 
-#### 10. LocalAI Setup Support
+#### 10. [LocalAI Setup Support](https://schooloffreelancing.com/client-support/localai-setup-support)
 **Catalogue investment:** $169 flat rate  
 **Published delivery estimate:** 2 business days  
 **Published features:**
@@ -132,7 +132,7 @@ This page documents **all 23 client-support services** shown in the official cat
 
 **Scope summary:** Self-hosted LocalAI deployment for open-source language, vision, voice and video models, including API and model configuration.
 
-#### 11. ZeroClaw Setup Support
+#### 11. [ZeroClaw Setup Support](https://schooloffreelancing.com/client-support/zeroclaw-setup-support)
 **Catalogue investment:** $166 flat rate  
 **Published delivery estimate:** 2 business days  
 **Published features:**
@@ -144,7 +144,7 @@ This page documents **all 23 client-support services** shown in the official cat
 
 **Scope summary:** ZeroClaw runtime deployment, multi-provider model routing, secure API integration and performance optimization.
 
-#### 12. OpenAI Platform Support
+#### 12. [OpenAI Platform Support](https://schooloffreelancing.com/client-support/openai-platform-support)
 **Catalogue investment:** $235 flat rate  
 **Published delivery estimate:** 1–2 business days  
 **Published features:**
@@ -156,7 +156,7 @@ This page documents **all 23 client-support services** shown in the official cat
 
 **Scope summary:** OpenAI API setup, application integration, secure key handling, structured outputs and agent architecture.
 
-#### 13. Claude Platform Support
+#### 13. [Claude Platform Support](https://schooloffreelancing.com/client-support/claude-platform-support)
 **Catalogue investment:** $241 flat rate  
 **Published delivery estimate:** 2 business days  
 **Published features:**
@@ -170,7 +170,7 @@ This page documents **all 23 client-support services** shown in the official cat
 
 ### Source control and container platforms
 
-#### 14. GitLab Installation Support
+#### 14. [GitLab Installation Support](https://schooloffreelancing.com/client-support/gitlab-installation-support)
 **Catalogue investment:** $315 flat rate  
 **Published delivery estimate:** 2 business days  
 **Published features:**
@@ -182,7 +182,7 @@ This page documents **all 23 client-support services** shown in the official cat
 
 **Scope summary:** Self-managed GitLab deployment, migration, backup, CI/CD runner setup and access-control configuration.
 
-#### 15. GitHub Installation Support
+#### 15. [GitHub Installation Support](https://schooloffreelancing.com/client-support/github-installation-support)
 **Catalogue investment:** $319 flat rate  
 **Published delivery estimate:** 2 business days  
 **Published features:**
@@ -194,7 +194,7 @@ This page documents **all 23 client-support services** shown in the official cat
 
 **Scope summary:** GitHub server deployment and repository migration, Actions workflows, secure development processes and diagnostics.
 
-#### 16. Docker Job Support
+#### 16. [Docker Job Support](https://schooloffreelancing.com/client-support/docker-job-support)
 **Catalogue investment:** $329 flat rate  
 **Published delivery estimate:** 2 business days  
 **Published features:**
@@ -208,7 +208,7 @@ This page documents **all 23 client-support services** shown in the official cat
 
 ### VoIP and telephony
 
-#### 17. Telnyx VoIP Setup
+#### 17. [Telnyx VoIP Setup](https://schooloffreelancing.com/client-support/telnyx-voip-setup)
 **Catalogue investment:** $519 flat rate  
 **Published delivery estimate:** 3 business days  
 **Published features:**
@@ -220,7 +220,7 @@ This page documents **all 23 client-support services** shown in the official cat
 
 **Scope summary:** Telnyx SIP trunking, private routing, call testing, call-center integrations and voice-quality configuration.
 
-#### 18. Twilio VoIP Setup
+#### 18. [Twilio VoIP Setup](https://schooloffreelancing.com/client-support/twilio-voip-setup)
 **Catalogue investment:** $539 flat rate  
 **Published delivery estimate:** 3 business days  
 **Published features:**
@@ -232,7 +232,7 @@ This page documents **all 23 client-support services** shown in the official cat
 
 **Scope summary:** Twilio Elastic SIP Trunking, programmable call routing, number provisioning, diagnostics and call-center integrations.
 
-#### 19. FusionPBX VoIP Setup
+#### 19. [FusionPBX VoIP Setup](https://schooloffreelancing.com/client-support/fusionpbx-voip-setup)
 **Catalogue investment:** $529 flat rate  
 **Published delivery estimate:** 3 business days  
 **Published features:**
@@ -244,7 +244,7 @@ This page documents **all 23 client-support services** shown in the official cat
 
 **Scope summary:** FusionPBX/FreeSWITCH installation, SIP trunks, dialplans, extensions, IVR and call-routing configuration.
 
-#### 20. GOAutoDial VoIP Setup
+#### 20. [GOAutoDial VoIP Setup](https://schooloffreelancing.com/client-support/goautodial-voip-setup)
 **Catalogue investment:** $525 flat rate  
 **Published delivery estimate:** 3 business days  
 **Published features:**
@@ -258,7 +258,7 @@ This page documents **all 23 client-support services** shown in the official cat
 
 ### SMS and messaging
 
-#### 21. Telnyx SMS Setup
+#### 21. [Telnyx SMS Setup](https://schooloffreelancing.com/client-support/telnyx-sms-setup)
 **Catalogue investment:** $985 flat rate  
 **Published delivery estimate:** 1–2 weeks  
 **Published features:**
@@ -270,7 +270,7 @@ This page documents **all 23 client-support services** shown in the official cat
 
 **Scope summary:** Telnyx messaging API and inbox setup, A2P 10DLC registration workflows, campaigns, webhooks and sender-ID configuration.
 
-#### 22. Twilio SMS Setup
+#### 22. [Twilio SMS Setup](https://schooloffreelancing.com/client-support/twilio-sms-setup)
 **Catalogue investment:** $990 flat rate  
 **Published delivery estimate:** 1–2 weeks  
 **Published features:**
@@ -282,7 +282,7 @@ This page documents **all 23 client-support services** shown in the official cat
 
 **Scope summary:** Twilio Messaging Services, bulk SMS workflows, messaging compliance, sender IDs, short codes and webhook integrations.
 
-#### 23. Jasmin SMS Gateway Setup
+#### 23. [Jasmin SMS Gateway Setup](https://schooloffreelancing.com/client-support/jasmin-sms-gateway-setup)
 **Catalogue investment:** $599 flat rate  
 **Published delivery estimate:** 3 business days  
 **Published features:**
@@ -294,16 +294,30 @@ This page documents **all 23 client-support services** shown in the official cat
 
 **Scope summary:** Jasmin SMS Gateway deployment, SMPP/REST connectivity, routing, two-way messaging tests and traffic monitoring.
 
+#### 24. [Custom Software Development Support](https://schooloffreelancing.com/client-support/software-development)
+**Catalogue investment:** $1,599 flat rate  
+**Published delivery estimate:** 10 business days (fully tested)  
+**Published features:**
+- Custom software development
+- API and third-party integration
+- Bug fixing and code optimization
+- Database design and management
+- CI/CD and production deployment
+
+**Scope summary:** Custom software architecture and technology-stack setup, application development, API integration, bug fixing, code optimization, database management, CI/CD, production deployment and maintenance.
+
 ## Service categories at a glance
 
 | Category | Services |
 |---|---:|
 | Cloud, Linux and infrastructure | 4 |
-| AI agents, private AI and developer platforms | 9 |
+| AI agents and developer platforms | 8 |
 | Source control and container platforms | 3 |
 | VoIP and telephony | 4 |
 | SMS and messaging | 3 |
-| **Total** | **23** |
+| Trading automation | 1 |
+| Custom software development | 1 |
+| **Total** | **24** |
 
 ## Requesting a service
 
