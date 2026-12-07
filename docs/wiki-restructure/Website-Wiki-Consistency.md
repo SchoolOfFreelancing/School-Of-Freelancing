@@ -1,80 +1,99 @@
 # Website–Wiki Consistency Register
 
 **Review date:** 7 December 2026  
-**Website:** https://schooloffreelancing.com/  
-**Wiki draft branch:** wiki-restructure-draft  
-**Purpose:** Record public website facts and policy conflicts so the Wiki does not publish contradictory information.
+**Repository reviewed:** SchoolOfFreelancing/School-Of-Freelancing, `master`  
+**Website canonical:** https://schooloffreelancing.com/
 
 ## Authority and precedence
 
-- The live website is the reference for currently advertised program names, descriptions, session counts, duration, displayed starting prices, client-support scope and delivery estimates. Prices and availability are dynamic; the Wiki links to the live catalogues rather than copying every commercial value.
-- The owner's explicit policy decisions govern the replacement policy draft: no income guarantee and dedicated native Linux as the primary workstation for Linux system administration training.
-- The owner reports that GMI was fully removed from the production website on 7 December 2026 using Codex and the updated site was deployed to production on Cloudflare. Search-engine snapshots returned during this review still contain pre-deployment GMI text, so those snippets are treated as stale historical cache results, not as current policy. Do not repeat GMI wording in the Wiki.
-- Where commercial or operational details are unclear, mark them for confirmation instead of inventing a replacement.
+1. The live website is the source of truth for current program and service names, commercial details, page availability and published navigation.
+2. The owner's explicit policy decisions govern Wiki policy content: remove first-income and guaranteed-income promises; do not guarantee employment, clients, projects, marketplace wins or earnings; require a dedicated native Linux installation on the trainee's physical computer for Linux system administration training.
+3. The owner reports that GMI was removed from production on 7 December 2026 and deployed through Cloudflare. Old search-engine snippets are treated as stale and must not be copied into Wiki content.
+4. The website navigation and catalogue inventory in this audit were checked against the repository's homepage and page HTML plus its sitemap. This verifies the repository's current site snapshot; it is not a direct live-browser confirmation of every production URL.
+5. Current commercial terms must be confirmed from the live page and written offer. Wiki catalogue details are reference summaries and may become stale.
 
-## Public pages reviewed
+## Main website navigation
 
-| Page | URL | Public information observed | Wiki handling |
-|---|---|---|---|
-| Homepage | https://schooloffreelancing.com/ | Promotes training and technical support; previous audit snapshot showed GMI claims on selected program cards | Owner reports GMI removed from production; re-crawl to verify deployment and check for residual references |
-| Training catalogue | https://schooloffreelancing.com/freelancing-training | Lists 21 programs across Linux, AI, infrastructure, development, VoIP, SMS and communications; includes session counts, hours, durations and starting prices. Search snapshots may be stale after the owner's GMI-removal deployment. | Use Training-Programs.md as a categorized index and link to the live catalogue for current commercial details. Exclude GMI and income-guarantee wording. |
-| Linux training | https://schooloffreelancing.com/freelancing-training/linux-freelancing-training | Previous crawl showed 90 sessions, six months, $599 and 180 training hours; owner policy now requires dedicated native Linux workstation | Wiki summarizes 90 sessions / 180 hours / six months as catalogue-advertised information; link to live page and confirm current price. Native Linux requirement is governed by owner decision and Linux Workstation Requirements. |
-| Training Rules | https://schooloffreelancing.com/legal/training-rules/ | Search snapshot contains legacy attendance, re-admission, income and post-training support terms | Treat search snapshot as historical until rechecked against the latest production page; replace outdated policies in Wiki and flag site/legal alignment for owner review |
-| Terms and Conditions | https://schooloffreelancing.com/legal/terms-and-conditions | States no guaranteed employment/income/client outcomes; includes office@ contact address | Retain no-guarantee principle; confirm and align current contact address |
-| FAQ | https://schooloffreelancing.com/resource-center/faqs | Previous crawl snapshot contained GMI language and full-upfront-payment wording | Owner reports GMI removal deployed; crawler snippets may be stale. Recheck the live FAQ and confirm payment terms against current enrollment checkout |
+The homepage source `index.html` contains the following primary navigation links:
 
-## Website offering structure
+| Order | Label | Destination |
+|---:|---|---|
+| 1 | Home (logo) | https://schooloffreelancing.com/ |
+| 2 | Freelancing Training | https://schooloffreelancing.com/freelancing-training |
+| 3 | Client Support | https://schooloffreelancing.com/client-support |
+| 4 | Testimonials | https://schooloffreelancing.com/resource-center/testimonials |
+| 5 | About Us | https://schooloffreelancing.com/about-us |
+| 6 | Contact Us | https://schooloffreelancing.com/contact-us |
 
-### Training
+**Important:** the inspected primary navigation has no dropdown submenu markup. The catalogue detail pages and footer link groups are separate navigation surfaces. See [Website Navigation](Website-Navigation.md) for every label and URL.
 
-The training catalogue lists programs in Linux and system administration, AI and agent technologies, development and infrastructure platforms, and VoIP/SMS/communications. Programs are presented as live, instructor-led and hands-on, with no pre-recorded training videos. See [Training Programs](Training-Programs.md).
+## Footer navigation
 
-### Client support
+The homepage footer contains three groups:
 
-The client-support catalogue lists paid remote technical services across cloud/Linux infrastructure, AI agent deployment, developer platforms and containers, VoIP/telephony, and SMS/messaging. Each service has its own scope, investment and delivery estimate. See [Client Support Services](Client-Support-Services.md).
+- **Freelancing Training:** Hermes Agent Training, FusionPBX VoIP Training, Telnyx SMS API Training, OpenAI Developer Training, Claude Developer Training, Twilio Developer Training and View All Training.
+- **Client Support:** Telnyx SIP Trunking, Odysseus AI Support, Linux Server Support, Ubuntu Linux Support, Voice AI Agent Setup, GOautodial VoIP Support and View All Support.
+- **Legal & Resources:** FAQs, Locations, Refund Policy, Privacy Policy, Resource Center, Terms & Conditions and Credential Verification.
 
-## Confirmed facts suitable for cautious reuse
+## Catalogue coverage validation
 
-- School Of Freelancing presents itself as a provider of technical training and technical support.
-- Its public training offer includes Linux and AI-related programs and other technical specialties.
-- The Linux course page currently advertises live instructor-led training with 90 sessions over six months and 180 training hours, with a displayed starting price of $599.
-- The catalogue is a dynamic listing and should be linked rather than copied wholesale into static Wiki pages.
-- The Terms and Conditions already state that specific employment, freelance income and client outcomes are not guaranteed. This is consistent with the owner's decision to remove GMI promises.
+| Website section | Detail pages in source catalogue / sitemap | Wiki document | Status |
+|---|---:|---|---|
+| Freelancing Training | 21 | [Training Programs](Training-Programs.md) | Complete; each row links to its website detail page |
+| Client Support | 24 | [Client Support Services](Client-Support-Services.md) | Complete after adding Custom Software Development Support; each service links to its detail page |
 
-## Historical conflicts and remaining verification
+The homepage itself features only a subset of each catalogue. Do not mistake featured homepage cards or footer highlights for the full catalogue.
 
-| Priority | Conflict | Required correction |
-|---|---|---|
-| Resolved per owner report | GMI claims previously observed on homepage, course pages and FAQ | Owner confirms removal from production on 7 Dec 2026; independently re-crawl and verify no residual references |
-| High | Training Rules first-income completion condition | Replace with educational completion criteria |
-| High | Training Rules 25% / 50% readmission terms | Replace after owner confirms new attendance and re-enrollment policy |
-| High | Linux workstation rules are not explicit enough for the newly agreed dedicated native Linux requirement | Publish exact OS/workstation prerequisites and update relevant site copy |
-| Medium | 24/7 communication expectation and post-training support offer | Confirm real support hours, duration, current fee and inclusions |
-| Medium | FAQ full-upfront payment statement | Verify against active checkout and program-specific enrollment terms |
-| Medium | office@ email in Terms | Confirm current support email and update contact details consistently |
+## Other website navigation surfaces
+
+The Resource Center contains FAQs, Testimonials, Intro Video, Case Studies and five guides (Linux Deployment, Docker Containerization, VoIP Setup, AI Chatbot and Automation).
+
+The footer Legal & Resources group links to FAQs, Locations, Refund Policy, Privacy Policy, Resource Center, Terms & Conditions and Credential Verification. The sitemap also includes a Legal index and Training Rules page.
+
+The Locations directory is linked from the footer. The sitemap contains regional landing pages for AT, AU, BD, BE, CA, CH, DE, DK, FI, GB, IE, IL, IS, LI, LU, NL, NO, SE, SG and US. These regional pages are not separate primary-menu items.
+
+## Repository source findings
+
+- Homepage `index.html` shows the same six primary destinations listed above (Home logo plus five menu links).
+- `freelancing-training/index.html` contains all 21 course cards and their detail URLs.
+- `client-support/index.html` contains all 24 service cards and their detail URLs, including **Custom Software Development Support** at `/client-support/software-development`. The Wiki service index previously omitted this 24th service; it has now been added.
+- `resource-center/index.html` exposes the Resource Center child pages listed in Website-Navigation.md.
+- `sitemap.xml` contains 87 URLs in the repository snapshot, including all 21 training details, all 24 support details, Resource Center pages, legal pages and location pages.
+- The repository snapshot `freelancing-training/linux-freelancing-training/index.html` still contains a GMI-related reference, even though the owner reports that production GMI was removed. This is a source-repository/deployment consistency item to reconcile before a future deployment; it is not evidence that the current live production page still displays the wording. The Wiki excludes the claim.
+
+## Wiki content and policy alignment
+
+- [Training Programs](Training-Programs.md) lists all 21 programs and links each one to its exact detail URL.
+- [Client Support Services](Client-Support-Services.md) lists all 24 services and links each one to its exact detail URL.
+- [Training Agreement and Student Policies](Training-Agreement-and-Policies.md) is a replacement draft and must not be treated as effective legal terms until owner approval and publication.
+- [Linux Workstation Requirements](Linux-Workstation-Requirements.md) states the dedicated native Linux installation requirement.
+- [Home](Home.md) links to the Website Navigation page and no longer contains a broken relative FAQ link.
+- The support contact used in Wiki content is support@schooloffreelancing.com.
 
 ## Details that must not be guessed
 
-- Refund percentage, eligibility, deadlines or processing time.
-- Leave allowance, pause length, extension and readmission fee.
-- Whether payment is always full upfront across every program.
-- Current post-training membership price and scope.
-- Mentor response time or 24/7 availability.
-- Exact Ubuntu LTS release, minimum hardware and any exception process.
-- Whether every listed course is currently accepting enrollment.
+- Program prices, dates, cohort schedules, availability, discounts or installment terms.
+- Service prices, scope changes, SLA commitments, response windows or delivery guarantees.
+- Hardware minimums, supported Linux releases or exception approvals not published by the school.
+- Refund amounts, readmission charges, attendance penalties or post-training membership terms without explicit current approval.
+- Any promise of first income, guaranteed minimum income, employment, clients, projects or earnings.
 
-## Final consistency check before publishing
+## Final consistency checklist
 
-- [x] Owner reports GMI removed from production website and deployed through Cloudflare on 7 Dec 2026.
-- [ ] Independently verify no residual GMI wording in visible copy, FAQ, metadata, structured data, cached pages, downloadable materials and promotional pages.
-- [ ] No Wiki page promises income, employment, client acquisition or project awards.
-- [ ] Linux course page and Wiki agree on session count, duration and training hours.
-- [ ] Training Programs index includes all currently listed training offers.
-- [ ] Client Support Services index includes all currently listed service offers.
-- [ ] Price references link to the current live offer or are reconfirmed at publication.
-- [ ] Dedicated native Linux requirements are explicit and consistent.
-- [ ] Training Rules, Terms, FAQ, Refund Policy and Wiki use consistent attendance, payment, support and refund terms.
-- [ ] Current contact details are consistent.
-- [ ] All source pages are rechecked immediately before release.
+- [x] Primary website menu labels and URLs documented.
+- [x] Footer navigation groups and their links documented.
+- [x] All 21 training catalogue entries represented and individually linked.
+- [x] All 24 client-support services represented and individually linked.
+- [x] Custom Software Development Support added to the Wiki index.
+- [x] Resource Center, legal and location navigation recorded.
+- [x] Broken Home FAQ relative link replaced with the official website URL.
+- [x] No income guarantee language added to the Wiki.
+- [x] Dedicated native Linux workstation requirement retained.
+- [ ] Publish approved repository Markdown to the separate GitHub Wiki and verify its actual sidebar/pages.
+- [ ] Reconcile the stale GMI reference in the repository's Linux course HTML with the production deployment source before future releases.
+- [ ] Recheck live prices, availability, program schedules and support delivery estimates immediately before publication.
 
-*This register is a dated public-page snapshot. The owner reports the GMI removal has been deployed to production; that deployment has not yet been independently verified across every URL, cache and metadata surface. Revalidate the live website before publication.*
+**Official website:** https://schooloffreelancing.com/  
+**Support email:** support@schooloffreelancing.com
+
+*This register is a repository-snapshot audit dated 7 December 2026. The GitHub Wiki is a separate repository; changes to these files do not automatically publish Wiki pages.*
