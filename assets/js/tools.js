@@ -1,163 +1,116 @@
 // Copyright (C) 2015-2026 SOF (School Of Freelancing)
 // SPDX-License-Identifier: GPL-3.0-or-later
-/*
- * WebMCP tools for schooloffreelancing.com
- * Include on EVERY page:
- *   <script src="/assets/js/tools.js" defer></script>
- */
+/* WebMCP tools exposed on every page of schooloffreelancing.com. */
 (function () {
   "use strict";
 
-  var mc =
-    (typeof document !== "undefined" && document.modelContext) ||
+  var context = (typeof document !== "undefined" && document.modelContext) ||
     (typeof navigator !== "undefined" && navigator.modelContext);
-  if (!mc || typeof mc.registerTool !== "function") return;
+  if (!context || typeof context.registerTool !== "function") return;
 
   var controller = new AbortController();
-  var opts = { signal: controller.signal };
-  var ORIGIN = "https://schooloffreelancing.com";
+  var options = { signal: controller.signal };
+  var origin = "https://schooloffreelancing.com";
+  var directoryPaths = ["/freelancing-training", "/client-support"];
 
-  function ok(data) {
-    return { content: [{ type: "text", text: typeof data === "string" ? data : JSON.stringify(data) }] };
-  }
-  function fail(message) {
-    return { isError: true, content: [{ type: "text", text: message }] };
+  function result(value) {
+    return { content: [{ type: "text", text: typeof value === "string" ? value : JSON.stringify(value) }] };
   }
 
-  function findField(root, selectors, labelRe) {
-    for (var s = 0; s < selectors.length; s++) {
-      var el = root.querySelector(selectors[s]);
-      if (el) return el;
+  function cleanText(node) {
+    return (node.textContent || "").replace(/\s+/g, " ").trim();
+  }
+
+  function getPageLinks(root) {
+    var links = Array.prototype.slice.call(root.querySelectorAll("main a[href]"));
+    return links.map(function (link) {
+      var url;
+      try { url = new URL(link.getAttribute("href"), origin); } catch (error) { return null; }
+      if (url.origin !== origin || !cleanText(link)) return null;
+      return { title: cleanText(link), url: url.pathname };
+    }).filter(Boolean);
+  }
+
+  async function fetchDirectory(path, signal) {
+    var response = await fetch(path, { credentials: "same-origin", signal: signal });
+    if (!response.ok) throw new Error("Could not load " + path + " (HTTP " + response.status + ").");
+    var html = await response.text();
+    return new DOMParser().parseFromString(html, "text/html");
+  }
+
+  function register(tool) {
+    // Keep registration failures from preventing the remaining tools from loading.
+    try {
+      var registration = context.registerTool(tool, options);
+      if (registration && typeof registration.catch === "function") {
+        registration.catch(function (error) { console.warn("WebMCP registration failed:", tool.name, error); });
+      }
+    } catch (error) {
+      console.warn("WebMCP registration failed:", tool.name, error);
     }
-    var labels = root.querySelectorAll("label");
-    for (var i = 0; i < labels.length; i++) {
-      var label = labels[i];
-      if (!labelRe.test(label.textContent || "")) continue;
-      if (label.control) return label.control;
-      if (label.htmlFor) {
-        var byFor = root.querySelector('[id="' + label.htmlFor + '"]');
-        if (byFor) return byFor;
-      }
-      var inner = label.querySelector("input, select, textarea");
-      if (inner) return inner;
+  }
+
+  register({
+    name: "list_site_sections",
+    description: "List the main School Of Freelancing sections and contact options.",
+    inputSchema: { type: "object", properties: {}, additionalProperties: false },
+    execute: async function () {
+      return result({
+        training: origin + "/freelancing-training",
+        clientSupport: origin + "/client-support",
+        resources: origin + "/resource-center",
+        locations: origin + "/locations",
+        contact: origin + "/contact-us",
+        email: "support@schooloffreelancing.com",
+        whatsapp: "https://wa.me/8801748973769",
+        telegram: "https://t.me/SchoolOfFreelancingTraining"
+      });
     }
-    return null;
-  }
-
-  function getFields(root) {
-    return {
-      firstName: findField(root, ['[name="firstName"]', '[name="first_name"]', '[id*="first"]'], /first\s*name/i),
-      lastName: findField(root, ['[name="lastName"]', '[name="last_name"]', '[id*="last"]'], /last\s*name/i),
-      email: findField(root, ['[type="email"]', '[name="email"]', '[id*="email"]'], /email/i),
-      phone: findField(root, ['[type="tel"]', '[name="phone"]', '[id*="phone"]'], /phone/i),
-      subject: findField(root, ['select[name="subject"]', 'select[id*="subject"]', 'select'], /subject/i),
-      message: findField(root, ['textarea[name="message"]', 'textarea[id*="message"]', 'textarea'], /message/i)
-    };
-  }
-
-  function selectOptions(select) {
-    var list = [];
-    Array.prototype.forEach.call(select.options, function (o, i) {
-      var text = (o.text || "").trim();
-      if (!text || (i === 0 && (!o.value || /^select/i.test(text)))) return;
-      list.push(text);
-    });
-    return list;
-  }
-
-  function setValue(el, value) {
-    el.value = value;
-    el.dispatchEvent(new Event("input", { bubbles: true }));
-    el.dispatchEvent(new Event("change", { bubbles: true }));
-  }
-
-  function setSelect(select, wanted) {
-    var w = String(wanted).trim().toLowerCase();
-    for (var i = 0; i < select.options.length; i++) {
-      var o = select.options[i];
-      if ((o.text || "").trim().toLowerCase() === w || (o.value || "").toLowerCase() === w) {
-        setValue(select, o.value);
-        return true;
-      }
-    }
-    return false;
-  }
-
-  mc.registerTool(
-    {
-      name: "list_site_sections",
-      description: "List the main sections of School Of Freelancing: training catalog, Linux and AI services, contact/registration, and LLM-friendly content.",
-      inputSchema: { type: "object", properties: {} },
-      execute: async function () {
-        return ok({
-          training_catalog: ORIGIN + "/freelancing-training",
-          services_catalog: ORIGIN + "/client-support",
-          contact_and_registration: ORIGIN + "/contact-us",
-          llms_txt: ORIGIN + "/llms.txt",
-          llms_full_txt: ORIGIN + "/llms-full.txt",
-          agent_auth: ORIGIN + "/auth.md"
-        });
-      }
-    },
-    opts
-  );
-
-  mc.registerTool(
-    {
-      name: "get_contact_form_options",
-      description: "Return the valid subject topics accepted by fill_contact_registration_form on /contact-us.",
-      inputSchema: { type: "object", properties: {} },
-      execute: async function () {
-        var root = document;
-        if (!getFields(document).subject) {
-          var res = await fetch("/contact-us", { credentials: "same-origin" });
-          if (!res.ok) return fail("Could not load /contact-us (HTTP " + res.status + ").");
-          root = new DOMParser().parseFromString(await res.text(), "text/html");
-        }
-        var f = getFields(root);
-        if (!f.subject) return fail("Contact form subject field was not found.");
-        return ok({ subject: selectOptions(f.subject) });
-      }
-    },
-    opts
-  );
-
-  mc.registerTool(
-    {
-      name: "fill_contact_registration_form",
-      description: "Fill the inquiry and registration form on /contact-us. Does not submit; the human must review the form and press Send Message themselves.",
-      inputSchema: {
-        type: "object",
-        properties: {
-          firstName: { type: "string", description: "User's first name" },
-          lastName: { type: "string", description: "User's last name" },
-          email: { type: "string", description: "User's email address" },
-          phone: { type: "string", description: "User's phone number (optional)" },
-          subject: { type: "string", description: "Exact topic from get_contact_form_options (e.g. Training Inquiry, Enrollment Help, Payment Issue, Technical Support)" },
-          message: { type: "string", description: "Detailed inquiry, training/service name, or payment confirmation details" }
-        },
-        required: ["firstName", "lastName", "email", "subject", "message"]
-      },
-      execute: async function (args) {
-        var f = getFields(document);
-        if (!f.firstName || !f.email || !f.subject || !f.message) {
-          return fail("Open " + ORIGIN + "/contact-us first, then call this tool again.");
-        }
-        setValue(f.firstName, args.firstName);
-        if (f.lastName && args.lastName) setValue(f.lastName, args.lastName);
-        setValue(f.email, args.email);
-        if (f.phone && args.phone) setValue(f.phone, args.phone);
-        if (!setSelect(f.subject, args.subject)) {
-          return fail("Unknown subject. Call get_contact_form_options for valid topics.");
-        }
-        setValue(f.message, args.message);
-        return ok("Form filled on /contact-us. Ask the user to review the details and press Send Message to open WhatsApp. Nothing has been submitted.");
-      }
-    },
-    opts
-  );
-
-  window.addEventListener("pagehide", function () {
-    controller.abort();
   });
+
+  register({
+    name: "find_site_pages",
+    description: "Find training courses, client support services, and other pages by keyword. Returns matching page titles and same-site URLs.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        query: { type: "string", description: "Topic, technology, course, or service to find", minLength: 1 },
+        section: { type: "string", description: "Limit search to training courses, client support, or all site pages", enum: ["training", "support", "all"] },
+        limit: { type: "integer", description: "Maximum number of matches (1–20)", minimum: 1, maximum: 20, default: 10 }
+      },
+      required: ["query"],
+      additionalProperties: false
+    },
+    execute: async function (args, executionOptions) {
+      var query = String(args.query || "").trim().toLowerCase();
+      if (!query) return result({ error: "Provide a search query." });
+      var section = args.section || "all";
+      var paths = section === "training" ? [directoryPaths[0]] :
+        section === "support" ? [directoryPaths[1]] : directoryPaths;
+      var signal = executionOptions && executionOptions.signal;
+      var documents = await Promise.all(paths.map(function (path) { return fetchDirectory(path, signal); }));
+      var current = getPageLinks(document);
+      var entries = current;
+      documents.forEach(function (doc) { entries = entries.concat(getPageLinks(doc)); });
+      var seen = Object.create(null);
+      var matches = entries.filter(function (entry) {
+        var key = entry.url;
+        if (seen[key]) return false;
+        seen[key] = true;
+        return (entry.title + " " + entry.url).toLowerCase().indexOf(query) !== -1;
+      }).slice(0, Math.max(1, Math.min(Number(args.limit) || 10, 20)));
+      return result({ query: args.query, section: section, results: matches });
+    }
+  });
+
+  register({
+    name: "get_current_page_links",
+    description: "List useful same-site links from the current page, including course, service, resource, and contact links.",
+    inputSchema: { type: "object", properties: {}, additionalProperties: false },
+    execute: async function () {
+      return result({ page: location.pathname, links: getPageLinks(document) });
+    }
+  });
+
+  window.addEventListener("pagehide", function () { controller.abort(); }, { once: true });
 })();

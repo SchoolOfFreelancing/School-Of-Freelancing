@@ -606,34 +606,34 @@
   </ol>
 
   <h3 id="request-form-title">Verification Request Form</h3>
-  <form class="verify-form" id="verification-request" action="mailto:support@schooloffreelancing.com?subject=Credential%20Verification%20Request" method="post" enctype="text/plain" aria-labelledby="request-form-title">
+  <form class="verify-form" id="verification-request" toolname="prepare_credential_verification_request" tooldescription="Prepare a credential verification request addressed to School Of Freelancing. Review the details before submitting by email." action="mailto:support@schooloffreelancing.com?subject=Credential%20Verification%20Request" method="post" enctype="text/plain" aria-labelledby="request-form-title">
     <p class="hint">Fields marked * are required. Submitting opens your email app with these details filled in; send the email to deliver your request.</p>
 
     <div class="field">
       <label for="vf-org">Requesting Organization / Employer Name <span class="req" aria-hidden="true">*</span></label>
-      <input type="text" id="vf-org" name="Requesting Organization" autocomplete="organization" required>
+      <input type="text" id="vf-org" name="organization" toolparamdescription="Name of the requesting organization" autocomplete="organization" required>
     </div>
 
     <div class="field">
       <label for="vf-email">Work Email Address <span class="req" aria-hidden="true">*</span></label>
-      <input type="email" id="vf-email" name="Work Email" autocomplete="email" required>
+      <input type="email" id="vf-email" name="workEmail" toolparamdescription="Work email address for the verification response" autocomplete="email" required>
     </div>
 
     <div class="field">
       <label for="vf-student">Student Full Name <span class="req" aria-hidden="true">*</span></label>
-      <input type="text" id="vf-student" name="Student Full Name" autocomplete="off" required>
+      <input type="text" id="vf-student" name="studentName" toolparamdescription="Full name of the student whose credential is being checked" autocomplete="off" required>
     </div>
 
     <div class="field">
       <label for="vf-ref">Enrollment ID or Approximate Completion Date <span class="req" aria-hidden="true">*</span></label>
-      <input type="text" id="vf-ref" name="Enrollment ID or Completion Date" placeholder="e.g. enrollment ID, or March 2025" autocomplete="off" required>
+      <input type="text" id="vf-ref" name="enrollmentReference" toolparamdescription="Enrollment ID or approximate course completion date" placeholder="e.g. enrollment ID, or March 2025" autocomplete="off" required>
     </div>
 
     <fieldset>
       <legend>Information Requested</legend>
-      <label class="check" for="vf-enrollment"><input type="checkbox" id="vf-enrollment" name="Information Requested" value="Enrollment Status"> Enrollment Status</label>
-      <label class="check" for="vf-completion"><input type="checkbox" id="vf-completion" name="Information Requested" value="Completion Date"> Completion Date</label>
-      <label class="check" for="vf-skills"><input type="checkbox" id="vf-skills" name="Information Requested" value="Core Skill Set"> Core Skill Set</label>
+      <label class="check" for="vf-enrollment"><input type="checkbox" id="vf-enrollment" name="informationRequested" toolparamdescription="Select the credential details to verify" value="Enrollment Status"> Enrollment Status</label>
+      <label class="check" for="vf-completion"><input type="checkbox" id="vf-completion" name="informationRequested" toolparamdescription="Select the credential details to verify" value="Completion Date"> Completion Date</label>
+      <label class="check" for="vf-skills"><input type="checkbox" id="vf-skills" name="informationRequested" toolparamdescription="Select the credential details to verify" value="Core Skill Set"> Core Skill Set</label>
     </fieldset>
 
     <p class="hint">We share only what the student has authorized. See <a href="#shared">What Information We Share</a>.</p>
