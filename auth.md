@@ -27,7 +27,7 @@ This is a browser-side WebMCP tool that fills in the inquiry and registration fo
 
 ### Supported Tools
 
-- `fill_contact_registration_form` — fills the Contact Us & Registration form (`/contact-us/`) with `firstName`, `lastName`, `email`, `phone`, `subject`, and `message`, so the user can review and press Send Message to open WhatsApp.
+- `fill_contact_registration_form` — fills the Contact Us & Registration form (`/contact-us`) with `firstName`, `lastName`, `email`, `phone`, `subject`, and `message`, so the user can review and press Send Message to open WhatsApp.
 - `get_contact_form_options` — returns the valid `subject` topics accepted by `fill_contact_registration_form`.
 
 No credentials, tokens, or API keys are involved in this method.

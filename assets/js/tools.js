@@ -92,7 +92,7 @@
         return ok({
           training_catalog: ORIGIN + "/freelancing-training",
           services_catalog: ORIGIN + "/client-support",
-          contact_and_registration: ORIGIN + "/contact-us/",
+          contact_and_registration: ORIGIN + "/contact-us",
           llms_txt: ORIGIN + "/llms.txt",
           llms_full_txt: ORIGIN + "/llms-full.txt",
           agent_auth: ORIGIN + "/auth.md"
@@ -105,13 +105,13 @@
   mc.registerTool(
     {
       name: "get_contact_form_options",
-      description: "Return the valid subject topics accepted by fill_contact_registration_form on /contact-us/.",
+      description: "Return the valid subject topics accepted by fill_contact_registration_form on /contact-us.",
       inputSchema: { type: "object", properties: {} },
       execute: async function () {
         var root = document;
         if (!getFields(document).subject) {
-          var res = await fetch("/contact-us/", { credentials: "same-origin" });
-          if (!res.ok) return fail("Could not load /contact-us/ (HTTP " + res.status + ").");
+          var res = await fetch("/contact-us", { credentials: "same-origin" });
+          if (!res.ok) return fail("Could not load /contact-us (HTTP " + res.status + ").");
           root = new DOMParser().parseFromString(await res.text(), "text/html");
         }
         var f = getFields(root);
@@ -125,7 +125,7 @@
   mc.registerTool(
     {
       name: "fill_contact_registration_form",
-      description: "Fill the inquiry and registration form on /contact-us/. Does not submit; the human must review the form and press Send Message themselves.",
+      description: "Fill the inquiry and registration form on /contact-us. Does not submit; the human must review the form and press Send Message themselves.",
       inputSchema: {
         type: "object",
         properties: {
@@ -141,7 +141,7 @@
       execute: async function (args) {
         var f = getFields(document);
         if (!f.firstName || !f.email || !f.subject || !f.message) {
-          return fail("Open " + ORIGIN + "/contact-us/ first, then call this tool again.");
+          return fail("Open " + ORIGIN + "/contact-us first, then call this tool again.");
         }
         setValue(f.firstName, args.firstName);
         if (f.lastName && args.lastName) setValue(f.lastName, args.lastName);
@@ -151,7 +151,7 @@
           return fail("Unknown subject. Call get_contact_form_options for valid topics.");
         }
         setValue(f.message, args.message);
-        return ok("Form filled on /contact-us/. Ask the user to review the details and press Send Message to open WhatsApp. Nothing has been submitted.");
+        return ok("Form filled on /contact-us. Ask the user to review the details and press Send Message to open WhatsApp. Nothing has been submitted.");
       }
     },
     opts
