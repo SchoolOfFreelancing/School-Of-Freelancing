@@ -12,43 +12,34 @@
 - Preserve useful historical material without presenting superseded rules as current.
 - Reconcile website, Wiki, enrollment and repository information before publication.
 
-## Proposed navigation
+## Website-aligned navigation reference
 
-### Getting Started
-- Home
-- About School Of Freelancing
-- Training Overview
-- Enrollment
-- FAQ
+The website homepage primary menu contains:
+- Home (logo)
+- Freelancing Training
+- Client Support
+- Testimonials
+- About Us
+- Contact Us
 
-### Training
-- Linux Freelancing Training
-- Training Modules
-- Learning Outcomes
-- Linux Workstation Requirements
-- Assignments and Assessments
+The inspected primary navigation contains no dropdown submenu markup. Do not invent dropdowns or present footer links as primary-menu dropdowns.
 
-### Policies
-- Training Agreement and Student Policies
-- Attendance and Leave
-- Fees and Payments
-- Refund and Cancellation
-- Privacy and Data Protection
-- Remote Access and Security
-- Complaints and Appeals
+The footer has three link groups:
+- Freelancing Training: six featured program links plus View All Training.
+- Client Support: six featured service links plus View All Support.
+- Legal & Resources: FAQs, Locations, Refund Policy, Privacy Policy, Resource Center, Terms & Conditions and Credential Verification.
 
-### Career Development
-- Freelancing Career Guidance
-- Portfolio Development
-- Proposal Writing
-- Client Communication
-- Freelancing Risks
-- Bangladesh Freelancer ID resources
+The complete link-by-link map, including all 21 training detail pages, all 24 client-support detail pages, Resource Center children, legal pages and location directory, is maintained in [Website Navigation and Page Directory](Website-Navigation.md).
 
-### Support
-- Communication and Support
-- Technical Support
-- Post-Training Support
+The Wiki information architecture should mirror the website's two main offerings while keeping policies and technical prerequisites easy to find:
+- [Home](Home.md)
+- [Website Navigation](Website-Navigation.md)
+- [Training Programs](Training-Programs.md)
+- [Client Support Services](Client-Support-Services.md)
+- [Training Agreement and Student Policies](Training-Agreement-and-Policies.md)
+- [Linux Workstation Requirements](Linux-Workstation-Requirements.md)
+- Featured program guides for Linux, Hermes Agent and Telnyx SMS API
+- Governance documents: Policy Audit, Website–Wiki Consistency and Migration Plan
 
 ## Legacy page mapping
 
@@ -100,13 +91,13 @@ Confirm exact page titles and slugs against the live Wiki before migration.
 
 ## Safe publishing sequence
 
-1. Finish the page-by-page Wiki audit.
+1. Finish the website-menu and catalogue page-by-page Wiki audit.
 2. Confirm open business decisions in Policy-Audit.md.
 3. Approve the central policy and commercial terms.
 4. Update conflicting website pages in a coordinated release.
 5. Publish the central Training Agreement and policy pages.
 6. Publish curriculum and workstation documentation.
-7. Update Wiki Home and sidebar navigation.
+7. Update Wiki Home and sidebar navigation from Website-Navigation.md.
 8. Add notices and links to superseded Wiki pages; archive useful history.
 9. Update relevant training repositories and enrollment material.
 10. Verify internal links, external links, mobile readability and website/Wiki consistency.
