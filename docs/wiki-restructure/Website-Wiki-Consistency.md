@@ -7,9 +7,9 @@
 
 ## Authority and precedence
 
-- The live website is the reference for currently advertised program names, descriptions, session counts, duration and displayed starting prices.
+- The live website is the reference for currently advertised program names, descriptions, session counts, duration, displayed starting prices, client-support scope and delivery estimates. Prices and availability are dynamic; the Wiki links to the live catalogues rather than copying every commercial value.
 - The owner's explicit policy decisions govern the replacement policy draft: no income guarantee and dedicated native Linux as the primary workstation for Linux system administration training.
-- The owner reports that GMI was fully removed from the production website on 7 December 2026 using Codex and the updated site was deployed to production on Cloudflare. Treat earlier GMI findings in this register as historical audit observations, not current live policy. Do not repeat GMI wording in the Wiki.
+- The owner reports that GMI was fully removed from the production website on 7 December 2026 using Codex and the updated site was deployed to production on Cloudflare. Search-engine snapshots returned during this review still contain pre-deployment GMI text, so those snippets are treated as stale historical cache results, not as current policy. Do not repeat GMI wording in the Wiki.
 - Where commercial or operational details are unclear, mark them for confirmation instead of inventing a replacement.
 
 ## Public pages reviewed
@@ -17,11 +17,21 @@
 | Page | URL | Public information observed | Wiki handling |
 |---|---|---|---|
 | Homepage | https://schooloffreelancing.com/ | Promotes training and technical support; previous audit snapshot showed GMI claims on selected program cards | Owner reports GMI removed from production; re-crawl to verify deployment and check for residual references |
-| Training catalogue | https://schooloffreelancing.com/freelancing-training | Lists multiple programs, session counts, hours, durations and starting prices | Link to catalogue; do not hard-code the full changing price list in Wiki |
-| Linux training | https://schooloffreelancing.com/freelancing-training/linux-freelancing-training | Previous audit snapshot listed 90 sessions, six months, $599, 180 training hours, live instructor-led delivery and GMI | GMI removal reported deployed; verify live page. Reconfirm course structure and align prerequisites |
-| Training Rules | https://schooloffreelancing.com/legal/training-rules/ | Includes 25% / 50% readmission charges, first-income outcome, communication expectations, and $300/year post-training support | Replace legacy terms after owner approval |
+| Training catalogue | https://schooloffreelancing.com/freelancing-training | Lists 21 programs across Linux, AI, infrastructure, development, VoIP, SMS and communications; includes session counts, hours, durations and starting prices. Search snapshots may be stale after the owner's GMI-removal deployment. | Use Training-Programs.md as a categorized index and link to the live catalogue for current commercial details. Exclude GMI and income-guarantee wording. |
+| Linux training | https://schooloffreelancing.com/freelancing-training/linux-freelancing-training | Previous crawl showed 90 sessions, six months, $599 and 180 training hours; owner policy now requires dedicated native Linux workstation | Wiki summarizes 90 sessions / 180 hours / six months as catalogue-advertised information; link to live page and confirm current price. Native Linux requirement is governed by owner decision and Linux Workstation Requirements. |
+| Training Rules | https://schooloffreelancing.com/legal/training-rules/ | Search snapshot contains legacy attendance, re-admission, income and post-training support terms | Treat search snapshot as historical until rechecked against the latest production page; replace outdated policies in Wiki and flag site/legal alignment for owner review |
 | Terms and Conditions | https://schooloffreelancing.com/legal/terms-and-conditions | States no guaranteed employment/income/client outcomes; includes office@ contact address | Retain no-guarantee principle; confirm and align current contact address |
-| FAQ | https://schooloffreelancing.com/resource-center/faqs | Previous audit snapshot defined GMI as career assurance; said training requires full upfront payment | GMI removal reported deployed; verify live FAQ and residual references. Confirm payment requirement against current enrollment checkout |
+| FAQ | https://schooloffreelancing.com/resource-center/faqs | Previous crawl snapshot contained GMI language and full-upfront-payment wording | Owner reports GMI removal deployed; crawler snippets may be stale. Recheck the live FAQ and confirm payment terms against current enrollment checkout |
+
+## Website offering structure
+
+### Training
+
+The training catalogue lists programs in Linux and system administration, AI and agent technologies, development and infrastructure platforms, and VoIP/SMS/communications. Programs are presented as live, instructor-led and hands-on, with no pre-recorded training videos. See [Training Programs](Training-Programs.md).
+
+### Client support
+
+The client-support catalogue lists paid remote technical services across cloud/Linux infrastructure, AI agent deployment, developer platforms and containers, VoIP/telephony, and SMS/messaging. Each service has its own scope, investment and delivery estimate. See [Client Support Services](Client-Support-Services.md).
 
 ## Confirmed facts suitable for cautious reuse
 
@@ -59,6 +69,8 @@
 - [ ] Independently verify no residual GMI wording in visible copy, FAQ, metadata, structured data, cached pages, downloadable materials and promotional pages.
 - [ ] No Wiki page promises income, employment, client acquisition or project awards.
 - [ ] Linux course page and Wiki agree on session count, duration and training hours.
+- [ ] Training Programs index includes all currently listed training offers.
+- [ ] Client Support Services index includes all currently listed service offers.
 - [ ] Price references link to the current live offer or are reconfirmed at publication.
 - [ ] Dedicated native Linux requirements are explicit and consistent.
 - [ ] Training Rules, Terms, FAQ, Refund Policy and Wiki use consistent attendance, payment, support and refund terms.
