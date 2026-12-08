@@ -7,11 +7,13 @@ description: "Learn to deploy OpenClaw Linux servers for AI agents, build your s
 
 # OpenClaw Freelancing Training
 
-## Overview
+Learn OpenClaw. Build Real-World Projects. Freelance Globally.
+
+## Summary
 
 Learn OpenClaw AI automation through hands-on, instructor-led freelancing training. Build practical AI agent deployment and automation skills, complete real-world projects, and prepare to offer AI-powered services to global clients on freelance marketplaces.
 
-## About Training
+## Key Takeaways
 
 | Aspect | Detail |
 | --- | --- |
@@ -21,64 +23,89 @@ Learn OpenClaw AI automation through hands-on, instructor-led freelancing traini
 | Covers: | Deploy OpenClaw into production to offer freelance services and land clients through Upwork, Guru, Freelancer, LinkedIn, and YouTube. |
 | Best for: | The ultimate OpenClaw Freelancing Training designed to help developers, freelancers, and agency owners master high-demand AI skills and sign premium global clients. |
 
-## Participation Requirements
+## 4-Week Plan: From Learning to Your First Earning
 
-## Training Prerequisites
+Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-- **[DigitalOcean account,](https://try.digitalocean.com/freetrialoffer/)** Any Domain, & Verified Marketplace Profiles.
-- **Rigorous:** Need to have patience and concentration during all training sessions.
+Week 1 · LEARN
 
-### Connectivity
+### Master OpenClaw foundations
 
-- Portable messaging devices for 24/7 client communication.
-- Reliable fiber-optic internet access for uninterruptible training sessions.
+- Core setup, server configuration, and your first live OpenClaw deployment.
 
-### Training Rules
+Week 2 · BUILD
 
-- These **[Training Rules](/legal/training-rules)** apply to all School Of Freelancing trainees. They keep training fair, focused, and productive and may be updated as the program evolves.
+### Build production workflows
+
+- Hands-on labs, security hardening, and real-world OpenClaw configurations.
+
+Week 3 · PACKAGE
+
+### Package your freelance service
+
+- GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.
+
+Week 4 · EARN
+
+### Deliver, launch and pitch
+
+- Live marketplace launch, LinkedIn outreach, and your first client proposal.
 
 ## You'll leave with
 
+1
+
 Hands-on experience deploying and configuring a live, production-grade OpenClaw agent
+
+2
 
 Marketplace portfolio proving real deployment, troubleshooting, and client-support skills
 
+3
+
 Stronger habits for configuring, maintaining, and troubleshooting autonomous AI agents under real workloads
 
-### Training Modules
+## Training Modules
 
 | Week | Session | Topic | Content |
 | --- | --- | --- | --- |
 | **Week 1** | 1 | OpenClaw Fundamentals | Core concepts and real-world use cases |
-| 2 | Agent Architecture & Components | Agent architecture and its components |  |
-| 3 | Environment Preparation | Server/environment preparation |  |
-| 4 | OpenClaw Installation | OpenClaw installation |  |
-| 5 | Initial Configuration | Initial configuration |  |
+| 2 | Agent Architecture & Components | Agent architecture and its components | |
+| 3 | Environment Preparation | Server/environment preparation | |
+| 4 | OpenClaw Installation | OpenClaw installation | |
+| 5 | Initial Configuration | Initial configuration | |
 | **Week 2** | 6 | Production Deployment | Deploying for live workloads |
-| 7 | Integrations | Connecting OpenClaw with integrations |  |
-| 8 | Access & Security Basics | Access & security basics |  |
-| 9 | Deployment Troubleshooting | Common deployment issues |  |
-| 10 | Logs & Diagnostics | Logs & diagnostics |  |
+| 7 | Integrations | Connecting OpenClaw with integrations | |
+| 8 | Access & Security Basics | Access & security basics | |
+| 9 | Deployment Troubleshooting | Common deployment issues | |
+| 10 | Logs & Diagnostics | Logs & diagnostics | |
 | **Week 3** | 11 | Updates | Applying updates |
-| 12 | Ongoing Support Routine | Ongoing support routine |  |
-| 13 | Upwork Profile | Upwork profile |  |
-| 14 | Guru & Freelancer Profiles | Guru and Freelancer profiles |  |
-| 15 | Service Videos | 5 service videos |  |
+| 12 | Ongoing Support Routine | Ongoing support routine | |
+| 13 | Upwork Profile | Upwork profile | |
+| 14 | Guru & Freelancer Profiles | Guru and Freelancer profiles | |
+| 15 | Service Videos | 5 service videos | |
 | **Week 4** | 16 | LinkedIn Marketing | LinkedIn marketing |
-| 17 | Job Search & Bidding | Job search & bidding |  |
-| 18 | Client Communication | Client communication |  |
-| 19 | Project Delivery | Delivery |  |
-| 20 | Capstone Review | Capstone review |  |
-
-## Secure Your Seat Now
+| 17 | Job Search & Bidding | Job search & bidding | |
+| 18 | Client Communication | Client communication | |
+| 19 | Project Delivery | Delivery | |
+| 20 | Capstone Review | Capstone review | |
 
 ## Frequently Asked Questions
 
-### What resources and services are available in OpenClaw Training?
-OpenClaw Training provides structured access to School Of Freelancing's 21 live 1-on-1 technical courses, 23 fixed-price engineering services, and verified global compliance policies.
+### What is OpenClaw Freelancing Training, and who is it for?
 
-### Are School Of Freelancing services available worldwide?
-Yes, School Of Freelancing serves students and enterprise clients worldwide across 20 primary countries including the United States, United Kingdom, Canada, Germany, Australia, Singapore, and Bangladesh.
+A live, instructor-led 4-week course ($129 one-time) where freelancers and IT professionals learn OpenClaw deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
 
-### How are School Of Freelancing courses and support services rated?
-School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 36 student and client reviews.
+### What do I need before I start?
+
+You need a Linux VPS or required lab environment, a domain or subdomain where applicable, and verified Upwork, Freelancer or Guru profiles. See the [Training Rules](/legal/training-rules).
+
+### How does the course take me to my first earning, and are clients guaranteed?
+
+Week 4 ends with you launching your marketplace profiles and submitting a real proposal and LinkedIn outreach message reviewed live. Clients are never guaranteed — results depend on consistent attendance, completed labs, and active outreach. Ask your mentor on [Telegram](https://t.me/SchoolOfFreelancingTraining) or read the [Refund Policy](/legal/refund-policy) before enrolling.
+
+## Secure Your Seat Now
+
+4 weeks · $129 one-time. See the [Refund Policy](/legal/refund-policy).
+
+[Ask your mentor](https://t.me/SchoolOfFreelancingTraining)[Technical Docs **](https://github.com/SchoolOfFreelancing/OpenClaw-Hands-on-Training/)

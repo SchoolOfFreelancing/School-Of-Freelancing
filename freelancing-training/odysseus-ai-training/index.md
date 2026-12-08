@@ -7,11 +7,13 @@ description: "Learn Odysseus AI integration, custom LLM workflows,, AI agent dep
 
 # Odysseus AI Training
 
-## Overview
+Learn Odysseus AI. Build Real-World Projects. Freelance Globally.
+
+## Summary
 
 Learn Odysseus AI for real-world freelancing, including AI agent setup, automation, Linux deployment, troubleshooting, and client-ready solutions, so you can confidently deliver projects and win paid AI freelancing work.
 
-## About Training
+## Key Takeaways
 
 | Aspect | Detail |
 | --- | --- |
@@ -21,31 +23,49 @@ Learn Odysseus AI for real-world freelancing, including AI agent setup, automati
 | Covers: | Production deployment of a Self-Hosted AI Workspace; strategies to secure premium clients on Upwork, Freelancer, Guru, LinkedIn, and YouTube. |
 | Best for: | Aspiring freelancers and IT pros looking to master privacy-first, self-hosted AI infrastructure and build a high-income freelance business. |
 
-## Participation Requirements
+## 4-Week Plan: From Learning to Your First Earning
 
-### Training Prerequisites
+Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-- **[DigitalOcean account,](https://try.digitalocean.com/freetrialoffer/)** a domain or subdomain, and verified freelance marketplace profiles.
-- **Rigorous format:** Requires absolute patience and deep focus during live sessions.
+Week 1 · LEARN
 
-### Connectivity
+### Master Odysseus AI foundations
 
-- Mobile messaging device for continuous, client-ready communication.
-- Stable fiber-optic internet connection to prevent live session interruptions.
+- Core setup, server configuration, and your first live Odysseus AI deployment.
 
-### Training Rules
+Week 2 · BUILD
 
-- These **[Rules](/legal/training-rules)** apply to all trainees. They keep our sessions fair, focused, and highly productive. Terms may update as the program evolves.
+### Build production workflows
 
-## You'll leave with:
+- Hands-on labs, security hardening, and real-world Odysseus AI configurations.
+
+Week 3 · PACKAGE
+
+### Package your freelance service
+
+- GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.
+
+Week 4 · EARN
+
+### Deliver, launch and pitch
+
+- Live marketplace launch, LinkedIn outreach, and your first client proposal.
+
+## You'll leave with
+
+1
 
 Deep hands-on experience deploying a live, privacy-first, self-hosted Odysseus AI Workspace.
 
+2
+
 A robust client portfolio proving real production deployment and data-privacy engineering expertise.
+
+3
 
 Production-grade habits for server hardening, routine maintenance, and workspace troubleshooting.
 
-### Training Modules
+## Training Modules
 
 | Session | Topic | Content |
 | --- | --- | --- |
@@ -70,15 +90,22 @@ Production-grade habits for server hardening, routine maintenance, and workspace
 | 19 | Job Filtering & Proposal Writing | Master search filters, write winning proposals, submit live client applications |
 | 20 | Onboarding, Invoicing & Capstone | Client onboarding workflows, invoicing/withdrawals, testimonial capture & capstone Q&A |
 
-## Secure Your Seat Now
-
 ## Frequently Asked Questions
 
-### What resources and services are available in Odysseus AI Training?
-Odysseus AI Training provides structured access to School Of Freelancing's 21 live 1-on-1 technical courses, 23 fixed-price engineering services, and verified global compliance policies.
+### What is Odysseus AI Training, and who is it for?
 
-### Are School Of Freelancing services available worldwide?
-Yes, School Of Freelancing serves students and enterprise clients worldwide across 20 primary countries including the United States, United Kingdom, Canada, Germany, Australia, Singapore, and Bangladesh.
+A live, instructor-led 4-week course ($121 one-time) where freelancers and IT professionals learn Odysseus AI deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
 
-### How are School Of Freelancing courses and support services rated?
-School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 36 student and client reviews.
+### What do I need before I start?
+
+You need a Linux VPS or required lab environment, a domain or subdomain where applicable, and verified Upwork, Freelancer or Guru profiles. See the [Training Rules](/legal/training-rules).
+
+### How does the course take me to my first earning, and are clients guaranteed?
+
+Week 4 ends with you launching your marketplace profiles and submitting a real proposal and LinkedIn outreach message reviewed live. Clients are never guaranteed — results depend on consistent attendance, completed labs, and active outreach. Ask your mentor on [Telegram](https://t.me/SchoolOfFreelancingTraining) or read the [Refund Policy](/legal/refund-policy) before enrolling.
+
+## Secure Your Seat Now
+
+4 weeks · $121 one-time. See the [Refund Policy](/legal/refund-policy).
+
+[Ask your mentor](https://t.me/SchoolOfFreelancingTraining)[Technical Docs **](https://github.com/SchoolOfFreelancing/Odysseus-AI-Workspace-Training.git)

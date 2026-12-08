@@ -23,14 +23,22 @@ Launch a global freelancing career in AI automation with 100% live, freelancer-l
 | Learning path | Sessions 1–5: Server setup → 6–10: AI engines and bots → 11–15: Automation and packaging → 16–20: Marketplace launch, first proposal and outreach. |
 | Covers | Hands-on Hermes Agent deployment on Ubuntu servers, a portfolio of your own projects, and marketing your services to land international clients via freelance marketplaces, LinkedIn, and tech company career pages. |
 | Best for | Developers, freelancers, and agency owners ready to build practical Hermes Agent and AI infrastructure skills for global client work. |
-| Prerequisites | You need an Ubuntu Linux [DigitalOcean VPS](https://digitalocean.com), a domain or subdomain, and verified freelance marketplace profiles. |
+| Prerequisites | You need an Ubuntu Linux [DigitalOcean VPS](https://digitalocean.com) , a domain or subdomain, and verified freelance marketplace profiles. |
 | Instructor | Karim (Masum), Founder & Principal Linux/AI Mentor and Government-Verified Freelancer. |
 
 ## You'll leave with
 
-1. A live Hermes Agent running on your own secured Ubuntu VPS, with the Nginx, SSL, and LLM connections configured by you.
-2. A public GitHub portfolio repository and marketplace profiles that show clients what you can deploy.
-3. Repeatable habits for debugging, documenting, and delivering AI agent projects to paying clients.
+1
+
+A live Hermes Agent running on your own secured Ubuntu VPS, with the Nginx, SSL, and LLM connections configured by you.
+
+2
+
+A public GitHub portfolio repository and marketplace profiles that show clients what you can deploy.
+
+3
+
+Repeatable habits for debugging, documenting, and delivering AI agent projects to paying clients.
 
 ## Training Modules
 
@@ -38,26 +46,26 @@ Launch a global freelancing career in AI automation with 100% live, freelancer-l
 
 | Week | Session | Topic | Content |
 | --- | --- | --- | --- |
-| 1 · Learn | 1 | Server & DNS Foundations | DigitalOcean droplet setup, SSH keys, and domain DNS configuration |
-| 1 · Learn | 2 | Linux Security Hardening | Ubuntu server hardening, UFW firewall configuration, and user roles |
-| 1 · Learn | 3 | Web Server Setup | Nginx reverse proxy installation and basic server block configuration |
-| 1 · Learn | 4 | Domain SSL Security | Certbot / Let's Encrypt SSL setup, HTTPS enforcement, and live testing |
-| 1 · Learn | 5 | Hermes Agent Installation | Source or Docker installation, environment configuration, and API key setup |
-| 2 · Build | 6 | AI Engine Integration | Connecting Hermes Agent to Ollama local models and cloud LLM APIs |
-| 2 · Build | 7 | Core Features Setup | Configuring skills, persistent memory, and MCP server integrations |
-| 2 · Build | 8 | Daemonization | systemd service setup, process management, and auto-restart policies |
-| 2 · Build | 9 | Production Hardening | Fail2ban installation, automated backup scripts, and log management |
-| 2 · Build | 10 | Bot Integrations | Telegram and Discord bot connections, webhook configuration, and cron jobs |
-| 3 · Package | 11 | Advanced Automations | Building custom tools, workflow pipelines, and live agent testing |
-| 3 · Package | 12 | Portfolio Repository Build | Structuring a public GitHub repository to showcase production work |
-| 3 · Package | 13 | Service Packaging | Defining Hermes Agent freelance packages, scope, and pricing models |
-| 3 · Package | 14 | Upwork Profile Setup | Writing an effective Upwork profile, bio, and portfolio links |
-| 3 · Package | 15 | Freelancer Marketplace Profiles | Setting up Guru, Freelancer.com, and alternative platform profiles |
-| 4 · Earn | 16 | Content Strategy | Creating Hermes Agent service showcase videos for technical marketing |
-| 4 · Earn | 17 | Social Lead Generation | Creating LinkedIn content, social posts, and direct outreach workflows |
-| 4 · Earn | 18 | Bidding & Proposal Strategy | Search filters, proposal writing, and practical application workflows |
-| 4 · Earn | 19 | Client Onboarding & Delivery | Scope-setting, client communication, milestone delivery, and invoicing |
-| 4 · Earn | 20 | Capstone Review & Live Q&A | Client troubleshooting scenario, portfolio review, testimonial guidance, and program wrap-up |
+| **1** Learn | 1 | Server & DNS Foundations | DigitalOcean droplet setup, SSH keys, and domain DNS configuration |
+| 2 | Linux Security Hardening | Ubuntu server hardening, UFW firewall configuration, and user roles | |
+| 3 | Web Server Setup | Nginx reverse proxy installation and basic server block configuration | |
+| 4 | Domain SSL Security | Certbot / Let's Encrypt SSL setup, HTTPS enforcement, and live testing | |
+| 5 | Hermes Agent Installation | Source or Docker installation, environment configuration, and API key setup | |
+| **2** Build | 6 | AI Engine Integration | Connecting Hermes Agent to Ollama local models and cloud LLM APIs |
+| 7 | Core Features Setup | Configuring skills, persistent memory, and MCP server integrations | |
+| 8 | Daemonization | systemd service setup, process management, and auto-restart policies | |
+| 9 | Production Hardening | Fail2ban installation, automated backup scripts, and log management | |
+| 10 | Bot Integrations | Telegram and Discord bot connections, webhook configuration, and cron jobs | |
+| **3** Package | 11 | Advanced Automations | Building custom tools, workflow pipelines, and live agent testing |
+| 12 | Portfolio Repository Build | Structuring a public GitHub repository to showcase production work | |
+| 13 | Service Packaging | Defining Hermes Agent freelance packages, scope, and pricing models | |
+| 14 | Upwork Profile Setup | Writing an effective Upwork profile, bio, and portfolio links | |
+| 15 | Freelancer Marketplace Profiles | Setting up Guru, Freelancer.com, and alternative platform profiles | |
+| **4** Earn | 16 | Content Strategy | Creating Hermes Agent service showcase videos for technical marketing |
+| 17 | Social Lead Generation | Creating LinkedIn content, social posts, and direct outreach workflows | |
+| 18 | Bidding & Proposal Strategy | Search filters, proposal writing, and practical application workflows | |
+| 19 | Client Onboarding & Delivery | Scope-setting, client communication, milestone delivery, and invoicing | |
+| 20 | Capstone Review & Live Q&A | Client troubleshooting scenario, portfolio review, testimonial guidance, and program wrap-up | |
 
 ## Frequently Asked Questions
 
@@ -67,12 +75,14 @@ A live, freelancer-led 4-week course (20 sessions, 20 hours, $149 one-time) wher
 
 ### What prerequisites and accounts do I need before joining?
 
-You need a DigitalOcean VPS account (Ubuntu Linux server), a domain or subdomain for SSL configuration, verified profiles on Upwork, Freelancer, or Guru, and a reliable internet connection for live hands-on labs. See the [Training Rules](https://schooloffreelancing.com/legal/training-rules).
+You need a DigitalOcean VPS account (Ubuntu Linux server), a domain or subdomain for SSL configuration, verified profiles on Upwork, Freelancer, or Guru, and a reliable internet connection for live hands-on labs. See the [Training Rules](/legal/training-rules).
 
 ### How does the 4-week curriculum prepare me for freelance AI agent projects?
 
-Across 20 live sessions, you deploy Hermes Agent with Nginx/SSL, connect Ollama and cloud LLMs, build Telegram and Discord bots, publish a GitHub portfolio repository, and complete live Upwork proposal and client onboarding exercises. Ask your mentor on [Telegram](https://t.me/SchoolOfFreelancingTraining) or read the [Refund Policy](https://schooloffreelancing.com/legal/refund-policy) before enrolling.
+Across 20 live sessions, you deploy Hermes Agent with Nginx/SSL, connect Ollama and cloud LLMs, build Telegram and Discord bots, publish a GitHub portfolio repository, and complete live Upwork proposal and client onboarding exercises. Ask your mentor on [Telegram](https://t.me/SchoolOfFreelancingTraining) or read the [Refund Policy](/legal/refund-policy) before enrolling.
 
 ## Secure Your Seat Now
 
-20 live sessions · 4 weeks · $149 one-time. See the [Refund Policy](https://schooloffreelancing.com/legal/refund-policy). [Enroll via Telegram](https://t.me/SchoolOfFreelancingTraining) · [Ask a question on WhatsApp](https://wa.me/8801748973769) · [Technical Docs](https://github.com/SchoolOfFreelancing/Hermes-Agent-Training)
+20 live sessions · 4 weeks · $149 one-time. See the [Refund Policy](/legal/refund-policy).
+
+[Enroll Now](https://t.me/SchoolOfFreelancingTraining)[Ask a question](https://wa.me/8801748973769)[Technical Docs **](https://github.com/SchoolOfFreelancing/Hermes-Agent-Training)

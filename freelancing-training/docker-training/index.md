@@ -7,11 +7,13 @@ description: "Comprehensive Docker Freelancing Training designed to take you fro
 
 # Docker Freelancing Training
 
-## Overview
+Learn Docker. Build Real-World Projects. Freelance Globally.
+
+## Summary
 
 Comprehensive Docker Freelancing Training designed to take you from a Docker practitioner to a high-earning freelancer, then land freelance and direct clients with job-ready skills.
 
-## Training Features:
+## Key Takeaways
 
 | Aspect | Detail |
 | --- | --- |
@@ -21,64 +23,89 @@ Comprehensive Docker Freelancing Training designed to take you from a Docker pra
 | Covers: | Set up a production Docker and Docker Compose application to offer freelance services and land clients through Upwork, Guru, Freelancer, LinkedIn, and YouTube. |
 | Best for: | Freelancers, sysadmins, and DevOps engineers looking to master Docker and Docker Compose for offer high-demand Docker support service. |
 
-### Participation Requirements:
+## 4-Week Plan: From Learning to Your First Earning
 
-### Training Prerequisites
+Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-- **[DigitalOcean account,](https://try.digitalocean.com/freetrialoffer/)** Any Domain, & Verified Marketplace Profiles.
-- **Rigorous:** Need to have patience and concentration during all training sessions.
+Week 1 · LEARN
 
-### Connectivity
+### Master Docker foundations
 
-- Portable messaging devices for 24/7 client communication.
-- Reliable fiber-optic internet access for uninterruptible training sessions.
+- Core setup, server configuration, and your first live Docker deployment.
 
-### Training Rules
+Week 2 · BUILD
 
-- These **[Training Rules](/legal/training-rules)** apply to all School Of Freelancing trainees. They keep training fair, focused, and productive and may be updated as the program evolves.
+### Build production workflows
 
-### You'll leave with:
+- Hands-on labs, security hardening, and real-world Docker configurations.
+
+Week 3 · PACKAGE
+
+### Package your freelance service
+
+- GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.
+
+Week 4 · EARN
+
+### Deliver, launch and pitch
+
+- Live marketplace launch, LinkedIn outreach, and your first client proposal.
+
+## You'll leave with
+
+1
 
 Hands-on experience in live, Docker application deployment & administration
 
+2
+
 Marketplace portfolio proving Docker app deploy, migration, security, & CI/CD pipeline skills
+
+3
 
 Stronger habits for deploying, troubleshooting, and managing enterprise GitHub infrastructure
 
-### Training Modules
+## Training Modules
 
 | Week | Session | Topic | Content |
 | --- | --- | --- | --- |
 | **One** | 1 | Server & Container Fundamentals | DigitalOcean droplet setup, SSH security, domain DNS setup, Docker & Docker Compose installation |
-| 2 | Application 1 Setup (WordPress Stack) | Dockerizing WordPress with MySQL database, volume persistence, and environment variables |  |
-| 3 | Application 1 Production Hardening | Configuring NGINX Reverse Proxy, Let's Encrypt SSL, and custom domain routing for WordPress |  |
-| 4 | Application 2 Setup (Node.js/Python App) | Writing custom Dockerfiles, multi-stage builds, and connecting to a Redis/PostgreSQL container stack |  |
-| 5 | Application 2 Production Hardening | Health checks, container auto-restarts, network isolation, and environment configuration |  |
+| 2 | Application 1 Setup (WordPress Stack) | Dockerizing WordPress with MySQL database, volume persistence, and environment variables | |
+| 3 | Application 1 Production Hardening | Configuring NGINX Reverse Proxy, Let's Encrypt SSL, and custom domain routing for WordPress | |
+| 4 | Application 2 Setup (Node.js/Python App) | Writing custom Dockerfiles, multi-stage builds, and connecting to a Redis/PostgreSQL container stack | |
+| 5 | Application 2 Production Hardening | Health checks, container auto-restarts, network isolation, and environment configuration | |
 | **Two** | 6 | Application 3 Setup (Full MERN Stack) | Multi-container Docker Compose configuration featuring React frontend, Node backend, and MongoDB database |
-| 7 | Application 3 Production Hardening | Securing full-stack deployments with SSL certificates, NGINX proxy, UFW firewall, and Fail2ban integration |  |
-| 8 | Production Optimization & Monitoring | Optimizing Docker image sizes, log management, resource limits, and automated container backups |  |
-| 9 | GitHub & Docker Registry | Pushing custom Docker images to Docker Hub & GitHub Container Registry with automated GitHub Actions |  |
-| 10 | Container Maintenance & Troubleshooting | Live debugging, container log inspection, volume backups, and disaster recovery procedures |  |
+| 7 | Application 3 Production Hardening | Securing full-stack deployments with SSL certificates, NGINX proxy, UFW firewall, and Fail2ban integration | |
+| 8 | Production Optimization & Monitoring | Optimizing Docker image sizes, log management, resource limits, and automated container backups | |
+| 9 | GitHub & Docker Registry | Pushing custom Docker images to Docker Hub & GitHub Container Registry with automated GitHub Actions | |
+| 10 | Container Maintenance & Troubleshooting | Live debugging, container log inspection, volume backups, and disaster recovery procedures | |
 | **Three** | 11 | Portfolio Repository Setup | Structuring a public GitHub portfolio showcasing all 3 production Docker application deployment repositories |
-| 12 | Upwork Profile & Catalog Setup | Creating optimized Upwork profiles and Project Catalog offerings for Docker Compose & container deployment services |  |
-| 13 | Freelancer.com Profile & Service | Setting up Freelancer.com profile, service offerings, and portfolio showcases for container management |  |
-| 14 | Guru.com Profile & Service | Building a high-converting Guru profile, service packages, and technical pricing tiers for Docker tasks |  |
-| 15 | Marketplace Portfolio Integration | Embedding live application demos and repository links into Upwork, Freelancer.com, and Guru portfolio sections |  |
+| 12 | Upwork Profile & Catalog Setup | Creating optimized Upwork profiles and Project Catalog offerings for Docker Compose & container deployment services | |
+| 13 | Freelancer.com Profile & Service | Setting up Freelancer.com profile, service offerings, and portfolio showcases for container management | |
+| 14 | Guru.com Profile & Service | Building a high-converting Guru profile, service packages, and technical pricing tiers for Docker tasks | |
+| 15 | Marketplace Portfolio Integration | Embedding live application demos and repository links into Upwork, Freelancer.com, and Guru portfolio sections | |
 | **Four** | 16 | Video Content Creation | Recording step-by-step walkthrough videos demonstrating live deployment of the 3 production Docker applications |
-| 17 | YouTube Optimization & Marketing | Uploading service demonstration videos to YouTube with SEO title tags, descriptions, and direct booking CTA links |  |
-| 18 | Client Outreach & Service Marketing | Executing LinkedIn direct outreach, target community marketing, and content sharing to capture direct clients |  |
-| 19 | Proposal & Bidding Strategy | Crafting custom proposals, fast-apply bidding strategies, and project estimation for marketplace job posts |  |
-| 20 | Client Onboarding & Capstone | Managing secure credential handoffs, project delivery, invoicing, client reviews, and final live Q&A |  |
-
-## Secure Your Seat Now
+| 17 | YouTube Optimization & Marketing | Uploading service demonstration videos to YouTube with SEO title tags, descriptions, and direct booking CTA links | |
+| 18 | Client Outreach & Service Marketing | Executing LinkedIn direct outreach, target community marketing, and content sharing to capture direct clients | |
+| 19 | Proposal & Bidding Strategy | Crafting custom proposals, fast-apply bidding strategies, and project estimation for marketplace job posts | |
+| 20 | Client Onboarding & Capstone | Managing secure credential handoffs, project delivery, invoicing, client reviews, and final live Q&A | |
 
 ## Frequently Asked Questions
 
-### What resources and services are available in Docker Freelancing Training?
-Docker Freelancing Training provides structured access to School Of Freelancing's 21 live 1-on-1 technical courses, 23 fixed-price engineering services, and verified global compliance policies.
+### What is Docker Freelancing Training, and who is it for?
 
-### Are School Of Freelancing services available worldwide?
-Yes, School Of Freelancing serves students and enterprise clients worldwide across 20 primary countries including the United States, United Kingdom, Canada, Germany, Australia, Singapore, and Bangladesh.
+A live, instructor-led 4-week course ($159 one-time) where freelancers and IT professionals learn Docker deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
 
-### How are School Of Freelancing courses and support services rated?
-School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 36 student and client reviews.
+### What do I need before I start?
+
+You need a Linux VPS or required lab environment, a domain or subdomain where applicable, and verified Upwork, Freelancer or Guru profiles. See the [Training Rules](/legal/training-rules).
+
+### How does the course take me to my first earning, and are clients guaranteed?
+
+Week 4 ends with you launching your marketplace profiles and submitting a real proposal and LinkedIn outreach message reviewed live. Clients are never guaranteed — results depend on consistent attendance, completed labs, and active outreach. Ask your mentor on [Telegram](https://t.me/SchoolOfFreelancingTraining) or read the [Refund Policy](/legal/refund-policy) before enrolling.
+
+## Secure Your Seat Now
+
+4 weeks · $159 one-time. See the [Refund Policy](/legal/refund-policy).
+
+[Ask your mentor](https://t.me/SchoolOfFreelancingTraining)[Technical Docs **](https://github.com/SchoolOfFreelancing/Linux-Freelancing-Training.git/)

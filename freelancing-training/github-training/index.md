@@ -7,11 +7,13 @@ description: "Learn GitHub production setup, migration, version control, CI/CD, 
 
 # GitHub Freelancing Training
 
-## Overview
+Learn GitHub. Build Real-World Projects. Freelance Globally.
+
+## Summary
 
 Learn GitHub production setup, migration, version control, CI/CD, & project management to secure freelance jobs.
 
-## Training Features:
+## Key Takeaways
 
 | Aspect | Detail |
 | --- | --- |
@@ -21,64 +23,89 @@ Learn GitHub production setup, migration, version control, CI/CD, & project mana
 | Covers: | Set up a production GitHub server to offer freelance services and land clients through Upwork, Guru, Freelancer, LinkedIn, and YouTube. |
 | Best for: | Freelancers, sysadmins, and DevOps engineers looking to master self-hosted GitHub infrastructure and offer high-demand server management services. |
 
-### Participation Requirements:
+## 4-Week Plan: From Learning to Your First Earning
 
-### Training Prerequisites
+Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-- **[DigitalOcean account,](https://try.digitalocean.com/freetrialoffer/)** Any Domain, & Verified Marketplace Profiles.
-- **Rigorous:** Need to have patience and concentration during all training sessions.
+Week 1 · LEARN
 
-### Connectivity
+### Master GitHub foundations
 
-- Portable messaging devices for 24/7 client communication.
-- Reliable fiber-optic internet access for uninterruptible training sessions.
+- Core setup, server configuration, and your first live GitHub deployment.
 
-### Training Rules
+Week 2 · BUILD
 
-- These **[Training Rules](/legal/training-rules)** apply to all School Of Freelancing trainees. They keep training fair, focused, and productive and may be updated as the program evolves.
+### Build production workflows
 
-### You'll leave with:
+- Hands-on labs, security hardening, and real-world GitHub configurations.
+
+Week 3 · PACKAGE
+
+### Package your freelance service
+
+- GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.
+
+Week 4 · EARN
+
+### Deliver, launch and pitch
+
+- Live marketplace launch, LinkedIn outreach, and your first client proposal.
+
+## You'll leave with
+
+1
 
 Hands-on experience in live, self-hosted GitHub server deployment & administration
 
+2
+
 Marketplace portfolio proving real GitHub migration, security, & CI/CD pipeline skills
+
+3
 
 Stronger habits for deploying, troubleshooting, and managing enterprise GitHub infrastructure
 
-### Training Modules
+## Training Modules
 
 | Week | Session | Topic | Content |
 | --- | --- | --- | --- |
 | **One** | 1 | Server & DNS Foundations | DigitalOcean droplet setup, SSH keys, domain DNS configuration |
-| 2 | Linux OS Hardening | Ubuntu server security, UFW firewall configuration, swap space optimization |  |
-| 3 | GitHub Omnibus Installation | Official repository setup, omnibus package installation, configuration tuning |  |
-| 4 | SSL & Domain Security | Let's Encrypt integration, HTTPS redirection, custom domain binding |  |
-| 5 | GitHub Core Configuration | Initial root setup, SMTP email configuration, security policy defaults |  |
+| 2 | Linux OS Hardening | Ubuntu server security, UFW firewall configuration, swap space optimization | |
+| 3 | GitHub Omnibus Installation | Official repository setup, omnibus package installation, configuration tuning | |
+| 4 | SSL & Domain Security | Let's Encrypt integration, HTTPS redirection, custom domain binding | |
+| 5 | GitHub Core Configuration | Initial root setup, SMTP email configuration, security policy defaults | |
 | **Two** | 6 | GitHub Runner Architecture | Installing & registering dedicated GitHub Runners on Linux droplets |
-| 7 | CI/CD Pipeline Fundamentals | Writing custom `.GitHub-ci.yml` scripts, jobs, stages, & artifacts |  |
-| 8 | Docker & Container Registry | Configuring built-in Container Registry, Docker-in-Docker (dind) builds |  |
-| 9 | Backups & Disaster Recovery | Automating daily backups to AWS S3/Object Storage, restore procedures |  |
-| 10 | Server Security & Monitoring | Fail2ban integration, SSH hardening, monitoring system metrics & logs |  |
+| 7 | CI/CD Pipeline Fundamentals | Writing custom `.GitHub-ci.yml` scripts, jobs, stages, & artifacts | |
+| 8 | Docker & Container Registry | Configuring built-in Container Registry, Docker-in-Docker (dind) builds | |
+| 9 | Backups & Disaster Recovery | Automating daily backups to AWS S3/Object Storage, restore procedures | |
+| 10 | Server Security & Monitoring | Fail2ban integration, SSH hardening, monitoring system metrics & logs | |
 | **Three** | 11 | GitHub to GitHub Migration | Migrating repositories, issues, PRs, and permissions seamlessly |
-| 12 | Third-Party Integrations | Slack/Discord webhooks, Jira integration, external auth (OAuth/LDAP) |  |
-| 13 | Portfolio Repository Build | Structuring a public repository showcasing GitHub administration work |  |
-| 14 | Service Packaging & Pricing | Defining GitHub setup, migration, and CI/CD maintenance service packages |  |
-| 15 | Upwork Profile Optimization | Writing high-converting Upwork bios & setting up targeted portfolios |  |
+| 12 | Third-Party Integrations | Slack/Discord webhooks, Jira integration, external auth (OAuth/LDAP) | |
+| 13 | Portfolio Repository Build | Structuring a public repository showcasing GitHub administration work | |
+| 14 | Service Packaging & Pricing | Defining GitHub setup, migration, and CI/CD maintenance service packages | |
+| 15 | Upwork Profile Optimization | Writing high-converting Upwork bios & setting up targeted portfolios | |
 | **Four** | 16 | Freelance Platform Profiles | Optimizing profiles on Guru, Freelancer.com, and LinkedIn services |
-| 17 | Content Marketing Strategy | Creating short video walkthroughs demonstrating GitHub technical expertise |  |
-| 18 | Proposal & Fast-Apply Strategy | Targeting job posts, crafting proposals, and bidding strategy |  |
-| 19 | Client Onboarding & Delivery | Project scoping, secure credential exchange, milestone delivery, invoicing |  |
-| 20 | Capstone Review & Live Q&A | Simulated enterprise troubleshooting scenario, testimonial collection, wrap-up |  |
-
-## Secure Your Seat Now
+| 17 | Content Marketing Strategy | Creating short video walkthroughs demonstrating GitHub technical expertise | |
+| 18 | Proposal & Fast-Apply Strategy | Targeting job posts, crafting proposals, and bidding strategy | |
+| 19 | Client Onboarding & Delivery | Project scoping, secure credential exchange, milestone delivery, invoicing | |
+| 20 | Capstone Review & Live Q&A | Simulated enterprise troubleshooting scenario, testimonial collection, wrap-up | |
 
 ## Frequently Asked Questions
 
-### What resources and services are available in GitHub Freelancing Training?
-GitHub Freelancing Training provides structured access to School Of Freelancing's 21 live 1-on-1 technical courses, 23 fixed-price engineering services, and verified global compliance policies.
+### What is GitHub Freelancing Training, and who is it for?
 
-### Are School Of Freelancing services available worldwide?
-Yes, School Of Freelancing serves students and enterprise clients worldwide across 20 primary countries including the United States, United Kingdom, Canada, Germany, Australia, Singapore, and Bangladesh.
+A live, instructor-led 4-week course ($249 one-time) where freelancers and IT professionals learn GitHub deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
 
-### How are School Of Freelancing courses and support services rated?
-School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 36 student and client reviews.
+### What do I need before I start?
+
+You need a Linux VPS or required lab environment, a domain or subdomain where applicable, and verified Upwork, Freelancer or Guru profiles. See the [Training Rules](/legal/training-rules).
+
+### How does the course take me to my first earning, and are clients guaranteed?
+
+Week 4 ends with you launching your marketplace profiles and submitting a real proposal and LinkedIn outreach message reviewed live. Clients are never guaranteed — results depend on consistent attendance, completed labs, and active outreach. Ask your mentor on [Telegram](https://t.me/SchoolOfFreelancingTraining) or read the [Refund Policy](/legal/refund-policy) before enrolling.
+
+## Secure Your Seat Now
+
+4 weeks · $249 one-time. See the [Refund Policy](/legal/refund-policy).
+
+[Ask your mentor](https://t.me/SchoolOfFreelancingTraining)[Technical Docs **](https://github.com/SchoolOfFreelancing/Linux-Freelancing-Training.git)

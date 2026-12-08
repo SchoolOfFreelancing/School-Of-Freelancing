@@ -7,11 +7,13 @@ description: "Learn FusionPBX VoIP deployment, advanced configuration, and call 
 
 # FusionPBX Freelancing Training
 
-## Overview
+Learn FusionPBX. Build Real-World Projects. Freelance Globally.
+
+## Summary
 
 Learn FusionPBX VoIP deployment, advanced configuration, and call-routing setup, then turn that skill into a profitable freelance service with real client acquisition.
 
-## Training Features:
+## Key Takeaways
 
 | Aspect | Detail |
 | --- | --- |
@@ -21,64 +23,89 @@ Learn FusionPBX VoIP deployment, advanced configuration, and call-routing setup,
 | Covers: | Learn FusionPBX VoIP deployment, advanced configuration, and call routing, then build a profitable freelance service. |
 | Best for: | VoIP Service Providers, Linux System Administrators & DevOps Engineers, Call Centers & Telemarketing Operations, Managed Service Providers, Enterprise & Large Organizations. |
 
-### Participation Requirements:
+## 4-Week Plan: From Learning to Your First Earning
 
-### Training Prerequisites
+Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-- **[DigitalOcean account,](https://try.digitalocean.com/freetrialoffer/)** Any Domain, & Verified Marketplace Profiles.
-- **Rigorous:** Need to have patience and concentration during all training sessions.
+Week 1 · LEARN
 
-### Connectivity
+### Master FusionPBX foundations
 
-- Portable messaging devices for 24/7 client communication.
-- Reliable fiber-optic internet access for uninterruptible training sessions.
+- Core setup, server configuration, and your first live FusionPBX deployment.
 
-### Training Rules
+Week 2 · BUILD
 
-- These **[Training Rules](/legal/training-rules)** apply to all School Of Freelancing trainees. They keep training fair, focused, and productive and may be updated as the program evolves.
+### Build production workflows
 
-### You'll leave with:
+- Hands-on labs, security hardening, and real-world FusionPBX configurations.
+
+Week 3 · PACKAGE
+
+### Package your freelance service
+
+- GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.
+
+Week 4 · EARN
+
+### Deliver, launch and pitch
+
+- Live marketplace launch, LinkedIn outreach, and your first client proposal.
+
+## You'll leave with
+
+1
 
 Hands-on experience in live, FusionPBX VoIP deployment & administration
 
+2
+
 Marketplace portfolio proving FusionPBX VoIP setup, call test, migration and security.
+
+3
 
 Stronger habits for deploying, troubleshooting, and managing FusionPBX VoIP infrastructure
 
-### Training Modules
+## Training Modules
 
 | Week | Session | Topic | Content |
 | --- | --- | --- | --- |
 | **One** | 1 | Server & Cloud Infrastructure | DigitalOcean droplet deployment, Linux server setup, domain DNS setup, SSH security, and firewall configuration |
-| 2 | FusionPBX Production Installation | Installing FreeSWITCH and FusionPBX core on Debian/Ubuntu server infrastructure with PostgreSQL database setup |  |
-| 3 | SSL, Domain & GUI Hardening | Configuring NGINX web server, Let's Encrypt SSL certificates, HTTPS domain routing, and web admin portal security |  |
-| 4 | SIP Trunking & Gateways | Configuring external SIP gateways/trunks (Telnyx, Twilio, VoIP.ms) and setting up inbound/outbound call routing rules |  |
-| 5 | Extensions & Softphone Setup | Creating SIP extensions, configuring softphones (Linphone/Zoiper) & IP phones, NAT traversal, and TLS/SRTP encryption |  |
+| 2 | FusionPBX Production Installation | Installing FreeSWITCH and FusionPBX core on Debian/Ubuntu server infrastructure with PostgreSQL database setup | |
+| 3 | SSL, Domain & GUI Hardening | Configuring NGINX web server, Let's Encrypt SSL certificates, HTTPS domain routing, and web admin portal security | |
+| 4 | SIP Trunking & Gateways | Configuring external SIP gateways/trunks (Telnyx, Twilio, VoIP.ms) and setting up inbound/outbound call routing rules | |
+| 5 | Extensions & Softphone Setup | Creating SIP extensions, configuring softphones (Linphone/Zoiper) & IP phones, NAT traversal, and TLS/SRTP encryption | |
 | **Two** | 6 | Advanced Call Routing & IVR | Designing Interactive Voice Response (IVR) menus, auto-attendants, ring groups, call queues, and voicemail-to-email |
-| 7 | Multi-Tenancy & Domain Setup | Configuring multi-tenant FusionPBX architecture, tenant isolation, domain management, and custom branding |  |
-| 8 | Call Testing & Quality Verification | Executing live inbound/outbound call testing, audio codec optimization, SIP packet inspection, and audio quality verification |  |
-| 9 | Security Hardening & Fail2ban | Hardening FreeSWITCH/FusionPBX against SIP attacks, configuring Fail2ban, UFW rules, and SIP access control lists (ACL) |  |
-| 10 | Maintenance, Backups & Disaster Recovery | Automating PostgreSQL database backups, FreeSWITCH config backups, log rotation, and emergency recovery procedures |  |
+| 7 | Multi-Tenancy & Domain Setup | Configuring multi-tenant FusionPBX architecture, tenant isolation, domain management, and custom branding | |
+| 8 | Call Testing & Quality Verification | Executing live inbound/outbound call testing, audio codec optimization, SIP packet inspection, and audio quality verification | |
+| 9 | Security Hardening & Fail2ban | Hardening FreeSWITCH/FusionPBX against SIP attacks, configuring Fail2ban, UFW rules, and SIP access control lists (ACL) | |
+| 10 | Maintenance, Backups & Disaster Recovery | Automating PostgreSQL database backups, FreeSWITCH config backups, log rotation, and emergency recovery procedures | |
 | **Three** | 11 | Freelancer Service & Portfolio Setup | Structuring a professional FusionPBX VoIP engineer service portfolio with technical proof-of-work documentation |
-| 12 | Upwork Profile & Service Creation | Creating targeted Upwork profile, specialized VoIP engineering profile, and Project Catalog for FusionPBX setup services |  |
-| 13 | Freelancer.com Service & Portfolio | Building a high-converting Freelancer.com profile, listing FusionPBX VoIP deployment services, and portfolio showcases |  |
-| 14 | Guru.com Service & Profile Setup | Establishing a complete Guru.com profile, service offerings, work agreement templates, and technical pricing tiers |  |
-| 15 | Cross-Platform Portfolio Integration | Embedding live test call recordings, gateway configs, and setup documentation across Upwork, Freelancer.com, and Guru |  |
+| 12 | Upwork Profile & Service Creation | Creating targeted Upwork profile, specialized VoIP engineering profile, and Project Catalog for FusionPBX setup services | |
+| 13 | Freelancer.com Service & Portfolio | Building a high-converting Freelancer.com profile, listing FusionPBX VoIP deployment services, and portfolio showcases | |
+| 14 | Guru.com Service & Profile Setup | Establishing a complete Guru.com profile, service offerings, work agreement templates, and technical pricing tiers | |
+| 15 | Cross-Platform Portfolio Integration | Embedding live test call recordings, gateway configs, and setup documentation across Upwork, Freelancer.com, and Guru | |
 | **Four** | 16 | Service Video Content Creation | Recording professional service video demonstrations of FusionPBX deployment, IVR menu configuration, and call testing |
-| 17 | YouTube Video Publishing & SEO | Uploading demonstration videos to YouTube optimized with VoIP search tags, structured descriptions, and client CTA links |  |
-| 18 | Direct Client Outreach & Marketing | Executing targeted LinkedIn direct outreach and community marketing to acquire clients needing FusionPBX VoIP support |  |
-| 19 | Marketplace Bidding & Proposal Strategy | Crafting high-converting proposals, fast-response bidding techniques, and project scoping for VoIP job postings |  |
-| 20 | Client Onboarding, Handover & Support | Managing client onboarding, secure SIP credential handoff, maintenance contracts, requesting 5-star reviews, and final Q&A |  |
-
-## Secure Your Seat Now
+| 17 | YouTube Video Publishing & SEO | Uploading demonstration videos to YouTube optimized with VoIP search tags, structured descriptions, and client CTA links | |
+| 18 | Direct Client Outreach & Marketing | Executing targeted LinkedIn direct outreach and community marketing to acquire clients needing FusionPBX VoIP support | |
+| 19 | Marketplace Bidding & Proposal Strategy | Crafting high-converting proposals, fast-response bidding techniques, and project scoping for VoIP job postings | |
+| 20 | Client Onboarding, Handover & Support | Managing client onboarding, secure SIP credential handoff, maintenance contracts, requesting 5-star reviews, and final Q&A | |
 
 ## Frequently Asked Questions
 
-### What resources and services are available in FusionPBX: Freelancing Training?
-FusionPBX: Freelancing Training provides structured access to School Of Freelancing's 21 live 1-on-1 technical courses, 23 fixed-price engineering services, and verified global compliance policies.
+### What is FusionPBX Freelancing Training, and who is it for?
 
-### Are School Of Freelancing services available worldwide?
-Yes, School Of Freelancing serves students and enterprise clients worldwide across 20 primary countries including the United States, United Kingdom, Canada, Germany, Australia, Singapore, and Bangladesh.
+A live, instructor-led 4-week course ($519 one-time) where freelancers and IT professionals learn FusionPBX deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
 
-### How are School Of Freelancing courses and support services rated?
-School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 36 student and client reviews.
+### What do I need before I start?
+
+You need a Linux VPS or required lab environment, a domain or subdomain where applicable, and verified Upwork, Freelancer or Guru profiles. See the [Training Rules](/legal/training-rules).
+
+### How does the course take me to my first earning, and are clients guaranteed?
+
+Week 4 ends with you launching your marketplace profiles and submitting a real proposal and LinkedIn outreach message reviewed live. Clients are never guaranteed — results depend on consistent attendance, completed labs, and active outreach. Ask your mentor on [Telegram](https://t.me/SchoolOfFreelancingTraining) or read the [Refund Policy](/legal/refund-policy) before enrolling.
+
+## Secure Your Seat Now
+
+4 weeks · $519 one-time. See the [Refund Policy](/legal/refund-policy).
+
+[Ask your mentor](https://t.me/SchoolOfFreelancingTraining)[Technical Docs **](https://github.com/SchoolOfFreelancing/Linux-Freelancing-Training.git/)
