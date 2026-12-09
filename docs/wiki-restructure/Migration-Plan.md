@@ -52,7 +52,6 @@ The Wiki information architecture should mirror the website's two main offerings
 | Freelancer ID Bangladesh | Bangladesh Freelancer ID resources | Verify official current process and links |
 | Six-month completion failure | Program Duration and Completion | Consolidate; remove income condition |
 | Interrupt | Attendance and Leave | Consolidate |
-| Linux Freelancing Training | Linux Freelancing Training | Align with live course listing; remove GMI |
 | Prerequisites | Linux Workstation Requirements | Replace with dedicated native Linux requirement |
 | Price | Fees and Payments | Link to live program listing; avoid stale duplicated prices |
 | Refund Policy | Refund and Cancellation | Reconcile with website Terms and owner-approved terms |
@@ -74,16 +73,12 @@ Confirm exact page titles and slugs against the live Wiki before migration.
 2. Recheck those details immediately before publishing; catalogue content may change.
 3. Link to the relevant website program page rather than duplicating a long list of prices in the Wiki.
 4. Use the owner's newer policy decisions where current website copy is outdated or contradictory, and flag the website page for coordinated correction.
-5. Do not copy GMI, guaranteed-income, first-income or income-dependent completion claims into any Wiki page.
 6. Do not invent refund, attendance, leave, support or payment terms when the website does not clearly establish them.
 7. Keep the Wiki's technical prerequisites consistent with the approved dedicated native Linux workstation policy.
 
 ## Required website alignment work
 
-1. Homepage and training catalogue: remove GMI claims from program cards and any related explanatory copy.
-2. Linux training page: remove GMI wording; preserve accurate course structure and ensure workstation prerequisites match the approved policy.
 3. Training Rules: replace legacy attendance, readmission, first-income, availability and completion terms.
-4. FAQ: remove the GMI answer and reconcile payment information with the actual enrollment process.
 5. Terms and Conditions: align contact details and ensure no contradictory training guarantee language remains.
 6. Refund Policy: reconcile with Terms, enrollment offer and the new Wiki policy.
 7. Structured data, metadata, downloadable files and promotional pages: search for and remove outdated guarantee claims.
