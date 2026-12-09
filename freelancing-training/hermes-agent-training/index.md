@@ -85,4 +85,5 @@ Across 20 live sessions, you deploy Hermes Agent with Nginx/SSL, connect Ollama 
 
 20 live sessions · 4 weeks · $149 one-time. See the [Refund Policy](/legal/refund-policy).
 
-[Enroll Now](https://t.me/SchoolOfFreelancingTraining)[Ask a question](https://wa.me/8801748973769)[Technical Docs **](https://github.com/SchoolOfFreelancing/Hermes-Agent-Training)
+[Enroll Now](https://t.me/SchoolOfFreelancingTraining)[Ask a question](https://wa.me/8801748973769)[Technical Docs **](https://github.com/SchoolOfFreelancing)
+

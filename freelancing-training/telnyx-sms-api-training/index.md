@@ -93,4 +93,5 @@ Businesses actively hire freelancers to solve complex 10DLC compliance and bulk 
 
 30 live sessions · 1 month · $799 one-time. See the [Refund Policy](/legal/refund-policy).
 
-[Enroll Now](https://t.me/SchoolOfFreelancingTraining)[Ask a question](https://wa.me/8801748973769)[Technical Docs **](https://github.com/SchoolOfFreelancing/Telnyx-SMS-API-Training/)
+[Enroll Now](https://t.me/SchoolOfFreelancingTraining)[Ask a question](https://wa.me/8801748973769)[Technical Docs **](https://github.com/SchoolOfFreelancing)
+

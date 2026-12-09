@@ -117,4 +117,5 @@ Week 1 deploys LocalAI, Week 2 runs private models, Week 3 secures multimodal se
 
 20 live sessions · 4 weeks · $111 one-time. See the [Refund Policy](/legal/refund-policy).
 
-[Ask your mentor](https://t.me/SchoolOfFreelancingTraining)[Technical Docs **](https://github.com/SchoolOfFreelancing/LocalAI-Training)
+[Enroll Now](https://t.me/SchoolOfFreelancingTraining)[Ask a question](https://wa.me/8801748973769)[Technical Docs **](https://github.com/SchoolOfFreelancing/LocalAI-Training)
+

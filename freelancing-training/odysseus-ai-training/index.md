@@ -108,4 +108,5 @@ Week 4 ends with you launching your marketplace profiles and submitting a real p
 
 4 weeks · $121 one-time. See the [Refund Policy](/legal/refund-policy).
 
-[Ask your mentor](https://t.me/SchoolOfFreelancingTraining)[Technical Docs **](https://github.com/SchoolOfFreelancing/Odysseus-AI-Workspace-Training.git)
+[Enroll Now](https://t.me/SchoolOfFreelancingTraining)[Ask a question](https://wa.me/8801748973769)[Technical Docs **](https://github.com/SchoolOfFreelancing/Odysseus-AI-Workspace-Training.git)
+
