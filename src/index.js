@@ -669,6 +669,19 @@ mx: route3.mx.cloudflare.net
 max_age: 86400
 `;
 
+/*
+ * Keep crawler discovery documents on direct, predictable asset responses.
+ * Explicit content types and GET/HEAD handling avoid content negotiation or
+ * HTML fallback behavior confusing crawlers and inspection tools.
+ */
+const CRAWLER_DOCUMENTS = {
+  "/robots.txt": "text/plain; charset=utf-8",
+  "/ai.txt": "text/plain; charset=utf-8",
+  "/llms.txt": "text/plain; charset=utf-8",
+  "/llms-full.txt": "text/plain; charset=utf-8",
+  "/sitemap.xml": "application/xml; charset=utf-8",
+};
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -704,6 +717,31 @@ export default {
           "Content-Type": "text/plain; charset=utf-8",
           "Cache-Control": "public, max-age=3600",
         },
+      });
+    }
+
+    if (
+      (request.method === "GET" || request.method === "HEAD") &&
+      Object.prototype.hasOwnProperty.call(CRAWLER_DOCUMENTS, url.pathname)
+    ) {
+      const response = await env.ASSETS.fetch(
+        new Request(request.url, {
+          method: request.method,
+          headers: request.headers,
+        })
+      );
+      if (!response.ok) {
+        return response;
+      }
+      const headers = new Headers(response.headers);
+      headers.set("Content-Type", CRAWLER_DOCUMENTS[url.pathname]);
+      headers.set("Access-Control-Allow-Origin", "*");
+      headers.set("X-Content-Type-Options", "nosniff");
+      headers.set("Cache-Control", "public, max-age=300, s-maxage=3600");
+      return new Response(request.method === "HEAD" ? null : response.body, {
+        status: response.status,
+        statusText: response.statusText,
+        headers,
       });
     }
 
