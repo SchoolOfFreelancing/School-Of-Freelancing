@@ -11,7 +11,7 @@ Learn OpenClaw. Build Real-World Projects. Freelance Globally.
 
 ## Summary
 
-Learn OpenClaw AI automation through hands-on, instructor-led freelancing training. Build practical AI agent deployment and automation skills, complete real-world projects, and prepare to offer AI-powered services to global clients on freelance marketplaces.
+Learn OpenClaw AI automation through hands-on, freelancer-led freelancing training. Build practical AI agent deployment and automation skills, complete real-world projects, and prepare to offer AI-powered services to global clients on freelance marketplaces.
 
 ## Key Takeaways
 
@@ -19,7 +19,7 @@ Learn OpenClaw AI automation through hands-on, instructor-led freelancing traini
 | --- | --- |
 | Price: | $129 (One-Time Investment / Lifetime Value). |
 | Duration: | 20 hands-on training sessions across one month. |
-| Format: | 100% Live, instructor-led training, with no pre-recorded videos. |
+| Format: | 100% Live, freelancer-led training, with no pre-recorded videos. |
 | Covers: | Deploy OpenClaw into production to offer freelance services and land clients through Upwork, Guru, Freelancer, LinkedIn, and YouTube. |
 | Best for: | The ultimate OpenClaw Freelancing Training designed to help developers, freelancers, and agency owners master high-demand AI skills and sign premium global clients. |
 
@@ -94,7 +94,7 @@ Stronger habits for configuring, maintaining, and troubleshooting autonomous AI 
 
 ### What is OpenClaw Freelancing Training, and who is it for?
 
-A live, instructor-led 4-week course ($129 one-time) where freelancers and IT professionals learn OpenClaw deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
+A live, freelancer-led 4-week course ($129 one-time) where freelancers and IT professionals learn OpenClaw deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
 
 ### What do I need before I start?
 

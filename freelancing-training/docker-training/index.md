@@ -19,7 +19,7 @@ Comprehensive Docker Freelancing Training designed to take you from a Docker pra
 | --- | --- |
 | Duration: | 20 Hands-on training sessions over one month training. |
 | Price: | $159 (One-Time Investment). |
-| Format: | Live Online, Instructor-Led Hands-On Training with Zero Pre-Recorded Videos. |
+| Format: | Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos. |
 | Covers: | Set up a production Docker and Docker Compose application to offer freelance services and land clients through Upwork, Guru, Freelancer, LinkedIn, and YouTube. |
 | Best for: | Freelancers, sysadmins, and DevOps engineers looking to master Docker and Docker Compose for offer high-demand Docker support service. |
 
@@ -94,7 +94,7 @@ Stronger habits for deploying, troubleshooting, and managing enterprise GitHub i
 
 ### What is Docker Freelancing Training, and who is it for?
 
-A live, instructor-led 4-week course ($159 one-time) where freelancers and IT professionals learn Docker deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
+A live, freelancer-led 4-week course ($159 one-time) where freelancers and IT professionals learn Docker deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
 
 ### What do I need before I start?
 

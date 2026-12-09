@@ -11,7 +11,7 @@ Hire GitLab Installation Support for self-managed server setup, repository migra
 | Aspect | Detail |
 | --- | --- |
 | Turnaround: | 2 Business Days (Fully Tested). |
-| Price | $319 (One-Time Fixed Investment). |
+| Price | $315 (One-Time Fixed Investment). |
 | Format: | Live Remote Support, Worldwide. |
 | Covers: | GitLab Installation Support for secure setup, configuration, troubleshooting, and repository management. |
 | Best for: | Individuals, teams, and businesses requiring secure GitLab self-hosted setup or ongoing repository management support without a full-time hire. |
@@ -21,7 +21,7 @@ Hire GitLab Installation Support for self-managed server setup, repository migra
 
 ### How much does GitLab Installation Support cost, and how does billing work?
 
-GitLab Installation Support is a $319 one-time fixed investment with zero hourly billing surprises or hidden add-ons. You can also book a free 10-minute consultation to confirm your exact scope before starting, and every engagement is backed by our published Refund Policy.
+GitLab Installation Support is a $315 one-time fixed investment with zero hourly billing surprises or hidden add-ons. You can also book a free 10-minute consultation to confirm your exact scope before starting, and every engagement is backed by our published Refund Policy.
 
 ### How fast is GitLab Installation Support delivered, and what do I need to provide?
 

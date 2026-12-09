@@ -11,7 +11,7 @@ Learn Jasmin SMS Gateway. Build Real-World Projects. Freelance Globally.
 
 ## Summary
 
-Master Jasmin SMS Gateway through 100% live, instructor-led hands-on sessions. Build real-world production projects, package your freelance services, and gain the confidence to win global clients on Upwork, Freelancer, Guru, and LinkedIn.
+Master Jasmin SMS Gateway through 100% live, freelancer-led hands-on sessions. Build real-world production projects, package your freelance services, and gain the confidence to win global clients on Upwork, Freelancer, Guru, and LinkedIn.
 
 ## Key Takeaways
 
@@ -19,7 +19,7 @@ Master Jasmin SMS Gateway through 100% live, instructor-led hands-on sessions. B
 | --- | --- |
 | Duration: | 20 Hours of Intensive Training delivered across 2 Weeks. |
 | Price: | $349 (One-Time Investment). |
-| Format: | Live Online, Instructor-Led Hands-On Training based directly on Official Jasmin Documentation. |
+| Format: | Live Online, Freelancer-Led Hands-On Training based directly on Official Jasmin Documentation. |
 | Covers: | Jasmin Core Deployment, SMPP Connectors, HTTP API, Interceptors, AMQP/RabbitMQ Queues, Morouter/Mtrouter Rules, Redis Billing, & Freelance Client Onboarding. |
 | Best for: | Linux Sysadmins, Telecom Engineers, Backend Developers, & Freelancers handling enterprise SMS infrastructure. |
 
@@ -94,7 +94,7 @@ Deliver end-to-end bulk SMS integrations for enterprise clients and monetize you
 
 ### What is Jasmin SMS Gateway Freelancing Training, and who is it for?
 
-A live, instructor-led 4-week course ($349 one-time) where freelancers and IT professionals learn Jasmin SMS Gateway deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
+A live, freelancer-led 4-week course ($349 one-time) where freelancers and IT professionals learn Jasmin SMS Gateway deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
 
 ### What do I need before I start?
 

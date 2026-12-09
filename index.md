@@ -2,7 +2,7 @@
 title: "Linux Freelancing Training & Support | School Of Freelancing"
 author: "Karim (Masum)"
 date: 2026-12-07
-description: "Join live, instructor-led Linux, cloud, VoIP and AI freelancing training, or hire expert technical support for your business worldwide."
+description: "Join live, freelancer-led Linux, cloud, VoIP and AI freelancing training, or hire expert technical support for your business worldwide."
 ---
 
 # Freelancing Training Plus Technical Support
@@ -25,7 +25,7 @@ Become an in-demand Linux System Administrator, build a freelance business, and 
 
 - 90 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
-- Live Online, Instructor-led Training
+- Live Online, Freelancer-Led Training
 - Credential Verification Support
 TRAINING INVESTMENT**Starting at $599**Allocation: 180 Training Hours / 6 Months[View Sessions & Enroll](/freelancing-training/linux-freelancing-training)
 ![Hermes Agent Freelancing Training](/assets/images/hermesagent.webp)
@@ -38,7 +38,7 @@ Build an in-demand freelance career as a Hermes AI Agent Engineer and attract pr
 
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
-- Live Online, Instructor-led Training
+- Live Online, Freelancer-Led Training
 - Credential Verification Support
 TRAINING INVESTMENT**Starting at $149**Allocation: 20 Training Hours / 1 Month[View Sessions & Enroll](/freelancing-training/hermes-agent-training)
 ![Telnyx SMS API Freelancing Training](/assets/images/telnyx.webp)
@@ -51,7 +51,7 @@ Learn how to develop a bulk SMS system using Telnyx SMS API and attract premium 
 
 - 30 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
-- Live Online, Instructor-Led Training
+- Live Online, Freelancer-Led Training
 - Credential Verification Support
 TRAINING INVESTMENT**Starting at $799**Allocation: 30 Training Hours / 1 Month[View Sessions & Enroll](/freelancing-training/telnyx-sms-api-training)
 [View All Training →](/freelancing-training)

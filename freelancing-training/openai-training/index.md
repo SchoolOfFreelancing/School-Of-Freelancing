@@ -11,7 +11,7 @@ Learn OpenAI. Build Real-World Projects. Freelance Globally.
 
 ## Summary
 
-Master OpenAI through 100% live, instructor-led hands-on sessions. Build real-world production projects, package your freelance services, and gain the confidence to win global clients on Upwork, Freelancer, Guru, and LinkedIn.
+Master OpenAI through 100% live, freelancer-led hands-on sessions. Build real-world production projects, package your freelance services, and gain the confidence to win global clients on Upwork, Freelancer, Guru, and LinkedIn.
 
 ## Key Takeaways
 
@@ -19,7 +19,7 @@ Master OpenAI through 100% live, instructor-led hands-on sessions. Build real-wo
 | --- | --- |
 | Duration: | 20 live interactive training sessions completed over 1 month. |
 | Price: | $179 (One-Time Investment). |
-| Format: | Live online, instructor-led interactive training with zero pre-recorded videos. |
+| Format: | Live online, freelancer-led interactive training with zero pre-recorded videos. |
 | Covers: | OpenAI API setup, integration, system prompt engineering, structured outputs (JSON Schema), assistant workflows, function calling, vector embeddings (RAG), fine-tuning, Realtime API, autonomous agents, Upwork/Freelancer/Guru profile services, YouTube proof-of-work videos, and client outreach. |
 | Best for: | AI Engineers, Software Developers, Technical Freelancers, Product Builders, & IT Consultants. |
 | Client acquisition support: | Practical guidance on marketplace profiles, proposals, proof-of-work content, and direct client outreach. Results depend on participation, skills, market demand, and individual effort. |
@@ -95,7 +95,7 @@ Practical client outreach frameworks for pursuing AI engineering contracts and o
 
 ### What is OpenAI Freelancing Training, and who is it for?
 
-A live, instructor-led 4-week course ($179 one-time) where freelancers and IT professionals learn OpenAI deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
+A live, freelancer-led 4-week course ($179 one-time) where freelancers and IT professionals learn OpenAI deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
 
 ### What do I need before I start?
 

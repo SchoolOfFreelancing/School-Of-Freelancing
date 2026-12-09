@@ -11,7 +11,7 @@ Learn Debian Linux. Build Real-World Projects. Freelance Globally.
 
 ## Summary
 
-Master Debian Linux through 100% live, instructor-led hands-on sessions. Build real-world production projects, package your freelance services, and gain the confidence to win global clients on Upwork, Freelancer, Guru, and LinkedIn.
+Master Debian Linux through 100% live, freelancer-led hands-on sessions. Build real-world production projects, package your freelance services, and gain the confidence to win global clients on Upwork, Freelancer, Guru, and LinkedIn.
 
 ## Key Takeaways
 
@@ -19,7 +19,7 @@ Master Debian Linux through 100% live, instructor-led hands-on sessions. Build r
 | --- | --- |
 | Duration: | 20 Hands-on training sessions over one month training. |
 | Price: | $169 (One-Time Investment). |
-| Format: | Live Online, Instructor-Led Hands-On Training with Zero Pre-Recorded Videos. |
+| Format: | Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos. |
 | Covers: | Debian server setup, LEMP stack deployment with domains, LEMP stack error troubleshooting, Vtiger CRM, Odoo ERP & Attendize deployments and troubleshooting, portfolio creation on Upwork, Freelancer.com, and Guru.com, YouTube Proof of Work (PoW) video marketing, and client outreach. |
 | Best for: | Aspiring SysAdmins, Web Developers, Freelancers, DevOps Enthusiasts, IT Support Technicians, & System Integrators. |
 
@@ -94,7 +94,7 @@ Actionable client acquisition strategies to win marketplace projects and land di
 
 ### What is Debian Linux Freelancing Training, and who is it for?
 
-A live, instructor-led 4-week course ($169 one-time) where freelancers and IT professionals learn Debian Linux deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
+A live, freelancer-led 4-week course ($169 one-time) where freelancers and IT professionals learn Debian Linux deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
 
 ### What do I need before I start?
 

@@ -19,7 +19,7 @@ Learn GitHub production setup, migration, version control, CI/CD, & project mana
 | --- | --- |
 | Duration: | 20 Hands-on training sessions over one month training. |
 | Price: | $249 (One-Time Investment). |
-| Format: | Live Online, Instructor-Led Hands-On Training with Zero Pre-Recorded Videos. |
+| Format: | Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos. |
 | Covers: | Set up a production GitHub server to offer freelance services and land clients through Upwork, Guru, Freelancer, LinkedIn, and YouTube. |
 | Best for: | Freelancers, sysadmins, and DevOps engineers looking to master self-hosted GitHub infrastructure and offer high-demand server management services. |
 
@@ -94,7 +94,7 @@ Stronger habits for deploying, troubleshooting, and managing enterprise GitHub i
 
 ### What is GitHub Freelancing Training, and who is it for?
 
-A live, instructor-led 4-week course ($249 one-time) where freelancers and IT professionals learn GitHub deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
+A live, freelancer-led 4-week course ($249 one-time) where freelancers and IT professionals learn GitHub deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
 
 ### What do I need before I start?
 

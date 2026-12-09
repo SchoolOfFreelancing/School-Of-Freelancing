@@ -11,7 +11,7 @@ Learn Claude AI. Build Real-World Projects. Freelance Globally.
 
 ## Summary
 
-Master Claude AI through 100% live, instructor-led hands-on sessions. Build real-world production projects, package your freelance services, and gain the confidence to win global clients on Upwork, Freelancer, Guru, and LinkedIn.
+Master Claude AI through 100% live, freelancer-led hands-on sessions. Build real-world production projects, package your freelance services, and gain the confidence to win global clients on Upwork, Freelancer, Guru, and LinkedIn.
 
 ## Key Takeaways
 
@@ -19,7 +19,7 @@ Master Claude AI through 100% live, instructor-led hands-on sessions. Build real
 | --- | --- |
 | Duration: | 20 Live interactive training sessions completed over 1 Month. |
 | Price: | $185 (One-Time Investment). |
-| Format: | Live Online, Instructor-Led Interactive Training with Zero Pre-Recorded Videos. |
+| Format: | Live Online, Freelancer-Led Interactive Training with Zero Pre-Recorded Videos. |
 | Covers: | Anthropic Messages API setup, XML Tag Prompting, Tool Use, Computer Use Agents, Extended Thinking Mode, Vision API, RAG Architecture, Multi-Agent Orchestration, Upwork/Freelancer/Guru profile setup, YouTube Proof of work (PoW) videos, and Client Outreach. |
 | Best for: | AI Engineers, Software Developers, Technical Freelancers, Automation Experts, & IT Consultants. |
 
@@ -94,7 +94,7 @@ Proven proposal strategies and direct outreach tactics to secure high-paying AI 
 
 ### What is Claude AI Freelancing Training, and who is it for?
 
-A live, instructor-led 4-week course ($185 one-time) where freelancers and IT professionals learn Claude AI deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
+A live, freelancer-led 4-week course ($185 one-time) where freelancers and IT professionals learn Claude AI deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
 
 ### What do I need before I start?
 

@@ -30,7 +30,7 @@ Hire Hummingbot experts support to fix installation, dependencies, API, configur
 - API Integration, Strategy & Bug Fixing
 - Post-installation Hummingbot Support
 Support Investment**$999Flat Rate**
-Delivery: 3-5 Business Days (Fully Tested)[View Support Details](/client-support/hummingbot-installation-support)
+Delivery: 5-6 Business Days (Fully Tested)[View Support Details](/client-support/hummingbot-installation-support)
 
 ## [Voice AI Agent Setup](/client-support/voice-ai-agent-setup)
 
@@ -44,7 +44,7 @@ Hire Voice AI Agent experts for Vapi, STT, LLM, TTS, telephony, API integration,
 - Advanced Function Calling Configurations
 - Detailed Analytics & Call Analytics Setup
 Support Investment**$569Flat Rate**
-Delivery: 3-5 Business Days (Fully Tested)[View Support Details](/client-support/voice-ai-agent-setup)![Linux Server Support](/assets/images/linux.svg)
+Delivery: 4-5 Business Days (Fully Tested)[View Support Details](/client-support/voice-ai-agent-setup)![Linux Server Support](/assets/images/linux.svg)
 
 ## [Linux Server Support](/client-support/linux-server-support)
 

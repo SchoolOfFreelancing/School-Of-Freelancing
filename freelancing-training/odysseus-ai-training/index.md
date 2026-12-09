@@ -19,7 +19,7 @@ Learn Odysseus AI for real-world freelancing, including AI agent setup, automati
 | --- | --- |
 | Price: | $121 (One-Time Investment / Lifetime Value). |
 | Duration: | 20 Hands-on intensive sessions across 2 weeks. |
-| Format: | 100% Live, Instructor-Led Training — No Pre-Recorded Videos. |
+| Format: | 100% Live, Freelancer-Led Training — No Pre-Recorded Videos. |
 | Covers: | Production deployment of a Self-Hosted AI Workspace; strategies to secure premium clients on Upwork, Freelancer, Guru, LinkedIn, and YouTube. |
 | Best for: | Aspiring freelancers and IT pros looking to master privacy-first, self-hosted AI infrastructure and build a high-income freelance business. |
 
@@ -94,7 +94,7 @@ Production-grade habits for server hardening, routine maintenance, and workspace
 
 ### What is Odysseus AI Training, and who is it for?
 
-A live, instructor-led 4-week course ($121 one-time) where freelancers and IT professionals learn Odysseus AI deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
+A live, freelancer-led 4-week course ($121 one-time) where freelancers and IT professionals learn Odysseus AI deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
 
 ### What do I need before I start?
 

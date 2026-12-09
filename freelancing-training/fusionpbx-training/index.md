@@ -19,7 +19,7 @@ Learn FusionPBX VoIP deployment, advanced configuration, and call-routing setup,
 | --- | --- |
 | Duration: | 20 Hands-on training sessions over one month training. |
 | Price: | $519 (One-Time Investment). |
-| Format: | Live Online, Instructor-Led Hands-On Training with Zero Pre-Recorded Videos. |
+| Format: | Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos. |
 | Covers: | Learn FusionPBX VoIP deployment, advanced configuration, and call routing, then build a profitable freelance service. |
 | Best for: | VoIP Service Providers, Linux System Administrators & DevOps Engineers, Call Centers & Telemarketing Operations, Managed Service Providers, Enterprise & Large Organizations. |
 
@@ -94,7 +94,7 @@ Stronger habits for deploying, troubleshooting, and managing FusionPBX VoIP infr
 
 ### What is FusionPBX Freelancing Training, and who is it for?
 
-A live, instructor-led 4-week course ($519 one-time) where freelancers and IT professionals learn FusionPBX deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
+A live, freelancer-led 4-week course ($519 one-time) where freelancers and IT professionals learn FusionPBX deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
 
 ### What do I need before I start?
 

@@ -19,7 +19,7 @@ Learn to deploy LocalAI, run private AI models, build real-world projects, and o
 | --- | --- |
 | Price: | $111 USD, one-time fee for all 20 live sessions. |
 | Duration: | 4 weeks: 20 hands-on live sessions (5 per week). |
-| Format: | 100% Live, Instructor-Led Online Training — No Pre-Recorded Videos. |
+| Format: | 100% Live, Freelancer-Led Online Training — No Pre-Recorded Videos. |
 | Learning path: | Week 1 **:** Learn → Week 2 **:** Build → Week 3 **:** Package → Week 4 **:** Earn (Marketplace launch, first proposal and outreach). |
 | Covers: | Deploying LocalAI into production to offer freelance services and land clients on Upwork, Guru, Freelancer, and LinkedIn. |
 | Best for: | Freelancers and IT professionals who want to specialize in privacy-focused, self-hosted AI deployments and launch a freelance career around them. |
@@ -103,7 +103,7 @@ Stronger habits for deploying, troubleshooting, and reviewing LocalAI projects
 
 ### What is LocalAI Training, and who is it for?
 
-A live, instructor-led 4-week course (20 sessions, $111 one-time) where freelancers and IT professionals learn to deploy LocalAI, a self-hosted AI server, on their own Linux server and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum), at Beginner to Intermediate level.
+A live, freelancer-led 4-week course (20 sessions, $111 one-time) where freelancers and IT professionals learn to deploy LocalAI, a self-hosted AI server, on their own Linux server and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum), at Beginner to Intermediate level.
 
 ### What do I need before I start, and do I need a GPU?
 

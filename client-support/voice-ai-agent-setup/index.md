@@ -10,7 +10,7 @@ Hire Voice AI Agent experts for Vapi, STT, LLM, TTS, SIP telephony, custom funct
 
 | Aspect | Detail |
 | --- | --- |
-| Turnaround: | 3-5 Business Days (Fully Tested). |
+| Turnaround: | 4-5 Business Days (Fully Tested). |
 | Price | $569 (One-Time Fixed Investment). |
 | Format: | Live Remote Support, Worldwide. |
 | Covers: | Comprehensive Vapi AI voice agent setup, webhook routing, custom function calling, telephony/SIP integrations, and system troubleshooting. |
@@ -25,7 +25,7 @@ Voice AI Agent Setup is a $569 one-time fixed investment with zero hourly billin
 
 ### How fast is Voice AI Agent Setup delivered, and what do I need to provide?
 
-Most Voice AI Agent Setup engagements are completed, tested, and verified in production within 3-5 Business Days (Fully Tested) via secure live remote access. To get started, you only need to provide Vapi dashboard access, telephony provider credentials (e.g. Twilio/Telnyx SIP), and API specifications for required tool calls or webhooks.
+Most Voice AI Agent Setup engagements are completed, tested, and verified in production within 4-5 Business Days (Fully Tested) via secure live remote access. To get started, you only need to provide Vapi dashboard access, telephony provider credentials (e.g. Twilio/Telnyx SIP), and API specifications for required tool calls or webhooks.
 
 ### What is covered in Voice AI Agent Setup, and what production deliverables do I receive?
 

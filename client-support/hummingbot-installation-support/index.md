@@ -10,7 +10,7 @@ Hire Hummingbot Installation Support for Linux server configuration, API exchang
 
 | Aspect | Detail |
 | --- | --- |
-| Turnaround: | 3-5 Business Days (Fully Tested). |
+| Turnaround: | 5-6 Business Days (Fully Tested). |
 | Price | $999 (One-Time Fixed Investment). |
 | Format: | Live Remote Support, Worldwide. |
 | Covers: | Hummingbot ecosystem full installation using tailscale, secure exchange API connectivity, Telegram bot alerts, and liquidity mining/arbitrage strategy config. |
@@ -25,7 +25,7 @@ Hummingbot Installation Support is a $999 one-time fixed investment with zero ho
 
 ### How fast is Hummingbot Installation Support delivered, and what do I need to provide?
 
-Most Hummingbot Installation Support engagements are completed, tested, and verified in production within 3-5 Business Days (Fully Tested) via secure live remote access. To get started, you only need to provide Linux server from DigitalOcean, sub domains, and along with exchange API keys configured with appropriate trading permissions.
+Most Hummingbot Installation Support engagements are completed, tested, and verified in production within 5-6 Business Days (Fully Tested) via secure live remote access. To get started, you only need to provide Linux server from DigitalOcean, sub domains, and along with exchange API keys configured with appropriate trading permissions.
 
 ### What is covered in Hummingbot Installation Support, and what production deliverables do I receive?
 

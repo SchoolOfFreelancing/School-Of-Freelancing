@@ -19,7 +19,7 @@ Learn GOautodial call center deployment, predictive dialer setup, Asterisk/VICId
 | --- | --- |
 | Duration: | 20 Hands-on training sessions over one month training. |
 | Price: | $549 (One-Time Investment). |
-| Format: | Live Online, Instructor-Led Hands-On Training with Zero Pre-Recorded Videos. |
+| Format: | Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos. |
 | Covers: | Learn GOautodial call center deployment, predictive dialer setup, carrier trunking, and WebRTC agent portal configuration, then build a profitable freelance service. |
 | Best for: | Call Center Owners & Managers, Linux System Administrators & DevOps Engineers, Telemarketing & Outbound Sales Operations, Managed Service Providers, Enterprise Contact Centers. |
 
@@ -94,7 +94,7 @@ Stronger habits for deploying, troubleshooting, and managing GOautodial contact 
 
 ### What is GOautodial Freelancing Training, and who is it for?
 
-A live, instructor-led 4-week course ($549 one-time) where freelancers and IT professionals learn GOautodial deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
+A live, freelancer-led 4-week course ($549 one-time) where freelancers and IT professionals learn GOautodial deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
 
 ### What do I need before I start?
 

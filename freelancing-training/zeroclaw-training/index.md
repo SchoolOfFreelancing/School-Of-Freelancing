@@ -19,7 +19,7 @@ Learn ZeroClaw deployment, configure autonomous AI agents, build real-world proj
 | --- | --- |
 | Price: | $115 (One-Time Investment / Lifetime Value). |
 | Duration: | 20 Hands-on intensive sessions across 2 weeks. |
-| Format: | 100% Live, Instructor-Led Training — No Pre-Recorded Videos. |
+| Format: | 100% Live, Freelancer-Led Training — No Pre-Recorded Videos. |
 | Covers: | Deploy ZeroClaw into production to offer freelance services and land clients through Upwork, Guru, Freelancer, LinkedIn, and YouTube. |
 | Best for: | Freelancers and IT professionals who want to specialize in high-performance ZeroClaw deployments and launch a freelance career around them. |
 
@@ -94,7 +94,7 @@ Stronger habits for deploying, troubleshooting, and managing ZeroClaw projects
 
 ### What is ZeroClaw Freelancing Training, and who is it for?
 
-A live, instructor-led 4-week course ($115 one-time) where freelancers and IT professionals learn ZeroClaw deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
+A live, freelancer-led 4-week course ($115 one-time) where freelancers and IT professionals learn ZeroClaw deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
 
 ### What do I need before I start?
 

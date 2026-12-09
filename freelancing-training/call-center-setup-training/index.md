@@ -11,7 +11,7 @@ Learn Call Center Setup. Build Real-World Projects. Freelance Globally.
 
 ## Summary
 
-Master Call Center Setup through 100% live, instructor-led hands-on sessions. Build real-world production projects, package your freelance services, and gain the confidence to win global clients on Upwork, Freelancer, Guru, and LinkedIn.
+Master Call Center Setup through 100% live, freelancer-led hands-on sessions. Build real-world production projects, package your freelance services, and gain the confidence to win global clients on Upwork, Freelancer, Guru, and LinkedIn.
 
 ## Key Takeaways
 
@@ -19,7 +19,7 @@ Master Call Center Setup through 100% live, instructor-led hands-on sessions. Bu
 | --- | --- |
 | Duration: | 20 Hands-on training sessions over one month training. |
 | Price: | $611 (One-Time Investment). |
-| Format: | Live Online, Instructor-Led Hands-On Training with Zero Pre-Recorded Videos. |
+| Format: | Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos. |
 | Covers: | Learn end-to-end call center architecture, auto-dialer engines, WebRTC agent portals, SIP trunking, call recording compliance, and client acquisition on freelance marketplaces. |
 | Best for: | Call Center Managers & BPO Owners, Telephony Engineers, Linux Administrators, DevOps Professionals, IT Consultants & MSPs. |
 
@@ -94,7 +94,7 @@ Proven techniques for onboarding call center clients, securing retainer contract
 
 ### What is Call Center Setup Freelancing Training, and who is it for?
 
-A live, instructor-led 4-week course ($611 one-time) where freelancers and IT professionals learn Call Center Setup deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
+A live, freelancer-led 4-week course ($611 one-time) where freelancers and IT professionals learn Call Center Setup deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
 
 ### What do I need before I start?
 

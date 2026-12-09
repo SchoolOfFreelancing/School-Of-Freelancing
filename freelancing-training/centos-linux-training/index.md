@@ -11,7 +11,7 @@ Learn CentOS Linux. Build Real-World Projects. Freelance Globally.
 
 ## Summary
 
-Master CentOS Linux through 100% live, instructor-led hands-on sessions. Build real-world production projects, package your freelance services, and gain the confidence to win global clients on Upwork, Freelancer, Guru, and LinkedIn.
+Master CentOS Linux through 100% live, freelancer-led hands-on sessions. Build real-world production projects, package your freelance services, and gain the confidence to win global clients on Upwork, Freelancer, Guru, and LinkedIn.
 
 ## Key Takeaways
 
@@ -19,7 +19,7 @@ Master CentOS Linux through 100% live, instructor-led hands-on sessions. Build r
 | --- | --- |
 | Duration: | 20 Hands-on training sessions over one month training. |
 | Price: | $181 (One-Time Investment). |
-| Format: | Live Online, Instructor-Led Hands-On Training with Zero Pre-Recorded Videos. |
+| Format: | Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos. |
 | Covers: | CentOS server setup, LEMP/LAMP stack deployment with custom domains, Python Django SSL integration, Apache Hadoop cluster setup, MEAN stack, Next.js deployments, error troubleshooting, portfolio publishing (Upwork, Freelancer.com, Guru.com), YouTube Proof of Work (PoW) video marketing, and client outreach. |
 | Best for: | Aspiring SysAdmins, Web Developers, Freelancers, DevOps Enthusiasts, Data Engineers, & IT Support Technicians. |
 
@@ -94,7 +94,7 @@ Actionable marketing and client acquisition strategies to land marketplace proje
 
 ### What is CentOS Linux Freelancing Training, and who is it for?
 
-A live, instructor-led 4-week course ($181 one-time) where freelancers and IT professionals learn CentOS Linux deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
+A live, freelancer-led 4-week course ($181 one-time) where freelancers and IT professionals learn CentOS Linux deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
 
 ### What do I need before I start?
 

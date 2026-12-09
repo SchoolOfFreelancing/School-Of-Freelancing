@@ -23,7 +23,7 @@ Become an in-demand Linux System Administrator, build a freelance business, and 
 
 - 90 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
-- Live Online, Instructor-led Training
+- Live Online, Freelancer-Led Training
 - Credential Verification Support
 TRAINING INVESTMENT**Starting at $599**
 Allocation: 180 Training Hours / 6 Months
@@ -37,7 +37,7 @@ Build an in-demand freelance career as a Hermes AI Agent Engineer and attract pr
 
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
-- Live Online, Instructor-led Training
+- Live Online, Freelancer-Led Training
 - Credential Verification Support
 TRAINING INVESTMENT**
 Starting at $149**
@@ -52,7 +52,7 @@ Learn how to develop a bulk SMS system using Telnyx SMS API and attract premium 
 
 - 30 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
-- Live Online, Instructor-Led Training
+- Live Online, Freelancer-Led Training
 - Credential Verification Support
 TRAINING INVESTMENT**
 Starting at $799**
@@ -67,7 +67,7 @@ Set up Odysseus on Linux, optimize AI synergy, and build service portfolios acro
 
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
-- Live Online, Instructor-Led Training
+- Live Online, Freelancer-Led Training
 - Service Portfolio Development
 - Credential Verification Support
 TRAINING INVESTMENT**
@@ -82,7 +82,7 @@ Learn to deploy OpenClaw Linux servers for AI agents, build your service portfol
 
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
-- Live Online, Instructor-Led Training
+- Live Online, Freelancer-Led Training
 - Credential Verification Support
 TRAINING INVESTMENT**
 Starting at $129**
@@ -96,7 +96,7 @@ Deploy LocalAI on your own server, run private AI models, and win freelance clie
 
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
-- Live Online, Instructor-Led Training
+- Live Online, Freelancer-Led Training
 - Service Portfolio Development
 - Credential Verification Support
 TRAINING INVESTMENT**
@@ -111,7 +111,7 @@ A hands-on training covering ZeroClaw fundamentals, production deployment, and b
 
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
-- Live Online, Instructor-Led Training
+- Live Online, Freelancer-Led Training
 - Service Portfolio Development
 - Credential Verification Support
 TRAINING INVESTMENT**
@@ -126,7 +126,7 @@ Learn GitLab production setup, migration, version control, CI/CD, & project mana
 
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
-- Live Online, Instructor-Led Training
+- Live Online, Freelancer-Led Training
 - Credential Verification Support
 TRAINING INVESTMENT**
 Starting at $239**
@@ -140,7 +140,7 @@ Learn GitHub Enterprise Server deployment, Actions CI/CD, migration, and buildin
 
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
-- Live Online, Instructor-Led Training
+- Live Online, Freelancer-Led Training
 - Credential Verification Support
 TRAINING INVESTMENT**
 Starting at $249**
@@ -154,7 +154,7 @@ Hands-on Docker training covering three production deployments, building a freel
 
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
-- Live Online, Instructor-Led Training
+- Live Online, Freelancer-Led Training
 - Credential Verification Support
 TRAINING INVESTMENT**
 Starting at $159**
@@ -168,7 +168,7 @@ Learn FusionPBX VoIP deployment, advanced configuration, and call routing, then 
 
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
-- Live Online, Instructor-Led Training
+- Live Online, Freelancer-Led Training
 - Credential Verification Support
 TRAINING INVESTMENT**
 Starting at $519**
@@ -182,7 +182,7 @@ Learn GOautodial Freelancing Training for VoIP setup, call testing, freelance po
 
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
-- Live Online, Instructor-Led Training
+- Live Online, Freelancer-Led Training
 - Credential Verification Support
 TRAINING INVESTMENT**
 Starting at $549**
@@ -196,7 +196,7 @@ Learn enterprise call center setup, for SIP trunking, IVR, predictive dialers, a
 
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
-- Live Online, Instructor-Led Training
+- Live Online, Freelancer-Led Training
 - Credential Verification Support
 TRAINING INVESTMENT**
 Starting at $611**
@@ -210,7 +210,7 @@ Learn Ubuntu Linux: setup web servers, CRMs & harden security. Build a portfolio
 
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
-- Live Online, Instructor-Led Training
+- Live Online, Freelancer-Led Training
 - Credential Verification Support
 TRAINING INVESTMENT**
 Starting at $165**
@@ -224,7 +224,7 @@ Learn Debian Linux admin: Set up LEMP, deploy Vtiger/Odoo/Attendize, fix errors,
 
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
-- Live Online, Instructor-Led Training
+- Live Online, Freelancer-Led Training
 - Credential Verification Support
 TRAINING INVESTMENT**
 Starting at $169**
@@ -238,7 +238,7 @@ Learn CentOS Linux admin — set up LEMP stacks, deploy Django, Hadoop, MEAN, Ne
 
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
-- Live Online, Instructor-Led Training
+- Live Online, Freelancer-Led Training
 - Credential Verification Support
 TRAINING INVESTMENT**
 Starting at $181**
@@ -252,7 +252,7 @@ OpenAI Developer Training: Build real-world AI applications, then find and apply
 
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
-- Live Online, Instructor-Led Training
+- Live Online, Freelancer-Led Training
 - Credential Verification Support
 TRAINING INVESTMENT**
 Starting at $179**
@@ -266,7 +266,7 @@ Learn Claude API & AI agent engineering — prompt engineering, tool use, RAG, a
 
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
-- Live Online, Instructor-Led Training
+- Live Online, Freelancer-Led Training
 - Credential Verification Support
 TRAINING INVESTMENT**
 Starting at $185**
@@ -280,7 +280,7 @@ Learn Twilio SMS API setup, integration, automation, troubleshooting, and real-w
 
 - 30 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
-- Live Online, Instructor-Led Training
+- Live Online, Freelancer-Led Training
 - Credential Verification Support
 TRAINING INVESTMENT**
 Starting at $811**
@@ -294,7 +294,7 @@ Learn Jasmin SMS Gateway — deploy bulk SMS on Ubuntu, integrate SMPP/HTTP APIs
 
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
-- Live Online, Instructor-Led Training
+- Live Online, Freelancer-Led Training
 - Credential Verification Support
 TRAINING INVESTMENT**
 Starting at $349**
@@ -308,7 +308,7 @@ Build bulk SMS systems with SMS APIs — automate CSV messaging, deploy producti
 
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
-- Live Online, Instructor-Led Training
+- Live Online, Freelancer-Led Training
 - Credential Verification Support
 TRAINING INVESTMENT**
 Starting at $849**

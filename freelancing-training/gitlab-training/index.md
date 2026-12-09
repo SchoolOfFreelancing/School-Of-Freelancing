@@ -19,7 +19,7 @@ GitLab freelancing training teaches learners to install, configure, secure and m
 | --- | --- |
 | Price: | $239 (One-Time Investment / Lifetime Value). |
 | Duration: | 20 Hands-on intensive sessions across one month. |
-| Format: | 100% Live, instructor-led training, with no pre-recorded videos. |
+| Format: | 100% Live, freelancer-led training, with no pre-recorded videos. |
 | Covers: | Set up a production GitLab server to offer freelance services and land clients through Upwork, Guru, Freelancer, LinkedIn, and YouTube. |
 | Best for: | The ultimate GitLab freelancing training designed to help developers, freelancers, and sysadmins master high-demand DevOps skills and sign premium global clients. |
 
@@ -94,7 +94,7 @@ Stronger habits for deploying, troubleshooting, and managing enterprise GitLab.
 
 ### What is GitLab Training for Freelancers, and who is it for?
 
-A live, instructor-led 4-week course ($239 one-time) where freelancers and IT professionals learn GitLab deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
+A live, freelancer-led 4-week course ($239 one-time) where freelancers and IT professionals learn GitLab deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).
 
 ### What do I need before I start?
 
