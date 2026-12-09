@@ -23,7 +23,7 @@ Learners follow live instruction, work through practical exercises and complete 
 
 Completion is based on educational participation and assessed work, not on obtaining customers, sending a particular volume of messages, winning freelance projects or earning income.
 
-School Of Freelancing does not guarantee employment, clients, projects or earnings.
+Students who complete training and work hard can use their skills to pursue employment and freelance opportunities.
 
 ## Enrollment
 

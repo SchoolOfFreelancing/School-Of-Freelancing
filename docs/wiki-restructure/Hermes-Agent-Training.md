@@ -21,7 +21,7 @@ Learners participate in live sessions, configure and test the relevant environme
 
 ## Educational completion and outcomes
 
-Completion is based on the program's educational requirements and submitted work. Training does not guarantee employment, clients, freelance projects, marketplace awards or income.
+Completion is based on the program's educational requirements and submitted work. Students who complete training and work hard can use their skills to pursue employment and freelance opportunities.
 
 ## Enrollment
 

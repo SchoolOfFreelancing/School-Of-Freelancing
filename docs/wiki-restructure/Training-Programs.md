@@ -14,7 +14,7 @@ The public catalogue describes the programs as:
 - Practical work focused on deploying, configuring, integrating and troubleshooting real systems.
 - Credential-verification support where listed; service-portfolio development where listed.
 
-Training is educational. **No program guarantees employment, clients, freelance projects, marketplace awards or income.** Students are responsible for their own marketplace accounts, applications, bids/connects, client communication and business decisions. Any third-party hosting, domain, API, carrier, software or marketplace costs are separate unless the written enrollment offer expressly says otherwise.
+Training is educational and develops practical technical and freelancing skills. Students who complete training and work hard can use these skills to pursue employment and freelance opportunities. Students are responsible for their own marketplace accounts, applications, bids/connects, client communication and business decisions. Any third-party hosting, domain, API, carrier, software or marketplace costs are separate unless the written enrollment offer expressly says otherwise.
 
 ## Complete program catalogue — 21 programs
 

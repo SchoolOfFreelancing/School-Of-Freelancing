@@ -100,9 +100,9 @@ A live, instructor-led 4-week course ($165 one-time) where freelancers and IT pr
 
 You need a Linux VPS or required lab environment, a domain or subdomain where applicable, and verified Upwork, Freelancer or Guru profiles. See the [Training Rules](/legal/training-rules).
 
-### How does the course take me to my first earning, and are clients guaranteed?
+### How does the course help me prepare for freelance work?
 
-Week 4 ends with you launching your marketplace profiles and submitting a real proposal and LinkedIn outreach message reviewed live. Clients are never guaranteed — results depend on consistent attendance, completed labs, and active outreach. Ask your mentor on [Telegram](https://t.me/SchoolOfFreelancingTraining) or read the [Refund Policy](/legal/refund-policy) before enrolling.
+Week 4 ends with you launching your marketplace profiles and submitting a real proposal and LinkedIn outreach message reviewed live. The course includes practical training, portfolio work and guided outreach practice. Students who complete training and work hard can use these skills to pursue freelance opportunities; outcomes depend on individual skills and market conditions. Ask your mentor on [Telegram](https://t.me/SchoolOfFreelancingTraining) or read the [Refund Policy](/legal/refund-policy) before enrolling.
 
 ## Secure Your Seat Now
 

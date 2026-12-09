@@ -41,7 +41,7 @@ These Training Rules ("Ground Rules") apply to everyone enrolled in School Of Fr
 ## 6. Scope of Mentor Support
 
 - Mentors provide educational guidance, technical feedback, practical exercises, and career-development advice to help trainees develop Linux system administration and freelancing skills.
-- Training and mentorship do not guarantee employment, clients, project awards, or income. Freelancing outcomes depend on individual skills, effort, market conditions, and client decisions.
+- School Of Freelancing provides practical, instructor-led training to help participants develop technical and freelancing skills. Students who complete training and work hard can use these skills to pursue jobs and freelance opportunities. Career outcomes depend on personal skills, effort, experience, market demand, and other external factors.
 - Trainees remain responsible for communicating with their clients, managing client access, and completing their own project delivery. Mentors provide guidance, not substitute project work.
 - Mentor support is limited to the agreed training scope. Personal or unrelated office tasks are outside that scope.
 
@@ -52,7 +52,7 @@ These Training Rules ("Ground Rules") apply to everyone enrolled in School Of Fr
 
 ## 8. Freelancing During Training
 
-The training focuses on structured learning, practical Linux system administration, professional skills, and preparation for freelance technical work. Trainees may explore freelancing opportunities during or after training. However, the availability of clients, projects, and income is not guaranteed and is not a condition for continuing or completing the training.
+The training focuses on structured learning, practical Linux system administration, professional skills, and preparation for freelance technical work. Trainees may explore freelancing opportunities during or after training. Students who complete training and work hard can use their skills to pursue jobs and freelance opportunities. Career outcomes depend on personal skills, effort, experience, market demand, and other external factors; income is not a condition for continuing or completing the training.
 
 ## 9. Behavior & Security
 

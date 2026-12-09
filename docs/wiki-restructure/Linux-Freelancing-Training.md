@@ -38,7 +38,7 @@ The detailed session-by-session syllabus should be taken from the current offici
 
 Completion is determined by the published learning requirements, participation and assessed training work. It is not conditional on obtaining a client, winning a freelance project, receiving marketplace approval or earning income.
 
-School Of Freelancing provides educational guidance. It does not guarantee employment, clients, projects or earnings.
+School Of Freelancing provides practical educational guidance. Students who complete training and work hard can use their skills to pursue jobs and freelance opportunities.
 
 ## Before enrollment
 

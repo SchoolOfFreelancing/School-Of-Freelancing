@@ -44,7 +44,7 @@ We use cookies and similar technologies to remember preferences, understand site
 
 ## 8. Data Security
 
-We use reasonable technical and organizational measures to protect your information. However, no method of transmission or storage is completely secure, and we cannot guarantee absolute security.
+We use reasonable technical and organizational measures to protect your information. However, no method of transmission or storage is completely secure, and absolute security cannot be assured.
 
 ## 9. Data Retention
 

@@ -166,7 +166,7 @@ The homepage also provides prominent calls to action:
 - Keep all 21 training programs and all 24 client-support services linked to their exact detail-page URLs.
 - When the website adds, removes, renames or moves a menu item or catalogue page, update this file, the relevant catalogue index, and the Wiki Home/README links in the same change.
 - Use the live page for current prices, availability, course schedules, service features and delivery estimates. Treat copied catalogue details as dated snapshots.
-- The owner's confirmed policy decisions take precedence over stale search snippets or old copies: no first-income or guaranteed-income promises, and dedicated native Linux is required for Linux system administration training.
+- Current policy is that students who complete training and work hard can use their skills to pursue jobs and freelance opportunities; dedicated native Linux is required for Linux system administration training.
 - This document describes the website navigation. It does not claim that repository Markdown has been published to the separate GitHub Wiki.
 
 **Sources inspected:** repository `index.html`, `freelancing-training/index.html`, `client-support/index.html`, `resource-center/index.html` and `sitemap.xml`, all on the repository's `master` branch, reviewed 7 December 2026.

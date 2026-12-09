@@ -5,7 +5,7 @@ This directory contains the structured content source for the School Of Freelanc
 ## Confirmed owner decisions
 
 - Replace outdated policies rather than preserve legacy wording.
-- Remove all first-income and guaranteed-income policies.
+- Explain that students who complete training and work hard can use their skills to pursue jobs and freelance opportunities, with outcomes shaped by their skills, effort, experience and market demand.
 - Do not promise employment, client acquisition, freelance projects, marketplace awards or earnings.
 - Require a dedicated native Linux installation on the trainee's physical computer for Linux system administration training. VM, WSL and container environments are supplementary only when approved.
 

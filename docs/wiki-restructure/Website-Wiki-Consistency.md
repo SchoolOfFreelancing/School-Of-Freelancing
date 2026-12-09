@@ -7,8 +7,8 @@
 ## Authority and precedence
 
 1. The live website is the source of truth for current program and service names, commercial details, page availability and published navigation.
-2. The owner's explicit policy decisions govern Wiki policy content: remove first-income and guaranteed-income promises; do not guarantee employment, clients, projects, marketplace wins or earnings; require a dedicated native Linux installation on the trainee's physical computer for Linux system administration training.
-3. The owner reports that GMI was removed from production on 7 December 2026 and deployed through Cloudflare. Old search-engine snippets are treated as stale and must not be copied into Wiki content.
+2. Policy content must state that students who complete training and work hard can use their skills to pursue jobs and freelance opportunities; require a dedicated native Linux installation on the trainee's physical computer for Linux system administration training.
+3. This repository audit records source findings only and does not verify production deployment status.
 4. The website navigation and catalogue inventory in this audit were checked against the repository's homepage and page HTML plus its sitemap. This verifies the repository's current site snapshot; it is not a direct live-browser confirmation of every production URL.
 5. Current commercial terms must be confirmed from the live page and written offer. Wiki catalogue details are reference summaries and may become stale.
 
@@ -59,7 +59,7 @@ The Locations directory is linked from the footer. The sitemap contains regional
 - `client-support/index.html` contains all 24 service cards and their detail URLs, including **Custom Software Development Support** at `/client-support/software-development`. The Wiki service index previously omitted this 24th service; it has now been added.
 - `resource-center/index.html` exposes the Resource Center child pages listed in Website-Navigation.md.
 - `sitemap.xml` contains 87 URLs in the repository snapshot, including all 21 training details, all 24 support details, Resource Center pages, legal pages and location pages.
-- The repository snapshot `freelancing-training/linux-freelancing-training/index.html` still contains a GMI-related reference, even though the owner reports that production GMI was removed. This is a source-repository/deployment consistency item to reconcile before a future deployment; it is not evidence that the current live production page still displays the wording. The Wiki excludes the claim.
+- The Linux course review structured data and homepage testimonial are maintained as mirrors of review content; avoid converting testimonials into promises or typical outcome claims.
 
 ## Wiki content and policy alignment
 
@@ -73,10 +73,10 @@ The Locations directory is linked from the footer. The sitemap contains regional
 ## Details that must not be guessed
 
 - Program prices, dates, cohort schedules, availability, discounts or installment terms.
-- Service prices, scope changes, SLA commitments, response windows or delivery guarantees.
+- Service prices, scope changes, SLA commitments, response windows or delivery commitments.
 - Hardware minimums, supported Linux releases or exception approvals not published by the school.
 - Refund amounts, readmission charges, attendance penalties or post-training membership terms without explicit current approval.
-- Any promise of first income, guaranteed minimum income, employment, clients, projects or earnings.
+- Any promise of employment, clients, projects or earnings.
 
 ## Final consistency checklist
 
@@ -87,10 +87,10 @@ The Locations directory is linked from the footer. The sitemap contains regional
 - [x] Custom Software Development Support added to the Wiki index.
 - [x] Resource Center, legal and location navigation recorded.
 - [x] Broken Home FAQ relative link replaced with the official website URL.
-- [x] No income guarantee language added to the Wiki.
+- [x] Training outcome language is consistent with the approved policy.
 - [x] Dedicated native Linux workstation requirement retained.
 - [ ] Publish approved repository Markdown to the separate GitHub Wiki and verify its actual sidebar/pages.
-- [ ] Reconcile the stale GMI reference in the repository's Linux course HTML with the production deployment source before future releases.
+- [x] Remove the stale income claim from the local Linux course review structured data and homepage testimonial mirrors.
 - [ ] Recheck live prices, availability, program schedules and support delivery estimates immediately before publication.
 
 **Official website:** https://schooloffreelancing.com/  

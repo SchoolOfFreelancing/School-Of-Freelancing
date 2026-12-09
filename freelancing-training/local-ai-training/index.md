@@ -109,9 +109,9 @@ A live, instructor-led 4-week course (20 sessions, $111 one-time) where freelanc
 
 You need an Ubuntu Linux server, any domain or subdomain, and verified Upwork, Freelancer or Guru profiles. No GPU is required: the course uses quantized GGUF models and teaches you to size them to your server. See the [Training Rules](/legal/training-rules). Need done-for-you deployment instead? Explore our [LocalAI Setup Support](/client-support/localai-setup-support) service.
 
-### How does the course take me to my first earning, and are clients guaranteed?
+### How does the course help me prepare for freelance work?
 
-Week 1 deploys LocalAI, Week 2 runs private models, Week 3 secures multimodal services, and Week 4 delivers a client-ready project, launches your profiles and sends your first proposal for live review. Clients and earnings are not guaranteed. Ask your mentor on [Telegram](https://t.me/SchoolOfFreelancingTraining) or read the [Refund Policy](/legal/refund-policy) before enrolling.
+Week 1 deploys LocalAI, Week 2 runs private models, Week 3 secures multimodal services, and Week 4 delivers a client-ready project, launches your profiles and sends your first proposal for live review. Students who complete training and work hard can use their skills to pursue freelance opportunities; outcomes depend on individual skills and market conditions. Ask your mentor on [Telegram](https://t.me/SchoolOfFreelancingTraining) or read the [Refund Policy](/legal/refund-policy) before enrolling.
 
 ## Secure Your Seat Now
 

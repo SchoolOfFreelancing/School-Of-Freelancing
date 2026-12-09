@@ -28,7 +28,7 @@ You are responsible for maintaining the confidentiality of any account credentia
 - Enrollment is confirmed upon receipt of payment (where applicable) or explicit confirmation from us.
 - Training materials are provided for your personal, non-commercial educational use only.
 - Access duration, live session schedules, and any capstone/project requirements are specified per-training at the time of enrollment.
-- We do not guarantee specific employment, freelance income, or client outcomes as a result of completing any training.
+- School Of Freelancing provides practical, instructor-led training to help participants develop technical and freelancing skills. Students who complete training and work hard can use these skills to pursue jobs and freelance opportunities. Career outcomes depend on personal skills, effort, experience, market demand, and other external factors.
 
 ## 6. Tech Support Services
 

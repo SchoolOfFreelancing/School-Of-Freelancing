@@ -125,22 +125,9 @@ Mentorship is educational guidance. It does not constitute a promise of employme
 
 Any separately sold project assistance, implementation service or extended support must have its own written scope, deliverables, fees and service conditions.
 
-## 9. Freelancing career guidance — no income guarantee
+## 9. Freelancing career guidance and outcomes
 
-School Of Freelancing may provide technical education and career guidance to help learners pursue independent freelancing opportunities.
-
-**School Of Freelancing does not guarantee:**
-
-- Employment or freelance work.
-- Client acquisition or project awards.
-- Approval, ranking or visibility on any marketplace.
-- A minimum amount of income.
-- Earnings within a specified period.
-- Any particular financial outcome.
-
-Training completion is independent of freelancing income. Career guidance and mentorship are educational services, not employment placement or a promise of paid work.
-
-Freelancing outcomes depend on individual skills, effort, communication, portfolio quality, market conditions, competition, client requirements and other factors outside the school's control. Trainees are responsible for their own marketplace accounts, client relationships, proposals, contracts, tax obligations and business decisions.
+School Of Freelancing provides practical, instructor-led training to help participants develop technical and freelancing skills. Students who complete training and work hard can use these skills to pursue jobs and freelance opportunities. Career outcomes depend on personal skills, effort, experience, market demand and other external factors. Training completion is based on educational requirements. Trainees remain responsible for their marketplace accounts, client relationships, proposals, contracts, tax obligations and business decisions.
 
 ## 10. Fees and payments
 

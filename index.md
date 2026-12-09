@@ -64,7 +64,7 @@ TRAINING INVESTMENT**Starting at $799**Allocation: 30 Training Hours / 1 Month[V
 
 **MD RAKIBUL ISLAM RAKIB★★★★★ Google Review“
 
-"I have compleded my training here and earn my first income 860 usd doing training here. To be honest this is my best experience join training at School Of Freelancing was great. My first job landed direct client form Germany."
+"I completed my training here. To be honest this is my best experience; joining training at School Of Freelancing was great."
 
 **Imran Hossain★★★★★ Google Review“
 

@@ -69,7 +69,7 @@ docker ps --format "table {{.ID}}	{{.Image}}	{{.Status}}"
 
 **Direct Answer:** We provide 24/7 remote Linux server administration, cloud infrastructure maintenance, VoIP PBX setup, DevOps automation, and AI agent deployment.
 
-Our engineers support Ubuntu, Debian, CentOS, AlmaLinux, DigitalOcean, AWS, Docker containers, Twilio/Telnyx APIs, and custom self-hosted LLMs with guaranteed rapid response times.
+Our engineers support Ubuntu, Debian, CentOS, AlmaLinux, DigitalOcean, AWS, Docker containers, Twilio/Telnyx APIs, and custom self-hosted LLMs with response times agreed for each engagement.
 
 ### Can you start technical support immediately for urgent server emergencies? +
 

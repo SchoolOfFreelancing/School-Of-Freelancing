@@ -36,7 +36,7 @@ The website's primary navigation links to Freelancing Training, Client Support, 
 - [Training Agreement and Student Policies](Training-Agreement-and-Policies)
 - [Linux Workstation Requirements](Linux-Workstation-Requirements)
 - Training completion is based on educational requirements and assessed work, not freelance income.
-- School Of Freelancing does not guarantee employment, clients, projects, marketplace awards or earnings.
+- Students who complete training and work hard can use their skills to pursue employment and freelance opportunities.
 - Linux system administration training requires a dedicated native Linux installation on the trainee's physical computer. VM, WSL and containers are supplementary only when approved.
 - Current fees, schedules, availability, program details and service scope must be confirmed from the live website and the applicable written enrollment or service offer.
 
