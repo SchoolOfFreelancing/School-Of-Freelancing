@@ -14,7 +14,12 @@
   };
 
   function loadDeferredAnalytics() {
+    var analyticsLoaded = false;
+
     function injectAnalytics() {
+      if (analyticsLoaded) return;
+      analyticsLoaded = true;
+
       var clarityScript = document.createElement('script');
       clarityScript.async = true;
       clarityScript.src = 'https://www.clarity.ms/tag/xpbr03hkw6';
@@ -26,19 +31,10 @@
       document.head.appendChild(tagManager);
     }
 
-    function scheduleAnalytics() {
-      if ('requestIdleCallback' in window) {
-        window.requestIdleCallback(injectAnalytics, { timeout: 3000 });
-      } else {
-        window.setTimeout(injectAnalytics, 1000);
-      }
-    }
-
-    if (document.readyState === 'complete') {
-      scheduleAnalytics();
-    } else {
-      window.addEventListener('load', scheduleAnalytics, { once: true });
-    }
+    ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (eventName) {
+      window.addEventListener(eventName, injectAnalytics, { once: true, passive: true });
+    });
+    window.setTimeout(injectAnalytics, 5000);
   }
 
   loadDeferredAnalytics();
