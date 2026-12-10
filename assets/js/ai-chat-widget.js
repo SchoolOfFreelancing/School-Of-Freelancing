@@ -10,6 +10,8 @@
     #sof-chat-box.open{display:flex}
     #sof-chat-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px;background:#00144d;border-bottom:1px solid #fff;font-weight:700}
     #sof-chat-head button{color:inherit;background:transparent;border:0;font-size:18px;cursor:pointer}
+    .sof-header-actions{display:flex;align-items:center;gap:8px}
+    .sof-icon-btn{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;padding:0;border-radius:6px}
     #sof-chat-human{display:flex;align-items:center;gap:8px;padding:8px 10px;background:#00144d;border-bottom:1px solid #fff;font-size:12px}
     #sof-chat-human strong{margin-right:auto}
     #sof-chat-human a{color:#fff;text-decoration:none;border:1px solid #fff;border-radius:16px;padding:4px 8px}
@@ -32,7 +34,7 @@
   widget.setAttribute("role", "dialog");
   widget.setAttribute("aria-label", "School Of Freelancing AI Support");
   widget.innerHTML = `
-    <div id="sof-chat-head"><span>Ask AI Support</span><span><button type="button" id="sof-chat-expand" aria-label="Open full-screen AI chat">⛶</button><button type="button" id="sof-chat-close" aria-label="Close chat">×</button></span></div>
+    <div id="sof-chat-head"><span>Ask AI Support</span><span class="sof-header-actions"><button type="button" class="sof-icon-btn" id="sof-chat-expand" aria-label="Open full-screen AI chat"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></button><button type="button" class="sof-icon-btn" id="sof-chat-close" aria-label="Close chat">×</button></span></div>
     <div id="sof-chat-human"><strong>Live Human · 24/7</strong><a href="https://wa.me/8801748973769" target="_blank" rel="noopener">WhatsApp</a><a href="https://t.me/SchoolOfFreelancingTraining" target="_blank" rel="noopener">Telegram</a></div>
     <div id="sof-chat-messages" aria-live="polite"><div class="sof-chat-msg sof-chat-bot">Hi! Choose a topic or ask us about our training and technical support.</div></div>
     <div id="sof-chat-quick"><button type="button" data-kind="training">Freelancing Training</button><button type="button" data-kind="support">Technical Support</button></div>

@@ -344,11 +344,30 @@
  display: block;
  width: 100%;
  max-width: 480px;
+ aspect-ratio: 16 / 9;
  padding: 0;
+ overflow: hidden;
  border: none;
+ border-radius: 12px;
  background: none;
- cursor: pointer;
  text-decoration: none;
+ }
+ .video-play-button {
+ position: relative;
+ display: block;
+ width: 100%;
+ aspect-ratio: 16 / 9;
+ padding: 0;
+ overflow: hidden;
+ border: 0;
+ border-radius: 12px;
+ background: #000;
+ cursor: pointer;
+ }
+ .video-play-button .crawlable-video {
+ width: 100%;
+ height: 100%;
+ object-fit: cover;
  }
  .video-thumb-link .play-button {
  position: absolute;
@@ -365,6 +384,13 @@
  align-items: center;
  justify-content: center;
  pointer-events: none;
+ }
+ .video-thumb-link iframe {
+ display: block;
+ width: 100%;
+ height: 100%;
+ border: 0;
+ border-radius: 12px;
  }
  .rating-strip {
  display: flex;
@@ -687,6 +713,19 @@
       ]
     },
     {
+      "@type": "VideoObject",
+      "@id": "https://schooloffreelancing.com/#intro-video-object",
+      "name": "School Of Freelancing — Linux & AI Freelancing Training Introduction",
+      "description": "Introduction to School Of Freelancing: hands-on Linux & AI freelancing training and reliable Linux/IT support services, built on real production systems.",
+      "thumbnailUrl": "https://schooloffreelancing.com/assets/images/video-thumb.webp",
+      "uploadDate": "2022-06-13T11:19:11+06:00",
+      "duration": "PT3M15S",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/bbJCBn_vUzs",
+      "contentUrl": "https://www.youtube.com/watch?v=bbJCBn_vUzs",
+      "inLanguage": "en-US",
+      "publisher": { "@id": "https://schooloffreelancing.com/#organization" }
+    },
+    {
       "@type": "Person",
       "@id": "https://schooloffreelancing.com/#founder",
       "name": "Karim (Masum)",
@@ -744,10 +783,18 @@
 <div class="nav-overlay" aria-hidden="true" id="nav-overlay"></div>
 <main id="main">
 <header aria-labelledby="page-title" aria-describedby="direct-answer" class="hero"><div class="hero-container"><div class="hero-content"><h1 class="hero-title" id="page-title"><span class="hero-line">Linux, AI Training</span> <span class="hero-line">&amp; Tech Support</span></h1><p class="hero-subtitle" id="direct-answer">Learn Linux, cloud, VoIP, and AI through live freelancer-led training, or hire expert technical support for your business worldwide.</p><aside aria-label="Quick facts" class="hero-stats"><div class="stat-item"><span class="stat-number">5.0★</span><span class="stat-label">Top Rated</span></div><div class="stat-item"><span class="stat-number"><time datetime="2015">2015</time></span><span class="stat-label">Est.</span></div><div class="stat-item"><span class="stat-number">Worldwide</span><span class="stat-label">Training &amp; Support</span></div></aside><div class="hero-actions"><a href="/freelancing-training" class="btn btn-primary btn-lg">Start Learning</a><a href="/client-support" class="btn btn-lg btn-outline">Get Support Now</a></div></div><div class="hero-video">
- <a href="/resource-center/intro-video" class="video-thumb-link" aria-label="Watch the School Of Freelancing intro video">
-  <img src="/assets/images/video-thumb.webp" srcset="/assets/images/video-thumb.webp 480w" sizes="480px" alt="School Of Freelancing intro video" width="480" height="288" decoding="async" fetchpriority="high" class="crawlable-video" style="object-fit:cover">
-  <span class="play-button" aria-hidden="true">▶</span>
- </a>
+ <div class="video-thumb-link" id="intro-video">
+<iframe
+  width="560"
+  height="315"
+  src="https://www.youtube.com/embed/bbJCBn_vUzs?si=4qtAnXoWwc9HC-5B"
+  title="YouTube video player"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  referrerpolicy="strict-origin-when-cross-origin"
+  allowfullscreen>
+</iframe>
+ </div>
  </div></div></header>
 
 <section aria-labelledby="trainings-heading" class="section no-terminal-prompt" id="trainings"><div class="container"><div class="section-header" data-reveal="data-reveal"><h2 id="trainings-heading" data-reveal class="section-title" style="font-size: clamp(1.35rem, 2.5vw, 2.1rem);"><span>What Freelancing Training Programs Do We Provide?</span></h2></div><div class="trainings-grid">

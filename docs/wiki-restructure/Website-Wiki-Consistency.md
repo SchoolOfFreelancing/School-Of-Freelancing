@@ -46,7 +46,7 @@ The homepage itself features only a subset of each catalogue. Do not mistake fea
 
 ## Other website navigation surfaces
 
-The Resource Center contains FAQs, Testimonials, Intro Video, Case Studies and five guides (Linux Deployment, Docker Containerization, VoIP Setup, AI Chatbot and Automation).
+The Resource Center contains FAQs, Testimonials, Case Studies and five guides (Linux Deployment, Docker Containerization, VoIP Setup, AI Chatbot and Automation).
 
 The footer Legal & Resources group links to FAQs, Locations, Refund Policy, Privacy Policy, Resource Center, Terms & Conditions and Credential Verification. The sitemap also includes a Legal index and Training Rules page.
 

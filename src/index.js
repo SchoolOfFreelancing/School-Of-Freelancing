@@ -62,6 +62,7 @@ const OLD_PAGES = {
   "/mentor.html": "/about-us",
   "/sitemap.html": "/",
   "/linux-ai-services": "/client-support",
+  "/resource-center/intro-video": "/#intro-video",
 };
 
 /*
@@ -110,6 +111,15 @@ async function targetExists(url, target, env) {
 }
 
 async function legacyRedirect(url, env) {
+  if (url.pathname.replace(/\/+$/, "") === "/resource-center/intro-video") {
+    return new Response(null, {
+      status: 301,
+      headers: {
+        Location: url.origin + "/",
+        "Cache-Control": "public, max-age=3600",
+      },
+    });
+  }
   const target = legacyTarget(url);
   if (!target) {
     return null;

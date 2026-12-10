@@ -167,7 +167,6 @@ User-agent: CitibotSiteCrawler
 Disallow: /
 
 Sitemap: https://schooloffreelancing.com/sitemap.xml
-Sitemap: https://schooloffreelancing.com/video-sitemap.xml
 
 # AI and LLM Discovery
 # llms.txt: https://schooloffreelancing.com/llms.txt

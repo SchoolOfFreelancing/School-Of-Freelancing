@@ -11,7 +11,7 @@ Learn Linux, cloud, VoIP, and AI through live freelancer-led training, or hire e
 
 [Start Learning](/freelancing-training)[Get Support Now](/client-support)
 [![School Of Freelancing intro video](/assets/images/video-thumb.webp)
-▶](/resource-center/intro-video)
+▶
 
 ## What Freelancing Training Programs Do We Provide?
 

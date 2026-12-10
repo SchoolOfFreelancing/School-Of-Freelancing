@@ -99,7 +99,6 @@ All courses are live 1-on-1 on real Linux cloud servers.
 - [Linux &amp; AI Freelancing Case Studies](https://schooloffreelancing.com/resource-center/case-studies)
 - [How to Containerize a Legacy Web Application](https://schooloffreelancing.com/resource-center/docker-containerize)
 - [Frequently Asked Questions](https://schooloffreelancing.com/resource-center/faqs)
-- [Linux Freelancing Training](https://schooloffreelancing.com/resource-center/intro-video)
 - [Deploy a Linux Server from Zero to Production](https://schooloffreelancing.com/resource-center/linux-deployment)
 - [Student & Client Reviews](https://schooloffreelancing.com/resource-center/testimonials)
 - [Set Up Your Own VoIP Phone System](https://schooloffreelancing.com/resource-center/voip-setup)
@@ -141,7 +140,6 @@ All courses are live 1-on-1 on real Linux cloud servers.
 - [llms-full.txt](https://schooloffreelancing.com/llms-full.txt)
 - [ai.txt](https://schooloffreelancing.com/ai.txt)
 - [sitemap.xml](https://schooloffreelancing.com/sitemap.xml)
-- [video-sitemap.xml](https://schooloffreelancing.com/video-sitemap.xml)
 - [WebMCP Manifest](https://schooloffreelancing.com/.well-known/webmcp.json)
 
 ## Official Profiles

@@ -124,7 +124,7 @@ The Resource Center index links to these child pages:
 
 - [FAQs](https://schooloffreelancing.com/resource-center/faqs)
 - [Testimonials](https://schooloffreelancing.com/resource-center/testimonials)
-- [Intro Video](https://schooloffreelancing.com/resource-center/intro-video)
+- Intro video plays from the homepage hero.
 - [Case Studies](https://schooloffreelancing.com/resource-center/case-studies)
 - [Linux Server Deployment Guide](https://schooloffreelancing.com/resource-center/linux-deployment)
 - [Docker Containerization Guide](https://schooloffreelancing.com/resource-center/docker-containerize)
@@ -156,7 +156,7 @@ Use the [Locations directory](https://schooloffreelancing.com/locations) to acce
 The homepage also provides prominent calls to action:
 - [Start Learning](https://schooloffreelancing.com/freelancing-training)
 - [Get Support Now](https://schooloffreelancing.com/client-support)
-- [Intro Video](https://schooloffreelancing.com/resource-center/intro-video)
+- Intro video plays from the homepage hero.
 - [Read All Reviews](https://schooloffreelancing.com/resource-center/testimonials)
 
 ## 7. Maintenance and consistency rules

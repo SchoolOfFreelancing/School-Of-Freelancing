@@ -12,11 +12,7 @@ Quick answers about our training programs, payment, technical support, and how r
 
 ## Testimonials
 
-Read what past students and support clients say about training with, and getting support from, School Of Freelancing.](/resource-center/testimonials)[🎬
-
-## Intro Video
-
-Watch a short video introduction to School Of Freelancing's training and support offerings.](/resource-center/intro-video)[📊
+Read what past students and support clients say about training with, and getting support from, School Of Freelancing.](/resource-center/testimonials)[📊
 
 ## Case Studies
 
