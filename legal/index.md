@@ -1,6 +1,6 @@
 [Home](/) / Legal
 
-# Legal
+# Legal Documents & Policies
 
 Legal information governing School Of Freelancing's Training and Client Support — including our Privacy Policy, Terms and Conditions, Refund Policy, Training Rules, and Credential Verification Support.
 

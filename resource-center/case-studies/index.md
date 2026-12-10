@@ -1,6 +1,6 @@
 [Home](/) / [Resource Center](/resource-center) / Case Studies
 
-# Case Studies: Real Client Transformations
+# Linux & AI Case Studies
 
 How School Of Freelancing's training and services delivered measurable results for real businesses.
 

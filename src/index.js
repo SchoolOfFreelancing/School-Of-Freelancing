@@ -541,6 +541,8 @@ function setClientCacheHeaders(response, url) {
   if (status === 404) {
     /* 404s: cache for 1 minute so scanner bursts don't hammer ASSETS. */
     headers.set("Cache-Control", "public, max-age=60");
+    /* A site-wide _headers rule allows indexing; override it for all 404s. */
+    headers.set("X-Robots-Tag", "noindex, nofollow");
   } else if (status >= 200 && status < 300) {
     if (STATIC_ASSET_PATTERN.test(url.pathname)) {
       /* Static assets: 30 days, immutable (needs versioned filenames). */

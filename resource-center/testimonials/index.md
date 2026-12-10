@@ -1,6 +1,6 @@
 [Home](/) / [Resource Center](/resource-center) / Testimonials
 
-# Verified Student & Client Testimonials
+# Student & Client Reviews
 
 Real feedback from students and clients who trained with and received support from School Of Freelancing pulled straight from our Google Business profile.
 

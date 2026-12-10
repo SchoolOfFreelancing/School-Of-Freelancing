@@ -1,6 +1,6 @@
 [Home](/) / [Locations](/locations) / United States
 
-# American Freelancing Training & Client Support 🇺🇸
+# Freelancing Training & IT Support in the USA
 
 School Of Freelancing provides live, instructor-led online freelancing training and remote enterprise IT support tailored for individuals and businesses across the United States.
 

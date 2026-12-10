@@ -1,6 +1,6 @@
 **Watch**
 
-# Linux Freelancing Training
+# Linux Freelancing Training Video
 
 ## School Of Freelancing introduction video
 

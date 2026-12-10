@@ -1,6 +1,6 @@
 [Home](/) / [Locations](/locations) / Singapore
 
-# Singapore Freelance Training and IT Services 🇸🇬
+# Singapore Freelance Training and IT Services
 
 School Of Freelancing offers live, online technical freelancing training for Singapore citizens, alongside specialized enterprise IT support tailored for Singapore business clients across Jurong, Orchard, Marina Bay, and Woodlands.
 

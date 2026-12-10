@@ -1,6 +1,6 @@
 [Home](/) / [Resource Center](/resource-center) / Task Automation Guide
 
-# Automate Your First Repetitive Business Task
+# Automate Your First Repetitive Task
 
 Save 5+ hours per week by automating repetitive work with Python and Linux.
 
