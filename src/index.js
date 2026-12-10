@@ -688,6 +688,87 @@ export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
 
+    if (url.pathname === "/api/ai") {
+      const NO_STORE = { "Cache-Control": "no-store" };
+
+      if (request.method !== "POST") {
+        return Response.json(
+          { error: "Method not allowed" },
+          { status: 405, headers: { ...NO_STORE, Allow: "POST" } }
+        );
+      }
+
+      // Rate limit BEFORE any AI call. Per IP, per route.
+      const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+      const { success } = await env.AI_RATE_LIMITER.limit({ key: `${ip}:/api/ai` });
+      if (!success) {
+        return Response.json(
+          { error: "Rate limit exceeded. Try again shortly." },
+          { status: 429, headers: { ...NO_STORE, "Retry-After": "10" } }
+        );
+      }
+
+      let body;
+      try {
+        body = await request.json();
+      } catch {
+        return Response.json({ error: "Invalid JSON body" }, { status: 400, headers: NO_STORE });
+      }
+
+      if (body === null || typeof body !== "object" || Array.isArray(body)) {
+        return Response.json({ error: "Body must be a JSON object" }, { status: 400, headers: NO_STORE });
+      }
+
+      const messages = body.messages;
+      if (
+        !Array.isArray(messages) ||
+        messages.length === 0 ||
+        !messages.every(
+          (m) =>
+            m !== null &&
+            typeof m === "object" &&
+            typeof m.role === "string" &&
+            ["system", "user", "assistant"].includes(m.role) &&
+            typeof m.content === "string"
+        )
+      ) {
+        return Response.json(
+          { error: "messages[] must be a non-empty array of {role, content}" },
+          { status: 400, headers: NO_STORE }
+        );
+      }
+
+      const model = typeof body.model === "string" && body.model
+        ? body.model
+        : "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
+
+      const maxTokens = Number.isInteger(body.max_tokens)
+        ? Math.min(Math.max(body.max_tokens, 1), 2048)
+        : 512;
+
+      const input = { messages, max_tokens: maxTokens };
+
+      try {
+        if (body.stream === true) {
+          const answer = await env.AI.run(model, { ...input, stream: true });
+          return new Response(answer, {
+            headers: {
+              "content-type": "text/event-stream",
+              "cache-control": "no-store",
+              "x-ratelimit-limit": "10",
+              "x-ratelimit-period": "10"
+            }
+          });
+        }
+        const answer = await env.AI.run(model, input);
+        return Response.json(answer, { headers: NO_STORE });
+      } catch (err) {
+        // Log detail server-side only; never return it to the caller.
+        console.error("Workers AI failure", { model, error: String(err?.message || err) });
+        return Response.json({ error: "Upstream model error" }, { status: 502, headers: NO_STORE });
+      }
+    }
+
     /**
      * Dedicated handling for mta-sts subdomain:
      * - /robots.txt -> 200 OK text/plain (User-agent: *\nDisallow: /)

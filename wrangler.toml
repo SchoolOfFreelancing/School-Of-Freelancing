@@ -2,6 +2,17 @@ name = "school-of-freelancing"
 main = "src/index.js"
 compatibility_date = "2026-09-20"
 
+[ai]
+binding = "AI"
+
+[[ratelimits]]
+name = "AI_RATE_LIMITER"
+namespace_id = "1001"
+
+  [ratelimits.simple]
+  limit = 10
+  period = 10
+
 [assets]
 directory = "."
 binding = "ASSETS"
