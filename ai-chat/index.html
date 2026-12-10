@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#001c6b">
   <title>AI Support | School Of Freelancing</title>
   <meta name="description" content="Chat with School Of Freelancing about our live training and technical support services.">
+  <script defer src="/assets/js/tools.js"></script>
   <link rel="canonical" href="https://schooloffreelancing.com/ai-chat">
   <style>
     :root { color-scheme: dark; font-family: Arial, sans-serif; background: #001c6b; color: #fff; }
@@ -43,7 +44,7 @@
       <button type="button" data-prompt="Freelancing Training">Freelancing Training</button>
       <button type="button" data-prompt="Technical Support">Technical Support</button>
     </div>
-    <form id="chat-form"><input id="chat-input" type="text" autocomplete="off" placeholder="Ask a question..." aria-label="Your message" required><button id="send" type="submit">Send</button></form>
+    <form id="chat-form" toolname="ask_site_support" tooldescription="Ask School Of Freelancing AI Support a question about training or technical support. The answer is generated from the site's published information and does not submit a support request."><input id="chat-input" name="question" toolparamdescription="Question about School Of Freelancing training or technical support" type="text" autocomplete="off" placeholder="Ask a question..." aria-label="Your message" required><button id="send" type="submit">Send</button></form>
   </main>
   <script>
     (() => {
