@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#001c6b">
+  <title>AI Support | School Of Freelancing</title>
+  <meta name="description" content="Chat with School Of Freelancing about our live training and technical support services.">
+  <link rel="canonical" href="https://schooloffreelancing.com/ai-chat">
+  <style>
+    :root { color-scheme: dark; font-family: Arial, sans-serif; background: #001c6b; color: #fff; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; height: 100dvh; display: flex; flex-direction: column; background: #001c6b; }
+    .human-bar { min-height: 58px; display:flex; align-items:center; justify-content:center; gap:12px; flex-wrap:wrap; padding:10px 16px; background:#00144d; border-bottom:1px solid #3157a8; }
+    .human-bar strong { margin-right:8px; }
+    a { color:#fff; }
+    .human-bar a { text-decoration:none; border:1px solid #93c5fd; border-radius:20px; padding:7px 13px; }
+    header { padding:16px 20px; background:#001c6b; border-bottom:1px solid #3157a8; }
+    header h1 { margin:0; font-size:1.2rem; }
+    header p { margin:5px 0 0; color:#dbeafe; font-size:.9rem; }
+    main { width:min(900px, 100%); margin:0 auto; padding:18px; flex:1; min-height:0; display:flex; flex-direction:column; }
+    #messages { flex:1; min-height:0; overflow:auto; display:flex; flex-direction:column; gap:12px; padding:4px 0 16px; }
+    .message { max-width:min(82%, 700px); padding:12px 15px; border-radius:14px; line-height:1.5; white-space:pre-wrap; overflow-wrap:anywhere; }
+    .bot { align-self:flex-start; background:#002387; border:1px solid #3157a8; }
+    .user { align-self:flex-end; color:#00144d; background:#fff; }
+    .quick-replies { display:flex; flex-wrap:wrap; gap:10px; padding:0 0 14px; }
+    button { font:inherit; cursor:pointer; }
+    .quick-replies button { color:#fff; background:#002387; border:1px solid #93c5fd; border-radius:24px; padding:10px 16px; font-weight:700; }
+    .quick-replies button:hover, #send:hover { background:#1d4ed8; }
+    form { display:flex; gap:10px; padding-top:12px; border-top:1px solid #3157a8; }
+    input { flex:1; min-width:0; padding:14px; color:#fff; background:#00144d; border:1px solid #5b7dc2; border-radius:8px; font:inherit; }
+    input::placeholder { color:#bfdbfe; }
+    #send { color:#fff; background:#002387; border:1px solid #93c5fd; border-radius:8px; padding:0 20px; font-weight:700; }
+    @media(max-width:520px) { main { padding:12px; } .message { max-width:92%; } .human-bar { gap:8px; } .human-bar strong { width:100%; text-align:center; margin:0; } }
+  </style>
+</head>
+<body>
+  <nav class="human-bar" aria-label="Live human support"><strong>Live Human Support · 24/7</strong><a href="https://wa.me/8801748973769" target="_blank" rel="noopener">WhatsApp: +8801748973769</a><a href="https://t.me/SchoolOfFreelancingTraining" target="_blank" rel="noopener">Telegram: @SchoolOfFreelancingTraining</a></nav>
+  <header><h1>School Of Freelancing AI Support</h1><p>Ask us about our live training and technical support.</p></header>
+  <main>
+    <section id="messages" aria-live="polite" aria-label="Chat messages"><div class="message bot">Hi! Choose a topic or ask us about our training and technical support.</div></section>
+    <div id="quick-replies" class="quick-replies" aria-label="Quick replies">
+      <button type="button" data-prompt="Freelancing Training">Freelancing Training</button>
+      <button type="button" data-prompt="Technical Support">Technical Support</button>
+    </div>
+    <form id="chat-form"><input id="chat-input" type="text" autocomplete="off" placeholder="Ask a question..." aria-label="Your message" required><button id="send" type="submit">Send</button></form>
+  </main>
+  <script>
+    (() => {
+      const messages = document.getElementById("messages");
+      const quickReplies = document.getElementById("quick-replies");
+      const form = document.getElementById("chat-form");
+      const input = document.getElementById("chat-input");
+      const history = [];
+      function linkify(text) {
+        const escaped = text.replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
+        return escaped.replace(/(https:\/\/[^\s<]+|\+8801748973769|@SchoolOfFreelancingTraining)/g, value => {
+          let url = value;
+          if (value === "+8801748973769") url = "https://wa.me/8801748973769";
+          if (value === "@SchoolOfFreelancingTraining") url = "https://t.me/SchoolOfFreelancingTraining";
+          return '<a href="' + url + '" target="_blank" rel="noopener">' + value + '</a>';
+        });
+      }
+      function addMessage(text, role) {
+        const element = document.createElement("div");
+        element.className = "message " + (role === "user" ? "user" : "bot");
+        if (role === "assistant") element.innerHTML = linkify(text);
+        else element.textContent = text;
+        messages.appendChild(element);
+        messages.scrollTop = messages.scrollHeight;
+        return element;
+      }
+      async function sendMessage(text) {
+        text = text.trim();
+        if (!text) return;
+        quickReplies.remove();
+        addMessage(text, "user");
+        history.push({role:"user", content:text});
+        const pending = addMessage("Thinking...", "assistant");
+        input.disabled = true;
+        try {
+          const response = await fetch("/api/ai", {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({messages:history})});
+          const data = await response.json();
+          const answer = data.response || "Please contact us via WhatsApp (+8801748973769) or Telegram (@SchoolOfFreelancingTraining).";
+          pending.innerHTML = linkify(answer);
+          history.push({role:"assistant", content:answer});
+        } catch {
+          pending.innerHTML = linkify("Connection error. Please contact us via WhatsApp (+8801748973769) or Telegram (@SchoolOfFreelancingTraining).");
+        } finally { input.disabled = false; input.focus(); }
+      }
+      quickReplies.querySelectorAll("button").forEach(button => button.addEventListener("click", () => {
+        quickReplies.remove();
+        const prompt = button.dataset.prompt === "Freelancing Training"
+          ? "Which Freelancing Training are you interested in?"
+          : "Which Technical support you need?";
+        addMessage(prompt, "assistant");
+        history.push({role:"assistant", content:prompt});
+        input.focus();
+      }));
+      form.addEventListener("submit", event => { event.preventDefault(); const value = input.value; input.value = ""; sendMessage(value); });
+    })();
+  </script>
+</body>
+</html>
