@@ -27,80 +27,24 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WebSite",
-      "@id": "https://schooloffreelancing.com/#website",
-      "url": "https://schooloffreelancing.com/",
-      "name": "School Of Freelancing",
-      "inLanguage": "en",
-      "publisher": {
-        "@id": "https://schooloffreelancing.com/#organization"
-      }
-    },
-    {
       "@type": "WebPage",
       "@id": "https://schooloffreelancing.com/legal/credential-verification#webpage",
       "url": "https://schooloffreelancing.com/legal/credential-verification",
       "name": "Credential Verification Support",
-      "description": "Employers can verify a student's School Of Freelancing training. Free within 1 year, $20 USD after. Only student-authorized details are shared.",
-      "inLanguage": "en",
-      "datePublished": "2026-09-05",
-      "dateModified": "2026-12-07",
       "isPartOf": {
         "@id": "https://schooloffreelancing.com/#website"
+      },
+      "about": {
+        "@id": "https://schooloffreelancing.com/#organization"
       },
       "publisher": {
         "@id": "https://schooloffreelancing.com/#organization"
       },
+      "inLanguage": "en",
       "breadcrumb": {
         "@id": "https://schooloffreelancing.com/legal/credential-verification#breadcrumb"
       },
-      "about": {
-        "@id": "https://schooloffreelancing.com/legal/credential-verification#service"
-      },
-      "primaryImageOfPage": {
-        "@type": "ImageObject",
-        "url": "https://schooloffreelancing.com/assets/images/og-home.jpg"
-      },
-      "author": {
-        "@id": "https://schooloffreelancing.com/#person"
-      }
-    },
-    {
-      "@type": "Service",
-      "@id": "https://schooloffreelancing.com/legal/credential-verification#service",
-      "name": "Credential Verification Support",
-      "serviceType": "Training completion verification",
-      "url": "https://schooloffreelancing.com/legal/credential-verification",
-      "description": "School Of Freelancing confirms directly to a requesting organization that a named student completed our training, limited to the information the student has authorized us to share.",
-      "provider": {
-        "@id": "https://schooloffreelancing.com/#organization"
-      },
-      "audience": {
-        "@type": "Audience",
-        "audienceType": "Employers, clients and partner platforms"
-      },
-      "availableChannel": {
-        "@type": "ServiceChannel",
-        "serviceUrl": "https://schooloffreelancing.com/contact-us",
-        "availableLanguage": "English"
-      },
-      "offers": [
-        {
-          "@type": "Offer",
-          "name": "Verification within 1 year of training completion",
-          "description": "Free for training completed within the past year.",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        {
-          "@type": "Offer",
-          "name": "Verification more than 1 year after training completion",
-          "description": "$20 USD, non-refundable, per completed verification.",
-          "price": "20",
-          "priceCurrency": "USD"
-        }
-      ],
-      "dateModified": "2026-11-27"
+      "description": "Employers, clients can verify official student certificates, graduation credentials, and founder verification records from School Of Freelancing."
     },
     {
       "@type": "BreadcrumbList",
@@ -115,183 +59,15 @@
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Legal",
+          "item": "https://schooloffreelancing.com/legal"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "Credential Verification Support",
           "item": "https://schooloffreelancing.com/legal/credential-verification"
         }
-      ]
-    },
-    {
-      "@type": [
-        "Organization",
-        "LocalBusiness",
-        "EducationalOrganization"
-      ],
-      "@id": "https://schooloffreelancing.com/#organization",
-      "name": "School Of Freelancing",
-      "url": "https://schooloffreelancing.com/",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://schooloffreelancing.com/assets/icons/android-chrome-192x192.png",
-        "width": 192,
-        "height": 192
-      },
-      "image": "https://schooloffreelancing.com/assets/images/og-home.jpg",
-      "email": "support@schooloffreelancing.com",
-      "foundingDate": "2015-02-02",
-      "founder": {
-        "@type": "Person",
-        "name": "Karim (Masum)",
-        "sameAs": "https://www.linkedin.com/in/anythinglinux"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "contactType": "customer support",
-        "email": "support@schooloffreelancing.com",
-        "url": "https://schooloffreelancing.com/contact-us",
-        "availableLanguage": "English"
-      },
-      "sameAs": [
-        "https://linkedin.com/company/SchoolOfFreelancing",
-        "https://facebook.com/SchoolOfFreelancing",
-        "https://youtube.com/@SchoolOfFreelancing",
-        "https://youtube.com/@AnythingLinux",
-        "https://x.com/SchoolOfFreelan",
-        "https://github.com/SchoolOfFreelancing",
-        "https://pinterest.com/schooloffreelancing/",
-        "https://wa.me/8801748973769",
-        "https://t.me/SchoolOfFreelancingTraining"
-      ],
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Thursday",
-            "Friday",
-            "Saturday",
-            "Sunday"
-          ],
-          "opens": "00:00",
-          "closes": "23:59"
-        }
-      ],
-      "areaServed": [
-        {
-          "@type": "Place",
-          "name": "Worldwide"
-        },
-        {
-          "@type": "Country",
-          "name": "Australia"
-        },
-        {
-          "@type": "Country",
-          "name": "Austria"
-        },
-        {
-          "@type": "Country",
-          "name": "Bangladesh"
-        },
-        {
-          "@type": "Country",
-          "name": "Belgium"
-        },
-        {
-          "@type": "Country",
-          "name": "Canada"
-        },
-        {
-          "@type": "Country",
-          "name": "Denmark"
-        },
-        {
-          "@type": "Country",
-          "name": "Finland"
-        },
-        {
-          "@type": "Country",
-          "name": "Germany"
-        },
-        {
-          "@type": "Country",
-          "name": "Iceland"
-        },
-        {
-          "@type": "Country",
-          "name": "Ireland"
-        },
-        {
-          "@type": "Country",
-          "name": "Israel"
-        },
-        {
-          "@type": "Country",
-          "name": "Liechtenstein"
-        },
-        {
-          "@type": "Country",
-          "name": "Luxembourg"
-        },
-        {
-          "@type": "Country",
-          "name": "Netherlands"
-        },
-        {
-          "@type": "Country",
-          "name": "Norway"
-        },
-        {
-          "@type": "Country",
-          "name": "Singapore"
-        },
-        {
-          "@type": "Country",
-          "name": "Sweden"
-        },
-        {
-          "@type": "Country",
-          "name": "Switzerland"
-        },
-        {
-          "@type": "Country",
-          "name": "United Kingdom"
-        },
-        {
-          "@type": "Country",
-          "name": "United States"
-        }
-      ],
-      "alternateName": "SOF",
-      "legalName": "School Of Freelancing",
-      "telephone": "+8801748973769",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Ward no: 12, City Corporation, 278 Nobab Bari Rd",
-        "addressLocality": "Cumilla",
-        "addressRegion": "Chattogram",
-        "postalCode": "3500",
-        "addressCountry": "BD"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 23.45811172108798,
-        "longitude": 91.1877223670198
-      }
-    },
-    {
-      "@type": "Person",
-      "@id": "https://schooloffreelancing.com/#person",
-      "name": "Karim (Masum)",
-      "jobTitle": "Founder & Principal Linux/AI Mentor",
-      "url": "https://schooloffreelancing.com/about-us",
-      "sameAs": [
-        "https://linkedin.com/in/anythinglinux/",
-        "https://github.com/AnythingLinux",
-        "https://youtube.com/@AnythingLinux",
-        "https://youtube.com/@SchoolOfFreelancing",
-        "https://x.com/AnythingLinux"
       ]
     }
   ]

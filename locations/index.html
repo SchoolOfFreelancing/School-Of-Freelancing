@@ -48,45 +48,24 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WebSite",
-      "@id": "https://schooloffreelancing.com/#website",
-      "url": "https://schooloffreelancing.com/",
-      "name": "School Of Freelancing",
-      "inLanguage": "en-US",
-      "publisher": {
-        "@id": "https://schooloffreelancing.com/#organization"
-      }
-    },
-    {
       "@type": "CollectionPage",
-      "@id": "https://schooloffreelancing.com/locations",
+      "@id": "https://schooloffreelancing.com/locations#webpage",
       "url": "https://schooloffreelancing.com/locations",
       "name": "Locations we serve",
-      "description": "Global Linux and AI training & support for freelancers, businesses, and professionals worldwide.",
-      "inLanguage": "en-US",
       "isPartOf": {
         "@id": "https://schooloffreelancing.com/#website"
       },
       "about": {
         "@id": "https://schooloffreelancing.com/#organization"
       },
+      "publisher": {
+        "@id": "https://schooloffreelancing.com/#organization"
+      },
+      "inLanguage": "en-US",
       "breadcrumb": {
         "@id": "https://schooloffreelancing.com/locations#breadcrumb"
       },
-      "primaryImageOfPage": {
-        "@type": "ImageObject",
-        "url": "https://schooloffreelancing.com/assets/images/og-home.jpg",
-        "width": 1200,
-        "height": 630
-      },
-      "mainEntity": {
-        "@id": "https://schooloffreelancing.com/locations#countries"
-      },
-      "datePublished": "2015-02-02",
-      "dateModified": "2026-11-27",
-      "author": {
-        "@id": "https://schooloffreelancing.com/#person"
-      }
+      "description": "Explore School Of Freelancing global locations across 20 countries for live Linux & AI freelancing training and 24/7 remote enterprise tech support."
     },
     {
       "@type": "BreadcrumbList",
@@ -101,295 +80,10 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Locations",
+          "name": "Locations we serve",
           "item": "https://schooloffreelancing.com/locations"
         }
       ]
-    },
-    {
-      "@type": "ItemList",
-      "@id": "https://schooloffreelancing.com/locations#countries",
-      "name": "Locations we serve",
-      "numberOfItems": 20,
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Australia",
-          "url": "https://schooloffreelancing.com/locations/en-au"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Austria",
-          "url": "https://schooloffreelancing.com/locations/en-at"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Bangladesh",
-          "url": "https://schooloffreelancing.com/locations/en-bd"
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "name": "Belgium",
-          "url": "https://schooloffreelancing.com/locations/en-be"
-        },
-        {
-          "@type": "ListItem",
-          "position": 5,
-          "name": "Canada",
-          "url": "https://schooloffreelancing.com/locations/en-ca"
-        },
-        {
-          "@type": "ListItem",
-          "position": 6,
-          "name": "Denmark",
-          "url": "https://schooloffreelancing.com/locations/en-dk"
-        },
-        {
-          "@type": "ListItem",
-          "position": 7,
-          "name": "Finland",
-          "url": "https://schooloffreelancing.com/locations/en-fi"
-        },
-        {
-          "@type": "ListItem",
-          "position": 8,
-          "name": "Germany",
-          "url": "https://schooloffreelancing.com/locations/en-de"
-        },
-        {
-          "@type": "ListItem",
-          "position": 9,
-          "name": "Iceland",
-          "url": "https://schooloffreelancing.com/locations/en-is"
-        },
-        {
-          "@type": "ListItem",
-          "position": 10,
-          "name": "Ireland",
-          "url": "https://schooloffreelancing.com/locations/en-ie"
-        },
-        {
-          "@type": "ListItem",
-          "position": 11,
-          "name": "Israel",
-          "url": "https://schooloffreelancing.com/locations/en-il"
-        },
-        {
-          "@type": "ListItem",
-          "position": 12,
-          "name": "Liechtenstein",
-          "url": "https://schooloffreelancing.com/locations/en-li"
-        },
-        {
-          "@type": "ListItem",
-          "position": 13,
-          "name": "Luxembourg",
-          "url": "https://schooloffreelancing.com/locations/en-lu"
-        },
-        {
-          "@type": "ListItem",
-          "position": 14,
-          "name": "Netherlands",
-          "url": "https://schooloffreelancing.com/locations/en-nl"
-        },
-        {
-          "@type": "ListItem",
-          "position": 15,
-          "name": "Norway",
-          "url": "https://schooloffreelancing.com/locations/en-no"
-        },
-        {
-          "@type": "ListItem",
-          "position": 16,
-          "name": "Singapore",
-          "url": "https://schooloffreelancing.com/locations/en-sg"
-        },
-        {
-          "@type": "ListItem",
-          "position": 17,
-          "name": "Sweden",
-          "url": "https://schooloffreelancing.com/locations/en-se"
-        },
-        {
-          "@type": "ListItem",
-          "position": 18,
-          "name": "Switzerland",
-          "url": "https://schooloffreelancing.com/locations/en-ch"
-        },
-        {
-          "@type": "ListItem",
-          "position": 19,
-          "name": "United Kingdom",
-          "url": "https://schooloffreelancing.com/locations/en-gb"
-        },
-        {
-          "@type": "ListItem",
-          "position": 20,
-          "name": "United States",
-          "url": "https://schooloffreelancing.com/locations/en-us"
-        }
-      ]
-    },
-    {
-      "@type": "Person",
-      "@id": "https://schooloffreelancing.com/#person",
-      "name": "Karim (Masum)",
-      "jobTitle": "Founder & Principal Linux/AI Mentor",
-      "url": "https://schooloffreelancing.com/about-us",
-      "sameAs": [
-        "https://linkedin.com/in/anythinglinux/",
-        "https://github.com/AnythingLinux",
-        "https://youtube.com/@AnythingLinux",
-        "https://youtube.com/@SchoolOfFreelancing",
-        "https://x.com/AnythingLinux"
-      ]
-    },
-    {
-      "@type": [
-        "Organization",
-        "LocalBusiness",
-        "EducationalOrganization"
-      ],
-      "@id": "https://schooloffreelancing.com/#organization",
-      "name": "School Of Freelancing",
-      "url": "https://schooloffreelancing.com/",
-      "sameAs": [
-        "https://linkedin.com/company/SchoolOfFreelancing",
-        "https://facebook.com/SchoolOfFreelancing",
-        "https://youtube.com/@SchoolOfFreelancing",
-        "https://youtube.com/@AnythingLinux",
-        "https://x.com/SchoolOfFreelan",
-        "https://github.com/SchoolOfFreelancing",
-        "https://pinterest.com/schooloffreelancing/",
-        "https://wa.me/8801748973769",
-        "https://t.me/SchoolOfFreelancingTraining"
-      ],
-      "areaServed": [
-        {
-          "@type": "Place",
-          "name": "Worldwide"
-        },
-        {
-          "@type": "Country",
-          "name": "Australia"
-        },
-        {
-          "@type": "Country",
-          "name": "Austria"
-        },
-        {
-          "@type": "Country",
-          "name": "Bangladesh"
-        },
-        {
-          "@type": "Country",
-          "name": "Belgium"
-        },
-        {
-          "@type": "Country",
-          "name": "Canada"
-        },
-        {
-          "@type": "Country",
-          "name": "Denmark"
-        },
-        {
-          "@type": "Country",
-          "name": "Finland"
-        },
-        {
-          "@type": "Country",
-          "name": "Germany"
-        },
-        {
-          "@type": "Country",
-          "name": "Iceland"
-        },
-        {
-          "@type": "Country",
-          "name": "Ireland"
-        },
-        {
-          "@type": "Country",
-          "name": "Israel"
-        },
-        {
-          "@type": "Country",
-          "name": "Liechtenstein"
-        },
-        {
-          "@type": "Country",
-          "name": "Luxembourg"
-        },
-        {
-          "@type": "Country",
-          "name": "Netherlands"
-        },
-        {
-          "@type": "Country",
-          "name": "Norway"
-        },
-        {
-          "@type": "Country",
-          "name": "Singapore"
-        },
-        {
-          "@type": "Country",
-          "name": "Sweden"
-        },
-        {
-          "@type": "Country",
-          "name": "Switzerland"
-        },
-        {
-          "@type": "Country",
-          "name": "United Kingdom"
-        },
-        {
-          "@type": "Country",
-          "name": "United States"
-        }
-      ],
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Thursday",
-            "Friday",
-            "Saturday",
-            "Sunday"
-          ],
-          "opens": "00:00",
-          "closes": "23:59"
-        }
-      ],
-      "alternateName": "SOF",
-      "legalName": "School Of Freelancing",
-      "foundingDate": "2015-02-02",
-      "email": "support@schooloffreelancing.com",
-      "telephone": "+8801748973769",
-      "image": "https://schooloffreelancing.com/assets/images/logo.jpg",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Ward no: 12, City Corporation, 278 Nobab Bari Rd",
-        "addressLocality": "Cumilla",
-        "addressRegion": "Chattogram",
-        "postalCode": "3500",
-        "addressCountry": "BD"
-      },
-      "logo": "https://schooloffreelancing.com/assets/images/logo.jpg",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 23.45811172108798,
-        "longitude": 91.1877223670198
-      }
     }
   ]
 }

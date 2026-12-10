@@ -117,52 +117,24 @@ a{color:#fff}
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WebSite",
-      "@id": "https://schooloffreelancing.com/#website",
-      "url": "https://schooloffreelancing.com/",
-      "name": "School Of Freelancing",
-      "inLanguage": "en",
-      "publisher": {
-        "@id": "https://schooloffreelancing.com/#organization"
-      }
-    },
-    {
       "@type": "WebPage",
       "@id": "https://schooloffreelancing.com/client-support/software-development#webpage",
       "url": "https://schooloffreelancing.com/client-support/software-development",
-      "name": "Custom Software Development Support | School Of Freelancing",
-      "description": "Hire a remote engineer for custom software work: architecture, bug fixing, API and database integration, CI/CD, production deployment and handover. $1,599 flat rate.",
-      "inLanguage": "en",
+      "name": "Custom Software Development Support",
       "isPartOf": {
         "@id": "https://schooloffreelancing.com/#website"
       },
+      "about": {
+        "@id": "https://schooloffreelancing.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://schooloffreelancing.com/#organization"
+      },
+      "inLanguage": "en",
       "breadcrumb": {
         "@id": "https://schooloffreelancing.com/client-support/software-development#breadcrumb"
       },
-      "about": {
-        "@id": "https://schooloffreelancing.com/client-support/software-development#service"
-      },
-      "mainEntity": {
-        "@id": "https://schooloffreelancing.com/client-support/software-development#service"
-      },
-      "dateModified": "2026-12-08",
-      "author": {
-        "@id": "https://schooloffreelancing.com/#person"
-      },
-      "primaryImageOfPage": {
-        "@type": "ImageObject",
-        "url": "https://schooloffreelancing.com/assets/images/og-home.jpg",
-        "width": 1200,
-        "height": 630
-      },
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          "h1",
-          ".faq-direct",
-          ".spec-table"
-        ]
-      }
+      "description": "Hire a remote engineer for custom software work: architecture, bug fixing, API and database integration, CI/CD, production deployment and handover. $1,599 flat rate."
     },
     {
       "@type": "BreadcrumbList",
@@ -183,7 +155,7 @@ a{color:#fff}
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Software Development Support",
+          "name": "Custom Software Development Support",
           "item": "https://schooloffreelancing.com/client-support/software-development"
         }
       ]
@@ -195,10 +167,6 @@ a{color:#fff}
       "serviceType": "Software Development and Technical Support",
       "description": "Remote custom software support covering architecture and tech stack, bug fixing, code optimization, API integration, database work, CI/CD, production deployment, testing and handover.",
       "url": "https://schooloffreelancing.com/client-support/software-development",
-      "mainEntityOfPage": {
-        "@id": "https://schooloffreelancing.com/client-support/software-development#webpage"
-      },
-      "image": "https://schooloffreelancing.com/assets/images/og-home.jpg",
       "provider": {
         "@id": "https://schooloffreelancing.com/#organization"
       },
@@ -226,111 +194,6 @@ a{color:#fff}
           "@id": "https://schooloffreelancing.com/#organization"
         }
       }
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://schooloffreelancing.com/client-support/software-development#faq",
-      "url": "https://schooloffreelancing.com/client-support/software-development",
-      "inLanguage": "en",
-      "isPartOf": {
-        "@id": "https://schooloffreelancing.com/client-support/software-development#webpage"
-      },
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What does the $1,599 software development service cover, and how long does delivery take?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The $1,599 flat rate covers the work agreed after an initial review: architecture and tech stack planning, bug fixing, code optimization, API and database work, CI/CD setup, production deployment, testing and handover. The delivery target is 10 business days, including testing, for the agreed scope, with timing depending on how quickly access and requirements are provided. Deliverables and acceptance criteria are confirmed before work begins, and a free 10-minute consultation is available to check fit first."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can you work on my existing application, and what should I prepare?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Share the repository or code details and describe the change or defect you need handled; the project is reviewed first and a workable scope is confirmed before any work starts. Prepare a short project brief, relevant code or repository access, steps to reproduce any bugs, and the development or deployment access the work needs. Share credentials securely and grant only the access required."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What do I receive when the work is finished?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "You receive the completed code changes, the tested and deployed result for the agreed scope, and handover notes covering the relevant configuration. Optional follow-up maintenance can be discussed separately."
-          }
-        }
-      ]
-    },
-    {
-      "@type": [
-        "Organization",
-        "LocalBusiness",
-        "EducationalOrganization"
-      ],
-      "@id": "https://schooloffreelancing.com/#organization",
-      "name": "School Of Freelancing",
-      "alternateName": "SOF",
-      "legalName": "School Of Freelancing",
-      "priceRange": "$$",
-      "url": "https://schooloffreelancing.com/",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://schooloffreelancing.com/assets/icons/android-chrome-192x192.png",
-        "width": 192,
-        "height": 192
-      },
-      "image": "https://schooloffreelancing.com/assets/images/og-home.jpg",
-      "foundingDate": "2015-02-02",
-      "founder": {
-        "@id": "https://schooloffreelancing.com/#person"
-      },
-      "email": "support@schooloffreelancing.com",
-      "telephone": "+8801748973769",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Ward no: 12, City Corporation, 278 Nobab Bari Rd",
-        "addressLocality": "Cumilla",
-        "addressRegion": "Chattogram",
-        "postalCode": "3500",
-        "addressCountry": "BD"
-      },
-      "areaServed": {
-        "@type": "Place",
-        "name": "Worldwide"
-      },
-      "sameAs": [
-        "https://linkedin.com/company/SchoolOfFreelancing",
-        "https://facebook.com/SchoolOfFreelancing",
-        "https://youtube.com/@SchoolOfFreelancing",
-        "https://youtube.com/@AnythingLinux",
-        "https://x.com/SchoolOfFreelan",
-        "https://github.com/SchoolOfFreelancing",
-        "https://pinterest.com/schooloffreelancing/",
-        "https://wa.me/8801748973769",
-        "https://t.me/SchoolOfFreelancingTraining"
-      ],
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 23.45811172108798,
-        "longitude": 91.1877223670198
-      }
-    },
-    {
-      "@type": "Person",
-      "@id": "https://schooloffreelancing.com/#person",
-      "name": "Karim (Masum)",
-      "jobTitle": "Founder & Lead Instructor",
-      "url": "https://schooloffreelancing.com/about-us",
-      "worksFor": {
-        "@id": "https://schooloffreelancing.com/#organization"
-      },
-      "sameAs": [
-        "https://linkedin.com/in/anythinglinux/",
-        "https://github.com/AnythingLinux",
-        "https://youtube.com/@AnythingLinux",
-        "https://x.com/AnythingLinux"
-      ]
     }
   ]
 }

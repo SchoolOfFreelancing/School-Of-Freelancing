@@ -25,7 +25,6 @@ Allow: /
 Disallow: /cgi-bin/
 Disallow: /scripts/
 Disallow: /tmp/
-Disallow: /404.html
 Disallow: /cdn-cgi/
 
 # ==============================================================================

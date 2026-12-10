@@ -48,26 +48,24 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WebSite",
-      "@id": "https://schooloffreelancing.com/#website",
-      "url": "https://schooloffreelancing.com/",
-      "name": "School Of Freelancing"
-    },
-    {
       "@type": "WebPage",
       "@id": "https://schooloffreelancing.com/locations/en-at#webpage",
-      "name": "Freelancing Training for Austrian Citizens & Tech Support for AT Business Clients",
-      "description": "Exclusive live online freelancing courses for Austrian citizens and remote server & AI tech support for Austrian corporate clients.",
       "url": "https://schooloffreelancing.com/locations/en-at",
+      "name": "Austria Freelance Training and IT Services 🇦🇹",
       "isPartOf": {
         "@id": "https://schooloffreelancing.com/#website"
       },
+      "about": {
+        "@id": "https://schooloffreelancing.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://schooloffreelancing.com/#organization"
+      },
       "inLanguage": "en-AT",
-      "datePublished": "2015-02-02",
-      "dateModified": "2026-12-07",
-      "author": {
-        "@id": "https://schooloffreelancing.com/#person"
-      }
+      "breadcrumb": {
+        "@id": "https://schooloffreelancing.com/locations/en-at#breadcrumb"
+      },
+      "description": "Top Austria freelance training & trusted business IT services. Level up your career and tech. Enrol now for live 1-on-1 mentorship!"
     },
     {
       "@type": "BreadcrumbList",
@@ -88,217 +86,9 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Austria",
+          "name": "Austria Freelance Training and IT Services 🇦🇹",
           "item": "https://schooloffreelancing.com/locations/en-at"
         }
-      ]
-    },
-    {
-      "@type": "Course",
-      "@id": "https://schooloffreelancing.com/locations/en-at#course",
-      "name": "Technical Freelancing Training for Austrian Citizens",
-      "description": "Live online training in Linux, DevOps, VoIP, and AI engineering specifically tailored for Austrian citizens seeking high-paying global freelance careers.",
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://schooloffreelancing.com/#organization",
-        "image": "https://schooloffreelancing.com/assets/images/logo.jpg",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Ward no: 12, City Corporation, 278 Nobab Bari Rd",
-          "addressLocality": "Cumilla",
-          "addressRegion": "Chattogram",
-          "postalCode": "3500",
-          "addressCountry": "BD"
-        }
-      },
-      "educationalCredentialAwarded": "Certified Freelance Technical Specialist",
-      "hasCourseInstance": {
-        "@type": "CourseInstance",
-        "courseMode": "Online",
-        "location": "Austria (CET/CEST Timezone Aligned)"
-      },
-      "dateModified": "2026-11-27"
-    },
-    {
-      "@type": "Service",
-      "@id": "https://schooloffreelancing.com/locations/en-at#service",
-      "name": "Enterprise Technical Support for Austrian Businesses",
-      "serviceType": "IT Infrastructure & Cloud Engineering Support",
-      "areaServed": {
-        "@type": "Country",
-        "name": "Austria"
-      },
-      "eligibleCustomerType": "Business",
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://schooloffreelancing.com/#organization",
-        "image": "https://schooloffreelancing.com/assets/images/logo.jpg",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Ward no: 12, City Corporation, 278 Nobab Bari Rd",
-          "addressLocality": "Cumilla",
-          "addressRegion": "Chattogram",
-          "postalCode": "3500",
-          "addressCountry": "BD"
-        }
-      },
-      "dateModified": "2026-11-27"
-    },
-    {
-      "@type": [
-        "Organization",
-        "LocalBusiness",
-        "EducationalOrganization"
-      ],
-      "@id": "https://schooloffreelancing.com/#organization",
-      "name": "School Of Freelancing",
-      "url": "https://schooloffreelancing.com/",
-      "sameAs": [
-        "https://linkedin.com/company/SchoolOfFreelancing",
-        "https://facebook.com/SchoolOfFreelancing",
-        "https://youtube.com/@SchoolOfFreelancing",
-        "https://youtube.com/@AnythingLinux",
-        "https://x.com/SchoolOfFreelan",
-        "https://github.com/SchoolOfFreelancing",
-        "https://pinterest.com/schooloffreelancing/",
-        "https://wa.me/8801748973769",
-        "https://t.me/SchoolOfFreelancingTraining"
-      ],
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Thursday",
-            "Friday",
-            "Saturday",
-            "Sunday"
-          ],
-          "opens": "00:00",
-          "closes": "23:59"
-        }
-      ],
-      "areaServed": [
-        {
-          "@type": "Place",
-          "name": "Worldwide"
-        },
-        {
-          "@type": "Country",
-          "name": "Australia"
-        },
-        {
-          "@type": "Country",
-          "name": "Austria"
-        },
-        {
-          "@type": "Country",
-          "name": "Bangladesh"
-        },
-        {
-          "@type": "Country",
-          "name": "Belgium"
-        },
-        {
-          "@type": "Country",
-          "name": "Canada"
-        },
-        {
-          "@type": "Country",
-          "name": "Denmark"
-        },
-        {
-          "@type": "Country",
-          "name": "Finland"
-        },
-        {
-          "@type": "Country",
-          "name": "Germany"
-        },
-        {
-          "@type": "Country",
-          "name": "Iceland"
-        },
-        {
-          "@type": "Country",
-          "name": "Ireland"
-        },
-        {
-          "@type": "Country",
-          "name": "Israel"
-        },
-        {
-          "@type": "Country",
-          "name": "Liechtenstein"
-        },
-        {
-          "@type": "Country",
-          "name": "Luxembourg"
-        },
-        {
-          "@type": "Country",
-          "name": "Netherlands"
-        },
-        {
-          "@type": "Country",
-          "name": "Norway"
-        },
-        {
-          "@type": "Country",
-          "name": "Singapore"
-        },
-        {
-          "@type": "Country",
-          "name": "Sweden"
-        },
-        {
-          "@type": "Country",
-          "name": "Switzerland"
-        },
-        {
-          "@type": "Country",
-          "name": "United Kingdom"
-        },
-        {
-          "@type": "Country",
-          "name": "United States"
-        }
-      ],
-      "alternateName": "SOF",
-      "legalName": "School Of Freelancing",
-      "foundingDate": "2015-02-02",
-      "email": "support@schooloffreelancing.com",
-      "telephone": "+8801748973769",
-      "image": "https://schooloffreelancing.com/assets/images/logo.jpg",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Ward no: 12, City Corporation, 278 Nobab Bari Rd",
-        "addressLocality": "Cumilla",
-        "addressRegion": "Chattogram",
-        "postalCode": "3500",
-        "addressCountry": "BD"
-      },
-      "logo": "https://schooloffreelancing.com/assets/images/logo.jpg",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 23.45811172108798,
-        "longitude": 91.1877223670198
-      }
-    },
-    {
-      "@type": "Person",
-      "@id": "https://schooloffreelancing.com/#person",
-      "name": "Karim (Masum)",
-      "jobTitle": "Founder & Principal Linux/AI Mentor",
-      "url": "https://schooloffreelancing.com/about-us",
-      "sameAs": [
-        "https://linkedin.com/in/anythinglinux/",
-        "https://github.com/AnythingLinux",
-        "https://youtube.com/@AnythingLinux",
-        "https://youtube.com/@SchoolOfFreelancing",
-        "https://x.com/AnythingLinux"
       ]
     }
   ]

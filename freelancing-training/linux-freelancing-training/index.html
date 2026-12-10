@@ -194,53 +194,24 @@ addEventListener('load',function(){setTimeout(load,4000)});})();
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WebSite",
-      "@id": "https://schooloffreelancing.com/#website",
-      "url": "https://schooloffreelancing.com/",
-      "name": "School Of Freelancing",
-      "inLanguage": "en",
-      "publisher": {
-        "@id": "https://schooloffreelancing.com/#organization"
-      }
-    },
-    {
       "@type": "WebPage",
       "@id": "https://schooloffreelancing.com/freelancing-training/linux-freelancing-training#webpage",
       "url": "https://schooloffreelancing.com/freelancing-training/linux-freelancing-training",
       "name": "Linux Freelancing Training",
-      "description": "Learn Linux system administration in 100% live, freelancer-led training. Build a portfolio and win high-value international clients.",
-      "inLanguage": "en",
-      "datePublished": "2015-02-02",
-      "dateModified": "2026-12-07",
       "isPartOf": {
         "@id": "https://schooloffreelancing.com/#website"
       },
       "about": {
-        "@id": "https://schooloffreelancing.com/freelancing-training/linux-freelancing-training#course"
+        "@id": "https://schooloffreelancing.com/#organization"
       },
-      "primaryImageOfPage": {
-        "@type": "ImageObject",
-        "url": "https://schooloffreelancing.com/assets/images/og-home.jpg",
-        "width": 1200,
-        "height": 630
+      "publisher": {
+        "@id": "https://schooloffreelancing.com/#organization"
       },
+      "inLanguage": "en",
       "breadcrumb": {
         "@id": "https://schooloffreelancing.com/freelancing-training/linux-freelancing-training#breadcrumb"
       },
-      "mainEntity": {
-        "@id": "https://schooloffreelancing.com/freelancing-training/linux-freelancing-training#course"
-      },
-      "author": {
-        "@id": "https://schooloffreelancing.com/#person"
-      },
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          "#summary p",
-          ".faq-direct"
-        ]
-      },
-      "keywords": "Linux training, Linux freelancing training, Linux system administration course, Ubuntu Server course, Linux freelancing course, live Linux training online, Linux sysadmin freelancing, learn Linux online, freelancing training, Linux server administration, Nginx Docker training, server security hardening course"
+      "description": "Learn Linux system administration in 100% live, freelancer-led training. Build a portfolio and win high-value international clients."
     },
     {
       "@type": "BreadcrumbList",
@@ -255,7 +226,7 @@ addEventListener('load',function(){setTimeout(load,4000)});})();
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "All Training",
+          "name": "Freelancing Training",
           "item": "https://schooloffreelancing.com/freelancing-training"
         },
         {
@@ -267,43 +238,16 @@ addEventListener('load',function(){setTimeout(load,4000)});})();
       ]
     },
     {
-      "@type": [
-        "Course",
-        "LearningResource"
-      ],
+      "@type": "Course",
       "@id": "https://schooloffreelancing.com/freelancing-training/linux-freelancing-training#course",
       "name": "Linux Freelancing Training",
       "description": "A 180-hour, 100% live, freelancer-led training program in Linux System Administration and freelancing, covering production Ubuntu server deployment, security, portfolio building, and winning international clients.",
-      "courseCode": "LINUX-FREE-01",
       "inLanguage": "en",
       "image": "https://schooloffreelancing.com/assets/images/og-home.jpg",
       "provider": {
         "@id": "https://schooloffreelancing.com/#organization"
       },
       "educationalLevel": "Beginner",
-      "coursePrerequisites": [
-        "PC with Ubuntu Desktop (24.04/26.04 LTS)",
-        "64-bit dual-core processor (4 GHz)",
-        "Minimum 8 GB RAM (16 GB Recommended)",
-        "200 GB Disk Space",
-        "Fiber-optic internet",
-        "DigitalOcean VPS",
-        "A domain or subdomain",
-        "Verified freelance marketplace, LinkedIn, and GitHub profiles"
-      ],
-      "hasCourseInstance": {
-        "@type": "CourseInstance",
-        "courseMode": "Online",
-        "courseWorkload": "PT180H",
-        "instructor": {
-          "@id": "https://schooloffreelancing.com/#person"
-        },
-        "courseSchedule": {
-          "@type": "Schedule",
-          "repeatCount": 90,
-          "duration": "PT2H"
-        }
-      },
       "offers": {
         "@type": "Offer",
         "url": "https://schooloffreelancing.com/freelancing-training/linux-freelancing-training",
@@ -318,9 +262,6 @@ addEventListener('load',function(){setTimeout(load,4000)});})();
       "url": "https://schooloffreelancing.com/freelancing-training/linux-freelancing-training",
       "isAccessibleForFree": false,
       "timeRequired": "PT180H",
-      "mainEntityOfPage": {
-        "@id": "https://schooloffreelancing.com/freelancing-training/linux-freelancing-training#webpage"
-      },
       "abstract": "180-hour live, freelancer-led Linux system administration and freelancing training covering Ubuntu Server, SSH/firewall security, Nginx, Docker, DNS/mail infrastructure, and client acquisition through freelance marketplaces, LinkedIn, and tech company career pages.",
       "learningResourceType": "Live Freelancer-Led Course",
       "about": [
@@ -441,7 +382,6 @@ addEventListener('load',function(){setTimeout(load,4000)});})();
           ]
         }
       ],
-      "dateModified": "2026-12-07",
       "alternateName": [
         "Linux Freelancing Training Course",
         "Linux System Administration Freelancing Training"
@@ -451,254 +391,10 @@ addEventListener('load',function(){setTimeout(load,4000)});})();
         "@type": "EducationalAudience",
         "educationalRole": "student",
         "audienceType": "Beginners who want a Linux system administration freelance career"
+      },
+      "instructor": {
+        "@id": "https://schooloffreelancing.com/#founder"
       }
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://schooloffreelancing.com/freelancing-training/linux-freelancing-training#faq",
-      "url": "https://schooloffreelancing.com/freelancing-training/linux-freelancing-training",
-      "inLanguage": "en",
-      "isPartOf": {
-        "@id": "https://schooloffreelancing.com/freelancing-training/linux-freelancing-training#webpage"
-      },
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is this training, who is it for, and what does it cost?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It is a 100% live, freelancer-led online course with no pre-recorded videos: 90 hands-on sessions over 6 months (180 training hours) for $599 USD, one-time. Beginners comfortable with any operating system learn to deploy, secure, and maintain production Ubuntu Linux servers and win high-value international clients through freelance marketplaces, LinkedIn, and tech company career pages. Taught by Karim (Masum), Founder & Lead Instructor of School Of Freelancing. See the Refund Policy for refund terms."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What do I need before starting?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "You need a PC running Ubuntu Desktop (24.04 or 26.04 LTS) with at least a 64-bit 4 GHz dual-core processor, 8 GB RAM (16 GB recommended), 200 GB free disk space, and fiber-optic internet. You also need a DigitalOcean VPS, a domain or subdomain, and verified freelance marketplace, LinkedIn, and GitHub profiles."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What will I learn?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The 90 live sessions follow four stages: Sessions 1–25 Ubuntu Server and command-line mastery; Sessions 26–50 production server security and hardening; Sessions 51–75 web hosting, containers, and infrastructure stacks (Nginx, Docker, DNS, mail, monitoring); Sessions 76–90 freelance launch and client acquisition, including your first marketplace proposals. You finish with hands-on production experience and a project portfolio that proves it."
-          }
-        }
-      ]
-    },
-    {
-      "@type": [
-        "Organization",
-        "LocalBusiness",
-        "EducationalOrganization"
-      ],
-      "@id": "https://schooloffreelancing.com/#organization",
-      "name": "School Of Freelancing",
-      "url": "https://schooloffreelancing.com/",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://schooloffreelancing.com/assets/icons/android-chrome-192x192.png",
-        "width": 192,
-        "height": 192
-      },
-      "image": "https://schooloffreelancing.com/assets/images/og-home.jpg",
-      "foundingDate": "2015-02-02",
-      "founder": {
-        "@id": "https://schooloffreelancing.com/#person"
-      },
-      "sameAs": [
-        "https://linkedin.com/company/SchoolOfFreelancing",
-        "https://facebook.com/SchoolOfFreelancing",
-        "https://youtube.com/@SchoolOfFreelancing",
-        "https://youtube.com/@AnythingLinux",
-        "https://x.com/SchoolOfFreelan",
-        "https://github.com/SchoolOfFreelancing",
-        "https://pinterest.com/schooloffreelancing/",
-        "https://wa.me/8801748973769",
-        "https://t.me/SchoolOfFreelancingTraining"
-      ],
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Thursday",
-            "Friday",
-            "Saturday",
-            "Sunday"
-          ],
-          "opens": "00:00",
-          "closes": "23:59"
-        }
-      ],
-      "areaServed": [
-        {
-          "@type": "Place",
-          "name": "Worldwide"
-        },
-        {
-          "@type": "Country",
-          "name": "Australia"
-        },
-        {
-          "@type": "Country",
-          "name": "Austria"
-        },
-        {
-          "@type": "Country",
-          "name": "Bangladesh"
-        },
-        {
-          "@type": "Country",
-          "name": "Belgium"
-        },
-        {
-          "@type": "Country",
-          "name": "Canada"
-        },
-        {
-          "@type": "Country",
-          "name": "Denmark"
-        },
-        {
-          "@type": "Country",
-          "name": "Finland"
-        },
-        {
-          "@type": "Country",
-          "name": "Germany"
-        },
-        {
-          "@type": "Country",
-          "name": "Iceland"
-        },
-        {
-          "@type": "Country",
-          "name": "Ireland"
-        },
-        {
-          "@type": "Country",
-          "name": "Israel"
-        },
-        {
-          "@type": "Country",
-          "name": "Liechtenstein"
-        },
-        {
-          "@type": "Country",
-          "name": "Luxembourg"
-        },
-        {
-          "@type": "Country",
-          "name": "Netherlands"
-        },
-        {
-          "@type": "Country",
-          "name": "Norway"
-        },
-        {
-          "@type": "Country",
-          "name": "Singapore"
-        },
-        {
-          "@type": "Country",
-          "name": "Sweden"
-        },
-        {
-          "@type": "Country",
-          "name": "Switzerland"
-        },
-        {
-          "@type": "Country",
-          "name": "United Kingdom"
-        },
-        {
-          "@type": "Country",
-          "name": "United States"
-        }
-      ],
-      "priceRange": "$599",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "5.0",
-        "bestRating": "5",
-        "worstRating": "1",
-        "ratingCount": 36
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Md Imran Hossain"
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          },
-          "reviewBody": "I completed my training here. To be honest this is my best experience; joining training at School Of Freelancing was great."
-        }
-      ],
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 23.45811172108798,
-        "longitude": 91.1877223670198
-      },
-      "hasMap": "https://www.google.com/maps/search/?api=1&query=23.4607,91.1809",
-      "alternateName": "SOF",
-      "legalName": "School Of Freelancing",
-      "email": "support@schooloffreelancing.com",
-      "telephone": "+8801748973769",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Ward no: 12, City Corporation, 278 Nobab Bari Rd",
-        "addressLocality": "Cumilla",
-        "addressRegion": "Chattogram",
-        "postalCode": "3500",
-        "addressCountry": "BD"
-      },
-      "slogan": "Learn Linux. Run Production Servers. Freelance Globally.",
-      "knowsAbout": [
-        "Linux system administration",
-        "Ubuntu Server",
-        "Server security hardening",
-        "Nginx",
-        "Docker",
-        "DNS and mail server administration",
-        "Freelancing"
-      ]
-    },
-    {
-      "@type": "Person",
-      "@id": "https://schooloffreelancing.com/#person",
-      "name": "Karim (Masum)",
-      "jobTitle": "Founder & Lead Instructor",
-      "url": "https://schooloffreelancing.com/about-us",
-      "worksFor": {
-        "@id": "https://schooloffreelancing.com/#organization"
-      },
-      "sameAs": [
-        "https://linkedin.com/in/anythinglinux/",
-        "https://github.com/AnythingLinux",
-        "https://youtube.com/@AnythingLinux",
-        "https://youtube.com/@SchoolOfFreelancing",
-        "https://x.com/AnythingLinux"
-      ],
-      "knowsAbout": [
-        "Linux system administration",
-        "Ubuntu Server",
-        "Server security hardening",
-        "Nginx",
-        "Docker",
-        "DNS and mail server administration",
-        "Freelancing"
-      ]
     }
   ]
 }
