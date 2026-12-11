@@ -7,16 +7,33 @@
   },
   "entries": [
     {
+      "identifier": "urn:air:schooloffreelancing.com:registry:main",
+      "displayName": "School Of Freelancing Agentic Resource Directory",
+      "description": "Authoritative Agentic Resource Discovery registry for School Of Freelancing.",
+      "type": "application/ai-registry+json",
+      "url": "https://schooloffreelancing.com/.well-known/ard.json",
+      "trustManifest": {
+        "identity": "https://schooloffreelancing.com",
+        "issuer": "https://schooloffreelancing.com",
+        "documentationUrl": "https://schooloffreelancing.com/auth.md"
+      }
+    },
+    {
       "identifier": "urn:air:schooloffreelancing.com:mcp:main",
       "displayName": "School Of Freelancing MCP Server",
-      "description": "OAuth-protected MCP server for freelancing training and support, and Linux/AI services.",
+      "description": "Remote Streamable HTTP MCP server for discovering freelancing training courses, client support services, and page links.",
       "type": "application/mcp+json",
-      "url": "https://schooloffreelancing.com/api/mcp/sse",
+      "url": "https://schooloffreelancing.com/mcp",
+      "trustManifest": {
+        "identity": "https://schooloffreelancing.com",
+        "issuer": "https://schooloffreelancing.com",
+        "authentication": "none"
+      },
       "representativeQueries": [
         "search freelancing training programs",
-        "get support with freelancing",
-        "request a Linux or AI service",
-        "get my student account details"
+        "find Linux or AI client support services",
+        "list main sections of School Of Freelancing",
+        "get useful links from the current page"
       ]
     },
     {
@@ -25,6 +42,11 @@
       "description": "A2A agent card for freelancing training, support and Linux/AI services.",
       "type": "application/json",
       "url": "https://schooloffreelancing.com/.well-known/agent-card.json",
+      "trustManifest": {
+        "identity": "https://schooloffreelancing.com",
+        "issuer": "https://schooloffreelancing.com",
+        "authentication": "none"
+      },
       "representativeQueries": [
         "freelancing training agent",
         "help me start freelancing",
@@ -34,15 +56,19 @@
     },
     {
       "identifier": "urn:air:schooloffreelancing.com:skills:webmcp",
-      "displayName": "School Of Freelancing Registration Tools",
-      "description": "WebMCP tools to list training and service options and fill the human-confirmed registration payment form.",
+      "displayName": "School Of Freelancing WebMCP Tools",
+      "description": "Browser-side WebMCP tools registered via document.modelContext to list site sections, search pages, and inspect links.",
       "type": "application/json",
       "url": "https://schooloffreelancing.com/.well-known/agent-skills.json",
+      "trustManifest": {
+        "identity": "https://schooloffreelancing.com",
+        "issuer": "https://schooloffreelancing.com",
+        "authentication": "human_confirmed"
+      },
       "representativeQueries": [
-        "enroll in a freelancing training program",
         "list available freelancing trainings and services",
-        "confirm my registration payment",
-        "register for an IT or AI service"
+        "find Linux freelancing training courses",
+        "get links from the homepage"
       ]
     }
   ]

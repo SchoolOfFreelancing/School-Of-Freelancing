@@ -1,18 +1,15 @@
 // Copyright (C) 2015-2026 SOF (School Of Freelancing)
 // SPDX-License-Identifier: GPL-3.0-or-later
+import { mcpHandler } from "./mcp.js"; // >>> MCP
+
 const SITE_HOST = "schooloffreelancing.com";
 
 /*
  * ==========================================================================
  * Legacy redirects (old URL -> current URL, all 301)
  * ==========================================================================
- * Targets use the no-trailing-slash form, which is how the site is served.
- * Before redirecting, the Worker checks that the target exists. If a target
- * is missing, the redirect is skipped and the normal 404 is served instead,
- * so a wrong slug can never send visitors to a broken page.
  */
 const SERVICE_MAP = {
-  // confirmed from site footers and homepage
   "linux-server-services": "linux-server-support",
   "ubuntu-linux-services": "ubuntu-linux-support",
   "odysseus-ai-services": "odysseus-ai-setup",
@@ -20,7 +17,6 @@ const SERVICE_MAP = {
   "telnyx-sip-trunking-services": "telnyx-voip-setup",
   "hummingbot-installation-services": "hummingbot-installation-support",
   "digitalocean-cloud-services": "digitalocean-cloud-support",
-  // inferred from GitHub repo names (skipped automatically if target is missing)
   "centos-linux-services": "centos-linux-support",
   "claude-ai-platform-services": "claude-platform-support",
   "fusionpbx-voip-services": "fusionpbx-voip-setup",
@@ -65,11 +61,6 @@ const OLD_PAGES = {
   "/resource-center/intro-video": "/#intro-video",
 };
 
-/*
- * Moved from .htaccess ("GSC-FIX" block).
- * The guides were moved directly under /resource-center (e.g. /resource-center/ai-chatbot).
- * Redirect legacy /resource-center/guides/* URLs to their new canonical destinations.
- */
 const LEGACY_REDIRECTS = {
   "/resource-center/guides": "/resource-center",
   "/resource-center/guides/ai-chatbot": "/resource-center/ai-chatbot",
@@ -173,8 +164,7 @@ function shouldConvert(url) {
   ) {
     return false;
   }
-  // Exclude both exact base paths and all their descendants.
-  const excludedPaths = ["/.well-known", "/api", "/assets", "/cdn-cgi"];
+  const excludedPaths = ["/.well-known", "/api", "/mcp", "/assets", "/cdn-cgi"];
   if (
     excludedPaths.some(
       (path) => url.pathname === path || url.pathname.startsWith(path + "/")
@@ -235,11 +225,6 @@ function normalizeText(value) {
   );
 }
 
-/*
- * ==========================================================================
- * Markdown body cleanup
- * ==========================================================================
- */
 function normalizeMarkdown(value) {
   return (
     value
@@ -254,19 +239,12 @@ function normalizeMarkdown(value) {
       .replace(/^\s*<!doctype\s+html>\s*/i, "")
       .replace(/^[ \t]*#{1,6}[ \t]*$/gm, "")
       .replace(/^[ \t]+$/gm, "")
-      // Separate Markdown images from immediately following headings.
       .replace(/(!\[[^\]]*\]\([^\)\n]*\))(?=#{1,6}[ \t])/g, "$1\n\n")
-      // Collapse runs of three or more blank lines to one blank line.
       .replace(/\n[ \t]*\n(?:[ \t]*\n)+/g, "\n\n")
       .trim() + "\n"
   );
 }
 
-/*
- * ==========================================================================
- * Markdown converter
- * ==========================================================================
- */
 class MarkdownConverter {
   constructor(baseURL) {
     this.baseURL = baseURL;
@@ -442,18 +420,9 @@ class MarkdownConverter {
   }
 }
 
-/*
- * ==========================================================================
- * Markdown response headers
- * ==========================================================================
- */
 function updateHeaders(originHeaders) {
   const headers = new Headers(originHeaders);
   headers.set("Content-Type", "text/markdown; charset=utf-8");
-  /*
-   * Static site: markdown content only changes on deployment.
-   * Browser revalidates after 5 min, edge caches for 24 hours.
-   */
   headers.set("Cache-Control", "public, max-age=300, s-maxage=86400");
   const vary = headers.get("Vary");
   if (vary) {
@@ -490,30 +459,27 @@ function updateHeaders(originHeaders) {
  * Asset resilience: cache + stale fallback
  * ==========================================================================
  */
-
-/* Edge cache TTL for successful responses (24 hours). */
 const CACHE_TTL_SECONDS = 86400;
-
-/*
- * Shorter TTL for 404 responses (5 minutes). Prevents repeated ASSETS.fetch
- * calls for scanner probes while still allowing new pages to be discovered.
- */
 const CACHE_404_TTL_SECONDS = 300;
-
-/* Static asset extensions that benefit from long browser caching. */
 const STATIC_ASSET_PATTERN =
   /\.(css|js|mjs|woff2?|ttf|eot|otf|svg|png|jpe?g|gif|ico|webmanifest|webp|avif|map)$/i;
 
-/*
- * Set client-facing Cache-Control headers so browsers and shared caches can
- * cache responses. The original static files may carry
- * "no-cache, no-store, must-revalidate", which would force every page load
- * through the Worker.
- */
+function isDiscoveryPath(pathname) {
+  return (
+    pathname.startsWith("/.well-known/") ||
+    pathname === "/llms.txt" ||
+    pathname === "/llms-small.txt" ||
+    pathname === "/llms-full.txt" ||
+    pathname === "/ai.txt" ||
+    pathname === "/agents.json" ||
+    pathname === "/openapi.json" ||
+    pathname.startsWith("/schemas/")
+  );
+}
+
 function setClientCacheHeaders(response, url) {
   const status = response.status;
 
-  /* Don't touch 5xx errors or responses with Set-Cookie. */
   if (status >= 500) {
     return response;
   }
@@ -523,7 +489,6 @@ function setClientCacheHeaders(response, url) {
 
   const headers = new Headers(response.headers);
 
-  /* AI Visibility and Discovery headers for non-static assets */
   if (!STATIC_ASSET_PATTERN.test(url.pathname)) {
     headers.set(
       "Link",
@@ -535,38 +500,25 @@ function setClientCacheHeaders(response, url) {
     );
   }
 
-  /* Universal CORS for discovery, schema, and API endpoints */
-  if (
-    url.pathname.startsWith("/.well-known/") ||
-    url.pathname === "/llms.txt" ||
-    url.pathname === "/llms-small.txt" ||
-    url.pathname === "/llms-full.txt" ||
-    url.pathname === "/ai.txt" ||
-    url.pathname === "/agents.json" ||
-    url.pathname === "/openapi.json" ||
-    url.pathname.startsWith("/schemas/")
-  ) {
+  if (isDiscoveryPath(url.pathname)) {
     headers.set("Access-Control-Allow-Origin", "*");
   }
 
   if (status === 404) {
-    /* 404s: cache for 1 minute so scanner bursts don't hammer ASSETS. */
     headers.set("Cache-Control", "public, max-age=60");
-    /* A site-wide _headers rule allows indexing; override it for all 404s. */
     headers.set("X-Robots-Tag", "noindex, nofollow");
   } else if (status >= 200 && status < 300) {
-    if (STATIC_ASSET_PATTERN.test(url.pathname)) {
-      /* Static assets: 30 days, immutable (needs versioned filenames). */
+    if (isDiscoveryPath(url.pathname)) {
+      /* Short TTL so updates to /.well-known/* propagate immediately without manual purges. */
+      headers.set("Cache-Control", "public, max-age=60, must-revalidate");
+    } else if (STATIC_ASSET_PATTERN.test(url.pathname)) {
       headers.set("Cache-Control", "public, max-age=2592000, immutable");
     } else if (url.pathname === "/client-support") {
-      /* Revalidate this page so its banner and versioned image URL update promptly. */
       headers.set("Cache-Control", "no-cache, max-age=0, must-revalidate");
     } else {
-      /* HTML pages: browser revalidates after 5 min, edge caches 24 hours. */
       headers.set("Cache-Control", "public, max-age=300, s-maxage=86400");
     }
   } else {
-    /* 3xx and other statuses: leave the origin headers untouched. */
     return response;
   }
 
@@ -579,8 +531,11 @@ function setClientCacheHeaders(response, url) {
 
 async function cachePut(url, response) {
   try {
-    /* Only cache 200 and 404. Never cache redirects or other statuses. */
     if (response.status !== 200 && response.status !== 404) {
+      return;
+    }
+    const parsed = new URL(url);
+    if (isDiscoveryPath(parsed.pathname)) {
       return;
     }
     const key = new Request(url, { method: "GET" });
@@ -589,7 +544,6 @@ async function cachePut(url, response) {
       statusText: response.statusText,
       headers: response.headers,
     });
-    /* Shorter TTL for cached 404s so a new deploy is picked up quickly. */
     const ttl =
       response.status === 404 ? CACHE_404_TTL_SECONDS : CACHE_TTL_SECONDS;
     cached.headers.set("Cache-Control", `public, max-age=${ttl}`);
@@ -619,39 +573,27 @@ function staleFromCache(cached, forHead) {
   });
 }
 
-/*
- * Fetch with resilience:
- * - Successful responses get proper Cache-Control headers.
- * - GET responses are cached (24h for 200s, 5 min for 404s).
- * - If ASSETS.fetch throws or returns 5xx, serve the cached copy.
- * - If there is no cache, return a graceful 503.
- */
 async function fetchWithFallback(request, ctx, env) {
   const isGet = request.method === "GET";
-  const reqUrl = new URL(request.url);
-  let assetRequest = request;
-  if (reqUrl.pathname === "/.well-known/oauth-protected-resource/mcp") {
-    const rewritten = new URL(request.url);
-    rewritten.pathname = "/.well-known/oauth-protected-resource.json";
-    assetRequest = new Request(rewritten.toString(), request);
-  }
+  const parsedUrl = new URL(request.url);
   let response;
   try {
-    response = await env.ASSETS.fetch(assetRequest);
+    response = await env.ASSETS.fetch(request);
   } catch (err) {
     response = null;
   }
 
   if (response && response.status < 500) {
     if (isGet) {
-      response = setClientCacheHeaders(response, new URL(request.url));
-      const clone = response.clone();
-      ctx.waitUntil(cachePut(request.url, clone));
+      response = setClientCacheHeaders(response, parsedUrl);
+      if (!isDiscoveryPath(parsedUrl.pathname)) {
+        const clone = response.clone();
+        ctx.waitUntil(cachePut(request.url, clone));
+      }
     }
     return response;
   }
 
-  /* Assets fetch failed or returned 5xx: fall back to cache. */
   const cached = await cacheGet(request.url);
   if (cached) {
     return staleFromCache(cached, request.method === "HEAD");
@@ -667,13 +609,6 @@ async function fetchWithFallback(request, ctx, env) {
   });
 }
 
-/*
- * ==========================================================================
- * Worker
- * ==========================================================================
- * Requires run_worker_first = true in wrangler.toml [assets], otherwise
- * requests matching a static asset never reach this code.
- */
 const MTA_STS_POLICY = `version: STSv1
 mode: enforce
 mx: route1.mx.cloudflare.net
@@ -682,11 +617,6 @@ mx: route3.mx.cloudflare.net
 max_age: 86400
 `;
 
-/*
- * Keep crawler discovery documents on direct, predictable asset responses.
- * Explicit content types and GET/HEAD handling avoid content negotiation or
- * HTML fallback behavior confusing crawlers and inspection tools.
- */
 const CRAWLER_DOCUMENTS = {
   "/robots.txt": "text/plain; charset=utf-8",
   "/ai.txt": "text/plain; charset=utf-8",
@@ -700,6 +630,86 @@ export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
 
+    /*
+     * >>> MCP
+     */
+    if (
+      url.hostname === SITE_HOST &&
+      (url.pathname === "/mcp" || url.pathname.startsWith("/mcp/"))
+    ) {
+      const clientKey = request.headers.get("CF-Connecting-IP") || "unknown";
+      const { success } = await env.AI_RATE_LIMITER.limit({
+        key: `mcp:${clientKey}`,
+      });
+
+      if (!success) {
+        return new Response(
+          JSON.stringify({
+            jsonrpc: "2.0",
+            id: null,
+            error: {
+              code: -32000,
+              message: "Rate limit exceeded. Retry in a few seconds.",
+            },
+          }),
+          {
+            status: 429,
+            headers: {
+              "Content-Type": "application/json",
+              "Retry-After": "10",
+              "Access-Control-Allow-Origin": "*",
+            },
+          }
+        );
+      }
+
+      return mcpHandler(request, env, ctx);
+    }
+
+    /*
+     * >>> FIX: RFC 9264 application/linkset+json for /.well-known/api-catalog
+     */
+    if (
+      url.hostname === SITE_HOST &&
+      (request.method === "GET" || request.method === "HEAD") &&
+      url.pathname === "/.well-known/api-catalog"
+    ) {
+      const assetResponse = await env.ASSETS.fetch(request);
+      const headers = new Headers(assetResponse.headers);
+      headers.set("Content-Type", "application/linkset+json");
+      const response = new Response(
+        request.method === "HEAD" ? null : assetResponse.body,
+        {
+          status: assetResponse.status,
+          statusText: assetResponse.statusText,
+          headers,
+        }
+      );
+      return setClientCacheHeaders(response, url);
+    }
+
+    /*
+     * >>> FIX: ARD media type application/ai-catalog+json for /.well-known/ard.json
+     */
+    if (
+      url.hostname === SITE_HOST &&
+      (request.method === "GET" || request.method === "HEAD") &&
+      url.pathname === "/.well-known/ard.json"
+    ) {
+      const assetResponse = await env.ASSETS.fetch(request);
+      const headers = new Headers(assetResponse.headers);
+      headers.set("Content-Type", "application/ai-catalog+json; charset=utf-8");
+      const response = new Response(
+        request.method === "HEAD" ? null : assetResponse.body,
+        {
+          status: assetResponse.status,
+          statusText: assetResponse.statusText,
+          headers,
+        }
+      );
+      return setClientCacheHeaders(response, url);
+    }
+
     if (url.pathname === "/api/ai" && request.method === "POST") {
       let body;
       try {
@@ -712,7 +722,6 @@ export default {
         return Response.json({ error: "messages[] is required" }, { status: 400 });
       }
 
-      // Strip any client-sent system messages and keep the last 8 turns
       const userMessages = body.messages
         .filter((m) => m.role === "user" || m.role === "assistant")
         .slice(-8);
@@ -803,12 +812,6 @@ HUMAN SUPPORT (24/7, 15–60 min response):
       }
     }
 
-    /**
-     * Dedicated handling for mta-sts subdomain:
-     * - /robots.txt -> 200 OK text/plain (User-agent: *\nDisallow: /)
-     * - /.well-known/mta-sts.txt -> 200 OK text/plain (MTA-STS policy)
-     * - all other paths -> 404 Not Found
-     */
     if (url.hostname === "mta-sts.schooloffreelancing.com") {
       if (url.pathname === "/robots.txt") {
         return new Response("User-agent: *\nDisallow: /\n", {
@@ -862,14 +865,8 @@ HUMAN SUPPORT (24/7, 15–60 min response):
       });
     }
 
-
     const isRead = request.method === "GET" || request.method === "HEAD";
 
-    /*
-     * The Pages assets layer normalizes /404.html to /404 (307), then serves
-     * that route as a normal 200 page. Keep the branded 404 document available
-     * at /404.html while preserving a real 404 status for both paths.
-     */
     if (isRead && (url.pathname === "/404" || url.pathname === "/404.html")) {
       const notFoundResponse = await env.ASSETS.fetch(
         new Request(new URL("/404.html", url.origin).href, {
@@ -887,19 +884,13 @@ HUMAN SUPPORT (24/7, 15–60 min response):
       });
     }
 
-    /* Path without trailing slashes ("/" stays "/"). */
     const cleanPath = url.pathname.replace(/\/+$/, "") || "/";
 
-    /*
-     * Legacy canonical redirects (was: .htaccess "GSC-FIX" block).
-     * Matches with or without a trailing slash so it is always ONE hop.
-     */
     if (
       Object.prototype.hasOwnProperty.call(LEGACY_REDIRECTS, cleanPath) &&
       isRead
     ) {
       const target = LEGACY_REDIRECTS[cleanPath];
-      // Do not create a redirect to a destination that is missing from ASSETS.
       if (await targetExists(url, target, env)) {
         return new Response(null, {
           status: 301,
@@ -912,10 +903,6 @@ HUMAN SUPPORT (24/7, 15–60 min response):
     }
 
     if (isRead) {
-      /*
-       * Decommissioned AMP routes redirect:
-       * /amp or /path/amp (and /amp/ or /path/amp/) -> canonical standard URL as a permanent 301.
-       */
       if (cleanPath === "/amp" || cleanPath.endsWith("/amp")) {
         const canonicalTarget = cleanPath === "/amp" ? "/" : cleanPath.slice(0, -4);
         if (await targetExists(url, canonicalTarget, env)) {
@@ -929,11 +916,6 @@ HUMAN SUPPORT (24/7, 15–60 min response):
         }
       }
 
-      /*
-       * Directory index URLs: /index.html -> /, /legal/index.html -> /legal
-       * (GET/HEAD only). A permanent 301 in ONE hop, so the assets layer's
-       * temporary redirect is never reached. Skipped if the target is missing.
-       */
       if (url.pathname.endsWith("/index.html")) {
         const indexTarget = url.pathname.replace(/\/index\.html$/, "") || "/";
         if (await targetExists(url, indexTarget, env)) {
@@ -947,20 +929,11 @@ HUMAN SUPPORT (24/7, 15–60 min response):
         }
       }
 
-      /*
-       * Old URLs that were renamed or removed (GET/HEAD only).
-       * Skipped automatically if the target page does not exist.
-       * Also matches with a trailing slash, so it is ONE hop.
-       */
       const legacy = await legacyRedirect(url, env);
       if (legacy) {
         return legacy;
       }
 
-      /*
-       * Canonical slash policy: /path/ -> /path as a permanent 301.
-       * Runs in the Worker so the assets layer's 307 is never reached.
-       */
       if (url.pathname !== "/" && url.pathname.endsWith("/")) {
         return new Response(null, {
           status: 301,
@@ -972,20 +945,14 @@ HUMAN SUPPORT (24/7, 15–60 min response):
       }
     }
 
-
-    /* Only GET and HEAD are handled specially. */
     if (!isRead) {
       return fetchWithFallback(request, ctx, env);
     }
 
-    /* Normal HTML request or excluded resource. */
     if (!wantsMarkdown(request) || !shouldConvert(url)) {
       return fetchWithFallback(request, ctx, env);
     }
 
-    /*
-     * Request HTML from assets even though the client requested Markdown.
-     */
     const assetHeaders = new Headers(request.headers);
     assetHeaders.set("Accept", "text/html,application/xhtml+xml");
     const assetRequest = new Request(request, { headers: assetHeaders });
@@ -993,12 +960,10 @@ HUMAN SUPPORT (24/7, 15–60 min response):
 
     const contentType = assetResponse.headers.get("Content-Type") || "";
 
-    /* Do not convert non-HTML responses. */
     if (!contentType.toLowerCase().includes("text/html")) {
       return assetResponse;
     }
 
-    /* HEAD has no body to transform. */
     if (request.method === "HEAD") {
       const headers = updateHeaders(assetResponse.headers);
       return new Response(null, {
@@ -1008,8 +973,6 @@ HUMAN SUPPORT (24/7, 15–60 min response):
       });
     }
 
-    /* HTML -> Markdown transformation. Preserve semantic header content so the
-     * hero H1 and introductory answer remain available to Markdown clients. */
     const converter = new MarkdownConverter(url.href);
     const transformed = new HTMLRewriter()
       .onDocument({
@@ -1020,9 +983,18 @@ HUMAN SUPPORT (24/7, 15–60 min response):
       .on("*", converter)
       .transform(assetResponse);
 
-    /* Read the transformed stream completely. */
     const transformedText = await new Response(transformed.body).text();
-    const markdown = normalizeMarkdown(transformedText);
+
+    const frontMatter =
+      "---\n" +
+      "agent:\n" +
+      '  instructions: "Use this search API to find relevant content across School Of Freelancing with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."\n' +
+      '  endpoint: "https://schooloffreelancing.com/.well-known/search?q={query}"\n' +
+      '  method: "GET"\n' +
+      '  documentation: "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"\n' +
+      "---\n\n";
+
+    const markdown = frontMatter + normalizeMarkdown(transformedText);
     const headers = updateHeaders(transformed.headers);
 
     return new Response(markdown, {

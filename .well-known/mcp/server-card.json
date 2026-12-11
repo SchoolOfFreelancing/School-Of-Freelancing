@@ -1,24 +1,67 @@
 {
-  "schemaVersion": "2025-06-18",
-  "protocolVersion": "2025-06-18",
   "name": "School Of Freelancing MCP Server",
-  "description": "Model Context Protocol server for discovering training programs, services, and resources",
+  "title": "School Of Freelancing MCP Server",
   "version": "1.0.0",
-  "serverInfo": {
-    "name": "School Of Freelancing MCP Server",
-    "version": "1.0.0"
-  },
-  "url": "https://schooloffreelancing.com/.well-known/mcp.json",
-  "endpoints": {
-    "sse": "https://schooloffreelancing.com/api/mcp/sse",
-    "stdio": "https://schooloffreelancing.com/api/mcp/stdio",
-    "websocket": "wss://schooloffreelancing.com/api/mcp/ws"
-  },
-  "capabilities": {
-    "tools": true,
-    "resources": true,
-    "prompts": true
-  },
-  "documentation": "https://schooloffreelancing.com/auth.md",
-  "homepage": "https://schooloffreelancing.com/"
+  "description": "Tools for discovering training courses, client support services, and page links on schooloffreelancing.com.",
+  "websiteUrl": "https://schooloffreelancing.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://schooloffreelancing.com/mcp"
+    }
+  ],
+  "tools": [
+    {
+      "name": "list_site_sections",
+      "description": "List the main School Of Freelancing sections and contact options.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "find_site_pages",
+      "description": "Find training courses, client support services, and other pages by keyword. Returns matching page titles and same-site URLs.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Topic, technology, course, or service to find",
+            "minLength": 1
+          },
+          "section": {
+            "type": "string",
+            "description": "Limit search to training courses, client support, or all site pages",
+            "enum": ["training", "support", "all"]
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Maximum number of matches (1-20)",
+            "minimum": 1,
+            "maximum": 20,
+            "default": 10
+          }
+        },
+        "required": ["query"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "get_current_page_links",
+      "description": "List useful same-site links from a page on schooloffreelancing.com, including course, service, resource, and contact links. Defaults to the homepage.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "description": "Site path to read links from, for example /freelancing-training. Defaults to /"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  ]
 }
+

@@ -1,167 +1,222 @@
-# auth.md — Agent Registration for School Of Freelancing
+# Auth.md — School Of Freelancing
 
-## Agent Authentication Metadata
+Registration and authentication instructions for AI agents acting on behalf of a user
+against `https://schooloffreelancing.com`.
 
-```yaml
-agent_auth:
-  skill: https://schooloffreelancing.com/auth.md
-  register_uri: https://schooloffreelancing.com/api/oauth/authorize
-  registration_methods:
-    - human_confirmed
-    - oauth
-```
+This document is self-contained: an agent that reads only this file can discover the
+authorization server, register itself, obtain a token, and call the API.
 
-## Agent Audience
+- **Resource:** `https://schooloffreelancing.com`
+- **Protected resource metadata:** `https://schooloffreelancing.com/.well-known/oauth-protected-resource`
+- **Authorization server metadata:** `https://schooloffreelancing.com/.well-known/oauth-authorization-server`
+- **Protocol:** OAuth 2.1, authorization code with PKCE (S256)
+- **Account requirement:** the user's email address must be verified before a token is issued
 
-This document is for browser-based AI agents and autonomous MCP-based agents assisting a human user who wants to enroll in a School Of Freelancing training program or request an IT/AI service.
+> **Read, do not assume.** Every endpoint, scope, and issuer value used below is published
+> in the two metadata documents above. Fetch them at runtime and use the values you find.
+> Never hardcode an endpoint, and never assume a scope exists because it appears in an
+> example.
 
-School Of Freelancing supports two independent registration methods. Use whichever fits your integration: WebMCP form-fill for human-confirmed browser flows, or OAuth for autonomous agents that require a verified-identity access token.
+---
 
-## Method 1: WebMCP Form-Fill (Human-Confirmed)
+## 1. Discover the authorization server
 
-This is a browser-side WebMCP tool that fills in the inquiry and registration form on the Contact Us page. The human user must review the filled form and explicitly press Send in WhatsApp. Nothing is submitted automatically by the agent.
+Fetch the protected resource metadata:
 
-- Tool manifest: https://schooloffreelancing.com/.well-known/agent-skills.json
-- Tool implementation: https://schooloffreelancing.com/assets/js/tools.js
-- Registration page: https://schooloffreelancing.com/contact-us
+    GET https://schooloffreelancing.com/.well-known/oauth-protected-resource
 
-### Supported Tools
+Read these fields from the response:
 
-- `fill_contact_registration_form` — fills the Contact Us & Registration form (`/contact-us`) with `firstName`, `lastName`, `email`, `phone`, `subject`, and `message`, so the user can review and press Send Message to open WhatsApp.
-- `get_contact_form_options` — returns the valid `subject` topics accepted by `fill_contact_registration_form`.
+| Field | Use |
+|---|---|
+| `resource` | The canonical identifier of this API. Send it as the `resource` parameter where supported. |
+| `authorization_servers` | Array of issuer identifiers. Take the first entry. |
+| `scopes_supported` | The only scopes you may request. |
+| `bearer_methods_supported` | How to present the token. `header` means `Authorization: Bearer <token>`. |
 
-No credentials, tokens, or API keys are involved in this method.
+Then fetch the authorization server metadata:
 
-Payment confirmation always requires explicit human action. The agent cannot independently complete the registration.
+    GET https://schooloffreelancing.com/.well-known/oauth-authorization-server
 
-## Method 2: OAuth 2.0
+Read these fields from the response:
 
-School Of Freelancing provides an OAuth 2.0 authorization-code flow for agents that require authenticated access to protected resources.
+| Field | Use |
+|---|---|
+| `issuer` | Expected `iss` claim in tokens. Must match the `authorization_servers` entry. |
+| `authorization_endpoint` | Where to send the user for consent (step 3). |
+| `token_endpoint` | Where to exchange codes and refresh tokens (steps 4 and 6). |
+| `registration_endpoint` | Where to register your client (step 2). |
+| `scopes_supported` | Authoritative scope list. |
+| `grant_types_supported` | Confirm `authorization_code` and `refresh_token` are present. |
+| `code_challenge_methods_supported` | Confirm `S256` is present. |
+| `token_endpoint_auth_methods_supported` | Choose your client auth method from this list. |
 
-### OAuth Discovery
+If `registration_endpoint` is absent, dynamic registration is not offered — stop and use
+the human fallback in section 9.
 
-- Authorization server metadata: https://schooloffreelancing.com/.well-known/oauth-authorization-server
-- Protected resource metadata: https://schooloffreelancing.com/.well-known/oauth-protected-resource
+---
 
-### OAuth Endpoints
+## 2. Register your agent (dynamic client registration)
 
-- Authorization endpoint: https://schooloffreelancing.com/api/oauth/authorize
-- Token endpoint: https://schooloffreelancing.com/api/oauth/token
-- Revocation endpoint: https://schooloffreelancing.com/api/oauth/revoke
-- Userinfo endpoint: https://schooloffreelancing.com/api/oauth/userinfo
+Register once per agent instance, then persist the returned `client_id`.
 
-### OAuth Parameters
+    POST <registration_endpoint from step 1>
+    Content-Type: application/json
 
-- Grant type: `authorization_code`
-- Response type: `code`
-- Token type: `Bearer`
-- Scope: `openid email`
-- Access-token lifetime: 1 hour
-- Identity assertion: Google-verified email
-- Revocation events: supported
+    {
+      "client_name": "Your Agent Name",
+      "client_uri": "https://your-agent.example",
+      "redirect_uris": ["https://your-agent.example/callback"],
+      "grant_types": ["authorization_code", "refresh_token"],
+      "response_types": ["code"],
+      "token_endpoint_auth_method": "none",
+      "scope": "<subset of scopes_supported from step 1>"
+    }
 
-### Authorization Flow
+A successful registration returns `201 Created` with `client_id`, and — depending on the
+`token_endpoint_auth_method` you requested — a `client_secret`, plus
+`registration_access_token` and `registration_client_uri`.
 
-1. Direct the human user to the authorization endpoint with `response_type=code`, a registered `redirect_uri`, and a unique `state` value.
-2. The user authenticates and grants consent.
-3. The authorization server redirects the user back to the supplied `redirect_uri` with a one-time authorization code.
-4. Exchange the authorization code at the token endpoint using `grant_type=authorization_code`.
-5. Use the resulting Bearer access token when accessing protected resources.
-6. Revoke the access token at the revocation endpoint when it is no longer required.
+Notes:
 
-Example protected resource:
+- `token_endpoint_auth_method: "none"` is correct for public clients (agents that cannot
+  keep a secret). Use `client_secret_post` only if your agent runs server-side and can
+  store `client_secret` securely.
+- `redirect_uris` must be an exact match at authorization time. `https` is required except
+  for `http://localhost` and `http://127.0.0.1` during development.
+- Keep `registration_access_token` private. It is only used to read or update your own
+  client registration at `registration_client_uri`.
 
-https://schooloffreelancing.com/api/mcp/sse
+---
 
-Agents must not request, store, or expose user passwords or Google credentials.
+## 3. Obtain user consent (authorization code + PKCE)
 
-## Credential Use
+Generate a PKCE verifier and challenge:
 
-No credentials are issued for the WebMCP method.
+    code_verifier  = 43-128 characters, unreserved URL-safe characters, cryptographically random
+    code_challenge = BASE64URL( SHA256( ASCII(code_verifier) ) )   # no padding
 
-For OAuth, the credential issued to the agent is a short-lived Bearer access token returned by the token endpoint.
+Send the user's browser to the `authorization_endpoint` from step 1, with these query
+parameters:
 
-No client secret, API key, password, or long-lived agent credential is issued through this registration document.
+| Parameter | Value |
+|---|---|
+| `response_type` | `code` |
+| `client_id` | From step 2 |
+| `redirect_uri` | Exact match to a registered URI |
+| `scope` | Space-separated subset of `scopes_supported` |
+| `state` | Random CSRF token you generate and store |
+| `code_challenge` | Computed above |
+| `code_challenge_method` | `S256` |
 
-Public catalog information is available without authentication:
+The user signs in and approves the requested scopes. The authorization server redirects to
+your `redirect_uri` with `?code=...&state=...`.
 
-- https://schooloffreelancing.com/llms.txt
-- https://schooloffreelancing.com/llms-full.txt
+Verify that the returned `state` matches the value you sent. If it does not, abort.
 
-## Protected Resource
+If the user has not verified their email address, authorization fails with
+`error=access_denied` and `error_description=email_verification_required`. Ask the user to
+verify their email at `https://schooloffreelancing.com` and retry.
 
-The MCP protected resource is:
+---
 
-https://schooloffreelancing.com/api/mcp/sse
+## 4. Exchange the code for a token
 
-Protected-resource metadata:
+    POST <token_endpoint from step 1>
+    Content-Type: application/x-www-form-urlencoded
 
-https://schooloffreelancing.com/.well-known/oauth-protected-resource
+    grant_type=authorization_code
+    &code=<code from the redirect>
+    &redirect_uri=<same redirect_uri used in step 3>
+    &client_id=<client_id from step 2>
+    &code_verifier=<your code_verifier>
 
-Agents accessing protected resources must send:
+The response contains `access_token`, `token_type`, `expires_in`, and usually
+`refresh_token` and `scope`. Read `expires_in` from the response — do not assume a value.
 
-`Authorization: Bearer <access_token>`
+Authorization codes are single-use and short-lived. Exchange immediately after receipt.
 
-## Discovery
+---
 
-### Agent Skills
+## 5. Call the API
 
-https://schooloffreelancing.com/.well-known/agent-skills.json
+Send the access token as a bearer token on every request:
 
-### Authentication
+    GET <API path>
+    Authorization: Bearer <access_token>
+    Accept: application/json
 
-https://schooloffreelancing.com/auth.md
+**Finding the API paths.** Do not guess them. Request the site root and read the `Link`
+response header:
 
-### OAuth Authorization Server
+    GET https://schooloffreelancing.com/
 
-https://schooloffreelancing.com/.well-known/oauth-authorization-server
+The response advertises the following relations:
 
-### OAuth Protected Resource
+| `rel` | Meaning |
+|---|---|
+| `api-catalog` | Machine-readable catalog of available API endpoints |
+| `service-desc` | Machine-readable service description |
+| `service-doc` | Human-readable API documentation |
+| `describedby` | General description document |
 
-https://schooloffreelancing.com/.well-known/oauth-protected-resource
+Fetch the `api-catalog` target first — it lists the endpoints you may call. Use
+`service-desc` for schemas and `service-doc` for prose documentation.
 
-### Training Catalog
+An unauthenticated or expired request returns:
 
-https://schooloffreelancing.com/freelancing-training
+    HTTP/1.1 401 Unauthorized
+    WWW-Authenticate: Bearer resource_metadata="https://schooloffreelancing.com/.well-known/oauth-protected-resource"
 
-### Services Catalog
+On `401`, re-read the protected resource metadata and restart at step 3. Do not retry the
+same request with the same token.
 
-https://schooloffreelancing.com/client-support
+---
 
-### LLM Content
+## 6. Refresh the token
 
-https://schooloffreelancing.com/llms.txt
+    POST <token_endpoint from step 1>
+    Content-Type: application/x-www-form-urlencoded
 
-https://schooloffreelancing.com/llms-full.txt
+    grant_type=refresh_token
+    &refresh_token=<refresh_token from step 4>
+    &client_id=<client_id from step 2>
 
-## Agent Registration
+Refresh before `expires_in` elapses rather than waiting for a `401`. If the refresh token
+is rejected with `invalid_grant`, the grant has been revoked — restart at step 3.
 
-For human-confirmed registration, use:
+---
 
-https://schooloffreelancing.com/contact-us
+## 7. Errors
 
-The supported registration method is:
+| Error | Meaning | Action |
+|---|---|---|
+| `invalid_client` | `client_id` unknown or not registered | Re-run step 2 |
+| `invalid_grant` | Code or refresh token expired, reused, or revoked | Restart at step 3 |
+| `invalid_scope` | Requested scope not in `scopes_supported` | Re-read metadata, request a subset |
+| `invalid_request` | Missing or malformed parameter, or `redirect_uri` mismatch | Check the exact `redirect_uri` |
+| `access_denied` | User declined, or email unverified | Ask the user to approve / verify email |
+| `unauthorized_client` | Client not permitted this grant type | Re-register with correct `grant_types` |
 
-`human_confirmed`
+---
 
-For autonomous authenticated access, use the OAuth authorization-code flow described above.
+## 8. Related discovery documents
 
-Agents must obtain explicit user authorization before initiating an OAuth authorization request and must not impersonate a user or submit a registration without the required human authorization.
+| Document | URL |
+|---|---|
+| Protected resource metadata | `/.well-known/oauth-protected-resource` |
+| Authorization server metadata | `/.well-known/oauth-authorization-server` |
+| A2A Agent Card | `/.well-known/agent-card.json` |
+| Agent Skills Index | `/.well-known/agent-skills/index.json` |
+| MCP Server Card | `/.well-known/mcp/server-card.json` |
+| MCP Server descriptor | `/.well-known/mcp.json` |
+| Web Bot Auth directory | `/.well-known/http-message-signatures-directory` |
 
-## Security Requirements
+---
 
-- Use HTTPS for all authentication and registration URLs.
-- Use a unique `state` value for every OAuth authorization request.
-- Do not expose authorization codes or access tokens in URLs, logs, page content, or user-visible messages.
-- Treat access tokens as confidential credentials.
-- Use the minimum OAuth scope required for the requested operation.
-- Revoke tokens when they are no longer required.
-- Do not request or store Google passwords.
-- Do not bypass human confirmation for WebMCP registration.
-- Do not automatically send payment-confirmation messages through WhatsApp.
+## 9. Human fallback
 
-## Canonical Authentication Document
+If registration or authorization fails in a way this document does not cover, contact
+`linuxguns@gmail.com` with the `client_id`, the failing request, and the full error
+response.
 
-This document is the canonical agent authentication and registration document for School Of Freelancing:
-
-https://schooloffreelancing.com/auth.md

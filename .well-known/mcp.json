@@ -1,136 +1,30 @@
 {
-  "name": "School Of Freelancing MCP Server",
-  "description": "Model Context Protocol server for discovering training programs, services, and resources",
+  "name": "com.schooloffreelancing/school-of-freelancing",
+  "description": "MCP server for School Of Freelancing. Lets AI agents discover courses, look up lessons, and check enrollment options for the School Of Freelancing platform.",
   "version": "1.0.0",
-  "schemas": {
-    "training": "https://schooloffreelancing.com/schemas/training.json",
-    "service": "https://schooloffreelancing.com/schemas/service.json",
-    "resource": "https://schooloffreelancing.com/schemas/resource.json"
-  },
-  "endpoints": {
-    "sse": {
-      "uri": "https://schooloffreelancing.com/api/mcp/sse",
-      "description": "Server-Sent Events endpoint for MCP protocol"
-    },
-    "stdio": {
-      "uri": "https://schooloffreelancing.com/api/mcp/stdio",
-      "description": "Standard I/O endpoint for MCP protocol"
-    },
-    "websocket": {
-      "uri": "wss://schooloffreelancing.com/api/mcp/ws",
-      "description": "WebSocket endpoint for MCP protocol"
+  "protocolVersion": "2025-11-25",
+  "websiteUrl": "https://schooloffreelancing.com",
+  "documentationUrl": "https://schooloffreelancing.com/auth.md",
+  "iconUrl": "https://schooloffreelancing.com/favicon.ico",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://schooloffreelancing.com/mcp"
     }
-  },
-  "capabilities": {
-    "tools": [
-      {
-        "name": "search_training_programs",
-        "description": "Search available training programs by category, level, or keyword",
-        "inputSchema": {
-          "type": "object",
-          "properties": {
-            "query": { "type": "string", "description": "Search query" },
-            "category": { "type": "string", "enum": ["linux", "ai", "crypto", "voip", "cloud", "cicd"] },
-            "level": { "type": "string", "enum": ["beginner", "intermediate", "advanced"] }
-          },
-          "required": ["query"]
-        }
-      },
-      {
-        "name": "get_training_details",
-        "description": "Get detailed information about a specific training program",
-        "inputSchema": {
-          "type": "object",
-          "properties": {
-            "training_id": { "type": "string", "description": "Training program ID" }
-          },
-          "required": ["training_id"]
-        }
-      },
-      {
-        "name": "search_services",
-        "description": "Search available IT and AI services",
-        "inputSchema": {
-          "type": "object",
-          "properties": {
-            "query": { "type": "string", "description": "Search query" },
-            "category": { "type": "string" }
-          },
-          "required": ["query"]
-        }
-      },
-      {
-        "name": "get_service_details",
-        "description": "Get detailed information about a specific service offering",
-        "inputSchema": {
-          "type": "object",
-          "properties": {
-            "service_id": { "type": "string", "description": "Service ID" }
-          },
-          "required": ["service_id"]
-        }
-      },
-      {
-        "name": "list_resources",
-        "description": "List available resources (testimonials, FAQs, documentation)",
-        "inputSchema": {
-          "type": "object",
-          "properties": {
-            "resource_type": { "type": "string", "enum": ["testimonial", "faq", "guide"] }
-          }
-        }
-      }
-    ],
-    "resources": [
-      {
-        "uri": "https://schooloffreelancing.com/freelancing-training",
-        "name": "Training Catalog",
-        "description": "Complete training program catalog",
-        "mimeType": "text/html"
-      },
-      {
-        "uri": "https://schooloffreelancing.com/client-support",
-        "name": "Services Catalog",
-        "description": "Complete services offering catalog",
-        "mimeType": "text/html"
-      },
-      {
-        "uri": "https://schooloffreelancing.com/llms-full.txt",
-        "name": "Full Content Index",
-        "description": "Complete indexed content for LLM consumption",
-        "mimeType": "text/plain"
-      }
-    ],
-    "prompts": [
-      {
-        "name": "recommend_training",
-        "description": "Get training recommendations based on user goals",
-        "arguments": [
-          {
-            "name": "goals",
-            "description": "User's learning goals"
-          },
-          {
-            "name": "background",
-            "description": "User's technical background"
-          }
-        ]
-      }
-    ]
-  },
+  ],
   "authentication": {
-    "required": true,
-    "methods": [
-      "bearer_token",
-      "oauth2"
-    ],
-    "endpoints": {
-      "oauth": "https://schooloffreelancing.com/.well-known/openid-configuration"
-    }
+    "type": "oauth2",
+    "protectedResourceMetadata": "https://schooloffreelancing.com/.well-known/oauth-protected-resource",
+    "authorizationServerMetadata": "https://schooloffreelancing.com/.well-known/oauth-authorization-server"
   },
-  "transport": {
-    "supported": ["sse", "websocket", "stdio"]
-  },
-  "documentation": "https://schooloffreelancing.com/auth.md",
-  "homepage": "https://schooloffreelancing.com/"
+  "tools": [
+    { "name": "REPLACE_WITH_TOOL_1_NAME", "description": "REPLACE_WITH_TOOL_1_DESCRIPTION" },
+    { "name": "REPLACE_WITH_TOOL_2_NAME", "description": "REPLACE_WITH_TOOL_2_DESCRIPTION" },
+    { "name": "REPLACE_WITH_TOOL_3_NAME", "description": "REPLACE_WITH_TOOL_3_DESCRIPTION" }
+  ],
+  "contact": {
+    "email": "linuxguns@gmail.com",
+    "url": "https://schooloffreelancing.com"
+  }
 }
+

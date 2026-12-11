@@ -1,49 +1,73 @@
 {
   "linkset": [
     {
-      "anchor": "https://schooloffreelancing.com/",
+      "anchor": "https://schooloffreelancing.com",
+      "item": [
+        {
+          "href": "https://schooloffreelancing.com",
+          "type": "application/json",
+          "title": "AI Support Chat API"
+        },
+        {
+          "href": "https://schooloffreelancing.com",
+          "type": "application/json",
+          "title": "Remote MCP Server (Streamable HTTP)"
+        }
+      ],
+      "service-desc": [
+        {
+          "href": "https://schooloffreelancing.com",
+          "type": "application/openapi+json",
+          "title": "OpenAPI Specification"
+        },
+        {
+          "href": "https://schooloffreelancing.com",
+          "type": "application/json",
+          "title": "MCP Server Card"
+        }
+      ],
       "service-doc": [
         {
-          "href": "https://schooloffreelancing.com/llms.txt",
+          "href": "https://schooloffreelancing.com",
           "type": "text/plain",
           "title": "LLM-friendly site overview"
         },
         {
-          "href": "https://schooloffreelancing.com/llms-full.txt",
+          "href": "https://schooloffreelancing.com",
           "type": "text/plain",
           "title": "Full LLM-friendly site content"
         }
       ],
       "describedby": [
         {
-          "href": "https://schooloffreelancing.com/sitemap.xml",
+          "href": "https://schooloffreelancing.com",
           "type": "application/xml",
           "title": "XML sitemap"
         },
         {
-          "href": "https://schooloffreelancing.com/.well-known/agents.json",
+          "href": "https://schooloffreelancing.com",
           "type": "application/json",
           "title": "Agent discovery endpoints"
         },
         {
-          "href": "https://schooloffreelancing.com/.well-known/skills.json",
+          "href": "https://schooloffreelancing.com",
           "type": "application/json",
           "title": "Agent skills index"
         },
         {
-          "href": "https://schooloffreelancing.com/.well-known/mcp.json",
+          "href": "https://schooloffreelancing.com",
           "type": "application/json",
           "title": "MCP server configuration"
         },
         {
-          "href": "https://schooloffreelancing.com/.well-known/webmcp.json",
+          "href": "https://schooloffreelancing.com",
           "type": "application/json",
           "title": "Web-based MCP configuration"
         }
       ],
       "security": [
         {
-          "href": "https://schooloffreelancing.com/.well-known/security.txt",
+          "href": "https://schooloffreelancing.com",
           "type": "text/plain",
           "title": "Security disclosure policy"
         }
@@ -58,3 +82,4 @@
     }
   ]
 }
+
