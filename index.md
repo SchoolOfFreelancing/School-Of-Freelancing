@@ -5,7 +5,7 @@ date: 2026-12-07
 description: "Learn Linux, cloud, VoIP, and AI through live freelancer-led training on real servers, or hire expert technical support for your business worldwide."
 ---
 
-# Freelancing Training Plus Technical Support
+# Linux, AI Training & Tech Support
 
 Learn Linux, cloud, VoIP, and AI through live freelancer-led training, or hire expert technical support for your business worldwide.
 

@@ -985,16 +985,7 @@ HUMAN SUPPORT (24/7, 15–60 min response):
 
     const transformedText = await new Response(transformed.body).text();
 
-    const frontMatter =
-      "---\n" +
-      "agent:\n" +
-      '  instructions: "Use this search API to find relevant content across School Of Freelancing with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."\n' +
-      '  endpoint: "https://schooloffreelancing.com/.well-known/search?q={query}"\n' +
-      '  method: "GET"\n' +
-      '  documentation: "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"\n' +
-      "---\n\n";
-
-    const markdown = frontMatter + normalizeMarkdown(transformedText);
+    const markdown = normalizeMarkdown(transformedText);
     const headers = updateHeaders(transformed.headers);
 
     return new Response(markdown, {

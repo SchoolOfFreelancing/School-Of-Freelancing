@@ -5,8 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script defer src="/assets/js/main.js?v=20260718"></script>
 <script defer src="/assets/js/tools.js"></script>
-<link rel="search" type="application/json" href="/.well-known/search" title="Agent Search Endpoint">
-<meta name="agent-search" content="https://schooloffreelancing.com">
 <title>Linux, AI Training &amp; Tech Support | School Of Freelancing</title>
 <meta name="description" content="Learn Linux, cloud, VoIP, and AI through live freelancer-led training on real servers, or hire expert technical support for your business worldwide.">
 <link rel="canonical" href="https://schooloffreelancing.com/">
@@ -66,6 +64,7 @@
 <script type="speculationrules">{"prerender":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/legal/*"}},{"not":{"href_matches":"/*.xml"}},{"not":{"href_matches":"/*.txt"}},{"not":{"href_matches":"/*.json"}}]},"eagerness":"conservative"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="/assets/images/video-thumb.webp" fetchpriority="high">
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"></noscript>
@@ -79,10 +78,13 @@
 
   function loadDeferredAnalytics() {
     var analyticsLoaded = false;
+    var observer = null;
 
     function injectAnalytics() {
       if (analyticsLoaded) return;
       analyticsLoaded = true;
+      window.clearTimeout(fallbackTimer);
+      if (observer) observer.disconnect();
 
       var clarityScript = document.createElement('script');
       clarityScript.async = true;
@@ -95,10 +97,13 @@
       document.head.appendChild(tagManager);
     }
 
-    ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (eventName) {
-      window.addEventListener(eventName, injectAnalytics, { once: true, passive: true });
-    });
-    window.setTimeout(injectAnalytics, 5000);
+    var fallbackTimer = window.setTimeout(injectAnalytics, 5000);
+    if ('PerformanceObserver' in window && PerformanceObserver.supportedEntryTypes && PerformanceObserver.supportedEntryTypes.includes('largest-contentful-paint')) {
+      observer = new PerformanceObserver(function (entries) {
+        if (entries.getEntries().length) injectAnalytics();
+      });
+      observer.observe({ type: 'largest-contentful-paint', buffered: true });
+    }
   }
 
   loadDeferredAnalytics();
@@ -652,6 +657,30 @@ main:focus{outline:none}
   }
 })();
 </script>
-<script src="/assets/js/ai-chat-widget.js" defer></script>
+<script>
+  (function () {
+    var loaded = false;
+    var fallbackTimer = window.setTimeout(loadChatWidget, 3000);
+
+    function loadChatWidget() {
+      if (loaded) return;
+      loaded = true;
+      window.clearTimeout(fallbackTimer);
+      if (observer) observer.disconnect();
+      var script = document.createElement('script');
+      script.src = '/assets/js/ai-chat-widget.js';
+      script.async = true;
+      document.body.appendChild(script);
+    }
+
+    var observer = null;
+    if ('PerformanceObserver' in window && PerformanceObserver.supportedEntryTypes && PerformanceObserver.supportedEntryTypes.includes('largest-contentful-paint')) {
+      observer = new PerformanceObserver(function (entries) {
+        if (entries.getEntries().length) loadChatWidget();
+      });
+      observer.observe({ type: 'largest-contentful-paint', buffered: true });
+    }
+  })();
+</script>
 </body>
 </html>
