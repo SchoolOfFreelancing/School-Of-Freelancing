@@ -476,7 +476,7 @@ function updateHeaders(originHeaders) {
   headers.set("X-Markdown-Source", "Cloudflare-Worker");
   headers.set(
     "Link",
-    '</llms.txt>; rel="llms-txt", </.well-known/ai.txt>; rel="ai.txt", </.well-known/agent-card.json>; rel="agent-card", </.well-known/mcp.json>; rel="mcp", </.well-known/ard.json>; rel="ard"'
+    '</llms.txt>; rel="llms-txt", </llms-small.txt>; rel="llms-small", </llms-full.txt>; rel="llms-full", </.well-known/ai.txt>; rel="ai.txt", </.well-known/agent-card.json>; rel="agent-card", </.well-known/mcp.json>; rel="mcp", </.well-known/ard.json>; rel="ard"'
   );
   headers.set(
     "Content-Signal",
@@ -527,7 +527,7 @@ function setClientCacheHeaders(response, url) {
   if (!STATIC_ASSET_PATTERN.test(url.pathname)) {
     headers.set(
       "Link",
-      '</llms.txt>; rel="llms-txt", </.well-known/ai.txt>; rel="ai.txt", </.well-known/agent-card.json>; rel="agent-card", </.well-known/mcp.json>; rel="mcp", </.well-known/ard.json>; rel="ard"'
+      '</llms.txt>; rel="llms-txt", </llms-small.txt>; rel="llms-small", </llms-full.txt>; rel="llms-full", </.well-known/ai.txt>; rel="ai.txt", </.well-known/agent-card.json>; rel="agent-card", </.well-known/mcp.json>; rel="mcp", </.well-known/ard.json>; rel="ard"'
     );
     headers.set(
       "Content-Signal",
@@ -539,6 +539,7 @@ function setClientCacheHeaders(response, url) {
   if (
     url.pathname.startsWith("/.well-known/") ||
     url.pathname === "/llms.txt" ||
+    url.pathname === "/llms-small.txt" ||
     url.pathname === "/llms-full.txt" ||
     url.pathname === "/ai.txt" ||
     url.pathname === "/agents.json" ||
@@ -690,6 +691,7 @@ const CRAWLER_DOCUMENTS = {
   "/robots.txt": "text/plain; charset=utf-8",
   "/ai.txt": "text/plain; charset=utf-8",
   "/llms.txt": "text/plain; charset=utf-8",
+  "/llms-small.txt": "text/plain; charset=utf-8",
   "/llms-full.txt": "text/plain; charset=utf-8",
   "/sitemap.xml": "application/xml; charset=utf-8",
 };

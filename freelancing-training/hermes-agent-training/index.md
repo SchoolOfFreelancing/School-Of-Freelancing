@@ -2,7 +2,7 @@
 title: "Hermes Agent Training | School Of Freelancing"
 author: "Karim (Masum)"
 date: 2026-12-07
-description: "Learn hands-on Hermes Agent deployment on an Ubuntu Linux VPS, Nginx/SSL setup, Ollama and cloud LLM integration, Telegram/Discord bots, and freelance client delivery."
+description: "Hands-on Hermes Agent training: deploy on Ubuntu VPS, configure Nginx/SSL, Ollama and cloud LLMs, bots, and freelance client delivery."
 ---
 
 # Hermes Agent Training

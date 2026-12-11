@@ -15,7 +15,7 @@ Section: https://schooloffreelancing.com/freelancing-training/claude-training
 Page: https://schooloffreelancing.com/freelancing-training/claude-training
 Title: Claude AI - Freelancing Training | School Of Freelancing
 Canonical: https://schooloffreelancing.com/freelancing-training/claude-training
-Description: Learn Claude AI development — build AI agents, automate workflows, integrate Claude API. Build a portfolio to land direct and marketplace freelance clients.
+Description: Learn Claude AI development — build AI agents, automate workflows, integrate Claude API. Build a portfolio to land direct and marketplace freelance.
 
 # RELATIONSHIP
 Parent: https://schooloffreelancing.com/freelancing-training

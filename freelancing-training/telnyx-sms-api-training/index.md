@@ -1,8 +1,8 @@
 ---
-title: "Telnyx SMS API Freelancing Training"
+title: "Telnyx SMS API Training"
 author: "Karim (Masum)"
 date: 2026-11-11
-description: "Learn to build a bulk SMS system with the Telnyx SMS API and attract high-value global clients. Enroll today!"
+description: "Learn to build enterprise bulk SMS systems and A2P 10DLC workflows with the Telnyx SMS API to attract high-value global freelance clients."
 ---
 
 # Telnyx SMS API Training

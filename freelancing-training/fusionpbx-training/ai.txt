@@ -15,7 +15,7 @@ Section: https://schooloffreelancing.com/freelancing-training/fusionpbx-training
 Page: https://schooloffreelancing.com/freelancing-training/fusionpbx-training
 Title: FusionPBX: Freelancing Training
 Canonical: https://schooloffreelancing.com/freelancing-training/fusionpbx-training
-Description: Learn FusionPBX VoIP deployment, advanced configuration, and call routing, then build a profitable freelance service.
+Description: Learn FusionPBX VoIP deployment, FreeSWITCH tuning, SIP trunking, and call routing to build a profitable global freelance telecom service.
 
 # RELATIONSHIP
 Parent: https://schooloffreelancing.com/freelancing-training

@@ -15,7 +15,7 @@ Section: https://schooloffreelancing.com/freelancing-training/odysseus-ai-traini
 Page: https://schooloffreelancing.com/freelancing-training/odysseus-ai-training
 Title: Odysseus AI Training | School Of Freelancing
 Canonical: https://schooloffreelancing.com/freelancing-training/odysseus-ai-training
-Description: Master Odysseus AI integration, custom LLM workflows, and AI agent deployment to win high-paying freelancing contracts on Upwork and Freelancer.
+Description: Learn Odysseus AI deployment, workspace configuration, and practical workflows for offering AI services as a freelancer.
 
 # RELATIONSHIP
 Parent: https://schooloffreelancing.com/freelancing-training

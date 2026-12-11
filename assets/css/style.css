@@ -31,6 +31,19 @@ html, body { max-width: 100%; overflow-x: clip; }
 .contact-grid strong, .contact-grid a > div > strong, .contact-grid a > div > div:first-child { font-size: clamp(0.82rem, 3.6vw, 1rem); }
 iframe, img, svg, video, input, select, textarea { max-width: 100%; }
 
+/* Shared responsive safeguards for the standalone home layout. */
+main table { display:block; max-width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+main th, main td { vertical-align:top; word-break:normal; overflow-wrap:normal; hyphens:none; }
+main th:first-child, main td:first-child { white-space:nowrap; }
+main td:last-child, main th:last-child { min-width:220px; }
+main p, main li, main h1, main h2, main h3 { overflow-wrap:break-word; }
+.nav .bar { min-width:0; }
+.nav .logo { white-space:nowrap; min-width:0; }
+.burger { min-width:44px; min-height:44px; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+.burger svg { width:24px; height:24px; }
+@media (max-width:400px) { .nav .logo { font-size:.85rem; } .nav .logo b { width:30px; height:30px; flex:0 0 30px; } }
+@media (max-width:760px) { .nav .links.open { display:flex; } }
+
 @font-face{
   font-family:"Orbitron";
   font-style:normal;

@@ -15,7 +15,7 @@ Section: https://schooloffreelancing.com/freelancing-training/openclaw-training
 Page: https://schooloffreelancing.com/freelancing-training/openclaw-training
 Title: OpenClaw Training | School Of Freelancing
 Canonical: https://schooloffreelancing.com/freelancing-training/openclaw-training
-Description: Learn to deploy OpenClaw Linux servers for AI agents, build your service portfolio, and get hired freelance.
+Description: Learn to deploy self-hosted OpenClaw Linux servers for autonomous AI agents, build your engineering portfolio, and get hired on freelance platforms.
 
 # RELATIONSHIP
 Parent: https://schooloffreelancing.com/freelancing-training

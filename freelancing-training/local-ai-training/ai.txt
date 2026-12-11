@@ -15,7 +15,7 @@ Section: https://schooloffreelancing.com/freelancing-training/local-ai-training
 Page: https://schooloffreelancing.com/freelancing-training/local-ai-training
 Title: LocalAI Training | School Of Freelancing
 Canonical: https://schooloffreelancing.com/freelancing-training/local-ai-training
-Description: Learn to deploy LocalAI on your own server, run private AI models, and win freelance clients with a proven service portfolio.
+Description: Learn LocalAI deployment on Ubuntu Linux VPS, configure GGUF models, secure AI APIs and build practical self-hosted AI projects for freelance clients.
 
 # RELATIONSHIP
 Parent: https://schooloffreelancing.com/freelancing-training

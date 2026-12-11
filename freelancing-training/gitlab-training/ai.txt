@@ -15,7 +15,7 @@ Section: https://schooloffreelancing.com/freelancing-training/gitlab-training
 Page: https://schooloffreelancing.com/freelancing-training/gitlab-training
 Title: GitLab Training for Freelancers: Hands-on Course | $239
 Canonical: https://schooloffreelancing.com/freelancing-training/gitlab-training
-Description: GitLab training for freelancers. Gain practical skills with self-hosted setup, code hosting, migration, CI/CD, plus DevSecOps for client work. Enroll today.
+Description: GitLab training for freelancers. Gain practical skills with self-hosted setup, code hosting, migration, CI/CD, plus DevSecOps for client work.
 
 # RELATIONSHIP
 Parent: https://schooloffreelancing.com/freelancing-training

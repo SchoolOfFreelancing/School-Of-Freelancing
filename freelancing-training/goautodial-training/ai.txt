@@ -15,7 +15,7 @@ Section: https://schooloffreelancing.com/freelancing-training/goautodial-trainin
 Page: https://schooloffreelancing.com/freelancing-training/goautodial-training
 Title: GOautodial — Freelancing Training
 Canonical: https://schooloffreelancing.com/freelancing-training/goautodial-training
-Description: Learn GOautodial, Asterisk, and VICIdial call center setup, predictive dialers, SIP trunking, and CRM integration for freelancing.
+Description: Learn GOautodial, Asterisk,, VICIdial call center setup, predictive dialers, SIP trunking, and CRM integration for freelancing.
 
 # RELATIONSHIP
 Parent: https://schooloffreelancing.com/freelancing-training

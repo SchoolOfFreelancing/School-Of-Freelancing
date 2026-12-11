@@ -2,7 +2,7 @@
 title: "ZeroClaw Freelancing Training | School Of Freelancing"
 author: "Karim (Masum)"
 date: 2026-11-11
-description: "Learn ZeroClaw deployment, build AI agents, and develop practical skills to win global freelance projects."
+description: "Learn ZeroClaw AI runtime deployment, multi-LLM routing, and low-latency agent architecture to develop practical skills for global freelance work."
 ---
 
 # ZeroClaw Freelancing Training

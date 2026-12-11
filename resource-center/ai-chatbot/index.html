@@ -57,60 +57,9 @@
       ]
     },
     {
-      "@type": "HowTo",
-      "@id": "https://schooloffreelancing.com/resource-center/ai-chatbot#howto",
-      "name": "Create Your First AI Chatbot with Claude API",
-      "totalTime": "PT2H",
-      "author": {
-        "@type": "Person",
-        "@id": "https://schooloffreelancing.com/#founder",
-        "name": "Karim (Masum)",
-        "url": "https://schooloffreelancing.com/about-us"
-      },
-      "step": [
-        {
-          "@type": "HowToStep",
-          "position": 1,
-          "name": "Configure Anthropic API Keys Securely",
-          "text": "Store ANTHROPIC_API_KEY in server environment variables with strict file permissions.",
-          "url": "https://schooloffreelancing.com/resource-center/ai-chatbot#step-1"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 2,
-          "name": "Structure Domain System Prompts",
-          "text": "Define deterministic instructions, persona boundaries, and grounded knowledge context.",
-          "url": "https://schooloffreelancing.com/resource-center/ai-chatbot#step-2"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 3,
-          "name": "Enable Prompt Caching & Messages API",
-          "text": "Implement multi-turn conversation history with Claude prompt caching to cut latency and token costs.",
-          "url": "https://schooloffreelancing.com/resource-center/ai-chatbot#step-3"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 4,
-          "name": "Integrate Tool Use / Function Calling",
-          "text": "Connect live database or REST API tools so the assistant retrieves verified real-time facts.",
-          "url": "https://schooloffreelancing.com/resource-center/ai-chatbot#step-4"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 5,
-          "name": "Deploy FastAPI Backend Behind Nginx TLS",
-          "text": "Serve the chatbot API securely over HTTPS with rate limiting and structured error logging.",
-          "url": "https://schooloffreelancing.com/resource-center/ai-chatbot#step-5"
-        }
-      ]
-    },
-    {
       "@type": "Article",
       "@id": "https://schooloffreelancing.com/resource-center/ai-chatbot#article",
-      "headline": "Create Your First AI Chatbot with Claude API",
-      "datePublished": "2025-01-15",
-      "dateModified": "2026-11-27",
+      "headline": "How to Create Your First AI Chatbot",
       "author": {
         "@type": "Person",
         "@id": "https://schooloffreelancing.com/#founder",
@@ -131,7 +80,7 @@
     }
   ]
 }
-      </script>
+</script>
 
 
 
@@ -273,7 +222,7 @@
 </style>
   <meta property="og:image" content="https://schooloffreelancing.com/assets/images/og-home.jpg">
   <meta name="twitter:image" content="https://schooloffreelancing.com/assets/images/og-home.jpg">
-<meta name="color-scheme" content="dark"><meta name="theme-color" content="#050a24"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/css/glass.css"><script>document.documentElement.classList.add("js")</script><script src="/assets/js/glass.js" defer></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());window.clarity=window.clarity||function(){(window.clarity.q=window.clarity.q||[]).push(arguments)};(function(){var done=false;function load(){if(done)return;done=true;var c=document.createElement('script');c.async=true;c.src='https://www.clarity.ms/tag/xpbr03hkw6';document.head.appendChild(c);var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtm.js?id=G-1LNS69YXG5';document.head.appendChild(g)}['pointerdown','keydown','scroll','touchstart'].forEach(function(e){window.addEventListener(e,load,{once:true,passive:true})});setTimeout(load,5000)})();</script></head><body><a class="skip-link" href="#main">Skip to main content</a><div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div><nav class="navbar" aria-label="Main navigation"><div class="nav-container"><a href="/" class="nav-logo" aria-label="High-Income Technical Freelancing Training &amp; Linux IT Service | School Of Freelancing"><div class="logo-icon" aria-hidden="true">⌂</div><span>SCHOOL OF FREELANCING</span></a><ul class="nav-links links" id="nav-links"><li><a href="/freelancing-training">Freelancing Training</a></li><li><a href="/client-support">Client Support</a></li><li><a href="/resource-center/testimonials" aria-current="page">Testimonials</a></li><li><a href="/about-us">About Us</a></li><li><a href="/contact-us">Contact Us</a></li></ul><button class="nav-toggle burger" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button></div></nav><div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div><main id="main"><header class="page-hero"><div class="container detail-wrap"><p><a href="/">Home</a> / <a href="/resource-center">Resource Center</a> / AI Chatbot Guide</p><h1>How to Create Your First AI Chatbot</h1><p>Build a production-ready AI chatbot using Claude API in under an hour.</p></div></header><article class="section"><div class="container detail-wrap"><h2>Overview</h2><p>This guide shows how to build an AI chatbot using Claude API. You'll authenticate, design prompts, and deploy a working chatbot that answers customer questions intelligently.</p><h2>Prerequisites</h2><ul class="detail-list"><li>Python 3.8+ installed</li><li>Claude API key (get at console.anthropic.com)</li><li>Basic Python programming knowledge</li></ul><h2>Step 1: Install Dependencies</h2>
+<meta name="color-scheme" content="dark"><meta name="theme-color" content="#050a24"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/css/glass.css"><script>document.documentElement.classList.add("js")</script><script src="/assets/js/glass.js" defer></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());window.clarity=window.clarity||function(){(window.clarity.q=window.clarity.q||[]).push(arguments)};(function(){var done=false;function load(){if(done)return;done=true;var c=document.createElement('script');c.async=true;c.src='https://www.clarity.ms/tag/xpbr03hkw6';document.head.appendChild(c);var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtm.js?id=G-1LNS69YXG5';document.head.appendChild(g)}['pointerdown','keydown','scroll','touchstart'].forEach(function(e){window.addEventListener(e,load,{once:true,passive:true})});setTimeout(load,5000)})();</script></head><body><a class="skip-link" href="#main">Skip to main content</a><div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div><nav class="navbar" aria-label="Main navigation"><div class="nav-container"><a href="/" class="nav-logo" aria-label="High-Income Technical Freelancing Training &amp; Linux IT Service | School Of Freelancing"><div class="logo-icon" aria-hidden="true">⌂</div><span>SCHOOL OF FREELANCING</span></a><ul class="nav-links links" id="nav-links"><li><a href="/freelancing-training">Freelancing Training</a></li><li><a href="/client-support">Client Support</a></li><li><a href="/resource-center/testimonials" aria-current="page">Testimonials</a></li><li><a href="/about-us">About Us</a></li><li><a href="/contact-us">Contact Us</a></li></ul><button class="nav-toggle burger" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button></div></nav><div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div><main id="main"><header class="page-hero"><div class="container detail-wrap"><p><a href="/">Home</a> / <a href="/resource-center">Resource Center</a> / AI Chatbot Guide</p><h1>How to Create Your First AI Chatbot</h1><p>Build a production-ready AI chatbot using Claude API in under an hour.</p></div></header><article class="section"><div class="container detail-wrap"><h2>Overview</h2><p>This guide shows how to build an AI chatbot using Claude API. You'll authenticate, design prompts, and deploy a working chatbot that answers customer questions intelligently.</p><h2>Prerequisites</h2><ul class="detail-list"><li>Python 3.8+ installed</li><li>Claude API key (get at console.anthropic.com)</li><li>Basic Python programming knowledge</li></ul><h2>Step 1: Install Dependencies</h2>
  <pre><code>pip install anthropic flask</code></pre>
 
  <h2>Step 2: Create Your Chatbot</h2><p>Create <code>chatbot.py</code>:</p>

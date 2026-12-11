@@ -15,7 +15,7 @@ Section: https://schooloffreelancing.com/freelancing-training/docker-training
 Page: https://schooloffreelancing.com/freelancing-training/docker-training
 Title: Docker Freelancing Training | Learn & Get Support
 Canonical: https://schooloffreelancing.com/freelancing-training/docker-training
-Description: Comprehensive Docker Freelancing Training designed to take you from a Docker practitioner to a high-earning freelancer.
+Description: Comprehensive Docker Freelancing Training designed to take you from a container practitioner to a high-earning DevOps freelancer with live projects.
 
 # RELATIONSHIP
 Parent: https://schooloffreelancing.com/freelancing-training

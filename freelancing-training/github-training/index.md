@@ -2,7 +2,7 @@
 title: "GitHub Freelancing Training | Setup, CI/CD & Jobs"
 author: "Karim (Masum)"
 date: 2026-11-11
-description: "Learn GitHub production setup, migration, version control, CI/CD, & project management to secure freelance jobs."
+description: "Learn GitHub production setup, repository migration, version control, Actions CI/CD, and workflow management to win high-paying freelance jobs."
 ---
 
 # GitHub Freelancing Training

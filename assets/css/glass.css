@@ -57,6 +57,22 @@ footer.footer .footer-bottom{margin-top:40px}
 .training-features-section .container,.section .container{width:min(1100px,92%);margin-inline:auto}
 .training-features-section .spec-table{border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;color:var(--muted)}
 .spec-table th,.spec-table td{padding:12px 16px;border:1px solid var(--line);text-align:left}
+
+/* Shared responsive safeguards for legacy and glass page layouts. */
+html,body{max-width:100%;overflow-x:clip}
+img,video,iframe,svg{max-width:100%;height:auto}
+pre,code{max-width:100%;overflow-x:auto}
+main p,main li,main h1,main h2,main h3{overflow-wrap:break-word}
+main table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+main th,main td{vertical-align:top;word-break:normal;overflow-wrap:normal;hyphens:none}
+main th:first-child,main td:first-child{white-space:nowrap}
+main td:last-child,main th:last-child{min-width:220px}
+.nav-toggle,.burger{min-width:44px;min-height:44px;align-items:center;justify-content:center}
+.nav-toggle span{display:block;width:24px;height:2px;background:#fff;border-radius:2px}
+.navbar .nav-toggle span{background:#fff}
+.nav-logo{white-space:nowrap;flex-shrink:0}
+@media(max-width:400px){.nav-logo{font-size:.85rem}.nav-logo .logo-icon{width:30px;height:30px}}
+@media(max-width:760px){.nav-toggle,.burger{display:flex}.nav-links.open{display:flex!important}.nav-logo{max-width:calc(100% - 60px)}}
 .cta-banner{position:relative;text-align:center;padding:60px 28px;border-radius:32px;overflow:hidden;border:1px solid rgba(255,255,255,.25);background:radial-gradient(ellipse at 50% 0,rgba(77,107,255,.38),transparent 65%),linear-gradient(160deg,#0a1a8a,#050a24);color:#fff}
 .cta-banner h2{font:700 clamp(1.9rem,4vw,3.2rem)/1.1 var(--head);color:#fff}.cta-banner p{color:var(--muted)}
 .btn-primary{background:linear-gradient(135deg,#fff,#d9e2ff);color:#0a1a8a;border:1px solid transparent}.btn-outline{background:rgba(255,255,255,.07);border:1px solid var(--line);color:#fff}

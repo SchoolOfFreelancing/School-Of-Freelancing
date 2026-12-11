@@ -15,7 +15,7 @@ Section: https://schooloffreelancing.com/freelancing-training/telnyx-sms-api-tra
 Page: https://schooloffreelancing.com/freelancing-training/telnyx-sms-api-training
 Title: Telnyx SMS API Freelancing Training
 Canonical: https://schooloffreelancing.com/freelancing-training/telnyx-sms-api-training
-Description: Learn to build a bulk SMS system with the Telnyx SMS API and attract high-value global clients. Enroll today!
+Description: Learn to build enterprise bulk SMS systems and A2P 10DLC workflows with the Telnyx SMS API to attract high-value global freelance clients.
 
 # RELATIONSHIP
 Parent: https://schooloffreelancing.com/freelancing-training

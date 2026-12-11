@@ -2,7 +2,7 @@
 title: "FusionPBX: Freelancing Training"
 author: "Karim (Masum)"
 date: 2026-11-11
-description: "Learn FusionPBX VoIP deployment, advanced configuration, and call routing, then build a profitable freelance service."
+description: "Learn FusionPBX VoIP deployment, FreeSWITCH tuning, SIP trunking, and call routing to build a profitable global freelance telecom service."
 ---
 
 # FusionPBX Freelancing Training

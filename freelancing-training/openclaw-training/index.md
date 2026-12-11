@@ -2,7 +2,7 @@
 title: "OpenClaw Training | School Of Freelancing"
 author: "Karim (Masum)"
 date: 2026-11-11
-description: "Learn to deploy OpenClaw Linux servers for AI agents, build your service portfolio, and get hired freelance."
+description: "Learn to deploy self-hosted OpenClaw Linux servers for autonomous AI agents, build your engineering portfolio, and get hired on freelance platforms."
 ---
 
 # OpenClaw Freelancing Training

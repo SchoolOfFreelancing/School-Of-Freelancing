@@ -1,8 +1,8 @@
 ---
-title: "Linux Freelancing Training & Support | School Of Freelancing"
+title: "Linux, AI Training & Tech Support | School Of Freelancing"
 author: "Karim (Masum)"
 date: 2026-12-07
-description: "Join live, freelancer-led Linux, cloud, VoIP and AI freelancing training, or hire expert technical support for your business worldwide."
+description: "Learn Linux, cloud, VoIP, and AI through live freelancer-led training on real servers, or hire expert technical support for your business worldwide."
 ---
 
 # Freelancing Training Plus Technical Support

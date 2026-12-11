@@ -15,7 +15,7 @@ Section: https://schooloffreelancing.com/freelancing-training/hermes-agent-train
 Page: https://schooloffreelancing.com/freelancing-training/hermes-agent-training
 Title: Hermes Agent Training | School Of Freelancing
 Canonical: https://schooloffreelancing.com/freelancing-training/hermes-agent-training
-Description: Learn hands-on Hermes Agent deployment on an Ubuntu Linux VPS, Nginx/SSL setup, Ollama and cloud LLM integration, Telegram/Discord bots, and freelance client delivery.
+Description: Hands-on Hermes Agent training: deploy on Ubuntu VPS, configure Nginx/SSL, Ollama and cloud LLMs, bots, and freelance client delivery.
 
 # RELATIONSHIP
 Parent: https://schooloffreelancing.com/freelancing-training

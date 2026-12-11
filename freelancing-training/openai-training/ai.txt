@@ -15,7 +15,7 @@ Section: https://schooloffreelancing.com/freelancing-training/openai-training
 Page: https://schooloffreelancing.com/freelancing-training/openai-training
 Title: OpenAI: Freelancing Training | School Of Freelancing
 Canonical: https://schooloffreelancing.com/freelancing-training/openai-training
-Description: Learn OpenAI, GPT apps, AI automation, RAG, agents, and APIs. Build your portfolio and win freelance clients.
+Description: Learn OpenAI APIs, GPT apps, AI automation, RAG pipelines,, autonomous agents with live mentorship to build your portfolio and win clients.
 
 # RELATIONSHIP
 Parent: https://schooloffreelancing.com/freelancing-training

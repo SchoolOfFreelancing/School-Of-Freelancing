@@ -170,6 +170,7 @@ Sitemap: https://schooloffreelancing.com/sitemap.xml
 
 # AI and LLM Discovery
 # llms.txt: https://schooloffreelancing.com/llms.txt
+# llms-small.txt: https://schooloffreelancing.com/llms-small.txt
 # llms-full.txt: https://schooloffreelancing.com/llms-full.txt
 # ai.txt: https://schooloffreelancing.com/ai.txt
 # Agent Card: https://schooloffreelancing.com/.well-known/agent-card.json

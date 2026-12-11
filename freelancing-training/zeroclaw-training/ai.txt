@@ -15,7 +15,7 @@ Section: https://schooloffreelancing.com/freelancing-training/zeroclaw-training
 Page: https://schooloffreelancing.com/freelancing-training/zeroclaw-training
 Title: ZeroClaw Freelancing Training | School Of Freelancing
 Canonical: https://schooloffreelancing.com/freelancing-training/zeroclaw-training
-Description: Learn ZeroClaw deployment, build AI agents, and develop practical skills to win global freelance projects.
+Description: Learn ZeroClaw AI runtime deployment, multi-LLM routing, and low-latency agent architecture to develop practical skills for global freelance work.
 
 # RELATIONSHIP
 Parent: https://schooloffreelancing.com/freelancing-training

@@ -15,7 +15,7 @@ Section: https://schooloffreelancing.com/freelancing-training/github-training
 Page: https://schooloffreelancing.com/freelancing-training/github-training
 Title: GitHub Freelancing Training | Setup, CI/CD & Jobs
 Canonical: https://schooloffreelancing.com/freelancing-training/github-training
-Description: Learn GitHub production setup, migration, version control, CI/CD, & project management to secure freelance jobs.
+Description: Learn GitHub production setup, repository migration, version control, Actions CI/CD, and workflow management to win high-paying freelance jobs.
 
 # RELATIONSHIP
 Parent: https://schooloffreelancing.com/freelancing-training

@@ -2,7 +2,7 @@
 title: "Docker Freelancing Training | Learn & Get Support"
 author: "Karim (Masum)"
 date: 2026-11-11
-description: "Comprehensive Docker Freelancing Training designed to take you from a Docker practitioner to a high-earning freelancer."
+description: "Comprehensive Docker Freelancing Training designed to take you from a container practitioner to a high-earning DevOps freelancer with live projects."
 ---
 
 # Docker Freelancing Training

@@ -1,1 +1,1 @@
-/var/www/html/ai.txt
+../ai.txt
