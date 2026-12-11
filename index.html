@@ -9,7 +9,6 @@
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="theme-color" content="#050a24">
 <meta name="color-scheme" content="dark">
-<script>document.documentElement.classList.add("js")</script>
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://schooloffreelancing.com/">
 <meta property="og:title" content="Linux, AI Training &amp; Tech Support | School Of Freelancing">
@@ -61,8 +60,11 @@
 <link href="/assets/icons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png">
 <link href="/assets/icons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png">
 <script type="speculationrules">{"prerender":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/legal/*"}},{"not":{"href_matches":"/*.xml"}},{"not":{"href_matches":"/*.txt"}},{"not":{"href_matches":"/*.json"}}]},"eagerness":"conservative"}]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"></noscript>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -603,6 +605,7 @@ main:focus{outline:none}
 
 <script>
 (function(){
+  document.documentElement.classList.add('js');
   var b=document.getElementById('burger'),l=document.getElementById('links');
   b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o)});
   l.addEventListener('click',function(e){if(e.target.tagName==='A')l.classList.remove('open')});
