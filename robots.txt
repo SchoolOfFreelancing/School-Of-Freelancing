@@ -1,6 +1,6 @@
 # As a condition of accessing this website, you agree to abide by the following
 # content signals:
-
+#
 # (a)  If a Content-Signal = yes, you may collect content for the corresponding
 #      use.
 # (b)  If a Content-Signal = no, you may not collect content for the
@@ -8,9 +8,9 @@
 # (c)  If the website operator does not include a Content-Signal for a
 #      corresponding use, the website operator neither grants nor restricts
 #      permission via Content-Signal with respect to the corresponding use.
-
+#
 # The content signals and their meanings are:
-
+#
 # search:   building a search index and providing search results (e.g., returning
 #           hyperlinks and short excerpts from your website's contents). Search does not
 #           include providing AI-generated search summaries.
@@ -28,106 +28,29 @@ Disallow: /tmp/
 Disallow: /cdn-cgi/
 
 # ==============================================================================
-# Search Engines, AI Retrieval, Live Agents & AI Training Crawlers (Allowed)
-# Matches: search=yes, ai-input=yes, ai-train=yes
+# Permitted crawlers — search engines, AI retrieval, live agents, AI training.
+#
+# No per-bot groups are needed: the "User-agent: *" group above already allows
+# them, and letting them inherit it keeps the Disallow paths in force. Adding a
+# named group with only "Allow: /" would re-permit /cgi-bin/, /scripts/, /tmp/
+# and /cdn-cgi/ for that bot.
+#
+#   Search:                     Googlebot, GoogleOther, Bingbot, DuckDuckBot,
+#                               Baiduspider, PetalBot, Applebot
+#   AI training:                Google-Extended, Applebot-Extended, GPTBot,
+#                               ClaudeBot, anthropic-ai, CCBot,
+#                               meta-externalagent, cohere-ai,
+#                               MistralAI-Training, KimiBot, Bytespider,
+#                               Diffbot, omgili
+#   AI retrieval / live agents: OAI-SearchBot, ChatGPT-User, Claude-SearchBot,
+#                               Claude-User, PerplexityBot, YouBot, Amazonbot,
+#                               Google-CloudVertexBot, Cloudflare-AI-Search,
+#                               Cloudflare-AutoRAG
 # ==============================================================================
 
-User-agent: Googlebot
-Allow: /
-
-User-agent: GoogleOther
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-User-agent: Google-CloudVertexBot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-User-agent: MicrosoftBing
-Allow: /
-
-User-agent: DuckDuckBot
-Allow: /
-
-User-agent: GPTBot
-Allow: /
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: Claude-SearchBot
-Allow: /
-
-User-agent: Claude-User
-Allow: /
-
-User-agent: Claude-Web
-Allow: /
-
-User-agent: anthropic-ai
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: YouBot
-Allow: /
-
-User-agent: Applebot-Extended
-Allow: /
-
-User-agent: Amazonbot
-Allow: /
-
-User-agent: cohere-ai
-Allow: /
-
-User-agent: meta-externalagent
-Allow: /
-
-User-agent: Cloudflare-AI-Search
-Allow: /
-
-User-agent: Cloudflare-AutoRAG
-Allow: /
-
-User-agent: CCBot
-Allow: /
-
 # ==============================================================================
-# Low-Value Scrapers & Unwanted Bots (Blocked)
+# Blocked: low-value scrapers and unwanted bots
 # ==============================================================================
-
-User-agent: Bytespider
-Disallow: /
-
-User-agent: Diffbot
-Disallow: /
-
-User-agent: omgili
-Disallow: /
-
-User-agent: MistralAI-Training
-Disallow: /
-
-User-agent: KimiBot
-Disallow: /
-
-User-agent: Baiduspider
-Disallow: /
-
-User-agent: PetalBot
-Disallow: /
 
 User-agent: AwarioSmartBot
 User-agent: AwarioRssBot
@@ -168,12 +91,12 @@ Disallow: /
 
 Sitemap: https://schooloffreelancing.com/sitemap.xml
 
-# AI and LLM Discovery
-# llms.txt: https://schooloffreelancing.com/llms.txt
-# llms-small.txt: https://schooloffreelancing.com/llms-small.txt
-# llms-full.txt: https://schooloffreelancing.com/llms-full.txt
-# ai.txt: https://schooloffreelancing.com/ai.txt
-# Agent Card: https://schooloffreelancing.com/.well-known/agent-card.json
-# ARD Manifest: https://schooloffreelancing.com/.well-known/ard.json
-# MCP Server: https://schooloffreelancing.com/.well-known/mcp.json
+# AI and LLM discovery documents
+# llms.txt:          https://schooloffreelancing.com/llms.txt
+# llms-small.txt:    https://schooloffreelancing.com/llms-small.txt
+# llms-full.txt:     https://schooloffreelancing.com/llms-full.txt
+# ai.txt:            https://schooloffreelancing.com/ai.txt
+# Agent Card:        https://schooloffreelancing.com/.well-known/agent-card.json
+# ARD Manifest:      https://schooloffreelancing.com/.well-known/ard.json
+# MCP Server:        https://schooloffreelancing.com/.well-known/mcp.json
 

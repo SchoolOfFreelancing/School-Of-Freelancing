@@ -3,6 +3,9 @@
 /* WebMCP tools exposed on every page of schooloffreelancing.com. */
 (function () {
   "use strict";
+  
+  if (window.__sofWebMcpRegistered) return;
+  window.__sofWebMcpRegistered = true;
 
   var context = (typeof document !== "undefined" && document.modelContext) ||
     (typeof navigator !== "undefined" && navigator.modelContext);

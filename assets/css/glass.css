@@ -77,3 +77,16 @@ main td:last-child,main th:last-child{min-width:220px}
 .cta-banner h2{font:700 clamp(1.9rem,4vw,3.2rem)/1.1 var(--head);color:#fff}.cta-banner p{color:var(--muted)}
 .btn-primary{background:linear-gradient(135deg,#fff,#d9e2ff);color:#0a1a8a;border:1px solid transparent}.btn-outline{background:rgba(255,255,255,.07);border:1px solid var(--line);color:#fff}
 pre{max-width:100%;overflow:auto;background:rgba(2,5,25,.8);border:1px solid var(--line);border-radius:16px;padding:20px;color:#dce3ff}code{font-family:var(--mono)}
+
+/* table fix v2: higher specificity, no mid-word breaks */
+main table.spec-table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+main .spec-table th,main .spec-table td{word-break:normal!important;overflow-wrap:normal!important;hyphens:none!important;vertical-align:top}
+main .spec-table th:first-child,main .spec-table td:first-child{white-space:nowrap}
+main .spec-table td:last-child,main .spec-table th:last-child{min-width:220px}
+main .spec-table col{width:auto!important}
+
+/* table fix v3: beats per-page inline .spec-table rules (white-space/overflow-wrap !important, table-layout:fixed) */
+main .spec-table th,main .spec-table td{white-space:normal!important;overflow-wrap:normal!important;word-break:normal!important;hyphens:none!important}
+main .spec-table th:first-child,main .spec-table td:first-child{white-space:nowrap!important}
+main .spec-table td:last-child,main .spec-table th:last-child{min-width:0}
+main table.spec-table{table-layout:auto!important}
