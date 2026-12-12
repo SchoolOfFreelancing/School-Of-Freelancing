@@ -191,7 +191,7 @@ main{display:block}
 h1,h2,h3,h4{font-family:var(--head)!important;letter-spacing:-.02em!important}
 main p,main li{font-family:var(--body)}
 main p{color:var(--muted)}
-main p a,main li a{text-decoration:underline;text-underline-offset:3px}
+main p a,main li a{text-decoration:none!important}
 [data-reveal],[data-reveal].reveal,.reveal{opacity:1!important;transform:none!important;visibility:visible!important}
 .container{width:min(1200px,92%);margin-inline:auto}
 .section{padding:70px 0}

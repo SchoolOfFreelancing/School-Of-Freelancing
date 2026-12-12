@@ -62,9 +62,6 @@ main h2 a,
 main h3 a,
 footer a:not(.btn):not(.logo):not(.footer-social a) {
   color: var(--sof-color-text-link) !important;
-  text-decoration: underline;
-  text-decoration-thickness: 0.08em;
-  text-underline-offset: 0.16em;
 }
 
 main p a:visited,
@@ -83,7 +80,6 @@ main dd a:hover,
 main .faq-body a:hover,
 footer a:hover {
   color: var(--sof-color-text-primary) !important;
-  text-decoration-thickness: 0.12em;
 }
 
 /* Keep every hyperlink white, including hover, active, and visited states. */
@@ -93,6 +89,15 @@ a:visited,
 a:hover,
 a:active {
   color: var(--sof-color-text-link) !important;
+}
+
+/* Keep hyperlinks free of underlines across shared and page-specific styles. */
+a,
+a:link,
+a:visited,
+a:hover,
+a:active {
+  text-decoration: none !important;
 }
 
 /* White link text needs a dark brand surface on primary CTA links. */

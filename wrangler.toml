@@ -1,6 +1,8 @@
 name = "school-of-freelancing"
 main = "src/index.js"
 compatibility_date = "2026-09-20"
+workers_dev = false
+preview_urls = false
 
 [ai]
 binding = "AI"
@@ -18,7 +20,28 @@ directory = "."
 binding = "ASSETS"
 html_handling = "drop-trailing-slash"
 not_found_handling = "404-page"
-run_worker_first = true
+run_worker_first = [
+  "/",
+  "/about-us",
+  "/contact-us",
+  "/legal/*",
+  "/api/*",
+  "/mcp",
+  "/mcp/*",
+  "/.well-known/*",
+  "/robots.txt",
+  "/ai.txt",
+  "/llms.txt",
+  "/llms-small.txt",
+  "/llms-full.txt",
+  "/sitemap.xml",
+  "/client-support",
+  "/client-support/*",
+  "/freelancing-training",
+  "/freelancing-training/*",
+  "/locations/*",
+  "/resource-center/*"
+]
 
 [observability.logs]
 enabled = true
@@ -26,9 +49,10 @@ head_sampling_rate = 1
 invocation_logs = true
 persist = true
 
+[observability]
+enabled = true
+
 [observability.traces]
 enabled = true
 head_sampling_rate = 1
 persist = true
-
-[previews]
