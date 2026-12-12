@@ -902,19 +902,16 @@ const SYSTEM_PROMPT = [
 // ---------------------------------------------------------------------------
 // Rate limiting helper
 // ---------------------------------------------------------------------------
-async function isRateLimited(env, bucket, request) {
-  if (!env.AI_RATE_LIMITER) {
-    return false;
-  }
+async function checkAiRateLimit(env, request) {
+  if (!env.AI_RATE_LIMITER) return "unavailable";
   try {
     const clientKey = request.headers.get("CF-Connecting-IP") || "unknown";
-    const result = await env.AI_RATE_LIMITER.limit({
-      key: bucket + ":" + clientKey,
-    });
-    return !result.success;
+    const result = await env.AI_RATE_LIMITER.limit({ key: "ai:" + clientKey });
+    if (result?.success === true) return "allowed";
+    if (result?.success === false) return "limited";
+    return "unavailable";
   } catch (err) {
-    // Fail open: a stalled binding must not take the endpoint down.
-    return false;
+    return "unavailable";
   }
 }
 
@@ -1085,7 +1082,14 @@ export default {
       url.pathname === "/api/ai" &&
       request.method === "POST"
     ) {
-      if (await isRateLimited(env, "ai", request)) {
+      const aiRateLimit = await checkAiRateLimit(env, request);
+      if (aiRateLimit === "unavailable") {
+        return Response.json(
+          { error: "AI service temporarily unavailable. Please try again shortly." },
+          { status: 503, headers: { "Retry-After": "10", "Cache-Control": "no-store" } }
+        );
+      }
+      if (aiRateLimit === "limited") {
         return Response.json(
           { error: "Too many requests. Please wait a moment and try again." },
           { status: 429, headers: { "Retry-After": "10" } }

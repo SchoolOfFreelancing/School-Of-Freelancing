@@ -256,12 +256,19 @@ test('MCP limiter allows, rejects limited, and fails closed when unavailable', a
   assert.equal(missing.status, 503);
 });
 
-test('MCP limiter failure does not change AI or normal website route behavior', async () => {
+test('AI limiter fails closed while normal website routes remain available', async () => {
   reset();
   env.AI_RATE_LIMITER = { async limit() { throw new Error('binding unavailable'); } };
   const aiResponse = await worker.fetch(streamedRequest('/api/ai', validAiPayload(), undefined).request, env, ctx);
-  assert.equal(aiResponse.status, 200);
-  assert.equal(aiCalls, 1);
+  assert.equal(aiResponse.status, 503);
+  assert.equal(aiResponse.headers.get('Retry-After'), '10');
+  assert.equal(aiResponse.headers.get('Cache-Control'), 'no-store');
+  assert.equal(aiCalls, 0);
+
+  const missingBinding = { ...env, AI_RATE_LIMITER: undefined };
+  const missing = await worker.fetch(streamedRequest('/api/ai', validAiPayload(), undefined).request, missingBinding, ctx);
+  assert.equal(missing.status, 503);
+  assert.equal(aiCalls, 0);
 
   assetResponse = new Response('<p>website ok</p>', { status: 200, headers: { 'Content-Type': 'text/html' } });
   const page = await worker.fetch(request('/ordinary-page'), env, ctx);

@@ -10,7 +10,7 @@ Looking for training and support information? Message us now.
 
 ### How quickly does School Of Freelancing respond to new inquiries?
 
-Our support desk operates 24/7 (Monday–Sunday) and typically responds within 15 to 60 minutes via WhatsApp (+8801748973769), Telegram (@SchoolOfFreelancingTraining), or email (support@schooloffreelancing.com).
+Our support desk is available 24/7 (Monday–Sunday) and typically responds within 15 to 60 minutes. Contact us via WhatsApp (+8801748973769), Telegram (@SchoolOfFreelancingTraining), Facebook Messenger, phone (+8801748973769), or email (support@schooloffreelancing.com).
 
 ### Can I book a free consultation before enrolling in a course or support package?
 
