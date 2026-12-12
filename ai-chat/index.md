@@ -1,0 +1,10 @@
+---
+title: "AI Support | School Of Freelancing"
+description: "Chat with School Of Freelancing about our live training and technical support services."
+---
+
+# School Of Freelancing AI Support
+
+Ask questions about live training and technical support using the [AI Support chat](/ai-chat). The interactive chat uses published site information and does not submit a support request.
+
+For live human support, contact us on [WhatsApp](https://wa.me/8801748973769) or [Telegram](https://t.me/SchoolOfFreelancingTraining). You can also browse [Freelancing Training](/freelancing-training), [Client Support](/client-support), or [Contact Us](/contact-us).

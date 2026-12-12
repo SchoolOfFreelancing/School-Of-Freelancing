@@ -1,15 +1,32 @@
-<!DOCTYPE html><html lang="en"><head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://static.cloudflareinsights.com" crossorigin>
-  <link rel="dns-prefetch" href="https://static.cloudflareinsights.com"><title>Automate Your First Repetitive Task</title><meta name="description" content="Step-by-step guide to automating business tasks: email, file processing, data entry, plus scheduling with Python and cron on Linux."><meta name="robots" content="index, follow"><link rel="canonical" href="https://schooloffreelancing.com/resource-center/automation">
-<link rel="ard" href="https://schooloffreelancing.com/.well-known/ard.json"><link rel="alternate" hreflang="en" href="https://schooloffreelancing.com/resource-center/automation"><link rel="alternate" hreflang="x-default" href="https://schooloffreelancing.com/resource-center/automation"><meta property="og:type" content="article"><meta property="og:url" content="https://schooloffreelancing.com/resource-center/automation"><meta property="og:title" content="Automate Your First Repetitive Task"><meta property="og:description" content="Step-by-step guide to automating business tasks: email, file processing, data entry, plus scheduling with Python and cron on Linux."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Automate Your First Repetitive Task"><meta name="twitter:description" content="Step-by-step guide to automating business tasks: email, file processing, data entry, plus scheduling with Python and cron on Linux."><link href="/favicon.ico" rel="icon" sizes="any">
-<link href="/assets/icons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png">
-<link href="/assets/icons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png">
-<link href="/assets/icons/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180">
-<link href="/assets/icons/android-chrome-192x192.png" rel="icon" sizes="192x192" type="image/png">
-<link href="/site.webmanifest" rel="manifest"><script type="application/ld+json">
-{
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://static.cloudflareinsights.com" crossorigin="">
+  <link rel="dns-prefetch" href="https://static.cloudflareinsights.com">
+  <title>Automate Your First Repetitive Task</title>
+  <meta name="description" content="Step-by-step guide to automating business tasks: email, file processing, data entry, plus scheduling with Python and cron on Linux.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://schooloffreelancing.com/resource-center/automation">
+  <link rel="ard" href="https://schooloffreelancing.com/.well-known/ard.json">
+  <link rel="alternate" hreflang="en" href="https://schooloffreelancing.com/resource-center/automation">
+  <link rel="alternate" hreflang="x-default" href="https://schooloffreelancing.com/resource-center/automation">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://schooloffreelancing.com/resource-center/automation">
+  <meta property="og:title" content="Automate Your First Repetitive Task">
+  <meta property="og:description" content="Step-by-step guide to automating business tasks: email, file processing, data entry, plus scheduling with Python and cron on Linux.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Automate Your First Repetitive Task">
+  <meta name="twitter:description" content="Step-by-step guide to automating business tasks: email, file processing, data entry, plus scheduling with Python and cron on Linux.">
+  <link href="/favicon.ico" rel="icon" sizes="any">
+  <link href="/assets/icons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png">
+  <link href="/assets/icons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png">
+  <link href="/assets/icons/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180">
+  <link href="/assets/icons/android-chrome-192x192.png" rel="icon" sizes="192x192" type="image/png">
+  <link href="/site.webmanifest" rel="manifest">
+  <script type="application/ld+json">
+  {
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -79,151 +96,200 @@
       ]
     }
   ]
-}
-</script>
+  }
+  </script><!-- AI.TXT PREFETCH DISCOVERY -->
+  <!-- /AI.TXT PREFETCH DISCOVERY -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin="anonymous"><noscript></noscript>
+  <style>
+  :root {
 
 
-
-
-
-
-
-    <!-- AI.TXT PREFETCH DISCOVERY -->
-
-    <!-- /AI.TXT PREFETCH DISCOVERY -->
-
-<link href="https://fonts.googleapis.com" rel="preconnect">
-<link href="https://fonts.gstatic.com" rel="preconnect" crossorigin="anonymous">
-<noscript></noscript>
-<style>
-:root {
- 
- 
-}
-.footer {
- background: rgba(0, 9, 60, 0.55);
- backdrop-filter: blur(10px);
- -webkit-backdrop-filter: blur(10px);
- padding-top: 56px;
- border-top: none !important;
- font-family: var(--mono);
-}
-.footer p, .footer a, .footer li, .footer address, .footer cite, .footer strong {
- font-family: var(--mono);
- font-style: normal;
-}
-.footer a:hover {
- color: #00ffe1;
-}
-.footer::before {
- display: none !important;
-}
-.footer-bottom,
-.footer-bottom::after,
-.footer-bottom::before {
- border: none !important;
- box-shadow: none !important;
- background-image: none !important;
-}
-.footer .footer-social {
- display: flex !important;
- flex-wrap: wrap;
- align-items: center;
- gap: 15px !important;
-}
-.footer .footer-social a {
- margin: 0 !important;
- font-size: 1.5rem !important;
- line-height: 1;
-}
-.footer .footer-social a i,
-.footer .footer-social a svg {
- font-size: inherit;
-}
-.footer-col h2 {
- font-family: var(--head);
- font-size: inherit;
- font-weight: 700;
- margin: 0 0 1rem 0;
-}
-.float-contact {
- position: fixed;
- right: 18px;
- bottom: 24px;
- z-index: 1100;
- display: flex;
- flex-direction: column;
- gap: 14px;
-}
-.float-contact a {
- width: 50px;
- height: 50px;
- border-radius: 50%;
- background: #0024ed;
- color: #fff;
- border: 2px solid #fff;
- display: flex;
- align-items: center;
- justify-content: center;
- box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
- transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-.float-contact a:hover {
- transform: scale(1.1);
- box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
-}
-.float-contact svg {
- width: 28px;
- height: 28px;
- fill: currentColor;
-}
-@media (prefers-reduced-motion: reduce) {
- .float-contact a { transition: none; }
- .float-contact a:hover { transform: none; }
-}
-</style>
-
-
-
-
-
-
-
-    <!-- AI.TXT DISCOVERY LINK -->
-    <link rel="alternate" type="text/plain" href="/ai.txt" title="AI-readable website discovery">
-    <!-- /AI.TXT DISCOVERY LINK -->
+  }
+  .footer {
+  background: rgba(0, 9, 60, 0.55);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding-top: 56px;
+  border-top: none !important;
+  font-family: var(--mono);
+  }
+  .footer p, .footer a, .footer li, .footer address, .footer cite, .footer strong {
+  font-family: var(--mono);
+  font-style: normal;
+  }
+  .footer a:hover {
+  color: #00ffe1;
+  }
+  .footer::before {
+  display: none !important;
+  }
+  .footer-bottom,
+  .footer-bottom::after,
+  .footer-bottom::before {
+  border: none !important;
+  box-shadow: none !important;
+  background-image: none !important;
+  }
+  .footer .footer-social {
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 15px !important;
+  }
+  .footer .footer-social a {
+  margin: 0 !important;
+  font-size: 1.5rem !important;
+  line-height: 1;
+  }
+  .footer .footer-social a i,
+  .footer .footer-social a svg {
+  font-size: inherit;
+  }
+  .footer-col h2 {
+  font-family: var(--head);
+  font-size: inherit;
+  font-weight: 700;
+  margin: 0 0 1rem 0;
+  }
+  .float-contact {
+  position: fixed;
+  right: 18px;
+  bottom: 24px;
+  z-index: 1100;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  }
+  .float-contact a {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #0024ed;
+  color: #fff;
+  border: 2px solid #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .float-contact a:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+  }
+  .float-contact svg {
+  width: 28px;
+  height: 28px;
+  fill: currentColor;
+  }
+  @media (prefers-reduced-motion: reduce) {
+  .float-contact a { transition: none; }
+  .float-contact a:hover { transform: none; }
+  }
+  </style><!-- AI.TXT DISCOVERY LINK -->
+  <link rel="alternate" type="text/plain" href="/ai.txt" title="AI-readable website discovery"><!-- /AI.TXT DISCOVERY LINK -->
   <meta property="article:published_time" content="2015-02-02T00:00:00+00:00">
   <meta property="article:modified_time" content="2026-11-25T00:00:00+00:00">
   <link rel="alternate" type="text/plain" href="/resource-center/automation/ai.txt" title="AI-readable website discovery">
-<link rel="alternate" type="text/markdown" href="/resource-center/automation/index.md" title="Markdown version for AI agents">
-  <script type="speculationrules">{"prerender":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/legal/*"}},{"not":{"href_matches":"/*.xml"}},{"not":{"href_matches":"/*.txt"}},{"not":{"href_matches":"/*.json"}}]},"eagerness":"conservative"}]}</script>
-<style>
-.direct-answer, .faq-direct { background: rgba(255,255,255,.08); border-left: 4px solid #ffffff; border-radius: 0 8px 8px 0; padding: 14px 18px; line-height: 1.7; margin: 0 0 16px; color: #fff; }
-.faq-list { display: flex; flex-direction: column; gap: 12px; }
-.faq-acc { border: 1px solid rgba(255,255,255,.28); border-radius: 12px; background: rgba(255,255,255,.04); font-family: var(--mono); overflow: hidden; padding: 0; transition: border-color .2s ease, background .2s ease; }
-.faq-acc:hover { border-color: rgba(255,255,255,.6); }
-.faq-acc[open] { border-color: rgba(255,255,255,.75); background: rgba(255,255,255,.06); }
-.faq-acc summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 20px; }
-.faq-acc summary::-webkit-details-marker { display: none; }
-.faq-acc summary:focus-visible { outline: 2px solid #ffffff; outline-offset: -2px; border-radius: 12px; }
-.faq-acc[open] summary { border-bottom: 1px solid rgba(255,255,255,.28); }
-.faq-q { margin: 0 !important; font: inherit !important; font-size: 1rem !important; font-weight: 400 !important; letter-spacing: 0; line-height: 1.5; text-transform: none; font-family: var(--mono) !important; }
-.faq-ico { position: relative; flex: 0 0 18px; height: 18px; }
-.faq-ico::before { content: "+"; position: absolute; inset: 0; text-align: center; line-height: 18px; font-size: 1.25rem; font-weight: 700; }
-.faq-ico::after { content: none !important; }
-.faq-acc[open] .faq-ico::before { content: ""; width: 8px; height: 8px; left: 5px; top: 2px; inset: auto; border-right: 2px solid #fff; border-bottom: 2px solid #fff; transform: rotate(45deg); }
-.faq-body { padding: 20px; margin: 0; border-top: 0; line-height: 1.8; font-size: .98rem; }
-.faq-body p { margin: 0 0 14px; }
-.faq-body p:last-child { margin-bottom: 0; }
-.faq-body a { color: #ffffff; text-decoration: underline; }
-.faq-acc { transition: none; }
-.faq-section{padding-bottom:0 !important}
-.faq-body .faq-direct{background:none !important;border:0 !important;border-radius:0 !important;padding:0 !important;margin:0 !important}
-</style>
+  <link rel="alternate" type="text/markdown" href="/resource-center/automation/index.md" title="Markdown version for AI agents">
+  <script type="speculationrules">
+  {"prerender":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/legal/*"}},{"not":{"href_matches":"/*.xml"}},{"not":{"href_matches":"/*.txt"}},{"not":{"href_matches":"/*.json"}}]},"eagerness":"conservative"}]}
+  </script>
+  <style>
+  .direct-answer, .faq-direct { background: rgba(255,255,255,.08); border-left: 4px solid #ffffff; border-radius: 0 8px 8px 0; padding: 14px 18px; line-height: 1.7; margin: 0 0 16px; color: #fff; }
+  .faq-list { display: flex; flex-direction: column; gap: 12px; }
+  .faq-acc { border: 1px solid rgba(255,255,255,.28); border-radius: 12px; background: rgba(255,255,255,.04); font-family: var(--mono); overflow: hidden; padding: 0; transition: border-color .2s ease, background .2s ease; }
+  .faq-acc:hover { border-color: rgba(255,255,255,.6); }
+  .faq-acc[open] { border-color: rgba(255,255,255,.75); background: rgba(255,255,255,.06); }
+  .faq-acc summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 20px; }
+  .faq-acc summary::-webkit-details-marker { display: none; }
+  .faq-acc summary:focus-visible { outline: 2px solid #ffffff; outline-offset: -2px; border-radius: 12px; }
+  .faq-acc[open] summary { border-bottom: 1px solid rgba(255,255,255,.28); }
+  .faq-q { margin: 0 !important; font: inherit !important; font-size: 1rem !important; font-weight: 400 !important; letter-spacing: 0; line-height: 1.5; text-transform: none; font-family: var(--mono) !important; }
+  .faq-ico { position: relative; flex: 0 0 18px; height: 18px; }
+  .faq-ico::before { content: "+"; position: absolute; inset: 0; text-align: center; line-height: 18px; font-size: 1.25rem; font-weight: 700; }
+  .faq-ico::after { content: none !important; }
+  .faq-acc[open] .faq-ico::before { content: ""; width: 8px; height: 8px; left: 5px; top: 2px; inset: auto; border-right: 2px solid #fff; border-bottom: 2px solid #fff; transform: rotate(45deg); }
+  .faq-body { padding: 20px; margin: 0; border-top: 0; line-height: 1.8; font-size: .98rem; }
+  .faq-body p { margin: 0 0 14px; }
+  .faq-body p:last-child { margin-bottom: 0; }
+  .faq-body a { color: #ffffff; text-decoration: underline; }
+  .faq-acc { transition: none; }
+  .faq-section{padding-bottom:0 !important}
+  .faq-body .faq-direct{background:none !important;border:0 !important;border-radius:0 !important;padding:0 !important;margin:0 !important}
+  </style>
   <meta property="og:image" content="https://schooloffreelancing.com/assets/images/og-home.jpg">
   <meta name="twitter:image" content="https://schooloffreelancing.com/assets/images/og-home.jpg">
-<meta name="color-scheme" content="dark"><meta name="theme-color" content="#050a24"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/css/glass.css?v=202612113"><script>document.documentElement.classList.add("js")</script><script src="/assets/js/glass.js" defer></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());window.clarity=window.clarity||function(){(window.clarity.q=window.clarity.q||[]).push(arguments)};(function(){var done=false;function load(){if(done)return;done=true;var c=document.createElement('script');c.async=true;c.src='https://www.clarity.ms/tag/xpbr03hkw6';document.head.appendChild(c);var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtm.js?id=G-1LNS69YXG5';document.head.appendChild(g)}['pointerdown','keydown','scroll','touchstart'].forEach(function(e){window.addEventListener(e,load,{once:true,passive:true})});setTimeout(load,5000)})();</script></head><body><a class="skip-link" href="#main">Skip to main content</a><div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div><nav class="navbar" aria-label="Main navigation"><div class="nav-container"><a href="/" class="nav-logo" aria-label="High-Income Technical Freelancing Training &amp; Linux IT Service | School Of Freelancing"><div class="logo-icon" aria-hidden="true">⌂</div><span>SCHOOL OF FREELANCING</span></a><ul class="nav-links links" id="nav-links"><li><a href="/freelancing-training">Freelancing Training</a></li><li><a href="/client-support">Client Support</a></li><li><a href="/resource-center/testimonials" aria-current="page">Testimonials</a></li><li><a href="/about-us">About Us</a></li><li><a href="/contact-us">Contact Us</a></li></ul><button class="nav-toggle burger" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button></div></nav><div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div><main id="main"><header class="page-hero"><div class="container detail-wrap"><p><a href="/">Home</a> / <a href="/resource-center">Resource Center</a> / Task Automation Guide</p><h1>Automate Your First Repetitive Task</h1><p>Save 5+ hours per week by automating repetitive work with Python and Linux.</p></div></header><article class="section"><div class="container detail-wrap"><h2>Overview</h2><p>This guide teaches automating common business tasks: processing files, sending emails, managing data, and scheduling recurring jobs. You'll write a Python script and schedule it to run automatically on your Linux server.</p><h2>Prerequisites</h2><ul class="detail-list"><li>Ubuntu Linux server with Python 3 installed</li><li>Basic Python programming knowledge</li><li>A repetitive task you want to automate</li></ul><h2>Example: Automated Daily Report Email</h2><p>Let's automate sending a daily sales report via email:</p><h2>Step 1: Create the Python Script</h2>
- <pre><code>#!/usr/bin/env python3
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#050a24">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/glass.css?v=20261212a">
+  <script>
+  document.documentElement.classList.add("js")
+  </script>
+  <script src="/assets/js/glass.js" defer></script>
+  <script>
+  window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());window.clarity=window.clarity||function(){(window.clarity.q=window.clarity.q||[]).push(arguments)};(function(){var done=false;function load(){if(done)return;done=true;var c=document.createElement('script');c.async=true;c.src='https://www.clarity.ms/tag/xpbr03hkw6';document.head.appendChild(c);var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtm.js?id=G-1LNS69YXG5';document.head.appendChild(g)}['pointerdown','keydown','scroll','touchstart'].forEach(function(e){window.addEventListener(e,load,{once:true,passive:true})});setTimeout(load,5000)})();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="bg" aria-hidden="true">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+  </div>
+  <nav class="navbar" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="/" class="nav-logo" aria-label="High-Income Technical Freelancing Training &amp; Linux IT Service | School Of Freelancing">
+      <div class="logo-icon" aria-hidden="true">
+        ⌂
+      </div><span>SCHOOL OF FREELANCING</span></a>
+      <ul class="nav-links links" id="nav-links">
+        <li>
+          <a href="/freelancing-training">Freelancing Training</a>
+        </li>
+        <li>
+          <a href="/client-support">Client Support</a>
+        </li>
+        <li>
+          <a href="/resource-center/testimonials" aria-current="page">Testimonials</a>
+        </li>
+        <li>
+          <a href="/about-us">About Us</a>
+        </li>
+        <li>
+          <a href="/contact-us">Contact Us</a>
+        </li>
+      </ul><button class="nav-toggle burger" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div>
+  <main id="main">
+    <header class="page-hero">
+      <div class="container detail-wrap">
+        <p><a href="/">Home</a> / <a href="/resource-center">Resource Center</a> / Task Automation Guide</p>
+        <h1>Automate Your First Repetitive Task</h1>
+        <p>Save 5+ hours per week by automating repetitive work with Python and Linux.</p>
+      </div>
+    </header>
+    <article class="section">
+      <div class="container detail-wrap">
+        <h2>Overview</h2>
+        <p>This guide teaches automating common business tasks: processing files, sending emails, managing data, and scheduling recurring jobs. You'll write a Python script and schedule it to run automatically on your Linux server.</p>
+        <h2>Prerequisites</h2>
+        <ul class="detail-list">
+          <li>Ubuntu Linux server with Python 3 installed</li>
+          <li>Basic Python programming knowledge</li>
+          <li>A repetitive task you want to automate</li>
+        </ul>
+        <h2>Example: Automated Daily Report Email</h2>
+        <p>Let's automate sending a daily sales report via email:</p>
+        <h2>Step 1: Create the Python Script</h2>
+        <pre><code>#!/usr/bin/env python3
 import smtplib
 import pandas as pd
 from datetime import datetime, timedelta
@@ -264,65 +330,181 @@ server.send_message(msg)
 server.quit()
 
 print(f"Report sent successfully at {datetime.now()}")</code></pre>
-
- <h2>Step 2: Save and Test</h2>
- <pre><code>nano /home/admin/send_report.py
+        <h2>Step 2: Save and Test</h2>
+        <pre><code>nano /home/admin/send_report.py
 chmod +x /home/admin/send_report.py
 python3 /home/admin/send_report.py</code></pre>
-
- <h2>Step 3: Schedule with Cron</h2><p>Edit crontab to run daily at 8 AM:</p>
- <pre><code>crontab -e</code></pre>
- <p>Add this line:</p>
- <pre><code>0 8 * * * /usr/bin/python3 /home/admin/send_report.py &gt;&gt; /var/log/report.log 2&gt;&amp;1</code></pre>
-
- <h2>More Automation Ideas</h2><ul class="detail-list"><li><strong>File Processing:</strong> Convert images, compress files, organize folders</li><li><strong>Data Entry:</strong> Parse PDFs, extract data, populate databases</li><li><strong>API Integration:</strong> Sync data between tools (Stripe to database, etc.)</li><li><strong>Backup &amp; Cleanup:</strong> Archive old files, delete temp data daily</li><li><strong>Monitoring:</strong> Check if services are running, send alerts if down</li></ul><h2>Best Practices</h2><ul class="detail-list"><li>Log output for debugging: <code>&gt;&gt; /var/log/script.log 2&gt;&amp;1</code></li><li>Use absolute paths in scripts (not relative paths)</li><li>Test scripts manually before scheduling with cron</li><li>Monitor cron logs: <code>grep CRON /var/log/syslog</code></li><li>Set proper error handling and email alerts on failure</li></ul><p>Learn advanced automation techniques in our <a href="/freelancing-training/openclaw-training">OpenClaw Automation Training</a> program.</p></div></article>
-<section class="section" aria-label="Technical Implementation Reference" style="padding-bottom:16px;">
-  <div class="container">
-    <h2>Production Architecture Checklist &amp; Official References</h2>
-    <p>Every step in this production implementation guide follows upstream vendor standards, zero-trust firewall isolation, and automated verification practiced across 20+ countries by Principal Mentor Karim (Masum) (<a href="https://schooloffreelancing.com/legal/credential-verification">Government-Verified Freelancer Credential</a>). Before promoting any configuration to live client traffic, verify rollback snapshots, TLS certificate chains, systemd service recovery, and structured audit logs.</p>
-    <h3>Authoritative Standards &amp; Primary Documentation</h3>
-    <ul>
-      <li><a href="https://python.org" target="_blank" rel="noopener noreferrer">Python 3 Official Standard Library Docs</a></li>
-      <li><a href="https://man7.org" target="_blank" rel="noopener noreferrer">Linux Crontab Manual Reference</a></li>
-      <li><a href="https://freedesktop.org" target="_blank" rel="noopener noreferrer">Systemd Timers & Service Unit Docs</a></li>
-    </ul>
-  </div>
-</section>
-
-<section aria-labelledby="faq-title" class="section faq-section" style="padding-top:16px !important; padding-bottom:0 !important; margin-bottom:0 !important;">
-  <div class="container detail-wrap" style="padding-bottom:0 !important; margin-bottom:0 !important;">
-    <h2 id="faq-title" style="font-size: 1.5rem; margin-bottom: 16px;">Frequently Asked Questions</h2>
-    <div class="faq-list" style="margin-bottom:0;">
-      <details class="faq-acc">
-        <summary><h3 class="faq-q">What resources and services are available in Automate Your First Repetitive Task?</h3><span aria-hidden="true" class="faq-ico"></span></summary>
-        <div class="faq-body">
-          <p class="faq-direct">Automate Your First Repetitive Task provides structured access to School Of Freelancing's 21 live 1-on-1 technical courses, 23 fixed-price engineering services, and verified global compliance policies.</p>
+        <h2>Step 3: Schedule with Cron</h2>
+        <p>Edit crontab to run daily at 8 AM:</p>
+        <pre><code>crontab -e</code></pre>
+        <p>Add this line:</p>
+        <pre><code>0 8 * * * /usr/bin/python3 /home/admin/send_report.py &gt;&gt; /var/log/report.log 2&gt;&amp;1</code></pre>
+        <h2>More Automation Ideas</h2>
+        <ul class="detail-list">
+          <li><strong>File Processing:</strong> Convert images, compress files, organize folders</li>
+          <li><strong>Data Entry:</strong> Parse PDFs, extract data, populate databases</li>
+          <li><strong>API Integration:</strong> Sync data between tools (Stripe to database, etc.)</li>
+          <li><strong>Backup & Cleanup:</strong> Archive old files, delete temp data daily</li>
+          <li><strong>Monitoring:</strong> Check if services are running, send alerts if down</li>
+        </ul>
+        <h2>Best Practices</h2>
+        <ul class="detail-list">
+          <li>Log output for debugging: <code>&gt;&gt; /var/log/script.log 2&gt;&amp;1</code></li>
+          <li>Use absolute paths in scripts (not relative paths)</li>
+          <li>Test scripts manually before scheduling with cron</li>
+          <li>Monitor cron logs: <code>grep CRON /var/log/syslog</code></li>
+          <li>Set proper error handling and email alerts on failure</li>
+        </ul>
+        <p>Learn advanced automation techniques in our <a href="/freelancing-training/openclaw-training">OpenClaw Automation Training</a> program.</p>
+      </div>
+    </article>
+    <section class="section" aria-label="Technical Implementation Reference" style="padding-bottom:16px;">
+      <div class="container">
+        <h2>Production Architecture Checklist & Official References</h2>
+        <p>Every step in this production implementation guide follows upstream vendor standards, zero-trust firewall isolation, and automated verification practiced across 20+ countries by Principal Mentor Karim (Masum) (<a href="https://schooloffreelancing.com/legal/credential-verification">Government-Verified Freelancer Credential</a>). Before promoting any configuration to live client traffic, verify rollback snapshots, TLS certificate chains, systemd service recovery, and structured audit logs.</p>
+        <h3>Authoritative Standards & Primary Documentation</h3>
+        <ul>
+          <li>
+            <a href="https://python.org" target="_blank" rel="noopener noreferrer">Python 3 Official Standard Library Docs</a>
+          </li>
+          <li>
+            <a href="https://man7.org" target="_blank" rel="noopener noreferrer">Linux Crontab Manual Reference</a>
+          </li>
+          <li>
+            <a href="https://freedesktop.org" target="_blank" rel="noopener noreferrer">Systemd Timers & Service Unit Docs</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section aria-labelledby="faq-title" class="section faq-section" style="padding-top:16px !important; padding-bottom:0 !important; margin-bottom:0 !important;">
+      <div class="container detail-wrap" style="padding-bottom:0 !important; margin-bottom:0 !important;">
+        <h2 id="faq-title" style="font-size: 1.5rem; margin-bottom: 16px;">Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin-bottom:0;">
+          <details class="faq-acc">
+            <summary>
+              <span class="faq-q" role="heading" aria-level="3">What resources and services are available in Automate Your First Repetitive Task?</span><span aria-hidden="true" class="faq-ico"></span>
+            </summary>
+            <div class="faq-body">
+              <p class="faq-direct">Automate Your First Repetitive Task provides structured access to School Of Freelancing's 21 live 1-on-1 technical courses, 23 fixed-price engineering services, and verified global compliance policies.</p>
+            </div>
+          </details>
+          <details class="faq-acc">
+            <summary>
+              <span class="faq-q" role="heading" aria-level="3">Are School Of Freelancing services available worldwide?</span><span aria-hidden="true" class="faq-ico"></span>
+            </summary>
+            <div class="faq-body">
+              <p class="faq-direct">Yes, School Of Freelancing serves students and enterprise clients worldwide across 20 primary countries including the United States, United Kingdom, Canada, Germany, Australia, Singapore, and Bangladesh.</p>
+            </div>
+          </details>
+          <details class="faq-acc">
+            <summary>
+              <span class="faq-q" role="heading" aria-level="3">How are School Of Freelancing courses and support services rated?</span><span aria-hidden="true" class="faq-ico"></span>
+            </summary>
+            <div class="faq-body">
+              <p class="faq-direct">School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 36 student and client reviews.</p>
+            </div>
+          </details>
         </div>
-      </details>
-      <details class="faq-acc">
-        <summary><h3 class="faq-q">Are School Of Freelancing services available worldwide?</h3><span aria-hidden="true" class="faq-ico"></span></summary>
-        <div class="faq-body">
-          <p class="faq-direct">Yes, School Of Freelancing serves students and enterprise clients worldwide across 20 primary countries including the United States, United Kingdom, Canada, Germany, Australia, Singapore, and Bangladesh.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer footer-glass">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo" aria-label="School Of Freelancing Home"><b aria-hidden="true">⌂</b>School Of Freelancing</a>
+          <p>AI-driven Linux training for freelancers and elite professional support for businesses. Founded in <time datetime="2015-02-02">2015</time> by <strong><cite><a href="https://www.linkedin.com/in/anythinglinux/" target="_blank" rel="author noopener noreferrer">Karim (Masum)</a></cite></strong>, Government-Verified Freelancer (Bangladesh, ID: F126196700864).</p>
+          <aside aria-label="Follow us">
+            <p>Community:</p>
+            <address class="footer-social">
+              <a href="https://github.com/SchoolOfFreelancing" aria-label="School Of Freelancing on GitHub" rel="me noopener noreferrer" target="_blank">GitHub</a><a href="https://www.youtube.com/@SchoolOfFreelancing" aria-label="School Of Freelancing on YouTube" rel="me noopener noreferrer" target="_blank">YouTube</a><a href="https://www.linkedin.com/company/SchoolOfFreelancing" aria-label="School Of Freelancing on LinkedIn" rel="me noopener noreferrer" target="_blank">LinkedIn</a><a href="https://www.facebook.com/SchoolOfFreelancing" aria-label="School Of Freelancing on Facebook" rel="me noopener noreferrer" target="_blank">Facebook</a><a href="https://www.pinterest.com/schooloffreelancing/" aria-label="School Of Freelancing on Pinterest" rel="me noopener noreferrer" target="_blank">Pinterest</a><a href="https://wa.me/8801748973769" aria-label="Message School Of Freelancing on WhatsApp" rel="noopener noreferrer" target="_blank">WhatsApp</a><a href="https://t.me/SchoolOfFreelancingTraining" aria-label="Message School Of Freelancing on Telegram" rel="me noopener noreferrer" target="_blank">Telegram</a><a href="https://x.com/SchoolOfFreelan" aria-label="School Of Freelancing on X (Twitter)" rel="me noopener noreferrer" target="_blank">X</a><a href="https://gitlab.com/AnythingLinux/school-of-freelancing" aria-label="School Of Freelancing on GitLab" rel="me noopener noreferrer" target="_blank">GitLab</a>
+            </address>
+          </aside>
         </div>
-      </details>
-      <details class="faq-acc">
-        <summary><h3 class="faq-q">How are School Of Freelancing courses and support services rated?</h3><span aria-hidden="true" class="faq-ico"></span></summary>
-        <div class="faq-body">
-          <p class="faq-direct">School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 36 student and client reviews.</p>
-        </div>
-      </details>
+        <nav aria-label="Footer: Freelancing Training" class="footer-col">
+          <h2 style="font-size: 0.85rem;"><span>FREELANCING TRAINING</span></h2>
+          <ul class="footer-links">
+            <li>
+              <a href="/freelancing-training/hermes-agent-training">Hermes Agent Training</a>
+            </li>
+            <li>
+              <a href="/freelancing-training/fusionpbx-training">FusionPBX VoIP Training</a>
+            </li>
+            <li>
+              <a href="/freelancing-training/telnyx-sms-api-training">Telnyx SMS API Training</a>
+            </li>
+            <li>
+              <a href="/freelancing-training/openai-training">OpenAI Developer Training</a>
+            </li>
+            <li>
+              <a href="/freelancing-training/claude-training">Claude Developer Training</a>
+            </li>
+            <li>
+              <a href="/freelancing-training/twilio-sms-api-training">Twilio Developer Training</a>
+            </li>
+            <li>
+              <a href="/freelancing-training">View All Training</a>
+            </li>
+          </ul>
+        </nav>
+        <nav aria-label="Footer: Client Support" class="footer-col">
+          <h2 style="font-size: 0.85rem;"><span>CLIENT SUPPORT</span></h2>
+          <ul class="footer-links">
+            <li>
+              <a href="/client-support/telnyx-voip-setup">Telnyx SIP Trunking</a>
+            </li>
+            <li>
+              <a href="/client-support/odysseus-ai-setup">Odysseus AI Support</a>
+            </li>
+            <li>
+              <a href="/client-support/linux-server-support">Linux Server Support</a>
+            </li>
+            <li>
+              <a href="/client-support/ubuntu-linux-support">Ubuntu Linux Support</a>
+            </li>
+            <li>
+              <a href="/client-support/voice-ai-agent-setup">Voice AI Agent Setup</a>
+            </li>
+            <li>
+              <a href="/client-support/goautodial-voip-setup">GOautodial VoIP Support</a>
+            </li>
+            <li>
+              <a href="/client-support">View All Support</a>
+            </li>
+          </ul>
+        </nav>
+        <nav aria-label="Footer: Legal &amp; Resources" class="footer-col">
+          <h2 style="font-size: 0.85rem;"><span>LEGAL & RESOURCES</span></h2>
+          <ul class="footer-links">
+            <li>
+              <a href="/resource-center/faqs" target="_self">FAQs</a>
+            </li>
+            <li>
+              <a href="/locations">Locations</a>
+            </li>
+            <li>
+              <a href="/legal/refund-policy">Refund Policy</a>
+            </li>
+            <li>
+              <a href="/legal/privacy-policy">Privacy Policy</a>
+            </li>
+            <li>
+              <a href="/resource-center">Resource Center</a>
+            </li>
+            <li>
+              <a href="/legal/terms-and-conditions" target="_self">Terms & Conditions</a>
+            </li>
+            <li>
+              <a href="/legal/credential-verification">Credential Verification</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© <time datetime="2026">2015-2026</time> by School Of Freelancing.</p>
+      </div>
     </div>
-  </div>
-</section>
-</main><footer class="footer footer-glass"><div class="container"><div class="footer-grid"><div class="footer-brand"><a href="/" class="logo" aria-label="School Of Freelancing Home"><b aria-hidden="true">⌂</b>School Of Freelancing</a><p>
- AI-driven Linux training for freelancers and elite professional support for businesses.
- Founded in <time datetime="2015-02-02">2015</time> by
- <strong><cite><a href="https://www.linkedin.com/in/anythinglinux/" target="_blank" rel="author noopener noreferrer">Karim (Masum)</a></cite></strong>, Government-Verified Freelancer (Bangladesh, ID: F126196700864).
- </p><aside aria-label="Follow us"><p>Community:</p><address class="footer-social"><a href="https://github.com/SchoolOfFreelancing" aria-label="School Of Freelancing on GitHub" rel="me noopener noreferrer" target="_blank">GitHub</a><a href="https://www.youtube.com/@SchoolOfFreelancing" aria-label="School Of Freelancing on YouTube" rel="me noopener noreferrer" target="_blank">YouTube</a><a href="https://www.linkedin.com/company/SchoolOfFreelancing" aria-label="School Of Freelancing on LinkedIn" rel="me noopener noreferrer" target="_blank">LinkedIn</a><a href="https://www.facebook.com/SchoolOfFreelancing" aria-label="School Of Freelancing on Facebook" rel="me noopener noreferrer" target="_blank">Facebook</a><a href="https://www.pinterest.com/schooloffreelancing/" aria-label="School Of Freelancing on Pinterest" rel="me noopener noreferrer" target="_blank">Pinterest</a><a href="https://wa.me/8801748973769" aria-label="Message School Of Freelancing on WhatsApp" rel="noopener noreferrer" target="_blank">WhatsApp</a><a href="https://t.me/SchoolOfFreelancingTraining" aria-label="Message School Of Freelancing on Telegram" rel="me noopener noreferrer" target="_blank">Telegram</a><a href="https://x.com/SchoolOfFreelan" aria-label="School Of Freelancing on X (Twitter)" rel="me noopener noreferrer" target="_blank">X</a><a href="https://gitlab.com/AnythingLinux/school-of-freelancing" aria-label="School Of Freelancing on GitLab" rel="me noopener noreferrer" target="_blank">GitLab</a></address></aside></div>
-<nav aria-label="Footer: Freelancing Training" class="footer-col"><h2 style="font-size: 0.85rem;"><span>FREELANCING TRAINING</span></h2><ul class="footer-links"><li><a href="/freelancing-training/hermes-agent-training">Hermes Agent Training</a></li><li><a href="/freelancing-training/fusionpbx-training">FusionPBX VoIP Training</a></li><li><a href="/freelancing-training/telnyx-sms-api-training">Telnyx SMS API Training</a></li><li><a href="/freelancing-training/openai-training">OpenAI Developer Training</a></li><li><a href="/freelancing-training/claude-training">Claude Developer Training</a></li><li><a href="/freelancing-training/twilio-sms-api-training">Twilio Developer Training</a></li><li><a href="/freelancing-training">View All Training</a></li></ul></nav>
-<nav aria-label="Footer: Client Support" class="footer-col"><h2 style="font-size: 0.85rem;"><span>CLIENT SUPPORT</span></h2><ul class="footer-links"><li><a href="/client-support/telnyx-voip-setup">Telnyx SIP Trunking</a></li><li><a href="/client-support/odysseus-ai-setup">Odysseus AI Support</a></li><li><a href="/client-support/linux-server-support">Linux Server Support</a></li><li><a href="/client-support/ubuntu-linux-support">Ubuntu Linux Support</a></li><li><a href="/client-support/voice-ai-agent-setup">Voice AI Agent Setup</a></li><li><a href="/client-support/goautodial-voip-setup">GOautodial VoIP Support</a></li><li><a href="/client-support">View All Support</a></li></ul></nav>
-<nav aria-label="Footer: Legal &amp; Resources" class="footer-col"><h2 style="font-size: 0.85rem;"><span>LEGAL &amp; RESOURCES</span></h2><ul class="footer-links"><li><a href="/resource-center/faqs" target="_self">FAQs</a></li><li><a href="/locations">Locations</a></li><li><a href="/legal/refund-policy">Refund Policy</a></li><li><a href="/legal/privacy-policy">Privacy Policy</a></li><li><a href="/resource-center">Resource Center</a></li><li><a href="/legal/terms-and-conditions" target="_self">Terms &amp; Conditions</a></li><li><a href="/legal/credential-verification">Credential Verification</a></li></ul></nav></div><div class="footer-bottom"><p>© <time datetime="2026">2015-2026</time> by School Of Freelancing.</p></div></div></footer>
-
-
-<script src="/assets/js/ai-chat-widget.js" defer></script>
-</body></html>
+  </footer>
+  <script src="/assets/js/ai-chat-widget.js" defer></script>
+</body>
+</html>

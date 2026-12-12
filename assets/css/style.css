@@ -42,7 +42,8 @@ main p, main li, main h1, main h2, main h3 { overflow-wrap:break-word; }
 .burger { min-width:44px; min-height:44px; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
 .burger svg { width:24px; height:24px; }
 @media (max-width:400px) { .nav .logo { font-size:.85rem; } .nav .logo b { width:30px; height:30px; flex:0 0 30px; } }
-@media (max-width:760px) { .nav .links.open { display:flex; } }
+@media (min-width:761px) { .nav .burger { display:none; } }
+@media (max-width:760px) { .nav .burger { display:flex; } .nav .links { display:none; } .nav .links.open { display:flex; } }
 
 @font-face{
   font-family:"Orbitron";

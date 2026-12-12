@@ -1,18 +1,36 @@
-<!DOCTYPE html><html lang="en"><head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://static.cloudflareinsights.com" crossorigin>
-  <link rel="dns-prefetch" href="https://static.cloudflareinsights.com"><title>Deploy a Linux Server from Zero to Production</title><meta name="description" content="Learn Ubuntu Linux server deployment for freelance projects, including security hardening, networking, systemd, backups, monitoring, and client support."><meta name="robots" content="index, follow"><link rel="canonical" href="https://schooloffreelancing.com/resource-center/linux-deployment">
-<link rel="ard" href="https://schooloffreelancing.com/.well-known/ard.json"><link rel="alternate" hreflang="en" href="https://schooloffreelancing.com/resource-center/linux-deployment"><link rel="alternate" hreflang="x-default" href="https://schooloffreelancing.com/resource-center/linux-deployment"><meta property="og:type" content="article"><meta property="og:url" content="https://schooloffreelancing.com/resource-center/linux-deployment"><meta property="og:title" content="How to Deploy a Linux Server from Zero to Production | School Of Freelancing"><meta property="og:description" content="Learn Ubuntu Linux server deployment for freelance projects, including security hardening, networking, systemd, backups, monitoring, and client support."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="How to Deploy a Linux Server from Zero to Production | School Of Freelancing"><meta name="twitter:description" content="Learn Ubuntu Linux server deployment for freelance projects, including security hardening, networking, systemd, backups, monitoring, and client support."><link href="/favicon.ico" rel="icon" sizes="any">
-<link href="/assets/icons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png">
-<link href="/assets/icons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png">
-<link href="/assets/icons/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180">
-<link href="/assets/icons/android-chrome-192x192.png" rel="icon" sizes="192x192" type="image/png">
-<link href="/site.webmanifest" rel="manifest"><script defer src="https://kit.fontawesome.com/2f6f1b0709.js" crossorigin="anonymous"></script>
-
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());window.clarity=window.clarity||function(){(window.clarity.q=window.clarity.q||[]).push(arguments)}; (function(){var done=false;function load(){if(done)return;done=true;var c=document.createElement('script');c.async=true;c.src='https://www.clarity.ms/tag/xpbr03hkw6';document.head.appendChild(c);var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtm.js?id=G-1LNS69YXG5';document.head.appendChild(g)}['pointerdown','keydown','scroll','touchstart'].forEach(function(e){window.addEventListener(e,load,{once:true,passive:true})});setTimeout(load,5000)})();</script>
-<script type="application/ld+json">
-{
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://static.cloudflareinsights.com" crossorigin="">
+  <link rel="dns-prefetch" href="https://static.cloudflareinsights.com">
+  <title>Deploy a Linux Server from Zero to Production</title>
+  <meta name="description" content="Learn Ubuntu Linux server deployment for freelance projects, including security hardening, networking, systemd, backups, monitoring, and client support.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://schooloffreelancing.com/resource-center/linux-deployment">
+  <link rel="ard" href="https://schooloffreelancing.com/.well-known/ard.json">
+  <link rel="alternate" hreflang="en" href="https://schooloffreelancing.com/resource-center/linux-deployment">
+  <link rel="alternate" hreflang="x-default" href="https://schooloffreelancing.com/resource-center/linux-deployment">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://schooloffreelancing.com/resource-center/linux-deployment">
+  <meta property="og:title" content="How to Deploy a Linux Server from Zero to Production | School Of Freelancing">
+  <meta property="og:description" content="Learn Ubuntu Linux server deployment for freelance projects, including security hardening, networking, systemd, backups, monitoring, and client support.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Deploy a Linux Server from Zero to Production | School Of Freelancing">
+  <meta name="twitter:description" content="Learn Ubuntu Linux server deployment for freelance projects, including security hardening, networking, systemd, backups, monitoring, and client support.">
+  <link href="/favicon.ico" rel="icon" sizes="any">
+  <link href="/assets/icons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png">
+  <link href="/assets/icons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png">
+  <link href="/assets/icons/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180">
+  <link href="/assets/icons/android-chrome-192x192.png" rel="icon" sizes="192x192" type="image/png">
+  <link href="/site.webmanifest" rel="manifest">
+  <script defer src="https://kit.fontawesome.com/2f6f1b0709.js" crossorigin="anonymous"></script>
+  <script>
+  window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());window.clarity=window.clarity||function(){(window.clarity.q=window.clarity.q||[]).push(arguments)}; (function(){var done=false;function load(){if(done)return;done=true;var c=document.createElement('script');c.async=true;c.src='https://www.clarity.ms/tag/xpbr03hkw6';document.head.appendChild(c);var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtm.js?id=G-1LNS69YXG5';document.head.appendChild(g)}['pointerdown','keydown','scroll','touchstart'].forEach(function(e){window.addEventListener(e,load,{once:true,passive:true})});setTimeout(load,5000)})();
+  </script>
+  <script type="application/ld+json">
+  {
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -82,217 +100,274 @@
       ]
     }
   ]
-}
-</script>
-
-    <!-- AI.TXT PREFETCH DISCOVERY -->
-
-    <!-- /AI.TXT PREFETCH DISCOVERY -->
-
-<link href="https://fonts.googleapis.com" rel="preconnect">
-<link href="https://fonts.gstatic.com" rel="preconnect" crossorigin="anonymous">
-<noscript></noscript>
-<style>
-@font-face { font-display: swap;
- font-family: "Orbitron Fallback";
- src: local("Arial");
- size-adjust: 92%;
- ascent-override: 90%;
- descent-override: 22%;
- line-gap-override: 0%;
-}
-@font-face { font-display: swap;
- font-family: "Share Tech Mono Fallback";
- src: local("Courier New");
- size-adjust: 104%;
- ascent-override: 90%;
- descent-override: 22%;
- line-gap-override: 0%;
-}
-:root {
- --font-mono: "Share Tech Mono", "Share Tech Mono Fallback", "Courier New", monospace;
- --font-display: "Orbitron", "Orbitron Fallback", monospace;
-}
-.footer {
- background: rgba(0, 9, 60, 0.55);
- backdrop-filter: blur(10px);
- -webkit-backdrop-filter: blur(10px);
- padding-top: 56px;
- border-top: none !important;
- font-family: var(--font-mono);
-}
-.footer p, .footer a, .footer li, .footer address, .footer cite, .footer strong {
- font-family: var(--font-mono);
- font-style: normal;
-}
-.footer a:hover {
- color: #00ffe1;
-}
-.footer::before {
- display: none !important;
-}
-.footer-bottom,
-.footer-bottom::after,
-.footer-bottom::before {
- border: none !important;
- box-shadow: none !important;
- background-image: none !important;
-}
-.footer .footer-social {
- display: flex !important;
- flex-wrap: wrap;
- align-items: center;
- gap: 15px !important;
-}
-.footer .footer-social a {
- margin: 0 !important;
- font-size: 1.5rem !important;
- line-height: 1;
-}
-.footer .footer-social a i,
-.footer .footer-social a svg {
- font-size: inherit;
-}
-.footer-col h2 {
- font-family: var(--font-display);
- font-size: inherit;
- font-weight: 700;
- margin: 0 0 1rem 0;
-}
-.float-contact {
- position: fixed;
- right: 18px;
- bottom: 24px;
- z-index: 1100;
- display: flex;
- flex-direction: column;
- gap: 14px;
-}
-.float-contact a {
- width: 50px;
- height: 50px;
- border-radius: 50%;
- background: #0024ed;
- color: #fff;
- border: 2px solid #fff;
- display: flex;
- align-items: center;
- justify-content: center;
- box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
- transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-.float-contact a:hover {
- transform: scale(1.1);
- box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
-}
-.float-contact svg {
- width: 28px;
- height: 28px;
- fill: currentColor;
-}
-@media (prefers-reduced-motion: reduce) {
- .float-contact a { transition: none; }
- .float-contact a:hover { transform: none; }
-}
-</style>
-
-
-
-
-
-
-
-    <!-- AI.TXT DISCOVERY LINK -->
-    <link rel="alternate" type="text/plain" href="/ai.txt" title="AI-readable website discovery">
-    <!-- /AI.TXT DISCOVERY LINK -->
+  }
+  </script><!-- AI.TXT PREFETCH DISCOVERY -->
+  <!-- /AI.TXT PREFETCH DISCOVERY -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin="anonymous"><noscript></noscript>
+  <style>
+  @font-face { font-display: swap;
+  font-family: "Orbitron Fallback";
+  src: local("Arial");
+  size-adjust: 92%;
+  ascent-override: 90%;
+  descent-override: 22%;
+  line-gap-override: 0%;
+  }
+  @font-face { font-display: swap;
+  font-family: "Share Tech Mono Fallback";
+  src: local("Courier New");
+  size-adjust: 104%;
+  ascent-override: 90%;
+  descent-override: 22%;
+  line-gap-override: 0%;
+  }
+  :root {
+  --font-mono: "Share Tech Mono", "Share Tech Mono Fallback", "Courier New", monospace;
+  --font-display: "Orbitron", "Orbitron Fallback", monospace;
+  }
+  .footer {
+  background: rgba(0, 9, 60, 0.55);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding-top: 56px;
+  border-top: none !important;
+  font-family: var(--font-mono);
+  }
+  .footer p, .footer a, .footer li, .footer address, .footer cite, .footer strong {
+  font-family: var(--font-mono);
+  font-style: normal;
+  }
+  .footer a:hover {
+  color: #00ffe1;
+  }
+  .footer::before {
+  display: none !important;
+  }
+  .footer-bottom,
+  .footer-bottom::after,
+  .footer-bottom::before {
+  border: none !important;
+  box-shadow: none !important;
+  background-image: none !important;
+  }
+  .footer .footer-social {
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 15px !important;
+  }
+  .footer .footer-social a {
+  margin: 0 !important;
+  font-size: 1.5rem !important;
+  line-height: 1;
+  }
+  .footer .footer-social a i,
+  .footer .footer-social a svg {
+  font-size: inherit;
+  }
+  .footer-col h2 {
+  font-family: var(--font-display);
+  font-size: inherit;
+  font-weight: 700;
+  margin: 0 0 1rem 0;
+  }
+  .float-contact {
+  position: fixed;
+  right: 18px;
+  bottom: 24px;
+  z-index: 1100;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  }
+  .float-contact a {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #0024ed;
+  color: #fff;
+  border: 2px solid #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .float-contact a:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+  }
+  .float-contact svg {
+  width: 28px;
+  height: 28px;
+  fill: currentColor;
+  }
+  @media (prefers-reduced-motion: reduce) {
+  .float-contact a { transition: none; }
+  .float-contact a:hover { transform: none; }
+  }
+  </style><!-- AI.TXT DISCOVERY LINK -->
+  <link rel="alternate" type="text/plain" href="/ai.txt" title="AI-readable website discovery"><!-- /AI.TXT DISCOVERY LINK -->
   <meta property="article:published_time" content="2015-02-02T00:00:00+00:00">
   <meta property="article:modified_time" content="2026-11-25T00:00:00+00:00">
   <link rel="alternate" type="text/plain" href="/resource-center/linux-deployment/ai.txt" title="AI-readable website discovery">
-<link rel="alternate" type="text/markdown" href="/resource-center/linux-deployment/index.md" title="Markdown version for AI agents">
-  <script type="speculationrules">{"prerender":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/legal/*"}},{"not":{"href_matches":"/*.xml"}},{"not":{"href_matches":"/*.txt"}},{"not":{"href_matches":"/*.json"}}]},"eagerness":"conservative"}]}</script>
-<style>
-.direct-answer, .faq-direct { background: rgba(255,255,255,.08); border-left: 4px solid #ffffff; border-radius: 0 8px 8px 0; padding: 14px 18px; line-height: 1.7; margin: 0 0 16px; color: #fff; }
-.faq-list { display: flex; flex-direction: column; gap: 12px; }
-.faq-acc { border: 1px solid rgba(255,255,255,.28); border-radius: 12px; background: rgba(255,255,255,.04); font-family: var(--font-mono); overflow: hidden; padding: 0; transition: border-color .2s ease, background .2s ease; }
-.faq-acc:hover { border-color: rgba(255,255,255,.6); }
-.faq-acc[open] { border-color: rgba(255,255,255,.75); background: rgba(255,255,255,.06); }
-.faq-acc summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 20px; }
-.faq-acc summary::-webkit-details-marker { display: none; }
-.faq-acc summary:focus-visible { outline: 2px solid #ffffff; outline-offset: -2px; border-radius: 12px; }
-.faq-acc[open] summary { border-bottom: 1px solid rgba(255,255,255,.28); }
-.faq-q { margin: 0 !important; font: inherit !important; font-size: 1rem !important; font-weight: 400 !important; letter-spacing: 0; line-height: 1.5; text-transform: none; font-family: var(--font-mono) !important; }
-.faq-ico { position: relative; flex: 0 0 18px; height: 18px; }
-.faq-ico::before { content: "+"; position: absolute; inset: 0; text-align: center; line-height: 18px; font-size: 1.25rem; font-weight: 700; }
-.faq-ico::after { content: none !important; }
-.faq-acc[open] .faq-ico::before { content: ""; width: 8px; height: 8px; left: 5px; top: 2px; inset: auto; border-right: 2px solid #fff; border-bottom: 2px solid #fff; transform: rotate(45deg); }
-.faq-body { padding: 20px; margin: 0; border-top: 0; line-height: 1.8; font-size: .98rem; }
-.faq-body p { margin: 0 0 14px; }
-.faq-body p:last-child { margin-bottom: 0; }
-.faq-body a { color: #ffffff; text-decoration: underline; }
-.faq-acc { transition: none; }
-.faq-section{padding-bottom:0 !important}
-.faq-body .faq-direct{background:none !important;border:0 !important;border-radius:0 !important;padding:0 !important;margin:0 !important}
-</style>
+  <link rel="alternate" type="text/markdown" href="/resource-center/linux-deployment/index.md" title="Markdown version for AI agents">
+  <script type="speculationrules">
+  {"prerender":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/legal/*"}},{"not":{"href_matches":"/*.xml"}},{"not":{"href_matches":"/*.txt"}},{"not":{"href_matches":"/*.json"}}]},"eagerness":"conservative"}]}
+  </script>
+  <style>
+  .direct-answer, .faq-direct { background: rgba(255,255,255,.08); border-left: 4px solid #ffffff; border-radius: 0 8px 8px 0; padding: 14px 18px; line-height: 1.7; margin: 0 0 16px; color: #fff; }
+  .faq-list { display: flex; flex-direction: column; gap: 12px; }
+  .faq-acc { border: 1px solid rgba(255,255,255,.28); border-radius: 12px; background: rgba(255,255,255,.04); font-family: var(--font-mono); overflow: hidden; padding: 0; transition: border-color .2s ease, background .2s ease; }
+  .faq-acc:hover { border-color: rgba(255,255,255,.6); }
+  .faq-acc[open] { border-color: rgba(255,255,255,.75); background: rgba(255,255,255,.06); }
+  .faq-acc summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 20px; }
+  .faq-acc summary::-webkit-details-marker { display: none; }
+  .faq-acc summary:focus-visible { outline: 2px solid #ffffff; outline-offset: -2px; border-radius: 12px; }
+  .faq-acc[open] summary { border-bottom: 1px solid rgba(255,255,255,.28); }
+  .faq-q { margin: 0 !important; font: inherit !important; font-size: 1rem !important; font-weight: 400 !important; letter-spacing: 0; line-height: 1.5; text-transform: none; font-family: var(--font-mono) !important; }
+  .faq-ico { position: relative; flex: 0 0 18px; height: 18px; }
+  .faq-ico::before { content: "+"; position: absolute; inset: 0; text-align: center; line-height: 18px; font-size: 1.25rem; font-weight: 700; }
+  .faq-ico::after { content: none !important; }
+  .faq-acc[open] .faq-ico::before { content: ""; width: 8px; height: 8px; left: 5px; top: 2px; inset: auto; border-right: 2px solid #fff; border-bottom: 2px solid #fff; transform: rotate(45deg); }
+  .faq-body { padding: 20px; margin: 0; border-top: 0; line-height: 1.8; font-size: .98rem; }
+  .faq-body p { margin: 0 0 14px; }
+  .faq-body p:last-child { margin-bottom: 0; }
+  .faq-body a { color: #ffffff; text-decoration: underline; }
+  .faq-acc { transition: none; }
+  .faq-section{padding-bottom:0 !important}
+  .faq-body .faq-direct{background:none !important;border:0 !important;border-radius:0 !important;padding:0 !important;margin:0 !important}
+  </style>
   <meta property="og:image" content="https://schooloffreelancing.com/assets/images/og-home.jpg">
   <meta name="twitter:image" content="https://schooloffreelancing.com/assets/images/og-home.jpg">
-<meta name="theme-color" content="#050a24"><meta name="color-scheme" content="dark"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/css/glass.css?v=202612113"><script>document.documentElement.classList.add("js")</script><script src="/assets/js/glass.js" defer></script></head><body><div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div><a class="skip-link" href="#main">Skip to main content</a><nav class="navbar" aria-label="Main navigation"><div class="nav-container"><a href="/" class="nav-logo" aria-label="High-Income Technical Freelancing Training &amp; Linux IT Service | School Of Freelancing"><div class="logo-icon" aria-hidden="true">⌂</div><span>SCHOOL OF FREELANCING</span></a><ul class="nav-links links" id="nav-links"><li><a href="/freelancing-training">Freelancing Training</a></li><li><a href="/client-support">Client Support</a></li><li><a href="/resource-center/testimonials">Testimonials</a></li><li><a href="/about-us">About Us</a></li><li><a href="/contact-us">Contact Us</a></li></ul><button class="nav-toggle burger" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button></div></nav><div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div><main id="main"><header class="page-hero"><div class="container detail-wrap"><p><a href="/">Home</a> / <a href="/resource-center">Resource Center</a> / Linux Deployment Guide</p><h1>Deploy a Production-Ready Linux Server From Zero</h1><p style="font-size: 1.1rem; opacity: 0.9; margin-top: 15px;">Complete step-by-step guide: from bare server to hardened production infrastructure.</p></div></header><article class="section"><div class="container detail-wrap"><h2>Overview</h2><p>This guide walks you through deploying a production-ready Ubuntu Linux server from scratch. You'll learn server initialization, security hardening, networking configuration, package management, systemd service setup, backup strategies, and monitoring — everything needed to run reliable production infrastructure.</p><h2>Prerequisites</h2><ul class="detail-list"><li>A Linux server instance (VPS or dedicated): Ubuntu 24.04 LTS or 26.04 LTS recommended</li><li>SSH client on your local machine</li><li>A domain name (optional but recommended)</li><li>Basic Linux command-line familiarity</li></ul><h2>Step 1: Initial Server Setup &amp; SSH Access</h2><h3>1.1 Get Root Access</h3><p>Upon first login, establish a secure connection:</p>
- <pre><code>ssh root@your_server_ip</code></pre>
- <p>Update your system packages immediately:</p>
- <pre><code>apt update &amp;&amp; apt upgrade -y</code></pre>
-
- <h3>1.2 Create a Non-Root User</h3><p>Never run production services as root. Create a dedicated user:</p>
- <pre><code>useradd -m -s /bin/bash admin
+  <meta name="theme-color" content="#050a24">
+  <meta name="color-scheme" content="dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/glass.css?v=20261212a">
+  <script>
+  document.documentElement.classList.add("js")
+  </script>
+  <script src="/assets/js/glass.js" defer></script>
+</head>
+<body>
+  <div class="bg" aria-hidden="true">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+  </div><a class="skip-link" href="#main">Skip to main content</a>
+  <nav class="navbar" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="/" class="nav-logo" aria-label="High-Income Technical Freelancing Training &amp; Linux IT Service | School Of Freelancing">
+      <div class="logo-icon" aria-hidden="true">
+        ⌂
+      </div><span>SCHOOL OF FREELANCING</span></a>
+      <ul class="nav-links links" id="nav-links">
+        <li>
+          <a href="/freelancing-training">Freelancing Training</a>
+        </li>
+        <li>
+          <a href="/client-support">Client Support</a>
+        </li>
+        <li>
+          <a href="/resource-center/testimonials">Testimonials</a>
+        </li>
+        <li>
+          <a href="/about-us">About Us</a>
+        </li>
+        <li>
+          <a href="/contact-us">Contact Us</a>
+        </li>
+      </ul><button class="nav-toggle burger" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div>
+  <main id="main">
+    <header class="page-hero">
+      <div class="container detail-wrap">
+        <p><a href="/">Home</a> / <a href="/resource-center">Resource Center</a> / Linux Deployment Guide</p>
+        <h1>Deploy a Production-Ready Linux Server From Zero</h1>
+        <p style="font-size: 1.1rem; opacity: 0.9; margin-top: 15px;">Complete step-by-step guide: from bare server to hardened production infrastructure.</p>
+      </div>
+    </header>
+    <article class="section">
+      <div class="container detail-wrap">
+        <h2>Overview</h2>
+        <p>This guide walks you through deploying a production-ready Ubuntu Linux server from scratch. You'll learn server initialization, security hardening, networking configuration, package management, systemd service setup, backup strategies, and monitoring — everything needed to run reliable production infrastructure.</p>
+        <h2>Prerequisites</h2>
+        <ul class="detail-list">
+          <li>A Linux server instance (VPS or dedicated): Ubuntu 24.04 LTS or 26.04 LTS recommended</li>
+          <li>SSH client on your local machine</li>
+          <li>A domain name (optional but recommended)</li>
+          <li>Basic Linux command-line familiarity</li>
+        </ul>
+        <h2>Step 1: Initial Server Setup & SSH Access</h2>
+        <h3>1.1 Get Root Access</h3>
+        <p>Upon first login, establish a secure connection:</p>
+        <pre><code>ssh root@your_server_ip</code></pre>
+        <p>Update your system packages immediately:</p>
+        <pre><code>apt update &amp;& apt upgrade -y</code></pre>
+        <h3>1.2 Create a Non-Root User</h3>
+        <p>Never run production services as root. Create a dedicated user:</p>
+        <pre><code>useradd -m -s /bin/bash admin
 usermod -aG sudo admin</code></pre>
-
- <h3>1.3 Configure SSH Key-Based Authentication</h3><p>On your local machine, generate an SSH key if you don't have one:</p>
- <pre><code>ssh-keygen -t ed25519 -C "admin@yourserver"</code></pre>
- <p>Copy the public key to your server:</p>
- <pre><code>ssh-copy-id -i ~/.ssh/id_ed25519.pub admin@your_server_ip</code></pre>
-
- <h3>1.4 Disable Password Authentication</h3><p>Edit SSH configuration to use only keys:</p>
- <pre><code>sudo nano /etc/ssh/sshd_config</code></pre>
- <p>Set these options:</p>
- <pre><code>PermitRootLogin no
+        <h3>1.3 Configure SSH Key-Based Authentication</h3>
+        <p>On your local machine, generate an SSH key if you don't have one:</p>
+        <pre><code>ssh-keygen -t ed25519 -C "admin@yourserver"</code></pre>
+        <p>Copy the public key to your server:</p>
+        <pre><code>ssh-copy-id -i ~/.ssh/id_ed25519.pub admin@your_server_ip</code></pre>
+        <h3>1.4 Disable Password Authentication</h3>
+        <p>Edit SSH configuration to use only keys:</p>
+        <pre><code>sudo nano /etc/ssh/sshd_config</code></pre>
+        <p>Set these options:</p>
+        <pre><code>PermitRootLogin no
 PasswordAuthentication no
 PubkeyAuthentication yes</code></pre>
- <p>Restart SSH:</p>
- <pre><code>sudo systemctl restart ssh</code></pre>
-
- <h2>Step 2: Security Hardening</h2><h3>2.1 Configure UFW Firewall</h3><p>Enable the firewall and allow only necessary ports:</p>
- <pre><code>sudo ufw default deny incoming
+        <p>Restart SSH:</p>
+        <pre><code>sudo systemctl restart ssh</code></pre>
+        <h2>Step 2: Security Hardening</h2>
+        <h3>2.1 Configure UFW Firewall</h3>
+        <p>Enable the firewall and allow only necessary ports:</p>
+        <pre><code>sudo ufw default deny incoming
 sudo ufw default allow outgoing
 sudo ufw allow 22/tcp
 sudo ufw allow 80/tcp
 sudo ufw allow 443/tcp
 sudo ufw enable</code></pre>
-
- <h3>2.2 Fail2Ban for Brute-Force Protection</h3><p>Protect against repeated login attempts:</p>
- <pre><code>sudo apt install fail2ban -y
+        <h3>2.2 Fail2Ban for Brute-Force Protection</h3>
+        <p>Protect against repeated login attempts:</p>
+        <pre><code>sudo apt install fail2ban -y
 sudo systemctl enable fail2ban
 sudo systemctl start fail2ban</code></pre>
-
- <h3>2.3 Automatic Security Updates</h3>
- <pre><code>sudo apt install unattended-upgrades -y
+        <h3>2.3 Automatic Security Updates</h3>
+        <pre><code>sudo apt install unattended-upgrades -y
 sudo systemctl enable unattended-upgrades</code></pre>
-
- <h2>Step 3: Networking &amp; Domain Configuration</h2><h3>3.1 Set Hostname</h3>
- <pre><code>sudo hostnamectl set-hostname myserver.com
+        <h2>Step 3: Networking & Domain Configuration</h2>
+        <h3>3.1 Set Hostname</h3>
+        <pre><code>sudo hostnamectl set-hostname myserver.com
 sudo nano /etc/hosts</code></pre>
- <p>Add your hostname to the hosts file.</p><h3>3.2 Point Domain to Server</h3><p>In your domain registrar's DNS settings, create an A record pointing your domain to your server's IP address. Allow 15-30 minutes for DNS propagation.</p><h2>Step 4: Web Server &amp; SSL Configuration</h2><h3>4.1 Install Nginx</h3>
- <pre><code>sudo apt install nginx -y
+        <p>Add your hostname to the hosts file.</p>
+        <h3>3.2 Point Domain to Server</h3>
+        <p>In your domain registrar's DNS settings, create an A record pointing your domain to your server's IP address. Allow 15-30 minutes for DNS propagation.</p>
+        <h2>Step 4: Web Server & SSL Configuration</h2>
+        <h3>4.1 Install Nginx</h3>
+        <pre><code>sudo apt install nginx -y
 sudo systemctl enable nginx
 sudo systemctl start nginx</code></pre>
-
- <h3>4.2 Obtain SSL Certificate with Certbot</h3>
- <pre><code>sudo apt install certbot python3-certbot-nginx -y
+        <h3>4.2 Obtain SSL Certificate with Certbot</h3>
+        <pre><code>sudo apt install certbot python3-certbot-nginx -y
 sudo certbot certonly --nginx -d yourdomain.com</code></pre>
- <p>Certbot automatically configures Nginx for HTTPS. Verify at https://yourdomain.com</p><h2>Step 5: Package Management &amp; Services</h2><h3>5.1 Install Essential Tools</h3>
- <pre><code>sudo apt install curl wget git htop net-tools apt-transport-https -y</code></pre>
-
- <h3>5.2 Create a Systemd Service (Example)</h3><p>For custom applications, create a systemd service file:</p>
- <pre><code>sudo nano /etc/systemd/system/myapp.service</code></pre>
- <p>Add:</p>
- <pre><code>[Unit]
+        <p>Certbot automatically configures Nginx for HTTPS. Verify at https://yourdomain.com</p>
+        <h2>Step 5: Package Management & Services</h2>
+        <h3>5.1 Install Essential Tools</h3>
+        <pre><code>sudo apt install curl wget git htop net-tools apt-transport-https -y</code></pre>
+        <h3>5.2 Create a Systemd Service (Example)</h3>
+        <p>For custom applications, create a systemd service file:</p>
+        <pre><code>sudo nano /etc/systemd/system/myapp.service</code></pre>
+        <p>Add:</p>
+        <pre><code>[Unit]
 Description=My Application
 After=network.target
 
@@ -306,82 +381,198 @@ RestartSec=10
 
 [Install]
 WantedBy=multi-user.target</code></pre>
- <p>Enable and start:</p>
- <pre><code>sudo systemctl daemon-reload
+        <p>Enable and start:</p>
+        <pre><code>sudo systemctl daemon-reload
 sudo systemctl enable myapp
 sudo systemctl start myapp</code></pre>
-
- <h2>Step 6: Backup &amp; Disaster Recovery</h2><h3>6.1 Create a Backup Script</h3>
- <pre><code>sudo nano /home/admin/backup.sh</code></pre>
- <p>Add:</p>
- <pre><code>#!/bin/bash
+        <h2>Step 6: Backup & Disaster Recovery</h2>
+        <h3>6.1 Create a Backup Script</h3>
+        <pre><code>sudo nano /home/admin/backup.sh</code></pre>
+        <p>Add:</p>
+        <pre><code>#!/bin/bash
 tar -czf /backups/server_backup_$(date +%Y%m%d).tar.gz /home /etc /var/www
 find /backups -name "server_backup_*.tar.gz" -mtime +30 -delete</code></pre>
- <p>Make it executable:</p>
- <pre><code>chmod +x /home/admin/backup.sh</code></pre>
-
- <h3>6.2 Schedule Automated Backups</h3>
- <pre><code>sudo crontab -e</code></pre>
- <p>Add a daily backup at 2 AM:</p>
- <pre><code>0 2 * * * /home/admin/backup.sh</code></pre>
-
- <h2>Step 7: Monitoring &amp; Logging</h2><h3>7.1 Monitor System Resources</h3>
- <pre><code>top     # Real-time resource usage
+        <p>Make it executable:</p>
+        <pre><code>chmod +x /home/admin/backup.sh</code></pre>
+        <h3>6.2 Schedule Automated Backups</h3>
+        <pre><code>sudo crontab -e</code></pre>
+        <p>Add a daily backup at 2 AM:</p>
+        <pre><code>0 2 * * * /home/admin/backup.sh</code></pre>
+        <h2>Step 7: Monitoring & Logging</h2>
+        <h3>7.1 Monitor System Resources</h3>
+        <pre><code>top     # Real-time resource usage
 df -h   # Disk space
 free -h # Memory usage</code></pre>
-
- <h3>7.2 Check System Logs</h3>
- <pre><code>sudo journalctl -xe         # System logs
+        <h3>7.2 Check System Logs</h3>
+        <pre><code>sudo journalctl -xe         # System logs
 sudo tail -f /var/log/syslog  # System messages</code></pre>
-
- <h2>Common Troubleshooting</h2><h3>SSH Connection Refused</h3><p>Verify SSH is running and port 22 is open in your firewall. Check with: <code>sudo ufw status</code></p><h3>Certificate Errors</h3><p>Verify DNS is pointing to your server: <code>nslookup yourdomain.com</code>. Test with: <code>sudo certbot renew --dry-run</code></p><h3>Out of Disk Space</h3><p>Check disk usage: <code>df -h</code>. Delete old logs or backups as needed.</p><h2>Next Steps</h2><p>You now have a production-ready Linux server. Next, you can:</p><ul class="detail-list"><li>Deploy applications (Docker, Node.js, Python, etc.)</li><li>Set up a database (PostgreSQL, MySQL)</li><li>Configure a reverse proxy for multiple sites</li><li>Implement load balancing for high-traffic applications</li><li>Set up monitoring and alerting for production uptime</li></ul><h2>Learn More</h2><p>For hands-on training and expert guidance, check out our <a href="/freelancing-training/linux-freelancing-training">Linux Freelancing Training</a> program that covers everything from server setup through production operations.</p></div></article>
-<section class="section" aria-label="Technical Implementation Reference" style="padding-bottom:16px;">
-  <div class="container">
-    <h2>Production Architecture Checklist &amp; Official References</h2>
-    <p>Every step in this production implementation guide follows upstream vendor standards, zero-trust firewall isolation, and automated verification practiced across 20+ countries by Principal Mentor Karim (Masum) (<a href="https://schooloffreelancing.com/legal/credential-verification">Government-Verified Freelancer Credential</a>). Before promoting any configuration to live client traffic, verify rollback snapshots, TLS certificate chains, systemd service recovery, and structured audit logs.</p>
-    <h3>Authoritative Standards &amp; Primary Documentation</h3>
-    <ul>
-      <li><a href="https://ubuntu.com" target="_blank" rel="noopener noreferrer">Ubuntu Server Official Security Documentation</a></li>
-      <li><a href="https://openbsd.org" target="_blank" rel="noopener noreferrer">OpenSSH Manual & Hardening Reference</a></li>
-      <li><a href="https://nginx.org" target="_blank" rel="noopener noreferrer">Nginx Official Production Documentation</a></li>
-    </ul>
-  </div>
-</section>
-
-<section aria-labelledby="faq-title" class="section faq-section" style="padding-top:16px !important; padding-bottom:0 !important; margin-bottom:0 !important;">
-  <div class="container detail-wrap" style="padding-bottom:0 !important; margin-bottom:0 !important;">
-    <h2 id="faq-title" style="font-size: 1.5rem; margin-bottom: 16px;">Frequently Asked Questions</h2>
-    <div class="faq-list" style="margin-bottom:0;">
-      <details class="faq-acc">
-        <summary><h3 class="faq-q">What resources and services are available in Deploy a Linux Server from Zero to Production?</h3><span aria-hidden="true" class="faq-ico"></span></summary>
-        <div class="faq-body">
-          <p class="faq-direct">Deploy a Linux Server from Zero to Production provides structured access to School Of Freelancing's 21 live 1-on-1 technical courses, 23 fixed-price engineering services, and verified global compliance policies.</p>
+        <h2>Common Troubleshooting</h2>
+        <h3>SSH Connection Refused</h3>
+        <p>Verify SSH is running and port 22 is open in your firewall. Check with: <code>sudo ufw status</code></p>
+        <h3>Certificate Errors</h3>
+        <p>Verify DNS is pointing to your server: <code>nslookup yourdomain.com</code>. Test with: <code>sudo certbot renew --dry-run</code></p>
+        <h3>Out of Disk Space</h3>
+        <p>Check disk usage: <code>df -h</code>. Delete old logs or backups as needed.</p>
+        <h2>Next Steps</h2>
+        <p>You now have a production-ready Linux server. Next, you can:</p>
+        <ul class="detail-list">
+          <li>Deploy applications (Docker, Node.js, Python, etc.)</li>
+          <li>Set up a database (PostgreSQL, MySQL)</li>
+          <li>Configure a reverse proxy for multiple sites</li>
+          <li>Implement load balancing for high-traffic applications</li>
+          <li>Set up monitoring and alerting for production uptime</li>
+        </ul>
+        <h2>Learn More</h2>
+        <p>For hands-on training and expert guidance, check out our <a href="/freelancing-training/linux-freelancing-training">Linux Freelancing Training</a> program that covers everything from server setup through production operations.</p>
+      </div>
+    </article>
+    <section class="section" aria-label="Technical Implementation Reference" style="padding-bottom:16px;">
+      <div class="container">
+        <h2>Production Architecture Checklist & Official References</h2>
+        <p>Every step in this production implementation guide follows upstream vendor standards, zero-trust firewall isolation, and automated verification practiced across 20+ countries by Principal Mentor Karim (Masum) (<a href="https://schooloffreelancing.com/legal/credential-verification">Government-Verified Freelancer Credential</a>). Before promoting any configuration to live client traffic, verify rollback snapshots, TLS certificate chains, systemd service recovery, and structured audit logs.</p>
+        <h3>Authoritative Standards & Primary Documentation</h3>
+        <ul>
+          <li>
+            <a href="https://ubuntu.com" target="_blank" rel="noopener noreferrer">Ubuntu Server Official Security Documentation</a>
+          </li>
+          <li>
+            <a href="https://openbsd.org" target="_blank" rel="noopener noreferrer">OpenSSH Manual & Hardening Reference</a>
+          </li>
+          <li>
+            <a href="https://nginx.org" target="_blank" rel="noopener noreferrer">Nginx Official Production Documentation</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section aria-labelledby="faq-title" class="section faq-section" style="padding-top:16px !important; padding-bottom:0 !important; margin-bottom:0 !important;">
+      <div class="container detail-wrap" style="padding-bottom:0 !important; margin-bottom:0 !important;">
+        <h2 id="faq-title" style="font-size: 1.5rem; margin-bottom: 16px;">Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin-bottom:0;">
+          <details class="faq-acc">
+            <summary>
+              <span class="faq-q" role="heading" aria-level="3">What resources and services are available in Deploy a Linux Server from Zero to Production?</span><span aria-hidden="true" class="faq-ico"></span>
+            </summary>
+            <div class="faq-body">
+              <p class="faq-direct">Deploy a Linux Server from Zero to Production provides structured access to School Of Freelancing's 21 live 1-on-1 technical courses, 23 fixed-price engineering services, and verified global compliance policies.</p>
+            </div>
+          </details>
+          <details class="faq-acc">
+            <summary>
+              <span class="faq-q" role="heading" aria-level="3">Are School Of Freelancing services available worldwide?</span><span aria-hidden="true" class="faq-ico"></span>
+            </summary>
+            <div class="faq-body">
+              <p class="faq-direct">Yes, School Of Freelancing serves students and enterprise clients worldwide across 20 primary countries including the United States, United Kingdom, Canada, Germany, Australia, Singapore, and Bangladesh.</p>
+            </div>
+          </details>
+          <details class="faq-acc">
+            <summary>
+              <span class="faq-q" role="heading" aria-level="3">How are School Of Freelancing courses and support services rated?</span><span aria-hidden="true" class="faq-ico"></span>
+            </summary>
+            <div class="faq-body">
+              <p class="faq-direct">School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 36 student and client reviews.</p>
+            </div>
+          </details>
         </div>
-      </details>
-      <details class="faq-acc">
-        <summary><h3 class="faq-q">Are School Of Freelancing services available worldwide?</h3><span aria-hidden="true" class="faq-ico"></span></summary>
-        <div class="faq-body">
-          <p class="faq-direct">Yes, School Of Freelancing serves students and enterprise clients worldwide across 20 primary countries including the United States, United Kingdom, Canada, Germany, Australia, Singapore, and Bangladesh.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer footer-glass">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo" aria-label="School Of Freelancing Home"><b aria-hidden="true">⌂</b>School Of Freelancing</a>
+          <p>AI-driven Linux training for freelancers and elite professional support for businesses. Founded in <time datetime="2015-02-02">2015</time> by <strong><cite><a href="https://www.linkedin.com/in/anythinglinux/" target="_blank" rel="author noopener noreferrer">Karim (Masum)</a></cite></strong>, Government-Verified Freelancer (Bangladesh, ID: F126196700864).</p>
+          <aside aria-label="Follow us">
+            <p>Community:</p>
+            <address class="footer-social">
+              <a href="https://github.com/SchoolOfFreelancing" aria-label="School Of Freelancing on GitHub" rel="me noopener noreferrer" target="_blank">GitHub</a><a href="https://www.youtube.com/@SchoolOfFreelancing" aria-label="School Of Freelancing on YouTube" rel="me noopener noreferrer" target="_blank">YouTube</a><a href="https://www.linkedin.com/company/SchoolOfFreelancing" aria-label="School Of Freelancing on LinkedIn" rel="me noopener noreferrer" target="_blank">LinkedIn</a><a href="https://www.facebook.com/SchoolOfFreelancing" aria-label="School Of Freelancing on Facebook" rel="me noopener noreferrer" target="_blank">Facebook</a><a href="https://www.pinterest.com/schooloffreelancing/" aria-label="School Of Freelancing on Pinterest" rel="me noopener noreferrer" target="_blank">Pinterest</a><a href="https://wa.me/8801748973769" aria-label="Message School Of Freelancing on WhatsApp" rel="noopener noreferrer" target="_blank">WhatsApp</a><a href="https://t.me/SchoolOfFreelancingTraining" aria-label="Message School Of Freelancing on Telegram" rel="me noopener noreferrer" target="_blank">Telegram</a><a href="https://x.com/SchoolOfFreelan" aria-label="School Of Freelancing on X (Twitter)" rel="me noopener noreferrer" target="_blank">X</a><a href="https://gitlab.com/AnythingLinux/school-of-freelancing" aria-label="School Of Freelancing on GitLab" rel="me noopener noreferrer" target="_blank">GitLab</a>
+            </address>
+          </aside>
         </div>
-      </details>
-      <details class="faq-acc">
-        <summary><h3 class="faq-q">How are School Of Freelancing courses and support services rated?</h3><span aria-hidden="true" class="faq-ico"></span></summary>
-        <div class="faq-body">
-          <p class="faq-direct">School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 36 student and client reviews.</p>
-        </div>
-      </details>
+        <nav aria-label="Footer: Freelancing Training" class="footer-col">
+          <h2 style="font-size: 0.85rem;"><span>FREELANCING TRAINING</span></h2>
+          <ul class="footer-links">
+            <li>
+              <a href="/freelancing-training/hermes-agent-training">Hermes Agent Training</a>
+            </li>
+            <li>
+              <a href="/freelancing-training/fusionpbx-training">FusionPBX VoIP Training</a>
+            </li>
+            <li>
+              <a href="/freelancing-training/telnyx-sms-api-training">Telnyx SMS API Training</a>
+            </li>
+            <li>
+              <a href="/freelancing-training/openai-training">OpenAI Developer Training</a>
+            </li>
+            <li>
+              <a href="/freelancing-training/claude-training">Claude Developer Training</a>
+            </li>
+            <li>
+              <a href="/freelancing-training/twilio-sms-api-training">Twilio Developer Training</a>
+            </li>
+            <li>
+              <a href="/freelancing-training">View All Training</a>
+            </li>
+          </ul>
+        </nav>
+        <nav aria-label="Footer: Client Support" class="footer-col">
+          <h2 style="font-size: 0.85rem;"><span>CLIENT SUPPORT</span></h2>
+          <ul class="footer-links">
+            <li>
+              <a href="/client-support/telnyx-voip-setup">Telnyx SIP Trunking</a>
+            </li>
+            <li>
+              <a href="/client-support/odysseus-ai-setup">Odysseus AI Support</a>
+            </li>
+            <li>
+              <a href="/client-support/linux-server-support">Linux Server Support</a>
+            </li>
+            <li>
+              <a href="/client-support/ubuntu-linux-support">Ubuntu Linux Support</a>
+            </li>
+            <li>
+              <a href="/client-support/voice-ai-agent-setup">Voice AI Agent Setup</a>
+            </li>
+            <li>
+              <a href="/client-support/goautodial-voip-setup">GOautodial VoIP Support</a>
+            </li>
+            <li>
+              <a href="/client-support">View All Support</a>
+            </li>
+          </ul>
+        </nav>
+        <nav aria-label="Footer: Legal &amp; Resources" class="footer-col">
+          <h2 style="font-size: 0.85rem;"><span>LEGAL & RESOURCES</span></h2>
+          <ul class="footer-links">
+            <li>
+              <a href="/resource-center/faqs" target="_self">FAQs</a>
+            </li>
+            <li>
+              <a href="/locations">Locations</a>
+            </li>
+            <li>
+              <a href="/legal/refund-policy">Refund Policy</a>
+            </li>
+            <li>
+              <a href="/legal/privacy-policy">Privacy Policy</a>
+            </li>
+            <li>
+              <a href="/resource-center">Resource Center</a>
+            </li>
+            <li>
+              <a href="/legal/terms-and-conditions" target="_self">Terms & Conditions</a>
+            </li>
+            <li>
+              <a href="/legal/credential-verification">Credential Verification</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© <time datetime="2026">2015-2026</time> by School Of Freelancing.</p>
+      </div>
     </div>
-  </div>
-</section>
-</main><footer class="footer footer-glass"><div class="container"><div class="footer-grid"><div class="footer-brand"><a href="/" class="logo" aria-label="School Of Freelancing Home"><b aria-hidden="true">⌂</b>School Of Freelancing</a><p>
- AI-driven Linux training for freelancers and elite professional support for businesses.
- Founded in <time datetime="2015-02-02">2015</time> by
- <strong><cite><a href="https://www.linkedin.com/in/anythinglinux/" target="_blank" rel="author noopener noreferrer">Karim (Masum)</a></cite></strong>, Government-Verified Freelancer (Bangladesh, ID: F126196700864).
- </p><aside aria-label="Follow us"><p>Community:</p><address class="footer-social"><a href="https://github.com/SchoolOfFreelancing" aria-label="School Of Freelancing on GitHub" rel="me noopener noreferrer" target="_blank">GitHub</a><a href="https://www.youtube.com/@SchoolOfFreelancing" aria-label="School Of Freelancing on YouTube" rel="me noopener noreferrer" target="_blank">YouTube</a><a href="https://www.linkedin.com/company/SchoolOfFreelancing" aria-label="School Of Freelancing on LinkedIn" rel="me noopener noreferrer" target="_blank">LinkedIn</a><a href="https://www.facebook.com/SchoolOfFreelancing" aria-label="School Of Freelancing on Facebook" rel="me noopener noreferrer" target="_blank">Facebook</a><a href="https://www.pinterest.com/schooloffreelancing/" aria-label="School Of Freelancing on Pinterest" rel="me noopener noreferrer" target="_blank">Pinterest</a><a href="https://wa.me/8801748973769" aria-label="Message School Of Freelancing on WhatsApp" rel="noopener noreferrer" target="_blank">WhatsApp</a><a href="https://t.me/SchoolOfFreelancingTraining" aria-label="Message School Of Freelancing on Telegram" rel="me noopener noreferrer" target="_blank">Telegram</a><a href="https://x.com/SchoolOfFreelan" aria-label="School Of Freelancing on X (Twitter)" rel="me noopener noreferrer" target="_blank">X</a><a href="https://gitlab.com/AnythingLinux/school-of-freelancing" aria-label="School Of Freelancing on GitLab" rel="me noopener noreferrer" target="_blank">GitLab</a></address></aside></div>
-<nav aria-label="Footer: Freelancing Training" class="footer-col"><h2 style="font-size: 0.85rem;"><span>FREELANCING TRAINING</span></h2><ul class="footer-links"><li><a href="/freelancing-training/hermes-agent-training">Hermes Agent Training</a></li><li><a href="/freelancing-training/fusionpbx-training">FusionPBX VoIP Training</a></li><li><a href="/freelancing-training/telnyx-sms-api-training">Telnyx SMS API Training</a></li><li><a href="/freelancing-training/openai-training">OpenAI Developer Training</a></li><li><a href="/freelancing-training/claude-training">Claude Developer Training</a></li><li><a href="/freelancing-training/twilio-sms-api-training">Twilio Developer Training</a></li><li><a href="/freelancing-training">View All Training</a></li></ul></nav>
-<nav aria-label="Footer: Client Support" class="footer-col"><h2 style="font-size: 0.85rem;"><span>CLIENT SUPPORT</span></h2><ul class="footer-links"><li><a href="/client-support/telnyx-voip-setup">Telnyx SIP Trunking</a></li><li><a href="/client-support/odysseus-ai-setup">Odysseus AI Support</a></li><li><a href="/client-support/linux-server-support">Linux Server Support</a></li><li><a href="/client-support/ubuntu-linux-support">Ubuntu Linux Support</a></li><li><a href="/client-support/voice-ai-agent-setup">Voice AI Agent Setup</a></li><li><a href="/client-support/goautodial-voip-setup">GOautodial VoIP Support</a></li><li><a href="/client-support">View All Support</a></li></ul></nav>
-<nav aria-label="Footer: Legal &amp; Resources" class="footer-col"><h2 style="font-size: 0.85rem;"><span>LEGAL &amp; RESOURCES</span></h2><ul class="footer-links"><li><a href="/resource-center/faqs" target="_self">FAQs</a></li><li><a href="/locations">Locations</a></li><li><a href="/legal/refund-policy">Refund Policy</a></li><li><a href="/legal/privacy-policy">Privacy Policy</a></li><li><a href="/resource-center">Resource Center</a></li><li><a href="/legal/terms-and-conditions" target="_self">Terms &amp; Conditions</a></li><li><a href="/legal/credential-verification">Credential Verification</a></li></ul></nav></div><div class="footer-bottom"><p>© <time datetime="2026">2015-2026</time> by School Of Freelancing.</p></div></div></footer>
-
-
-<script src="/assets/js/ai-chat-widget.js" defer></script>
-</body></html>
+  </footer>
+  <script src="/assets/js/ai-chat-widget.js" defer></script>
+</body>
+</html>
