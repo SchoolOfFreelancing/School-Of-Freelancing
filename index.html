@@ -232,9 +232,9 @@
   </script>
   <style>
   :root{
-  --bg:#050a24;--bg2:#0a1240;--panel:rgba(255,255,255,.05);--line:rgba(255,255,255,.12);
-  --blue:#0024ed;--blue2:#4d6bff;--cyan:#00ffe1;--text:#fff;--muted:#d0d6f5;--on-surface:#ffffff;--on-surface-variant:#e3e7fb;--focus:#00ffe1;
-  --r:20px;--head:"Space Grotesk",system-ui,sans-serif;--body:"Inter",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace
+  --bg:var(--sof-color-bg-primary);--bg2:var(--sof-color-bg-secondary);--panel:rgba(255,255,255,.05);--line:rgba(255,255,255,.12);
+  --blue:var(--sof-color-brand);--blue2:#4d6bff;--cyan:var(--sof-color-text-interactive);--text:var(--sof-color-text-primary);--muted:var(--sof-color-text-secondary);--on-surface:var(--sof-color-text-primary);--on-surface-variant:var(--sof-color-text-tertiary);--focus:var(--sof-color-focus);
+  --r:20px;--head:var(--sof-font-heading);--body:var(--sof-font-body);--mono:var(--sof-font-mono)
   }
   *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth;scroll-padding-top:88px;text-size-adjust:100%}
@@ -243,7 +243,7 @@
   .wrap{width:min(1200px,92%);margin-inline:auto}
   h1,h2,h3{font-family:var(--head);line-height:1.1;letter-spacing:-.02em}
   .grad{background:linear-gradient(90deg,var(--cyan),#d2dcff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.8rem;color:var(--cyan);padding:6px 14px;border:1px solid rgba(0,255,225,.35);border-radius:999px;background:rgba(0,255,225,.07)}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.8rem;color: var(--sof-color-text-primary);padding:6px 14px;border:1px solid rgba(0,255,225,.35);border-radius:999px;background:rgba(0,255,225,.07)}
   .eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cyan);animation:blink 1.6s infinite}
   @keyframes blink{50%{opacity:.3}}
 
@@ -378,7 +378,7 @@
   .fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
   .fg p{color:var(--muted);font-size:.9rem;margin-bottom:14px}
   .fg h3{font-family:var(--head);font-size:.85rem;letter-spacing:.1em;margin-bottom:16px;color:#fff}
-  .fg li{margin-bottom:9px}.fg li a{color:var(--muted);font-size:.9rem;transition:.2s}.fg li a:hover{color:var(--cyan);padding-left:4px}
+  .fg li{margin-bottom:9px}.fg li a{color:var(--muted);font-size:.9rem;transition:.2s}.fg li a:hover{color: var(--sof-color-text-primary);padding-left:4px}
   .soc{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
   .soc a{padding:7px 13px;border-radius:999px;border:1px solid var(--line);font-size:.8rem;color:var(--muted);transition:.2s}.soc a:hover{color:#fff;border-color:var(--cyan)}
   .copy{margin-top:40px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
@@ -423,6 +423,7 @@
   @media (max-height:650px) and (min-width:761px){.hero{padding-top:120px;padding-bottom:44px}.hero h1{font-size:clamp(2rem,4vw,3.5rem)}}
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js [data-r]{opacity:1;transform:none}}
   </style>
+  <link rel="stylesheet" href="/assets/css/accessibility.css?v=20261212a">
 </head>
 <body>
   <a class="skip" href="#main">Skip to main content</a>

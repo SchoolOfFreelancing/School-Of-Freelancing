@@ -1,0 +1,212 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+/* Shared accessible color and typography tokens for all site templates. */
+:root {
+  color-scheme: dark;
+  --sof-color-text-primary: #ffffff;
+  --sof-color-text-secondary: #d0d6f5;
+  --sof-color-text-tertiary: #b9c6ff;
+  --sof-color-text-disabled: #9dabf0;
+  --sof-color-text-heading: #ffffff;
+  --sof-color-text-link: #ffffff;
+  --sof-color-text-visited: #ffffff;
+  --sof-color-text-interactive: #ffffff;
+  --sof-color-text-muted: #d0d6f5;
+  --sof-color-text-error: #ffb4ab;
+  --sof-color-text-warning: #ffdc80;
+  --sof-color-text-success: #93f5b0;
+  --sof-color-brand: #0024ed;
+  --sof-color-brand-secondary: #001db8;
+  --sof-color-brand-card: #0019a3;
+  --sof-color-bg-primary: #050a24;
+  --sof-color-bg-secondary: #0a1240;
+  --sof-color-bg-card: #101a3d;
+  --sof-color-bg-nav: #080e32;
+  --sof-color-bg-footer: #020519;
+  --sof-color-bg-form: #0a1240;
+  --sof-color-border-control: #9dabf0;
+  --sof-color-focus: #ffcc33;
+  --sof-font-body: Inter, Arial, sans-serif;
+  --sof-font-heading: "Space Grotesk", Inter, Arial, sans-serif;
+  --sof-font-ui: Inter, Arial, sans-serif;
+  --sof-font-mono: "JetBrains Mono", "Courier New", monospace;
+}
+
+body {
+  color: var(--sof-color-text-primary);
+  font-family: var(--sof-font-body);
+  line-height: 1.7;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--sof-color-text-heading);
+  font-family: var(--sof-font-heading);
+  line-height: 1.2;
+}
+
+/* Distinguish links from surrounding text without relying on color alone. */
+main p a:not(.btn),
+main li a:not(.btn),
+main td a,
+main th a,
+main dd a,
+main blockquote a,
+main .faq-body a,
+main .breadcrumb-nav a,
+main h1 a,
+main h2 a,
+main h3 a,
+footer a:not(.btn):not(.logo):not(.footer-social a) {
+  color: var(--sof-color-text-link) !important;
+  text-decoration: underline;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.16em;
+}
+
+main p a:visited,
+main li a:visited,
+main td a:visited,
+main dd a:visited,
+main .faq-body a:visited,
+footer a:visited {
+  color: var(--sof-color-text-visited);
+}
+
+main p a:hover,
+main li a:hover,
+main td a:hover,
+main dd a:hover,
+main .faq-body a:hover,
+footer a:hover {
+  color: var(--sof-color-text-primary) !important;
+  text-decoration-thickness: 0.12em;
+}
+
+/* Keep every hyperlink white, including hover, active, and visited states. */
+a,
+a:link,
+a:visited,
+a:hover,
+a:active {
+  color: var(--sof-color-text-link) !important;
+}
+
+/* White link text needs a dark brand surface on primary CTA links. */
+a.btn-p,
+a.btn-primary {
+  color: var(--sof-color-text-primary) !important;
+  background: var(--sof-color-brand) !important;
+  border-color: var(--sof-color-brand) !important;
+}
+
+a.btn-p:hover,
+a.btn-primary:hover {
+  color: var(--sof-color-text-primary) !important;
+  background: var(--sof-color-brand-secondary) !important;
+}
+
+a.btn-outline:hover,
+a.dino-home:hover {
+  color: var(--sof-color-text-primary) !important;
+  background: var(--sof-color-brand-secondary) !important;
+  border-color: var(--sof-color-brand-secondary) !important;
+}
+
+a.dino-home {
+  color: var(--sof-color-text-primary) !important;
+  background: var(--sof-color-brand) !important;
+}
+
+a.skip,
+a.skip-link {
+  color: var(--sof-color-text-primary) !important;
+  background: var(--sof-color-brand) !important;
+}
+
+/* Keep keyboard focus visible on dark and brand-blue surfaces. */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--sof-color-focus);
+  outline-offset: 3px;
+}
+
+/* Opaque placeholder text avoids low contrast from translucent colors. */
+:root input::placeholder,
+:root textarea::placeholder {
+  color: var(--sof-color-text-secondary);
+  opacity: 1;
+}
+
+/* Input boundaries remain visible against the site's dark and blue surfaces. */
+input:not([type="checkbox"]):not([type="radio"]),
+select,
+textarea {
+  border-color: var(--sof-color-border-control);
+}
+
+.btn-outline,
+.btn-g {
+  border-color: var(--sof-color-border-control);
+}
+
+/* Keep every data table inside the available tablet and phone width. */
+@media (max-width: 1024px) {
+  table:not(.takeaway-table) {
+    display: table !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    table-layout: fixed !important;
+    overflow: visible !important;
+  }
+
+  table:not(.takeaway-table) th,
+  table:not(.takeaway-table) td {
+    min-width: 0 !important;
+    max-width: 100%;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+    word-break: normal !important;
+    hyphens: auto;
+  }
+
+  #training-modules {
+    overflow-x: visible !important;
+  }
+
+  #training-modules .spec-table {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    table-layout: fixed !important;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+  #sof-chat-btn {
+    right: 24px !important;
+    bottom: 24px !important;
+    padding: 12px 18px !important;
+    font-size: 14px !important;
+  }
+
+  #sof-chat-box {
+    right: 24px !important;
+    bottom: 82px !important;
+  }
+}
+
+/* Keep supporting labels readable while preserving the existing hierarchy. */
+small,
+.stat-label,
+.chip span {
+  font-size: max(0.75rem, 0.8em);
+}
