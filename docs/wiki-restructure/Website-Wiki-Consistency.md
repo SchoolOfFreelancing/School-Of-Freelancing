@@ -20,7 +20,7 @@ The homepage source `index.html` contains the following primary navigation links
 |---:|---|---|
 | 1 | Home (logo) | https://schooloffreelancing.com/ |
 | 2 | Freelancing Training | https://schooloffreelancing.com/freelancing-training |
-| 3 | Client Support | https://schooloffreelancing.com/client-support |
+| 3 | Client Support | https://schooloffreelancing.com/project-support |
 | 4 | Testimonials | https://schooloffreelancing.com/resource-center/testimonials |
 | 5 | About Us | https://schooloffreelancing.com/about-us |
 | 6 | Contact Us | https://schooloffreelancing.com/contact-us |
@@ -56,7 +56,7 @@ The Locations directory is linked from the footer. The sitemap contains regional
 
 - Homepage `index.html` shows the same six primary destinations listed above (Home logo plus five menu links).
 - `freelancing-training/index.html` contains all 21 course cards and their detail URLs.
-- `client-support/index.html` contains all 24 service cards and their detail URLs, including **Custom Software Development Support** at `/client-support/software-development`. The Wiki service index previously omitted this 24th service; it has now been added.
+- `project-support/index.html` contains all 24 service cards and their detail URLs, including **Custom Software Development Support** at `/project-support/software-development`. The Wiki service index previously omitted this 24th service; it has now been added.
 - `resource-center/index.html` exposes the Resource Center child pages listed in Website-Navigation.md.
 - `sitemap.xml` contains 87 URLs in the repository snapshot, including all 21 training details, all 24 support details, Resource Center pages, legal pages and location pages.
 - The Linux course review structured data and homepage testimonial are maintained as mirrors of review content; avoid converting testimonials into promises or typical outcome claims.
@@ -83,7 +83,7 @@ The Locations directory is linked from the footer. The sitemap contains regional
 - [x] Primary website menu labels and URLs documented.
 - [x] Footer navigation groups and their links documented.
 - [x] All 21 training catalogue entries represented and individually linked.
-- [x] All 24 client-support services represented and individually linked.
+- [x] All 24 project-support services represented and individually linked.
 - [x] Custom Software Development Support added to the Wiki index.
 - [x] Resource Center, legal and location navigation recorded.
 - [x] Broken Home FAQ relative link replaced with the official website URL.

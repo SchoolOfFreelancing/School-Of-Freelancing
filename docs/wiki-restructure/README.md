@@ -34,12 +34,12 @@ This directory contains the structured content source for the School Of Freelanc
 - Website primary navigation and footer link map: [Website Navigation](Website-Navigation.md)
 - Main website navigation has Home, Freelancing Training, Client Support, Testimonials, About Us and Contact Us. The inspected primary menu has no dropdowns; catalogue entries and footer links are documented separately.
 - The training catalogue currently contains 21 detail pages.
-- The client-support catalogue currently contains 24 detail pages, including Custom Software Development Support.
+- The project-support catalogue currently contains 24 detail pages, including Custom Software Development Support.
 
 ## Website sources of truth
 
 - Training catalogue: https://schooloffreelancing.com/freelancing-training
-- Client support catalogue: https://schooloffreelancing.com/client-support
+- Client support catalogue: https://schooloffreelancing.com/project-support
 - General website: https://schooloffreelancing.com/
 
 Use live pages for current availability, prices, session schedules, delivery estimates and service scope. Do not hard-code commercial details that may change.

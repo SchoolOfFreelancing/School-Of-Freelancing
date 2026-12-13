@@ -127,7 +127,7 @@
       "description": "Complete catalog of training programs"
     },
     {
-      "uri": "https://schooloffreelancing.com/client-support",
+      "uri": "https://schooloffreelancing.com/project-support",
       "type": "text/html",
       "title": "Services Catalog",
       "description": "Complete catalog of IT and AI services"
@@ -171,6 +171,6 @@
   ],
   "documentation": "https://schooloffreelancing.com/Auth.md",
   "homepage": "https://schooloffreelancing.com/",
-  "termsOfService": "https://schooloffreelancing.com/legal/terms-and-conditions/",
-  "privacyPolicy": "https://schooloffreelancing.com/legal/privacy-policy/"
+  "termsOfService": "https://schooloffreelancing.com/legal/terms-and-conditions",
+  "privacyPolicy": "https://schooloffreelancing.com/legal/privacy-policy"
 }

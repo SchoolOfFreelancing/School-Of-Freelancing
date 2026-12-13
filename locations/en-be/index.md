@@ -16,7 +16,7 @@ Timezone-aligned freelance training for professionals in Belgium. Master Linux, 
 
 Enterprise-grade remote IT support for Belgian businesses. Fast, secure Linux, cloud, VoIP, and AI-platform support under strict SLA terms.
 
-[View Business Services →](/client-support)
+[View Business Services →](/project-support)
 
 ### Belgium's Freelance & IT Market
 

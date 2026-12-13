@@ -14,7 +14,7 @@ The homepage source contains these primary navigation links. There are **no drop
 |---:|---|---|
 | 1 | Home (logo) | https://schooloffreelancing.com/ |
 | 2 | Freelancing Training | https://schooloffreelancing.com/freelancing-training |
-| 3 | Client Support | https://schooloffreelancing.com/client-support |
+| 3 | Client Support | https://schooloffreelancing.com/project-support |
 | 4 | Testimonials | https://schooloffreelancing.com/resource-center/testimonials |
 | 5 | About Us | https://schooloffreelancing.com/about-us |
 | 6 | Contact Us | https://schooloffreelancing.com/contact-us |
@@ -67,42 +67,42 @@ See [Training Programs](Training-Programs.md) for the Wiki's categorized catalog
 
 The homepage footer highlights these services:
 
-1. [Telnyx SIP Trunking](https://schooloffreelancing.com/client-support/telnyx-voip-setup)
-2. [Odysseus AI Support](https://schooloffreelancing.com/client-support/odysseus-ai-setup)
-3. [Linux Server Support](https://schooloffreelancing.com/client-support/linux-server-support)
-4. [Ubuntu Linux Support](https://schooloffreelancing.com/client-support/ubuntu-linux-support)
-5. [Voice AI Agent Setup](https://schooloffreelancing.com/client-support/voice-ai-agent-setup)
-6. [GOautodial VoIP Support](https://schooloffreelancing.com/client-support/goautodial-voip-setup)
-7. [View All Support](https://schooloffreelancing.com/client-support)
+1. [Telnyx SIP Trunking](https://schooloffreelancing.com/project-support/telnyx-voip-setup)
+2. [Odysseus AI Support](https://schooloffreelancing.com/project-support/odysseus-ai-setup)
+3. [Linux Server Support](https://schooloffreelancing.com/project-support/linux-server-support)
+4. [Ubuntu Linux Support](https://schooloffreelancing.com/project-support/ubuntu-linux-support)
+5. [Voice AI Agent Setup](https://schooloffreelancing.com/project-support/voice-ai-agent-setup)
+6. [GOautodial VoIP Support](https://schooloffreelancing.com/project-support/goautodial-voip-setup)
+7. [View All Support](https://schooloffreelancing.com/project-support)
 
-The full catalogue currently contains **24 client-support service detail pages**:
+The full catalogue currently contains **24 project-support service detail pages**:
 
 | # | Service | Website detail page |
 |---:|---|---|
-| 1 | DigitalOcean Cloud Support | https://schooloffreelancing.com/client-support/digitalocean-cloud-support |
-| 2 | Hummingbot Installation Support | https://schooloffreelancing.com/client-support/hummingbot-installation-support |
-| 3 | Voice AI Agent Setup | https://schooloffreelancing.com/client-support/voice-ai-agent-setup |
-| 4 | Linux Server Support | https://schooloffreelancing.com/client-support/linux-server-support |
-| 5 | Hermes Agent Setup | https://schooloffreelancing.com/client-support/hermes-agent-setup |
-| 6 | Odysseus AI Setup | https://schooloffreelancing.com/client-support/odysseus-ai-setup |
-| 7 | OpenClaw Setup Support | https://schooloffreelancing.com/client-support/openclaw-setup-support |
-| 8 | LocalAI Setup Support | https://schooloffreelancing.com/client-support/localai-setup-support |
-| 9 | ZeroClaw Setup Support | https://schooloffreelancing.com/client-support/zeroclaw-setup-support |
-| 10 | GitLab Installation Support | https://schooloffreelancing.com/client-support/gitlab-installation-support |
-| 11 | GitHub Installation Support | https://schooloffreelancing.com/client-support/github-installation-support |
-| 12 | Docker Job Support | https://schooloffreelancing.com/client-support/docker-job-support |
-| 13 | Telnyx VoIP Setup | https://schooloffreelancing.com/client-support/telnyx-voip-setup |
-| 14 | Twilio VoIP Setup | https://schooloffreelancing.com/client-support/twilio-voip-setup |
-| 15 | FusionPBX VoIP Setup | https://schooloffreelancing.com/client-support/fusionpbx-voip-setup |
-| 16 | GOAutoDial VoIP Setup | https://schooloffreelancing.com/client-support/goautodial-voip-setup |
-| 17 | Ubuntu Linux Support | https://schooloffreelancing.com/client-support/ubuntu-linux-support |
-| 18 | CentOS Linux Support | https://schooloffreelancing.com/client-support/centos-linux-support |
-| 19 | OpenAI Platform Support | https://schooloffreelancing.com/client-support/openai-platform-support |
-| 20 | Claude Platform Support | https://schooloffreelancing.com/client-support/claude-platform-support |
-| 21 | Telnyx SMS Setup | https://schooloffreelancing.com/client-support/telnyx-sms-setup |
-| 22 | Twilio SMS Setup & Support | https://schooloffreelancing.com/client-support/twilio-sms-setup |
-| 23 | Jasmin SMS Gateway Setup | https://schooloffreelancing.com/client-support/jasmin-sms-gateway-setup |
-| 24 | Custom Software Development Support | https://schooloffreelancing.com/client-support/software-development |
+| 1 | DigitalOcean Cloud Support | https://schooloffreelancing.com/project-support/digitalocean-cloud-support |
+| 2 | Hummingbot Installation Support | https://schooloffreelancing.com/project-support/hummingbot-installation-support |
+| 3 | Voice AI Agent Setup | https://schooloffreelancing.com/project-support/voice-ai-agent-setup |
+| 4 | Linux Server Support | https://schooloffreelancing.com/project-support/linux-server-support |
+| 5 | Hermes Agent Setup | https://schooloffreelancing.com/project-support/hermes-agent-setup |
+| 6 | Odysseus AI Setup | https://schooloffreelancing.com/project-support/odysseus-ai-setup |
+| 7 | OpenClaw Setup Support | https://schooloffreelancing.com/project-support/openclaw-setup-support |
+| 8 | LocalAI Setup Support | https://schooloffreelancing.com/project-support/localai-setup-support |
+| 9 | ZeroClaw Setup Support | https://schooloffreelancing.com/project-support/zeroclaw-setup-support |
+| 10 | GitLab Installation Support | https://schooloffreelancing.com/project-support/gitlab-installation-support |
+| 11 | GitHub Installation Support | https://schooloffreelancing.com/project-support/github-installation-support |
+| 12 | Docker Job Support | https://schooloffreelancing.com/project-support/docker-job-support |
+| 13 | Telnyx VoIP Setup | https://schooloffreelancing.com/project-support/telnyx-voip-setup |
+| 14 | Twilio VoIP Setup | https://schooloffreelancing.com/project-support/twilio-voip-setup |
+| 15 | FusionPBX VoIP Setup | https://schooloffreelancing.com/project-support/fusionpbx-voip-setup |
+| 16 | GOAutoDial VoIP Setup | https://schooloffreelancing.com/project-support/goautodial-voip-setup |
+| 17 | Ubuntu Linux Support | https://schooloffreelancing.com/project-support/ubuntu-linux-support |
+| 18 | CentOS Linux Support | https://schooloffreelancing.com/project-support/centos-linux-support |
+| 19 | OpenAI Platform Support | https://schooloffreelancing.com/project-support/openai-platform-support |
+| 20 | Claude Platform Support | https://schooloffreelancing.com/project-support/claude-platform-support |
+| 21 | Telnyx SMS Setup | https://schooloffreelancing.com/project-support/telnyx-sms-setup |
+| 22 | Twilio SMS Setup & Support | https://schooloffreelancing.com/project-support/twilio-sms-setup |
+| 23 | Jasmin SMS Gateway Setup | https://schooloffreelancing.com/project-support/jasmin-sms-gateway-setup |
+| 24 | Custom Software Development Support | https://schooloffreelancing.com/project-support/software-development |
 
 See [Client Support Services](Client-Support-Services.md) for the Wiki's service descriptions and ordering guidance.
 
@@ -155,7 +155,7 @@ Use the [Locations directory](https://schooloffreelancing.com/locations) to acce
 
 The homepage also provides prominent calls to action:
 - [Start Learning](https://schooloffreelancing.com/freelancing-training)
-- [Get Support Now](https://schooloffreelancing.com/client-support)
+- [Get Support Now](https://schooloffreelancing.com/project-support)
 - Intro video plays from the homepage hero.
 - [Read All Reviews](https://schooloffreelancing.com/resource-center/testimonials)
 
@@ -163,10 +163,10 @@ The homepage also provides prominent calls to action:
 
 - Keep the primary menu labels and destinations exactly aligned with the homepage navigation.
 - Do not describe catalogue detail pages or footer links as primary-menu dropdowns; the inspected primary navigation has no dropdowns.
-- Keep all 21 training programs and all 24 client-support services linked to their exact detail-page URLs.
+- Keep all 21 training programs and all 24 project-support services linked to their exact detail-page URLs.
 - When the website adds, removes, renames or moves a menu item or catalogue page, update this file, the relevant catalogue index, and the Wiki Home/README links in the same change.
 - Use the live page for current prices, availability, course schedules, service features and delivery estimates. Treat copied catalogue details as dated snapshots.
 - Current policy is that students who complete training and work hard can use their skills to pursue jobs and freelance opportunities; dedicated native Linux is required for Linux system administration training.
 - This document describes the website navigation. It does not claim that repository Markdown has been published to the separate GitHub Wiki.
 
-**Sources inspected:** repository `index.html`, `freelancing-training/index.html`, `client-support/index.html`, `resource-center/index.html` and `sitemap.xml`, all on the repository's `master` branch, reviewed 7 December 2026.
+**Sources inspected:** repository `index.html`, `freelancing-training/index.html`, `project-support/index.html`, `resource-center/index.html` and `sitemap.xml`, all on the repository's `master` branch, reviewed 7 December 2026.

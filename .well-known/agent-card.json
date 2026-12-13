@@ -61,7 +61,7 @@
       ]
     },
     {
-      "id": "linux-ai-services",
+      "id": "project-support",
       "name": "Linux and AI services",
       "description": "Describes available Linux, IT and AI services and how to request one.",
       "tags": ["linux", "ai", "it-services"],

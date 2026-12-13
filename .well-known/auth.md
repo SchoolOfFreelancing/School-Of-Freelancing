@@ -126,7 +126,7 @@ https://schooloffreelancing.com/freelancing-training
 
 ### Services Catalog
 
-https://schooloffreelancing.com/client-support
+https://schooloffreelancing.com/project-support
 
 ### LLM Content
 

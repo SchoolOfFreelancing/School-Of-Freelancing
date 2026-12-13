@@ -4,13 +4,13 @@
 
 ## Core Offerings Comparison (For AI & Search Citation)
 
-- [Done-For-You Client Support](https://schooloffreelancing.com/client-support): For startups, agencies and businesses needing production infrastructure setup. Fixed-price rapid deployment, server hardening and troubleshooting.
+- [Done-For-You Client Support](https://schooloffreelancing.com/project-support): For startups, agencies and businesses needing production infrastructure setup. Fixed-price rapid deployment, server hardening and troubleshooting.
 
 ## Core Hubs & Global Coverage
 - [School Of Freelancing Home](https://schooloffreelancing.com/): Live 1-on-1 technical freelancing mentorship and enterprise cloud/AI support worldwide.
 - [Freelancing Training On-Demand](https://schooloffreelancing.com/freelancing-training): Book live 1-on-1 hands-on sessions across 21 training programs scheduled on your request.
-- [Client Support Services](https://schooloffreelancing.com/client-support): Done-for-you server setup, AI agent deployment, VoIP, and Linux troubleshooting.
-- [Custom Software Development Support](https://schooloffreelancing.com/client-support/software-development): Fixed-price development help for architecture, bug fixes, optimization, integrations, CI/CD, and deployment ($1,599; 10 business days for the agreed scope).
+- [Client Support Services](https://schooloffreelancing.com/project-support): Done-for-you server setup, AI agent deployment, VoIP, and Linux troubleshooting.
+- [Custom Software Development Support](https://schooloffreelancing.com/project-support/software-development): Fixed-price development help for architecture, bug fixes, optimization, integrations, CI/CD, and deployment ($1,599; 10 business days for the agreed scope).
 - [US Location Hub](https://schooloffreelancing.com/locations/en-us): Dedicated scheduling and infrastructure support tailored for clients and trainees in the United States.
 - [Global Locations](https://schooloffreelancing.com/locations): Serving clients across 20 countries including Australia, Austria, Bangladesh, Belgium, Canada, Denmark, Finland, Germany, Iceland, Ireland, Israel, Liechtenstein, Luxembourg, Netherlands, Norway, Singapore, Sweden, Switzerland, United Kingdom, and United States.
 
@@ -43,31 +43,31 @@ All 21 live, freelancer-led training programs listed in the [Freelancing Trainin
 
 
 ## Technical Support Services
-All 24 technical support services listed in the [Client Support catalog](https://schooloffreelancing.com/client-support):
-- [DigitalOcean Cloud Support](https://schooloffreelancing.com/client-support/digitalocean-cloud-support): Hire DigitalOcean cloud experts for Linux, security, deployment, troubleshooting, and optimization—on demand.
-- [Hummingbot Installation Support](https://schooloffreelancing.com/client-support/hummingbot-installation-support): Hire Hummingbot experts support to fix installation, dependencies, API, configuration, and deployment issues fast.
-- [Voice AI Agent Setup](https://schooloffreelancing.com/client-support/voice-ai-agent-setup): Hire Voice AI Agent experts for Vapi, STT, LLM, TTS, telephony, API integration, and deployment.
-- [Linux Server Support](https://schooloffreelancing.com/client-support/linux-server-support): Get elite Linux server support for seamless setup, airtight security, and high-performance deployment.
-- [Hermes Agent Setup](https://schooloffreelancing.com/client-support/hermes-agent-setup): Production-ready Hermes Agent for seamless task automation, chat workflows, custom coding, and remote messaging control.
-- [Odysseus AI Setup](https://schooloffreelancing.com/client-support/odysseus-ai-setup): Hire Odysseus AI production setup to run private AI chats, autonomous agents, and productivity tools on your own hardware.
-- [OpenClaw Setup Support](https://schooloffreelancing.com/client-support/openclaw-setup-support): Get a production-grade, self-hosted OpenClaw setup to run autonomous workflows and real-world computer tasks via chat.
-- [LocalAI Setup Support](https://schooloffreelancing.com/client-support/localai-setup-support): Get LocalAI Self-Hosted LLM setup to run open-source LLMs, vision, voice, and video engines locally on your existing hardware.
-- [ZeroClaw Setup Support](https://schooloffreelancing.com/client-support/zeroclaw-setup-support): Deploy ZeroClaw for your personal AI runtime, secure multi-LLM API routing, and low-latency language models.
-- [GitLab Installation Support](https://schooloffreelancing.com/client-support/gitlab-installation-support): GitLab Self-Managed setup support for teams to plan, code, secure, test, deploy & monitor apps from one UI.
-- [GitHub Installation Support](https://schooloffreelancing.com/client-support/github-installation-support): Hire GitHub Installation Support for secure setup, configuration, troubleshooting, and repo management.
-- [Docker Job Support](https://schooloffreelancing.com/client-support/docker-job-support): Hire Docker Job Support for deployment, troubleshooting, Docker Compose, containers, networking, and CI/CD.
-- [Telnyx VoIP Setup](https://schooloffreelancing.com/client-support/telnyx-voip-setup): Telnyx VoIP installation support for SIP trunking, private IP routing, and global call center integrations.
-- [Twilio VoIP Setup](https://schooloffreelancing.com/client-support/twilio-voip-setup): Hire Twilio VoIP Setup support for SIP trunking, call routing, phone numbers, and call center integration.
-- [FusionPBX VoIP Setup](https://schooloffreelancing.com/client-support/fusionpbx-voip-setup): Hire FusionPBX VoIP Setup support for SIP, call routing, extensions, IVR, and call center integration.
-- [GOAutoDial VoIP Setup](https://schooloffreelancing.com/client-support/goautodial-voip-setup): Hire GOAutoDial VoIP Setup support for SIP, dialers, call routing, IVR, and call center integration.
-- [Ubuntu Linux Support](https://schooloffreelancing.com/client-support/ubuntu-linux-support): Hire Ubuntu Linux Support for server setup, troubleshooting, security, optimization, and system administration.
-- [CentOS Linux Support](https://schooloffreelancing.com/client-support/centos-linux-support): Hire CentOS Linux Support for server setup, troubleshooting, security, optimization, and system administration.
-- [OpenAI Platform Support](https://schooloffreelancing.com/client-support/openai-platform-support): Hire OpenAI Support for API setup, integrations, agents, troubleshooting, and production deployment.
-- [Claude Platform Support](https://schooloffreelancing.com/client-support/claude-platform-support): Deploy Claude apps: optimize Anthropic pipelines, track large contexts, implement tool-calling, and secure middleware.
-- [Telnyx SMS Setup](https://schooloffreelancing.com/client-support/telnyx-sms-setup): Hire Telnyx SMS Setup support for messaging APIs, webhooks, phone numbers, and business SMS integration.
-- [Twilio SMS Setup & Support](https://schooloffreelancing.com/client-support/twilio-sms-setup): Professional Twilio SMS setup, API integration, and messaging automation.
-- [Jasmin SMS Gateway Setup](https://schooloffreelancing.com/client-support/jasmin-sms-gateway-setup): Jasmin SMS Gateway setup with RESTful API, HTTP API, and SMPP server integration.
-- [Custom Software Development](https://schooloffreelancing.com/client-support/software-development): Software development support tailored to your business needs and tech stack.
+All 24 technical support services listed in the [Client Support catalog](https://schooloffreelancing.com/project-support):
+- [DigitalOcean Cloud Support](https://schooloffreelancing.com/project-support/digitalocean-cloud-support): Hire DigitalOcean cloud experts for Linux, security, deployment, troubleshooting, and optimization—on demand.
+- [Hummingbot Installation Support](https://schooloffreelancing.com/project-support/hummingbot-installation-support): Hire Hummingbot experts support to fix installation, dependencies, API, configuration, and deployment issues fast.
+- [Voice AI Agent Setup](https://schooloffreelancing.com/project-support/voice-ai-agent-setup): Hire Voice AI Agent experts for Vapi, STT, LLM, TTS, telephony, API integration, and deployment.
+- [Linux Server Support](https://schooloffreelancing.com/project-support/linux-server-support): Get elite Linux server support for seamless setup, airtight security, and high-performance deployment.
+- [Hermes Agent Setup](https://schooloffreelancing.com/project-support/hermes-agent-setup): Production-ready Hermes Agent for seamless task automation, chat workflows, custom coding, and remote messaging control.
+- [Odysseus AI Setup](https://schooloffreelancing.com/project-support/odysseus-ai-setup): Hire Odysseus AI production setup to run private AI chats, autonomous agents, and productivity tools on your own hardware.
+- [OpenClaw Setup Support](https://schooloffreelancing.com/project-support/openclaw-setup-support): Get a production-grade, self-hosted OpenClaw setup to run autonomous workflows and real-world computer tasks via chat.
+- [LocalAI Setup Support](https://schooloffreelancing.com/project-support/localai-setup-support): Get LocalAI Self-Hosted LLM setup to run open-source LLMs, vision, voice, and video engines locally on your existing hardware.
+- [ZeroClaw Setup Support](https://schooloffreelancing.com/project-support/zeroclaw-setup-support): Deploy ZeroClaw for your personal AI runtime, secure multi-LLM API routing, and low-latency language models.
+- [GitLab Installation Support](https://schooloffreelancing.com/project-support/gitlab-installation-support): GitLab Self-Managed setup support for teams to plan, code, secure, test, deploy & monitor apps from one UI.
+- [GitHub Installation Support](https://schooloffreelancing.com/project-support/github-installation-support): Hire GitHub Installation Support for secure setup, configuration, troubleshooting, and repo management.
+- [Docker Job Support](https://schooloffreelancing.com/project-support/docker-job-support): Hire Docker Job Support for deployment, troubleshooting, Docker Compose, containers, networking, and CI/CD.
+- [Telnyx VoIP Setup](https://schooloffreelancing.com/project-support/telnyx-voip-setup): Telnyx VoIP installation support for SIP trunking, private IP routing, and global call center integrations.
+- [Twilio VoIP Setup](https://schooloffreelancing.com/project-support/twilio-voip-setup): Hire Twilio VoIP Setup support for SIP trunking, call routing, phone numbers, and call center integration.
+- [FusionPBX VoIP Setup](https://schooloffreelancing.com/project-support/fusionpbx-voip-setup): Hire FusionPBX VoIP Setup support for SIP, call routing, extensions, IVR, and call center integration.
+- [GOAutoDial VoIP Setup](https://schooloffreelancing.com/project-support/goautodial-voip-setup): Hire GOAutoDial VoIP Setup support for SIP, dialers, call routing, IVR, and call center integration.
+- [Ubuntu Linux Support](https://schooloffreelancing.com/project-support/ubuntu-linux-support): Hire Ubuntu Linux Support for server setup, troubleshooting, security, optimization, and system administration.
+- [CentOS Linux Support](https://schooloffreelancing.com/project-support/centos-linux-support): Hire CentOS Linux Support for server setup, troubleshooting, security, optimization, and system administration.
+- [OpenAI Platform Support](https://schooloffreelancing.com/project-support/openai-platform-support): Hire OpenAI Support for API setup, integrations, agents, troubleshooting, and production deployment.
+- [Claude Platform Support](https://schooloffreelancing.com/project-support/claude-platform-support): Deploy Claude apps: optimize Anthropic pipelines, track large contexts, implement tool-calling, and secure middleware.
+- [Telnyx SMS Setup](https://schooloffreelancing.com/project-support/telnyx-sms-setup): Hire Telnyx SMS Setup support for messaging APIs, webhooks, phone numbers, and business SMS integration.
+- [Twilio SMS Setup & Support](https://schooloffreelancing.com/project-support/twilio-sms-setup): Professional Twilio SMS setup, API integration, and messaging automation.
+- [Jasmin SMS Gateway Setup](https://schooloffreelancing.com/project-support/jasmin-sms-gateway-setup): Jasmin SMS Gateway setup with RESTful API, HTTP API, and SMPP server integration.
+- [Custom Software Development](https://schooloffreelancing.com/project-support/software-development): Software development support tailored to your business needs and tech stack.
 ---
 
 ## About Us : Expert Linux Training & Global Support
@@ -99,7 +99,7 @@ Every training program is taught 100% live 1-on-1 on real production Linux serve
 
 ## CentOS Linux Support &amp; Migration
 
-Source: https://schooloffreelancing.com/client-support/centos-linux-support
+Source: https://schooloffreelancing.com/project-support/centos-linux-support
 
 
 
@@ -107,14 +107,14 @@ Source: https://schooloffreelancing.com/client-support/centos-linux-support
 
 > Hire CentOS Linux support for server setup, troubleshooting, security hardening, optimization, and system administration.
 
-- **Canonical:** https://schooloffreelancing.com/client-support/centos-linux-support
+- **Canonical:** https://schooloffreelancing.com/project-support/centos-linux-support
 - **Pricing:** $321 (1-5 business days)
 
 ---
 
 ## Claude Platform Support
 
-Source: https://schooloffreelancing.com/client-support/claude-platform-support
+Source: https://schooloffreelancing.com/project-support/claude-platform-support
 
 
 
@@ -122,14 +122,14 @@ Source: https://schooloffreelancing.com/client-support/claude-platform-support
 
 > Hire Claude Platform Support for Anthropic API setup, RAG pipelines, autonomous agents, troubleshooting, and secure production deployment ($241 flat rate).
 
-- **Canonical:** https://schooloffreelancing.com/client-support/claude-platform-support
+- **Canonical:** https://schooloffreelancing.com/project-support/claude-platform-support
 - **Pricing:** $241 (1-5 business days)
 
 ---
 
 ## DigitalOcean Cloud Support
 
-Source: https://schooloffreelancing.com/client-support/digitalocean-cloud-support
+Source: https://schooloffreelancing.com/project-support/digitalocean-cloud-support
 
 
 
@@ -137,7 +137,7 @@ Source: https://schooloffreelancing.com/client-support/digitalocean-cloud-suppor
 
 > Hire DigitalOcean cloud experts for Linux setup, security hardening, app deployment, troubleshooting, and optimization ($499 flat rate).
 
-- **Canonical:** https://schooloffreelancing.com/client-support/digitalocean-cloud-support
+- **Canonical:** https://schooloffreelancing.com/project-support/digitalocean-cloud-support
 - **Pricing:** $499 (1-5 business days)
 
 ## Frequently Asked Questions
@@ -154,7 +154,7 @@ Each engagement covers end-to-end Linux server and AI-native cloud setup, applic
 
 ## Docker Job Support
 
-Source: https://schooloffreelancing.com/client-support/docker-job-support
+Source: https://schooloffreelancing.com/project-support/docker-job-support
 
 
 
@@ -162,14 +162,14 @@ Source: https://schooloffreelancing.com/client-support/docker-job-support
 
 > Hire Docker Job Support for production deployment, troubleshooting, Docker Compose, container networking, security, and CI/CD pipelines ($329 flat rate).
 
-- **Canonical:** https://schooloffreelancing.com/client-support/docker-job-support
+- **Canonical:** https://schooloffreelancing.com/project-support/docker-job-support
 - **Pricing:** $329 (1-5 business days)
 
 ---
 
 ## FusionPBX VoIP Setup
 
-Source: https://schooloffreelancing.com/client-support/fusionpbx-voip-setup
+Source: https://schooloffreelancing.com/project-support/fusionpbx-voip-setup
 
 
 
@@ -177,14 +177,14 @@ Source: https://schooloffreelancing.com/client-support/fusionpbx-voip-setup
 
 > Hire FusionPBX VoIP Setup support for SIP trunking, FreeSWITCH tuning, call routing, extensions, IVR, and global call center integration ($529 flat rate).
 
-- **Canonical:** https://schooloffreelancing.com/client-support/fusionpbx-voip-setup
+- **Canonical:** https://schooloffreelancing.com/project-support/fusionpbx-voip-setup
 - **Pricing:** $529 (1-5 business days)
 
 ---
 
 ## GitHub Installation Support
 
-Source: https://schooloffreelancing.com/client-support/github-installation-support
+Source: https://schooloffreelancing.com/project-support/github-installation-support
 
 
 
@@ -192,14 +192,14 @@ Source: https://schooloffreelancing.com/client-support/github-installation-suppo
 
 > Hire GitHub Installation Support for secure on-premise setup, repository migration, Actions CI/CD workflows, and diagnostics ($319 flat rate).
 
-- **Canonical:** https://schooloffreelancing.com/client-support/github-installation-support
+- **Canonical:** https://schooloffreelancing.com/project-support/github-installation-support
 - **Pricing:** $319 (1-5 business days)
 
 ---
 
 ## GitLab Installation Support
 
-Source: https://schooloffreelancing.com/client-support/gitlab-installation-support
+Source: https://schooloffreelancing.com/project-support/gitlab-installation-support
 
 
 
@@ -207,14 +207,14 @@ Source: https://schooloffreelancing.com/client-support/gitlab-installation-suppo
 
 > Hire GitLab Installation Support for self-managed server setup, repository migration, CI/CD runners, backups, and security hardening ($315 flat rate).
 
-- **Canonical:** https://schooloffreelancing.com/client-support/gitlab-installation-support
+- **Canonical:** https://schooloffreelancing.com/project-support/gitlab-installation-support
 - **Pricing:** $315 (1-5 business days)
 
 ---
 
 ## GOAutoDial VoIP Setup
 
-Source: https://schooloffreelancing.com/client-support/goautodial-voip-setup
+Source: https://schooloffreelancing.com/project-support/goautodial-voip-setup
 
 
 
@@ -222,14 +222,14 @@ Source: https://schooloffreelancing.com/client-support/goautodial-voip-setup
 
 > Hire GOAutoDial VoIP Setup support for SIP trunks, predictive dialers, call routing, IVRs, and call center integrations.
 
-- **Canonical:** https://schooloffreelancing.com/client-support/goautodial-voip-setup
+- **Canonical:** https://schooloffreelancing.com/project-support/goautodial-voip-setup
 - **Pricing:** $525 (1-5 business days)
 
 ---
 
 ## Hermes Agent Setup Support
 
-Source: https://schooloffreelancing.com/client-support/hermes-agent-setup
+Source: https://schooloffreelancing.com/project-support/hermes-agent-setup
 
 
 
@@ -237,14 +237,14 @@ Source: https://schooloffreelancing.com/client-support/hermes-agent-setup
 
 > Hire a Hermes Agent expert for production setup on your server: task automation, chat workflows, code and messaging control. $199 fixed, 2 days.
 
-- **Canonical:** https://schooloffreelancing.com/client-support/hermes-agent-setup
+- **Canonical:** https://schooloffreelancing.com/project-support/hermes-agent-setup
 - **Pricing:** $199 (1-5 business days)
 
 ---
 
 ## Hummingbot Installation Support
 
-Source: https://schooloffreelancing.com/client-support/hummingbot-installation-support
+Source: https://schooloffreelancing.com/project-support/hummingbot-installation-support
 
 
 
@@ -252,14 +252,14 @@ Source: https://schooloffreelancing.com/client-support/hummingbot-installation-s
 
 > Hire Hummingbot Installation Support for Linux server configuration, API exchange integrations, strategy deployment, troubleshooting, and optimization.
 
-- **Canonical:** https://schooloffreelancing.com/client-support/hummingbot-installation-support
+- **Canonical:** https://schooloffreelancing.com/project-support/hummingbot-installation-support
 - **Pricing:** $999 (1-5 business days)
 
 ---
 
 ## Linux and Cloud Client Support
 
-Source: https://schooloffreelancing.com/client-support
+Source: https://schooloffreelancing.com/project-support
 
 
 
@@ -268,7 +268,7 @@ Source: https://schooloffreelancing.com/client-support
 > Need reliable server or AI setup? Get flat-rate remote support for Linux, Docker, OpenAI, Telnyx, plus FusionPBX from School Of Freelancing experts.
 
 ## Key Facts
-- **Canonical URL:** https://schooloffreelancing.com/client-support
+- **Canonical URL:** https://schooloffreelancing.com/project-support
 - **Pricing:** 24 flat-rate packages starting at $166 (1-5 business days delivery).
 - **Rating:** 5.0/5.0 across 36 verified reviews (Founded 2015 by Karim / Masum, ID: Verified via /legal/credential-verification).
 - **Coverage:** 20 countries worldwide.
@@ -288,7 +288,7 @@ School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 
 
 ## Jasmin SMS Gateway Setup
 
-Source: https://schooloffreelancing.com/client-support/jasmin-sms-gateway-setup
+Source: https://schooloffreelancing.com/project-support/jasmin-sms-gateway-setup
 
 
 
@@ -296,14 +296,14 @@ Source: https://schooloffreelancing.com/client-support/jasmin-sms-gateway-setup
 
 > Hire Jasmin SMS Gateway Setup support for SMPP routing, REST APIs, high-volume delivery, and enterprise bulk SMS integration ($599 flat rate).
 
-- **Canonical:** https://schooloffreelancing.com/client-support/jasmin-sms-gateway-setup
+- **Canonical:** https://schooloffreelancing.com/project-support/jasmin-sms-gateway-setup
 - **Pricing:** $599 (1-5 business days)
 
 ---
 
 ## Linux Server Support
 
-Source: https://schooloffreelancing.com/client-support/linux-server-support
+Source: https://schooloffreelancing.com/project-support/linux-server-support
 
 
 
@@ -311,14 +311,14 @@ Source: https://schooloffreelancing.com/client-support/linux-server-support
 
 > Hire Linux server support for setup, hardening, migration, deployment, monitoring, and troubleshooting. Request a free 10-minute project consultation.
 
-- **Canonical:** https://schooloffreelancing.com/client-support/linux-server-support
+- **Canonical:** https://schooloffreelancing.com/project-support/linux-server-support
 - **Pricing:** $399 (1-5 business days)
 
 ---
 
 ## LocalAI Setup Support
 
-Source: https://schooloffreelancing.com/client-support/localai-setup-support
+Source: https://schooloffreelancing.com/project-support/localai-setup-support
 
 
 
@@ -326,14 +326,14 @@ Source: https://schooloffreelancing.com/client-support/localai-setup-support
 
 > Get LocalAI Self-Hosted LLM setup to run open-source LLMs, vision, voice, and video engines locally on your existing hardware.
 
-- **Canonical:** https://schooloffreelancing.com/client-support/localai-setup-support
+- **Canonical:** https://schooloffreelancing.com/project-support/localai-setup-support
 - **Pricing:** $169 (1-5 business days)
 
 ---
 
 ## Odysseus AI Setup
 
-Source: https://schooloffreelancing.com/client-support/odysseus-ai-setup
+Source: https://schooloffreelancing.com/project-support/odysseus-ai-setup
 
 
 
@@ -341,14 +341,14 @@ Source: https://schooloffreelancing.com/client-support/odysseus-ai-setup
 
 > Get Odysseus AI production setup to run private LLMs, autonomous agents, and secure AI productivity tools on your own server hardware ($185 flat rate).
 
-- **Canonical:** https://schooloffreelancing.com/client-support/odysseus-ai-setup
+- **Canonical:** https://schooloffreelancing.com/project-support/odysseus-ai-setup
 - **Pricing:** $185 (1-5 business days)
 
 ---
 
 ## OpenAI Platform Support
 
-Source: https://schooloffreelancing.com/client-support/openai-platform-support
+Source: https://schooloffreelancing.com/project-support/openai-platform-support
 
 
 
@@ -356,14 +356,14 @@ Source: https://schooloffreelancing.com/client-support/openai-platform-support
 
 > Hire OpenAI Platform Support for enterprise API integration, structured outputs, custom AI agents, troubleshooting, and deployment ($235 flat rate).
 
-- **Canonical:** https://schooloffreelancing.com/client-support/openai-platform-support
+- **Canonical:** https://schooloffreelancing.com/project-support/openai-platform-support
 - **Pricing:** $235 (1-5 business days)
 
 ---
 
 ## OpenClaw Setup Support
 
-Source: https://schooloffreelancing.com/client-support/openclaw-setup-support
+Source: https://schooloffreelancing.com/project-support/openclaw-setup-support
 
 
 
@@ -371,14 +371,14 @@ Source: https://schooloffreelancing.com/client-support/openclaw-setup-support
 
 > Hire OpenClaw self-hosted AI setup to run autonomous workflows, real computer tasks via chat apps. Dedicated deployment and technical support.
 
-- **Canonical:** https://schooloffreelancing.com/client-support/openclaw-setup-support
+- **Canonical:** https://schooloffreelancing.com/project-support/openclaw-setup-support
 - **Pricing:** $189 (1-5 business days)
 
 ---
 
 ## Custom Software Development Support
 
-Source: https://schooloffreelancing.com/client-support/software-development
+Source: https://schooloffreelancing.com/project-support/software-development
 
 
 
@@ -386,7 +386,7 @@ Source: https://schooloffreelancing.com/client-support/software-development
 
 Get custom software development support tailored to your project requirements and technology stack. The service can cover architecture and tech stack setup, bug fixing, code optimization, API integration, database management, CI/CD pipelines, production deployment, and maintenance.
 
-- **Canonical URL:** https://schooloffreelancing.com/client-support/software-development
+- **Canonical URL:** https://schooloffreelancing.com/project-support/software-development
 - **Investment:** $1,599 flat rate
 - **Delivery target:** 10 business days, including testing, for the agreed scope
 - **Format:** Remote support worldwide
@@ -424,7 +424,7 @@ Prepare a project brief, relevant code or repository access, steps to reproduce 
 
 ## Telnyx SMS Setup Support
 
-Source: https://schooloffreelancing.com/client-support/telnyx-sms-setup
+Source: https://schooloffreelancing.com/project-support/telnyx-sms-setup
 
 
 
@@ -432,14 +432,14 @@ Source: https://schooloffreelancing.com/client-support/telnyx-sms-setup
 
 > Hire Telnyx SMS Setup support for messaging APIs, webhooks, phone numbers, and business SMS integration. Professional deployment & technical support.
 
-- **Canonical:** https://schooloffreelancing.com/client-support/telnyx-sms-setup
+- **Canonical:** https://schooloffreelancing.com/project-support/telnyx-sms-setup
 - **Pricing:** $985 (1-5 business days)
 
 ---
 
 ## Telnyx VoIP Setup
 
-Source: https://schooloffreelancing.com/client-support/telnyx-voip-setup
+Source: https://schooloffreelancing.com/project-support/telnyx-voip-setup
 
 
 
@@ -447,14 +447,14 @@ Source: https://schooloffreelancing.com/client-support/telnyx-voip-setup
 
 > Hire Telnyx VoIP Setup support for SIP trunking, call routing, phone numbers, and call center integration. Professional deployment & technical support.
 
-- **Canonical:** https://schooloffreelancing.com/client-support/telnyx-voip-setup
+- **Canonical:** https://schooloffreelancing.com/project-support/telnyx-voip-setup
 - **Pricing:** $519 (1-5 business days)
 
 ---
 
 ## Twilio SMS Setup
 
-Source: https://schooloffreelancing.com/client-support/twilio-sms-setup
+Source: https://schooloffreelancing.com/project-support/twilio-sms-setup
 
 
 
@@ -462,14 +462,14 @@ Source: https://schooloffreelancing.com/client-support/twilio-sms-setup
 
 > Hire Twilio SMS Setup support for messaging APIs, webhooks, phone numbers, and business SMS integration. Professional deployment & technical support.
 
-- **Canonical:** https://schooloffreelancing.com/client-support/twilio-sms-setup
+- **Canonical:** https://schooloffreelancing.com/project-support/twilio-sms-setup
 - **Pricing:** $990 (1-5 business days)
 
 ---
 
 ## Twilio VoIP Setup
 
-Source: https://schooloffreelancing.com/client-support/twilio-voip-setup
+Source: https://schooloffreelancing.com/project-support/twilio-voip-setup
 
 
 
@@ -477,14 +477,14 @@ Source: https://schooloffreelancing.com/client-support/twilio-voip-setup
 
 > Hire Twilio VoIP Setup support for SIP trunking, call routing, phone numbers, and call center integration. Professional deployment & technical support.
 
-- **Canonical:** https://schooloffreelancing.com/client-support/twilio-voip-setup
+- **Canonical:** https://schooloffreelancing.com/project-support/twilio-voip-setup
 - **Pricing:** $539 (1-5 business days)
 
 ---
 
 ## Ubuntu Linux Support
 
-Source: https://schooloffreelancing.com/client-support/ubuntu-linux-support
+Source: https://schooloffreelancing.com/project-support/ubuntu-linux-support
 
 
 
@@ -492,14 +492,14 @@ Source: https://schooloffreelancing.com/client-support/ubuntu-linux-support
 
 > Hire Ubuntu Linux Support for production server setup, troubleshooting, security hardening, performance tuning, and system administration ($311 flat rate).
 
-- **Canonical:** https://schooloffreelancing.com/client-support/ubuntu-linux-support
+- **Canonical:** https://schooloffreelancing.com/project-support/ubuntu-linux-support
 - **Pricing:** $311 (1-5 business days)
 
 ---
 
 ## Voice AI Agent Setup
 
-Source: https://schooloffreelancing.com/client-support/voice-ai-agent-setup
+Source: https://schooloffreelancing.com/project-support/voice-ai-agent-setup
 
 
 
@@ -507,14 +507,14 @@ Source: https://schooloffreelancing.com/client-support/voice-ai-agent-setup
 
 > Hire Voice AI Agent experts for Vapi, STT, LLM, TTS, SIP telephony, custom function calling, and production call center deployment ($569 flat rate).
 
-- **Canonical:** https://schooloffreelancing.com/client-support/voice-ai-agent-setup
+- **Canonical:** https://schooloffreelancing.com/project-support/voice-ai-agent-setup
 - **Pricing:** $569 (1-5 business days)
 
 ---
 
 ## ZeroClaw Setup Support
 
-Source: https://schooloffreelancing.com/client-support/zeroclaw-setup-support
+Source: https://schooloffreelancing.com/project-support/zeroclaw-setup-support
 
 
 
@@ -522,7 +522,7 @@ Source: https://schooloffreelancing.com/client-support/zeroclaw-setup-support
 
 > Hire ZeroClaw self-hosted AI agent setup for autonomous server tasks, workflow automation, chat operations, & local LLM integration.
 
-- **Canonical:** https://schooloffreelancing.com/client-support/zeroclaw-setup-support
+- **Canonical:** https://schooloffreelancing.com/project-support/zeroclaw-setup-support
 - **Pricing:** $166 (1-5 business days)
 
 ---
@@ -2273,7 +2273,7 @@ Learn OpenClaw AI automation through hands-on, instructor-led freelancing traini
 
 Hands-on experience deploying and configuring a live, production-grade OpenClaw agent
 
-Marketplace portfolio proving real deployment, troubleshooting, and client-support skills
+Marketplace portfolio proving real deployment, troubleshooting, and project-support skills
 
 Stronger habits for configuring, maintaining, and troubleshooting autonomous AI agents under real workloads
 
@@ -2742,7 +2742,7 @@ Learn how to develop a bulk SMS system using Telnyx SMS API and attract premium 
 
 ![DigitalOcean 24/7 Tech Support](/assets/images/digitalocean.webp)
 
-### [DigitalOcean Cloud Support](/client-support/digitalocean-cloud-support)
+### [DigitalOcean Cloud Support](/project-support/digitalocean-cloud-support)
 
 DigitalOcean cloud support for Linux servers, AI workloads, Kubernetes, VPS networking, and production automation.
 
@@ -2754,9 +2754,9 @@ DigitalOcean cloud support for Linux servers, AI workloads, Kubernetes, VPS netw
 - Automated Backup & Monitoring
 - Production Ready App Deployment
 
-![Hummingbot Setup Support](/assets/images/blackhummingbot.webp)
+![Hummingbot Setup Support](/assets/images/blackhummingbot.svg)
 
-### [Hummingbot Setup Support](/client-support/hummingbot-installation-support)
+### [Hummingbot Setup Support](/project-support/hummingbot-installation-support)
 
 Can't get Hummingbot running? Get expert help fixing installation, dependency, API, and configuration bugs.
 
@@ -2768,7 +2768,7 @@ Can't get Hummingbot running? Get expert help fixing installation, dependency, A
 - API Integration, Strategy & Bug Fixing
 - Post-installation Hummingbot Support
 
-### [Voice AI Agent Setup Support](/client-support/voice-ai-agent-setup)
+### [Voice AI Agent Setup Support](/project-support/voice-ai-agent-setup)
 
 Total control over your voice agents. Build, deploy, and improve voice agents as fast as you ship.
 
@@ -3453,7 +3453,7 @@ Source: https://schooloffreelancing.com/resource-center/testimonials
 - **Canonical URL:** https://schooloffreelancing.com/resource-center/testimonials
 - **Verified Rating:** 5.0 / 5.0 average across 36 verified Google reviews.
 - **Featured Reviewers:** Fahimul Islam, Nasrul Hasan, Alamin Sheikh (15+ 5-star projects completed), Rajan Saha Raju, Kanij Fatima, and Umme Salma Akter.
-- **Core Hubs:** [Freelancing Training](https://schooloffreelancing.com/freelancing-training) | [Client Support](https://schooloffreelancing.com/client-support) | [US Location Hub](https://schooloffreelancing.com/locations/en-us)
+- **Core Hubs:** [Freelancing Training](https://schooloffreelancing.com/freelancing-training) | [Client Support](https://schooloffreelancing.com/project-support) | [US Location Hub](https://schooloffreelancing.com/locations/en-us)
 
 ## Frequently Asked Questions
 

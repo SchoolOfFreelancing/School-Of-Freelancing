@@ -22,7 +22,7 @@ The website's primary navigation links to Freelancing Training, Client Support, 
 ## Main website offerings
 
 - [Freelancing Training catalogue](https://schooloffreelancing.com/freelancing-training) — [Wiki Training Programs index](Training-Programs), covering all 21 catalogue programs.
-- [Client Support catalogue](https://schooloffreelancing.com/client-support) — [Wiki Client Support Services index](Client-Support-Services), covering all 24 catalogue services.
+- [Client Support catalogue](https://schooloffreelancing.com/project-support) — [Wiki Client Support Services index](Client-Support-Services), covering all 24 catalogue services.
 
 ## Featured training documentation
 

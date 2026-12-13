@@ -20,28 +20,9 @@ directory = "."
 binding = "ASSETS"
 html_handling = "drop-trailing-slash"
 not_found_handling = "404-page"
-run_worker_first = [
-  "/",
-  "/about-us",
-  "/contact-us",
-  "/legal/*",
-  "/api/*",
-  "/mcp",
-  "/mcp/*",
-  "/.well-known/*",
-  "/robots.txt",
-  "/ai.txt",
-  "/llms.txt",
-  "/llms-small.txt",
-  "/llms-full.txt",
-  "/sitemap.xml",
-  "/client-support",
-  "/client-support/*",
-  "/freelancing-training",
-  "/freelancing-training/*",
-  "/locations/*",
-  "/resource-center/*"
-]
+# Route every request through the Worker first for consistent URL normalization;
+# static files continue through the Worker’s ASSETS passthrough.
+run_worker_first = ["/*"]
 
 [observability.logs]
 enabled = true

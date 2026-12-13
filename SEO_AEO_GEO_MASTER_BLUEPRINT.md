@@ -26,7 +26,7 @@
 - **Automated Pipeline:** Cloudflare Workers (`npx wrangler deploy`), dual Git remotes (`origin` GitHub + `gitlab`), `sitemap.xml` (`<lastmod>2026-11-25</lastmod>`), and IndexNow API (`HTTP Status: 200`).
 
 ## 8. On-Page & Semantic Content Optimization
-- **Search Intent Alignment:** Structured for Informational (`/resource-center/*`), Commercial (`/freelancing-training/*`, `/client-support/*`), and Transactional (`/contact-us`, booking flows) intents.
+- **Search Intent Alignment:** Structured for Informational (`/resource-center/*`), Commercial (`/freelancing-training/*`, `/project-support/*`), and Transactional (`/contact-us`, booking flows) intents.
 - **Semantic Keyword Clustering & NLP:** Strict `H1` -> `H2` -> `H3` heading hierarchy with direct 1–2 sentence answers beneath question headings.
 
 ## 9. Entity SEO & Knowledge Graph Optimization
@@ -46,4 +46,4 @@
 - **Crawler Governance:** Explicit `robots.txt` and `llms.txt` directives welcoming `GPTBot`, `ClaudeBot`, `Google-Extended`, and `PerplexityBot`.
 
 ## 14. Programmatic SEO (pSEO) & Crawl Budget Management
-- **Template-Driven Scaling:** 20 country hubs (`/locations/*`), 21 course pages (`/freelancing-training/*`), and 23 service pages (`/client-support/*`) with unique localized FAQs, pricing, and zero 404/500 crawl waste.
+- **Template-Driven Scaling:** 20 country hubs (`/locations/*`), 21 course pages (`/freelancing-training/*`), and 23 service pages (`/project-support/*`) with unique localized FAQs, pricing, and zero 404/500 crawl waste.

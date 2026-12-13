@@ -1,1 +1,7 @@
-oauth-protected-resource.json
+{
+  "resource": "https://schooloffreelancing.com",
+  "authorization_servers": ["https://schooloffreelancing.com"],
+  "scopes_supported": ["openid", "email"],
+  "bearer_methods_supported": ["header"],
+  "resource_documentation": "https://schooloffreelancing.com/auth.md"
+}

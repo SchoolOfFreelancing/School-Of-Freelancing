@@ -2,7 +2,7 @@
 
 ## Project Structure & Module Organization
 
-This repository is a static website for School Of Freelancing, served through Cloudflare Workers. Canonical pages live in topic directories: `freelancing-training/`, `client-support/`, `locations/`, `resource-center/`, `legal/`, and top-level pages such as `about-us/` and `contact-us/`. Most pages have an `index.html` and a Markdown mirror (`index.md`). Shared styles, scripts, fonts, icons, and images are under `assets/`. The Worker entry point is `src/index.js`; deployment settings are in `wrangler.toml`. Discovery files, sitemaps, redirects, and headers live at the repository root. There is no separate test directory.
+This repository is a static website for School Of Freelancing, served through Cloudflare Workers. Canonical pages live in topic directories: `freelancing-training/`, `project-support/`, `locations/`, `resource-center/`, `legal/`, and top-level pages such as `about-us/` and `contact-us/`. Most pages have an `index.html` and a Markdown mirror (`index.md`). Shared styles, scripts, fonts, icons, and images are under `assets/`. The Worker entry point is `src/index.js`; deployment settings are in `wrangler.toml`. Discovery files, sitemaps, redirects, and headers live at the repository root. There is no separate test directory.
 
 ## Build, Test, and Development Commands
 

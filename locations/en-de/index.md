@@ -16,7 +16,7 @@ Top-rated remote freelance training for German citizens. Master Linux, DevOps, V
 
 Enterprise-grade remote IT support for local businesses. We proactively manage your Linux, Cloud, VoIP, and AI infrastructure under strict SLA terms.
 
-[View Business Services →](/client-support)
+[View Business Services →](/project-support)
 
 ## Why German Citizens & Businesses Choose Us
 

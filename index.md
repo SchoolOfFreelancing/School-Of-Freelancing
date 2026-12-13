@@ -9,7 +9,7 @@ description: "Learn Linux, cloud, VoIP, and AI through live freelancer-led train
 
 Learn Linux, cloud, VoIP, and AI through live freelancer-led training, or hire expert technical support for your business worldwide.
 
-[Start Learning](/freelancing-training)[Get Support Now](/client-support)
+[Start Learning](/freelancing-training)[Get Support Now](/project-support)
 [![School Of Freelancing intro video](/assets/images/video-thumb.webp)
 ▶
 
@@ -76,7 +76,7 @@ TRAINING INVESTMENT**Starting at $799**Allocation: 30 Training Hours / 1 Month[V
 
 ![DigitalOcean 24/7 Tech Support](/assets/images/digitalocean.webp)
 
-### [DigitalOcean Cloud Support](/client-support/digitalocean-cloud-support)
+### [DigitalOcean Cloud Support](/project-support/digitalocean-cloud-support)
 
 DigitalOcean cloud support for Linux servers, AI workloads, Kubernetes, VPS networking, and production automation.
 
@@ -87,10 +87,10 @@ DigitalOcean cloud support for Linux servers, AI workloads, Kubernetes, VPS netw
 - Cost & Resource Optimization
 - Automated Backup & Monitoring
 - Production Ready App Deployment
-SUPPORT INVESTMENT**Starting at $499**SLA: 3-4 Business Days[View Support Details](/client-support/digitalocean-cloud-support)
-![Hummingbot Setup Support](/assets/images/blackhummingbot.webp)
+SUPPORT INVESTMENT**Starting at $499**SLA: 3-4 Business Days[View Support Details](/project-support/digitalocean-cloud-support)
+![Hummingbot Setup Support](/assets/images/blackhummingbot.svg)
 
-### [Hummingbot Setup Support](/client-support/hummingbot-installation-support)
+### [Hummingbot Setup Support](/project-support/hummingbot-installation-support)
 
 Can't get Hummingbot running? Get expert help fixing installation, dependency, API, and configuration bugs.
 
@@ -101,9 +101,9 @@ Can't get Hummingbot running? Get expert help fixing installation, dependency, A
 - Setup MCP, Client Gateway & Telegram Bot
 - API Integration, Strategy & Bug Fixing
 - Post-installation Hummingbot Support
-SUPPORT INVESTMENT**Starting at $999**SLA: 5-6 Business Days[View Support Details](/client-support/hummingbot-installation-support)
+SUPPORT INVESTMENT**Starting at $999**SLA: 5-6 Business Days[View Support Details](/project-support/hummingbot-installation-support)
 
-### [Voice AI Agent Setup Support](/client-support/voice-ai-agent-setup)
+### [Voice AI Agent Setup Support](/project-support/voice-ai-agent-setup)
 
 Total control over your voice agents. Build, deploy, and improve voice agents as fast as you ship.
 
@@ -114,5 +114,5 @@ Total control over your voice agents. Build, deploy, and improve voice agents as
 - Multi-Language & Dialect Support Setup
 - Advanced Function Calling Configurations
 - Detailed Analytics & Call Analytics Setup
-SUPPORT INVESTMENT**Starting at $569**SLA: 4-5 Business Days[View Support Details](/client-support/voice-ai-agent-setup)
-[View All Support →](/client-support)
+SUPPORT INVESTMENT**Starting at $569**SLA: 4-5 Business Days[View Support Details](/project-support/voice-ai-agent-setup)
+[View All Support →](/project-support)

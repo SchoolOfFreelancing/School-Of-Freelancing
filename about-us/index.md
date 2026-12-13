@@ -45,15 +45,15 @@ Karim (Masum) founded School Of Freelancing in 2015 to turn Linux and cloud expe
 
 #### Instructor Background
 
-As Captain, Karim designs and personally teaches every training in the School Of Freelancing curriculum, translating real client-support work into practical, job-ready training rather than theory alone.
+As Captain, Karim designs and personally teaches every training in the School Of Freelancing curriculum, translating real project-support work into practical, job-ready training rather than theory alone.
 
 #### Training Methodology
 
-Courses follow a learn-by-doing model: live sessions on real servers and APIs, project-based assignments mirroring actual freelance gigs, and direct mentorship until a student lands paid work. Content is continuously updated based on live client-support cases handled by the School.
+Courses follow a learn-by-doing model: live sessions on real servers and APIs, project-based assignments mirroring actual freelance gigs, and direct mentorship until a student lands paid work. Content is continuously updated based on live project-support cases handled by the School.
 
 #### Client-Support Experience
 
-Beyond training, Karim and the School Of Freelancing team directly support businesses with Linux server management, cloud migration, VoIP/SMS infrastructure, and AI automation — see [Client Support](/client-support) for active service areas.
+Beyond training, Karim and the School Of Freelancing team directly support businesses with Linux server management, cloud migration, VoIP/SMS infrastructure, and AI automation — see [Client Support](/project-support) for active service areas.
 
 #### Organization History
 

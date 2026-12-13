@@ -11,9 +11,7 @@
 //    caches.default read/write layer was removed: the Workers asset store is
 //    already edge-cached and free, so the extra Cache API round trips were
 //    pure overhead. Use a _headers file for asset cache policy.
-// 3. Redirect resolution now performs AT MOST ONE existence check per request.
-//    It used to chain up to three sequential 3s HEAD fetches (amp ->
-//    /index.html -> legacy) before the 8s asset fetch.
+// 3. URL normalization redirects are resolved locally without asset probes.
 // 4. /api/ai is restricted to SITE_HOST, so it is no longer reachable on
 //    *.workers.dev or on preview URLs (which bypass zone WAF and bot rules).
 // 5. /api/ai caps message count, per-message length and total payload size,
@@ -25,7 +23,7 @@
 //   - The MTA-STS host check now runs before the static fast path.
 //   - Vary: Accept is set on HTML responses, not only on markdown responses.
 //   - The AI race timer is cleared in a finally block.
-//   - /client-support is no longer written to a cache it is never read from.
+//   - /project-support is no longer written to a cache it is never read from.
 // ===========================================================================
 
 const SITE_HOST = "schooloffreelancing.com";
@@ -38,7 +36,6 @@ const AI_ALLOWED_HOSTS = new Set([SITE_HOST, "www." + SITE_HOST]);
 const AI_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 const AI_TIMEOUT_MS = 15000;
 const ASSET_TIMEOUT_MS = 8000;
-const REDIRECT_CHECK_TIMEOUT_MS = 3000;
 
 const MAX_MESSAGES = 8;
 const MAX_MESSAGE_CHARS = 2000;
@@ -56,88 +53,8 @@ const DISCOVERY_LINK_HEADER =
 
 const CONTENT_SIGNAL_HEADER = "search=yes, ai-input=yes, ai-train=yes";
 
-// ---------------------------------------------------------------------------
-// Legacy redirects (old URL -> current URL, all 301)
-// ---------------------------------------------------------------------------
-const SERVICE_MAP = {
-  "linux-server-services": "linux-server-support",
-  "ubuntu-linux-services": "ubuntu-linux-support",
-  "odysseus-ai-services": "odysseus-ai-setup",
-  "goautodial-voip-services": "goautodial-voip-setup",
-  "telnyx-sip-trunking-services": "telnyx-voip-setup",
-  "hummingbot-installation-services": "hummingbot-installation-support",
-  "digitalocean-cloud-services": "digitalocean-cloud-support",
-  "centos-linux-services": "centos-linux-support",
-  "claude-ai-platform-services": "claude-platform-support",
-  "fusionpbx-voip-services": "fusionpbx-voip-setup",
-  "github-services": "github-installation-support",
-  "gitlab-services": "gitlab-installation-support",
-  "jasmin-sms-gateway-services": "jasmin-sms-gateway-setup",
-  "local-ai-services": "localai-setup-support",
-  "openai-platform-services": "openai-platform-support",
-  "openclaw-ai-services": "openclaw-setup-support",
-  "telnyx-sms-api-services": "telnyx-sms-setup",
-  "twilio-sip-trunking-services": "twilio-voip-setup",
-  "twilio-sms-api-services": "twilio-sms-setup",
-  "vapi-platform-services": "voice-ai-agent-setup",
-  "zeroclaw-ai-services": "zeroclaw-setup-support",
-};
-
-const LOCATION_MAP = {
-  australia: "en-au",
-  austria: "en-at",
-  bangladesh: "en-bd",
-  belgium: "en-be",
-  denmark: "en-dk",
-  germany: "en-de",
-  iceland: "en-is",
-  israel: "en-il",
-  liechtenstein: "en-li",
-  norway: "en-no",
-  singapore: "en-sg",
-  sweden: "en-se",
-  us: "en-us",
-};
-
-const OLD_PAGES = {
-  "/training.html": "/freelancing-training",
-  "/linux.html": "/freelancing-training/linux-freelancing-training",
-  "/contact.html": "/contact-us",
-  "/support.html": "/client-support",
-  "/testimonials.html": "/resource-center/testimonials",
-  "/mentor.html": "/about-us",
-  "/sitemap.html": "/",
-  "/linux-ai-services": "/client-support",
-  "/resource-center/intro-video": "/#intro-video",
-};
-
-const LEGACY_REDIRECTS = {
-  "/resource-center/guides": "/resource-center",
-  "/resource-center/guides/ai-chatbot": "/resource-center/ai-chatbot",
-  "/resource-center/guides/automation": "/resource-center/automation",
-  "/resource-center/guides/docker-containerize": "/resource-center/docker-containerize",
-  "/resource-center/guides/linux-deployment": "/resource-center/linux-deployment",
-  "/resource-center/guides/voip-setup": "/resource-center/voip-setup",
-};
-
 function hasOwn(obj, key) {
   return Object.prototype.hasOwnProperty.call(obj, key);
-}
-
-function legacyTarget(url) {
-  const path = url.pathname.replace(/\/+$/, "") || "/";
-  if (hasOwn(OLD_PAGES, path)) {
-    return OLD_PAGES[path];
-  }
-  let m = path.match(/^\/(?:client-support|linux-ai-services)\/([^/]+)$/);
-  if (m && hasOwn(SERVICE_MAP, m[1])) {
-    return "/client-support/" + SERVICE_MAP[m[1]];
-  }
-  m = path.match(/^\/locations\/([^/]+)$/);
-  if (m && hasOwn(LOCATION_MAP, m[1])) {
-    return "/locations/" + LOCATION_MAP[m[1]];
-  }
-  return null;
 }
 
 // ---------------------------------------------------------------------------
@@ -172,13 +89,6 @@ const EXCLUDED_EXTENSIONS = new Set([
 
 function shouldConvert(url) {
   if (url.hostname !== SITE_HOST) {
-    return false;
-  }
-  if (
-    url.pathname === "/amp" ||
-    url.pathname.endsWith("/amp") ||
-    url.pathname.includes("/amp/")
-  ) {
     return false;
   }
   const excludedPaths = ["/.well-known", "/api", "/mcp", "/assets", "/cdn-cgi"];
@@ -482,7 +392,7 @@ function isEligibleHtmlPageUrl(url) {
   return (
     url.hostname === SITE_HOST &&
     !isDiscoveryPath(url.pathname) &&
-    url.pathname !== "/client-support" &&
+    url.pathname !== "/project-support" &&
     !url.pathname.startsWith("/mcp") &&
     !url.pathname.startsWith("/api/") &&
     !/\.[a-z0-9]+$/i.test(url.pathname)
@@ -544,7 +454,7 @@ function setClientCacheHeaders(response, url) {
       headers.set("Cache-Control", "public, max-age=60, must-revalidate");
     } else if (isStatic) {
       headers.set("Cache-Control", "public, max-age=2592000, immutable");
-    } else if (url.pathname === "/client-support") {
+    } else if (url.pathname === "/project-support") {
       headers.set("Cache-Control", "no-cache, max-age=0, must-revalidate");
     } else if (!/(?:^|,)\s*(?:private|no-store|no-cache|must-revalidate)\b/i.test(headers.get("Cache-Control") || "")) {
       headers.set("Cache-Control", "public, max-age=300, s-maxage=86400");
@@ -713,98 +623,22 @@ async function readRequestBodyWithinLimit(request, maxBytes) {
   return { tooLarge: false, bytes };
 }
 
-async function targetExists(url, target, env) {
-  try {
-    const probe = new Request(new URL(target, url.origin).href, {
-      method: "HEAD",
-    });
-    const res = await fetchAssetWithTimeout(
-      probe,
-      env,
-      REDIRECT_CHECK_TIMEOUT_MS
-    );
-    return res.status >= 200 && res.status < 400;
-  } catch (err) {
-    return false;
-  }
-}
+function resolveRedirect(url) {
+  const incomingPath = url.pathname;
+  const trimmedPath = incomingPath.replace(/\/+$/, "") || "/";
+  let cleanPath = trimmedPath;
 
-// FIX 3: at most ONE existence check per request.
-async function resolveRedirect(url, env) {
-  const cleanPath = url.pathname.replace(/\/+$/, "") || "/";
-
-  if (cleanPath === "/resource-center/intro-video") {
-    return "/";
+  if (/\/index\.html$/i.test(cleanPath)) {
+    cleanPath = cleanPath.replace(/\/index\.html$/i, "") || "/";
+  } else if (/\.html$/i.test(cleanPath) && cleanPath.toLowerCase() !== "/404.html") {
+    cleanPath = cleanPath.replace(/\.html$/i, "");
+  } else if (/\.[a-z0-9]+$/i.test(cleanPath)) {
+    // Static and discovery files keep their exact paths.
+    return null;
   }
 
-  if (cleanPath === "/amp" || cleanPath.endsWith("/amp")) {
-    const target = cleanPath === "/amp" ? "/" : cleanPath.slice(0, -4);
-    return (await targetExists(url, target, env)) ? target : null;
-  }
-
-  if (url.pathname.endsWith("/index.html")) {
-    const target = url.pathname.replace(/\/index\.html$/, "") || "/";
-    return (await targetExists(url, target, env)) ? target : null;
-  }
-
-  if (hasOwn(LEGACY_REDIRECTS, cleanPath)) {
-    const target = LEGACY_REDIRECTS[cleanPath];
-    return (await targetExists(url, target, env)) ? target : null;
-  }
-
-  const legacy = legacyTarget(url);
-  if (legacy) {
-    return (await targetExists(url, legacy, env)) ? legacy : null;
-  }
-
-  // Trailing-slash normalisation needs no existence check.
-  if (url.pathname !== "/" && url.pathname.endsWith("/")) {
-    return cleanPath;
-  }
-
-  return null;
-}
-
-async function fetchPageWithFallback(request, ctx, env) {
-  const isGet = request.method === "GET";
-  const parsedUrl = new URL(request.url);
-  let response = null;
-
-  try {
-    response = await fetchAssetWithTimeout(request, env);
-  } catch (err) {
-    response = null;
-  }
-
-  if (response && response.status < 500) {
-    if (isGet) {
-      // Preserve origin policy for the storage decision before changing any
-      // client-facing headers. Restrictive directives always disable storage.
-      const originCacheControl = response.headers.get("Cache-Control");
-      const originSetCookie = response.headers.has("Set-Cookie");
-      const originResponse = response.clone();
-      response = setClientCacheHeaders(response, parsedUrl);
-      const candidate = new Response(originResponse.body, {
-        status: originResponse.status,
-        statusText: originResponse.statusText,
-        headers: originResponse.headers,
-      });
-      if (!originSetCookie && isCacheSafeRequest(request) && shouldCachePage(parsedUrl) && isCacheableHtmlResponse(candidate, parsedUrl)) {
-        const ttl = parseMaxAge(originCacheControl);
-        if (ttl !== null) ctx.waitUntil(cachePut(request.url, response.clone(), ttl));
-      }
-    }
-    return response;
-  }
-
-  return new Response("Site temporarily unavailable. Please retry shortly.", {
-    status: 503,
-    headers: {
-      "Retry-After": "60",
-      "Cache-Control": "no-store",
-      "Content-Type": "text/plain; charset=utf-8",
-    },
-  });
+  cleanPath = cleanPath.replace(/\/+$/, "") || "/";
+  return cleanPath !== incomingPath ? cleanPath : null;
 }
 
 // ---------------------------------------------------------------------------
@@ -841,7 +675,7 @@ const SYSTEM_PROMPT = [
   "   - If their requested training is NOT listed below, politely state that we do not list that training on our website and ask them to contact us on WhatsApp (+8801748973769) or Telegram (@SchoolOfFreelancingTraining) for custom support.",
   "",
   '2. If the user clicks or asks about "Technical Support" without specifying which service, ask: "Which Technical support you need?"',
-  "   - If their requested support MATCHES one of our 24 services under https://schooloffreelancing.com/client-support below, reply with its specific details (flat-rate price, delivery SLA, key features, and https://schooloffreelancing.com/client-support).",
+  "   - If their requested support MATCHES one of our 24 services under https://schooloffreelancing.com/project-support below, reply with its specific details (flat-rate price, delivery SLA, key features, and https://schooloffreelancing.com/project-support).",
   "   - If their requested support is NOT listed below, politely state that it is not listed on our website and ask them to contact us on WhatsApp (+8801748973769) or Telegram (@SchoolOfFreelancingTraining) for custom support.",
   "",
   '3. Always speak as "we" and "our". Never recommend external websites (Udemy, Upwork, Fiverr, etc.). Answer concisely in the user\'s language (English or Bangla).',
@@ -869,7 +703,7 @@ const SYSTEM_PROMPT = [
   "- Jasmin SMS Gateway Freelancing Training: $349, 20h / 2 weeks (20 live sessions) - bulk SMS on Ubuntu and SMPP/HTTP APIs.",
   "- Bulk SMS Freelancing Training: $849, 20h / 2 weeks (20 live sessions) - CSV messaging automation and production SMS workflows.",
   "",
-  "ALL 24 TECHNICAL SUPPORT SERVICES (https://schooloffreelancing.com/client-support - flat-rate, fully tested):",
+  "ALL 24 TECHNICAL SUPPORT SERVICES (https://schooloffreelancing.com/project-support - flat-rate, fully tested):",
   "- DigitalOcean Cloud Support: $499 Flat Rate, 3-4 business days - 24/7 emergency response, maintenance, backups, and app deployment.",
   "- Hummingbot Installation Support: $999 Flat Rate, 5-6 business days - Tailscale, MCP, Client Gateway, Telegram bot, and strategy fixes.",
   "- Voice AI Agent Setup: $569 Flat Rate, 4-5 business days - Vapi, STT, LLM, TTS, telephony, and function calling.",
@@ -1234,9 +1068,9 @@ export default {
       }
     }
 
-    // 9. Redirects. FIX 3: one existence check at most.
+    // 9. Canonical URL redirects.
     if (isRead) {
-      const redirectTarget = await resolveRedirect(url, env);
+      const redirectTarget = resolveRedirect(url);
       if (redirectTarget !== null) {
         return new Response(null, {
           status: 301,

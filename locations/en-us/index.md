@@ -16,7 +16,7 @@ US Timezone-aligned freelancing training. Master Linux, DevOps, VoIP, and AI pla
 
 Remote enterprise client support for US businesses. Fast, secure Linux server setup, cloud engineering, VoIP integrations, and custom AI platform management.
 
-[View Business Services →](/client-support)
+[View Business Services →](/project-support)
 
 ## Why US Students & Businesses Choose Us
 

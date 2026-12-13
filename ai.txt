@@ -26,7 +26,7 @@ Contact: support@schooloffreelancing.com | +8801748973769 | https://wa.me/880174
 
 # --- Key pages ---
 Courses: https://schooloffreelancing.com/freelancing-training (21 programs; see llms.txt for direct links to every program)
-Services: https://schooloffreelancing.com/client-support (24 services; see llms.txt for direct links to every service)
+Services: https://schooloffreelancing.com/project-support (24 services; see llms.txt for direct links to every service)
 
 # --- Machine-readable context ---
 Llms-Txt: https://schooloffreelancing.com/llms.txt

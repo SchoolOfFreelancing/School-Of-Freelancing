@@ -107,7 +107,7 @@ A live, freelancer-led 4-week course (20 sessions, $111 one-time) where freelanc
 
 ### What do I need before I start, and do I need a GPU?
 
-You need an Ubuntu Linux server, any domain or subdomain, and verified Upwork, Freelancer or Guru profiles. No GPU is required: the course uses quantized GGUF models and teaches you to size them to your server. See the [Training Rules](/legal/training-rules). Need done-for-you deployment instead? Explore our [LocalAI Setup Support](/client-support/localai-setup-support) service.
+You need an Ubuntu Linux server, any domain or subdomain, and verified Upwork, Freelancer or Guru profiles. No GPU is required: the course uses quantized GGUF models and teaches you to size them to your server. See the [Training Rules](/legal/training-rules). Need done-for-you deployment instead? Explore our [LocalAI Setup Support](/project-support/localai-setup-support) service.
 
 ### How does the course help me prepare for freelance work?
 

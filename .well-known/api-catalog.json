@@ -6,9 +6,8 @@
     {
       "name": "Course API",
       "description": "Retrieve training course information.",
-      "base_url": "https://schooloffreelancing.com/api/",
+      "base_url": "https://schooloffreelancing.com/api",
       "specification": "https://schooloffreelancing.com/openapi.json",
-      "documentation": "https://schooloffreelancing.com/docs/api/",
       "authentication": "None"
     }
   ]

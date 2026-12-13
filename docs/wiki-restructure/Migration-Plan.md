@@ -29,7 +29,7 @@ The footer has three link groups:
 - Client Support: six featured service links plus View All Support.
 - Legal & Resources: FAQs, Locations, Refund Policy, Privacy Policy, Resource Center, Terms & Conditions and Credential Verification.
 
-The complete link-by-link map, including all 21 training detail pages, all 24 client-support detail pages, Resource Center children, legal pages and location directory, is maintained in [Website Navigation and Page Directory](Website-Navigation.md).
+The complete link-by-link map, including all 21 training detail pages, all 24 project-support detail pages, Resource Center children, legal pages and location directory, is maintained in [Website Navigation and Page Directory](Website-Navigation.md).
 
 The Wiki information architecture should mirror the website's two main offerings while keeping policies and technical prerequisites easy to find:
 - [Home](Home.md)

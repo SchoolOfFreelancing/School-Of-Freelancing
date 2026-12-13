@@ -14,7 +14,7 @@
   var controller = new AbortController();
   var options = { signal: controller.signal };
   var origin = "https://schooloffreelancing.com";
-  var directoryPaths = ["/freelancing-training", "/client-support"];
+  var directoryPaths = ["/freelancing-training", "/project-support"];
 
   function result(value) {
     return { content: [{ type: "text", text: typeof value === "string" ? value : JSON.stringify(value) }] };
@@ -60,7 +60,7 @@
     execute: async function () {
       return result({
         training: origin + "/freelancing-training",
-        clientSupport: origin + "/client-support",
+        clientSupport: origin + "/project-support",
         resources: origin + "/resource-center",
         locations: origin + "/locations",
         contact: origin + "/contact-us",

@@ -59,7 +59,7 @@ Hands-on experience deploying and configuring a live, production-grade OpenClaw 
 
 2
 
-Marketplace portfolio proving real deployment, troubleshooting, and client-support skills
+Marketplace portfolio proving real deployment, troubleshooting, and project-support skills
 
 3
 

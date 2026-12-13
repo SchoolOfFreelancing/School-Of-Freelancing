@@ -155,4 +155,4 @@ A modern engineering methodology uniting system operations and development throu
 >
 > — Karim (Masum), Founder & Lead Instructor, School Of Freelancing (Govt Verified ID: Verified via /legal/credential-verification)
 
-**Our Verdict:** Whether you are launching a remote technical career or securing 24/7 reliability for your production servers, School Of Freelancing bridges theoretical knowledge with real enterprise execution. Ready to begin? Explore our [training catalog](/freelancing-training) or schedule a consultation for [client support](/client-support) today.
+**Our Verdict:** Whether you are launching a remote technical career or securing 24/7 reliability for your production servers, School Of Freelancing bridges theoretical knowledge with real enterprise execution. Ready to begin? Explore our [training catalog](/freelancing-training) or schedule a consultation for [client support](/project-support) today.

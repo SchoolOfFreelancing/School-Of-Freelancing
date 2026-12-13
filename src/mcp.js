@@ -13,7 +13,7 @@ import { env } from "cloudflare:workers";
 import { z } from "zod";
 
 const ORIGIN = "https://schooloffreelancing.com";
-const DIRECTORY_PATHS = ["/freelancing-training", "/client-support"];
+const DIRECTORY_PATHS = ["/freelancing-training", "/project-support"];
 
 /* -------------------------------------------------------------------------- */
 /* helpers                                                                    */
@@ -124,7 +124,7 @@ function createServer() {
     async () =>
       textResult({
         training: `${ORIGIN}/freelancing-training`,
-        clientSupport: `${ORIGIN}/client-support`,
+        clientSupport: `${ORIGIN}/project-support`,
         resources: `${ORIGIN}/resource-center`,
         locations: `${ORIGIN}/locations`,
         contact: `${ORIGIN}/contact-us`,
