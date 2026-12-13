@@ -6,7 +6,7 @@ This repository is a static website for School Of Freelancing, served through Cl
 
 ## Build, Test, and Development Commands
 
-There is no package manifest or general build/test command. Use `npx wrangler dev` to run the site locally through its Worker configuration. Run `npx wrangler deploy` only when intentionally deploying. For AMP page changes, validate each affected page with `npx amphtml-validator path/to/amp/index.html`. Run `reuse lint` to check license and SPDX compliance; this is also used by CI.
+There is no package manifest or general build/test command. Use `npx wrangler dev` to run the site locally through its Worker configuration. Run `npx wrangler deploy` only when intentionally deploying. Run `reuse lint` to check license and SPDX compliance; this is also used by CI.
 
 ## Coding Style & Naming Conventions
 
@@ -14,7 +14,7 @@ Keep the existing static-site organization and conventions. Use lowercase, hyphe
 
 ## Testing Guidelines
 
-No automated unit-test framework or coverage target is configured. For content or page changes, inspect the rendered page locally and check internal links, metadata, and JSON-LD validity. For AMP changes, require a passing AMP validator result with no warnings or errors. Run `reuse lint` when adding or changing files to verify licensing.
+No automated unit-test framework or coverage target is configured. For content or page changes, inspect the rendered page locally and check internal links, metadata, and JSON-LD validity. Run `reuse lint` when adding or changing files to verify licensing.
 
 ## Commit & Pull Request Guidelines
 

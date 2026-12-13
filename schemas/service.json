@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://schooloffreelancing.com/schemas/service.json",
-  "title": "ClientSupportService",
-  "description": "School Of Freelancing client support service schema",
+  "title": "ProjectSupportService",
+  "description": "School Of Freelancing project support service schema",
   "type": "object",
   "properties": {
     "id": { "type": "string" },

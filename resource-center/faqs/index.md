@@ -63,7 +63,7 @@ systemctl status nginx --no-pager
 docker ps --format "table {{.ID}}	{{.Image}}	{{.Status}}"
 ```
 
-## 3. 24/7 Client Support & Payment FAQs
+## 3. 24/7 Project Support & Payment FAQs
 
 ### What technical support services do you provide for businesses? +
 
@@ -83,7 +83,7 @@ For critical outages, broken VoIP SIP trunks, crashed database clusters, or comp
 
 We serve clients across the US, UK, Canada, Australia, Europe, and Asia. All remote work is conducted using least-privilege SSH keys, audit-logged terminal sessions, and end-to-end encrypted messaging.
 
-### How long does it take to complete a client support project? +
+### How long does it take to complete a project support project? +
 
 **Direct Answer:** Most standard support tasks are completed within 2 to 24 hours, while complex infrastructure deployments take 2 to 5 business days.
 
@@ -155,4 +155,4 @@ A modern engineering methodology uniting system operations and development throu
 >
 > — Karim (Masum), Founder & Lead Instructor, School Of Freelancing (Govt Verified ID: Verified via /legal/credential-verification)
 
-**Our Verdict:** Whether you are launching a remote technical career or securing 24/7 reliability for your production servers, School Of Freelancing bridges theoretical knowledge with real enterprise execution. Ready to begin? Explore our [training catalog](/freelancing-training) or schedule a consultation for [client support](/project-support) today.
+**Our Verdict:** Whether you are launching a remote technical career or securing 24/7 reliability for your production servers, School Of Freelancing bridges theoretical knowledge with real enterprise execution. Ready to begin? Explore our [training catalog](/freelancing-training) or schedule a consultation for [project support](/project-support) today.

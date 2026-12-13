@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "School Of Freelancing API",
-    "description": "Public catalog and discovery API for School Of Freelancing training programs, client support services, and educational resources.",
+    "description": "Public catalog and discovery API for School Of Freelancing training programs, project support services, and educational resources.",
     "version": "1.0.0",
     "contact": {
       "name": "School Of Freelancing Support",
@@ -56,8 +56,8 @@
     },
     "/services": {
       "get": {
-        "summary": "List client support services",
-        "description": "Retrieve available client support and IT engineering services.",
+        "summary": "List project support services",
+        "description": "Retrieve available project support and IT engineering services.",
         "operationId": "listServices",
         "parameters": [
           {
@@ -72,7 +72,7 @@
         ],
         "responses": {
           "200": {
-            "description": "List of client support services",
+            "description": "List of project support services",
             "content": {
               "application/json": {
                 "schema": {

@@ -80,7 +80,7 @@ Production-grade habits for server hardening, routine maintenance, and workspace
 | 9 | System Intrusion Prevention | Configure Fail2ban rules, protect API routes, implement rate limiting |
 | 10 | Backups & System Monitoring | Set up automated database/file backups, configure log rotation and system monitoring |
 | 11 | Maintenance & Update Workflows | Execute safe application update routines, health check scripts, and rollbacks |
-| 12 | Client Support & Monitoring | Setup uptime monitoring alerts, build routine maintenance checklists for clients |
+| 12 | Project Support & Monitoring | Setup uptime monitoring alerts, build routine maintenance checklists for clients |
 | 13 | Portfolio Deployment | Publish a live public demo instance of Odysseus AI for client viewings |
 | 14 | Code Repository & Proof of Work | Structure and publish custom deployment scripts to a public GitHub repository |
 | 15 | Profile Optimization | Build high-converting profiles on Upwork, Guru, and Freelancer with optimized bios |

@@ -60,7 +60,7 @@
     execute: async function () {
       return result({
         training: origin + "/freelancing-training",
-        clientSupport: origin + "/project-support",
+        projectSupport: origin + "/project-support",
         resources: origin + "/resource-center",
         locations: origin + "/locations",
         contact: origin + "/contact-us",
@@ -73,12 +73,12 @@
 
   register({
     name: "find_site_pages",
-    description: "Find training courses, client support services, and other pages by keyword. Returns matching page titles and same-site URLs.",
+    description: "Find training courses, project support services, and other pages by keyword. Returns matching page titles and same-site URLs.",
     inputSchema: {
       type: "object",
       properties: {
         query: { type: "string", description: "Topic, technology, course, or service to find", minLength: 1 },
-        section: { type: "string", description: "Limit search to training courses, client support, or all site pages", enum: ["training", "support", "all"] },
+        section: { type: "string", description: "Limit search to training courses, project support, or all site pages", enum: ["training", "support", "all"] },
         limit: { type: "integer", description: "Maximum number of matches (1–20)", minimum: 1, maximum: 20, default: 10 }
       },
       required: ["query"],

@@ -12,9 +12,9 @@ US Timezone-aligned freelancing training. Master Linux, DevOps, VoIP, and AI pla
 
 [Explore Freelancing Programs →](/freelancing-training)
 
-### Client Support
+### Project Support
 
-Remote enterprise client support for US businesses. Fast, secure Linux server setup, cloud engineering, VoIP integrations, and custom AI platform management.
+Remote enterprise project support for US businesses. Fast, secure Linux server setup, cloud engineering, VoIP integrations, and custom AI platform management.
 
 [View Business Services →](/project-support)
 
@@ -26,7 +26,7 @@ Remote enterprise client support for US businesses. Fast, secure Linux server se
 
 ## Frequently Asked Questions
 
-Do you have a local office in the United States? +No. School Of Freelancing delivers all training and support remotely online — there is no local physical office anywhere, including the United States.What currency is training and support priced in for the United States? +Everything is priced and billed in USD regardless of your location, matching the prices shown on our training and support pages.Can training and client support be scheduled around time zones in the United States? +Yes. Training and client support sessions are scheduled flexibly to overlap natively with your local US business hours.How do I get started from the United States? +Message us directly on Telegram or WhatsApp to pick a training program or client support plan, and we'll confirm scheduling immediately.
+Do you have a local office in the United States? +No. School Of Freelancing delivers all training and support remotely online — there is no local physical office anywhere, including the United States.What currency is training and support priced in for the United States? +Everything is priced and billed in USD regardless of your location, matching the prices shown on our training and support pages.Can training and project support be scheduled around time zones in the United States? +Yes. Training and project support sessions are scheduled flexibly to overlap natively with your local US business hours.How do I get started from the United States? +Message us directly on Telegram or WhatsApp to pick a training program or project support plan, and we'll confirm scheduling immediately.
 
 ### Ready for a freelance career or secure tech support?
 

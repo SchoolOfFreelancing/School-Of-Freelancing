@@ -687,10 +687,6 @@ async function readRequestBodyWithinLimit(request, maxBytes) {
   return { tooLarge: false, bytes };
 }
 
-const SLUG_REDIRECTS = {
-  "/client-support": "/project-support",
-};
-
 function resolveRedirect(url) {
   const incomingPath = url.pathname;
   if (isGoogleTagGatewayPath(incomingPath)) return null;
@@ -707,8 +703,7 @@ function resolveRedirect(url) {
   }
 
   cleanPath = cleanPath.replace(/\/+$/, "") || "/";
-  const target = SLUG_REDIRECTS[cleanPath] || cleanPath;
-  return target !== incomingPath ? target : null;
+  return cleanPath !== incomingPath ? cleanPath : null;
 }
 
 // ---------------------------------------------------------------------------

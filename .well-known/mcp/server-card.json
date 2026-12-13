@@ -2,7 +2,7 @@
   "name": "School Of Freelancing MCP Server",
   "title": "School Of Freelancing MCP Server",
   "version": "1.0.0",
-  "description": "Tools for discovering training courses, client support services, and page links on schooloffreelancing.com.",
+  "description": "Tools for discovering training courses, project support services, and page links on schooloffreelancing.com.",
   "websiteUrl": "https://schooloffreelancing.com",
   "remotes": [
     {
@@ -22,7 +22,7 @@
     },
     {
       "name": "find_site_pages",
-      "description": "Find training courses, client support services, and other pages by keyword. Returns matching page titles and same-site URLs.",
+      "description": "Find training courses, project support services, and other pages by keyword. Returns matching page titles and same-site URLs.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -33,7 +33,7 @@
           },
           "section": {
             "type": "string",
-            "description": "Limit search to training courses, client support, or all site pages",
+            "description": "Limit search to training courses, project support, or all site pages",
             "enum": ["training", "support", "all"]
           },
           "limit": {

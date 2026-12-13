@@ -1,4 +1,4 @@
-# Client Support Services
+# Project Support Services
 
 School Of Freelancing provides remote technical implementation, installation, configuration, troubleshooting and infrastructure support for freelancers, startups and businesses.
 

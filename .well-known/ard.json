@@ -21,7 +21,7 @@
     {
       "identifier": "urn:air:schooloffreelancing.com:mcp:main",
       "displayName": "School Of Freelancing MCP Server",
-      "description": "Remote Streamable HTTP MCP server for discovering freelancing training courses, client support services, and page links.",
+      "description": "Remote Streamable HTTP MCP server for discovering freelancing training courses, project support services, and page links.",
       "type": "application/mcp+json",
       "url": "https://schooloffreelancing.com/mcp",
       "trustManifest": {
@@ -31,7 +31,7 @@
       },
       "representativeQueries": [
         "search freelancing training programs",
-        "find Linux or AI client support services",
+        "find Linux or AI project support services",
         "list main sections of School Of Freelancing",
         "get useful links from the current page"
       ]

@@ -5,13 +5,13 @@ Welcome to the documentation hub for **School Of Freelancing**.
 School Of Freelancing provides two distinct offerings:
 
 1. **Freelancing Training** — live, instructor-led, hands-on technical education.
-2. **Client Support** — professional remote technical services for freelancers, startups and businesses.
+2. **Project Support** — professional remote technical services for freelancers, startups and businesses.
 
 Founded in 2015. Founder and Lead Instructor: Karim (Masum).
 
 ## Website-aligned navigation
 
-The website's primary navigation links to Freelancing Training, Client Support, Testimonials, About Us and Contact Us. The inspected primary navigation has no dropdown menus. Footer groups and catalogue detail links are documented separately.
+The website's primary navigation links to Freelancing Training, Project Support, Testimonials, About Us and Contact Us. The inspected primary navigation has no dropdown menus. Footer groups and catalogue detail links are documented separately.
 
 - [Website Navigation and Page Directory](Website-Navigation) — primary menu, footer link groups, every training/service detail page, Resource Center, legal links and location directory.
 - [Official website home](https://schooloffreelancing.com/)
@@ -22,7 +22,7 @@ The website's primary navigation links to Freelancing Training, Client Support, 
 ## Main website offerings
 
 - [Freelancing Training catalogue](https://schooloffreelancing.com/freelancing-training) — [Wiki Training Programs index](Training-Programs), covering all 21 catalogue programs.
-- [Client Support catalogue](https://schooloffreelancing.com/project-support) — [Wiki Client Support Services index](Client-Support-Services), covering all 24 catalogue services.
+- [Project Support catalogue](https://schooloffreelancing.com/project-support) — [Wiki Project Support Services index](Project-Support-Services), covering all 24 catalogue services.
 
 ## Featured training documentation
 

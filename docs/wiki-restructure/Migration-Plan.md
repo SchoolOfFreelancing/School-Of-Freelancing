@@ -17,7 +17,7 @@
 The website homepage primary menu contains:
 - Home (logo)
 - Freelancing Training
-- Client Support
+- Project Support
 - Testimonials
 - About Us
 - Contact Us
@@ -26,7 +26,7 @@ The inspected primary navigation contains no dropdown submenu markup. Do not inv
 
 The footer has three link groups:
 - Freelancing Training: six featured program links plus View All Training.
-- Client Support: six featured service links plus View All Support.
+- Project Support: six featured service links plus View All Support.
 - Legal & Resources: FAQs, Locations, Refund Policy, Privacy Policy, Resource Center, Terms & Conditions and Credential Verification.
 
 The complete link-by-link map, including all 21 training detail pages, all 24 project-support detail pages, Resource Center children, legal pages and location directory, is maintained in [Website Navigation and Page Directory](Website-Navigation.md).
@@ -35,7 +35,7 @@ The Wiki information architecture should mirror the website's two main offerings
 - [Home](Home.md)
 - [Website Navigation](Website-Navigation.md)
 - [Training Programs](Training-Programs.md)
-- [Client Support Services](Client-Support-Services.md)
+- [Project Support Services](Project-Support-Services.md)
 - [Training Agreement and Student Policies](Training-Agreement-and-Policies.md)
 - [Linux Workstation Requirements](Linux-Workstation-Requirements.md)
 - Featured program guides for Linux, Hermes Agent and Telnyx SMS API

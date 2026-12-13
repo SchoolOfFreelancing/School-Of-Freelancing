@@ -1,4 +1,4 @@
-# AI Discovery — Linux and Cloud Client Support
+# AI Discovery — Linux and Cloud Project Support
 Canonical-URL: https://schooloffreelancing.com/project-support
 Markdown-Version: https://schooloffreelancing.com/project-support/index.md
 Entity: School Of Freelancing (Founded 2015 by Karim / Masum)

@@ -36,7 +36,7 @@ School Of Freelancing serves engineers, founders, and businesses in **Canada Fre
 
 ### Do you provide 24/7 remote Linux, AI, and VoIP support for clients in Canada Freelance Training and IT Services 🇨🇦?
 
-Yes. School Of Freelancing provides 24/7 remote enterprise infrastructure support across 23 fixed-price packages (starting at $166) for startups, agencies, and businesses in Canada Freelance Training and IT Services 🇨🇦 with fast timezone-aligned turnaround.
+Yes. School Of Freelancing provides 24/7 remote enterprise infrastructure support across 24 fixed-price packages (starting at $166) for startups, agencies, and businesses in Canada Freelance Training and IT Services 🇨🇦 with fast timezone-aligned turnaround.
 
 ### How do live 1-on-1 freelancing training sessions work for students in Canada Freelance Training and IT Services 🇨🇦?
 

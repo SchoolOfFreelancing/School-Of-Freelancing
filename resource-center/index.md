@@ -47,7 +47,7 @@ Step-by-step guide to automating business tasks with Python and cron: email, fil
 
 ### What resources and services are available in Resource Center?
 
-Resource Center provides structured access to School Of Freelancing's 21 live 1-on-1 technical courses, 23 fixed-price engineering services, and verified global compliance policies.
+Resource Center provides structured access to School Of Freelancing's 21 live 1-on-1 technical courses, 24 fixed-price engineering services, and verified global compliance policies.
 
 ### Are School Of Freelancing services available worldwide?
 

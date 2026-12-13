@@ -20,7 +20,7 @@ The homepage source `index.html` contains the following primary navigation links
 |---:|---|---|
 | 1 | Home (logo) | https://schooloffreelancing.com/ |
 | 2 | Freelancing Training | https://schooloffreelancing.com/freelancing-training |
-| 3 | Client Support | https://schooloffreelancing.com/project-support |
+| 3 | Project Support | https://schooloffreelancing.com/project-support |
 | 4 | Testimonials | https://schooloffreelancing.com/resource-center/testimonials |
 | 5 | About Us | https://schooloffreelancing.com/about-us |
 | 6 | Contact Us | https://schooloffreelancing.com/contact-us |
@@ -32,7 +32,7 @@ The homepage source `index.html` contains the following primary navigation links
 The homepage footer contains three groups:
 
 - **Freelancing Training:** Hermes Agent Training, FusionPBX VoIP Training, Telnyx SMS API Training, OpenAI Developer Training, Claude Developer Training, Twilio Developer Training and View All Training.
-- **Client Support:** Telnyx SIP Trunking, Odysseus AI Support, Linux Server Support, Ubuntu Linux Support, Voice AI Agent Setup, GOautodial VoIP Support and View All Support.
+- **Project Support:** Telnyx SIP Trunking, Odysseus AI Support, Linux Server Support, Ubuntu Linux Support, Voice AI Agent Setup, GOautodial VoIP Support and View All Support.
 - **Legal & Resources:** FAQs, Locations, Refund Policy, Privacy Policy, Resource Center, Terms & Conditions and Credential Verification.
 
 ## Catalogue coverage validation
@@ -40,7 +40,7 @@ The homepage footer contains three groups:
 | Website section | Detail pages in source catalogue / sitemap | Wiki document | Status |
 |---|---:|---|---|
 | Freelancing Training | 21 | [Training Programs](Training-Programs.md) | Complete; each row links to its website detail page |
-| Client Support | 24 | [Client Support Services](Client-Support-Services.md) | Complete after adding Custom Software Development Support; each service links to its detail page |
+| Project Support | 24 | [Project Support Services](Project-Support-Services.md) | Complete after adding Custom Software Development Support; each service links to its detail page |
 
 The homepage itself features only a subset of each catalogue. Do not mistake featured homepage cards or footer highlights for the full catalogue.
 
@@ -64,7 +64,7 @@ The Locations directory is linked from the footer. The sitemap contains regional
 ## Wiki content and policy alignment
 
 - [Training Programs](Training-Programs.md) lists all 21 programs and links each one to its exact detail URL.
-- [Client Support Services](Client-Support-Services.md) lists all 24 services and links each one to its exact detail URL.
+- [Project Support Services](Project-Support-Services.md) lists all 24 services and links each one to its exact detail URL.
 - [Training Agreement and Student Policies](Training-Agreement-and-Policies.md) is a replacement draft and must not be treated as effective legal terms until owner approval and publication.
 - [Linux Workstation Requirements](Linux-Workstation-Requirements.md) states the dedicated native Linux installation requirement.
 - [Home](Home.md) links to the Website Navigation page and no longer contains a broken relative FAQ link.

@@ -51,9 +51,9 @@ As Captain, Karim designs and personally teaches every training in the School Of
 
 Courses follow a learn-by-doing model: live sessions on real servers and APIs, project-based assignments mirroring actual freelance gigs, and direct mentorship until a student lands paid work. Content is continuously updated based on live project-support cases handled by the School.
 
-#### Client-Support Experience
+#### Project-Support Experience
 
-Beyond training, Karim and the School Of Freelancing team directly support businesses with Linux server management, cloud migration, VoIP/SMS infrastructure, and AI automation — see [Client Support](/project-support) for active service areas.
+Beyond training, Karim and the School Of Freelancing team directly support businesses with Linux server management, cloud migration, VoIP/SMS infrastructure, and AI automation — see [Project Support](/project-support) for active service areas.
 
 #### Organization History
 
@@ -65,9 +65,9 @@ Founded in 2015, School Of Freelancing has grown from individual mentorship into
 
 School Of Freelancing (SOF) was founded on Feb 2, 2015, and is led by Karim (Masum), a Bangladesh Government-Verified Freelancer ([Verify Official Credential](https://schooloffreelancing.com/legal/credential-verification)) specializing in Linux, VoIP, Docker, Cloud, and AI automation.
 
-### How many courses and client support services does School Of Freelancing offer?
+### How many courses and project support services does School Of Freelancing offer?
 
-School Of Freelancing offers 21 live 1-on-1 freelancing training courses and 23 fixed-price technical implementation services ($166–$599) serving clients across 20+ countries.
+School Of Freelancing offers 21 live 1-on-1 freelancing training courses and 24 fixed-price technical implementation services ($166–$599) serving clients across 20+ countries.
 
 ### What makes School Of Freelancing different from pre-recorded video platforms?
 

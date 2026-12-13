@@ -2,17 +2,17 @@
 
 # Legal Documents & Policies
 
-Legal information governing School Of Freelancing's Training and Client Support — including our Privacy Policy, Terms and Conditions, Refund Policy, Training Rules, and Credential Verification Support.
+Legal information governing School Of Freelancing's Training and Project Support — including our Privacy Policy, Terms and Conditions, Refund Policy, Training Rules, and Credential Verification Support.
 
 [## Legal
 
-An overview of School Of Freelancing's Privacy Policy, Terms and Conditions, Refund Policy, Training Rules, and Credential Verification Support — the legal terms governing our Training and Client Support.](/legal)[## Credential Verification
+An overview of School Of Freelancing's Privacy Policy, Terms and Conditions, Refund Policy, Training Rules, and Credential Verification Support — the legal terms governing our Training and Project Support.](/legal)[## Credential Verification
 
 Credential Verification Support is how School Of Freelancing confirms directly to a requesting organization that a named student completed our Training and holds the skills for a specific role, optionally including a formal recommendation.](/legal/credential-verification)[## Privacy Policy
 
 School Of Freelancing ("we," "us," "our") respects your privacy. This Privacy Policy explains how we collect, use, disclose, and protect information when you use our website, enroll in our trainings, or engage our tech support services.](/legal/privacy-policy)[## Refund Policy
 
-This Refund Policy explains when a refund is and isn't available for School Of Freelancing Training and Client Support.](/legal/refund-policy)[## Terms and Conditions
+This Refund Policy explains when a refund is and isn't available for School Of Freelancing Training and Project Support.](/legal/refund-policy)[## Terms and Conditions
 
 By accessing or using School Of Freelancing ("we," "us," "our," the "Platform") — including our website, Trainings, and Support — you ("you," "user," "client") agree to these Terms and Conditions. If you disagree, do not use the Platform.](/legal/terms-and-conditions)[## Training Rules
 
@@ -22,7 +22,7 @@ Training Rules ("Ground Rules") apply to everyone enrolled in School Of Freelanc
 
 ### What resources and services are available in Legal Documents & Policies?
 
-Legal Documents & Policies provides structured access to School Of Freelancing's 21 live 1-on-1 technical courses, 23 fixed-price engineering services, and verified global compliance policies.
+Legal Documents & Policies provides structured access to School Of Freelancing's 21 live 1-on-1 technical courses, 24 fixed-price engineering services, and verified global compliance policies.
 
 ### Are School Of Freelancing services available worldwide?
 

@@ -145,7 +145,7 @@ Every step in this production implementation guide follows upstream vendor stand
 
 ### What resources and services are available in How to Containerize a Legacy Web Application?
 
-How to Containerize a Legacy Web Application provides structured access to School Of Freelancing's 21 live 1-on-1 technical courses, 23 fixed-price engineering services, and verified global compliance policies.
+How to Containerize a Legacy Web Application provides structured access to School Of Freelancing's 21 live 1-on-1 technical courses, 24 fixed-price engineering services, and verified global compliance policies.
 
 ### Are School Of Freelancing services available worldwide?
 

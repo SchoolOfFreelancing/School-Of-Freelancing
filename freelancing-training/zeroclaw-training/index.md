@@ -80,7 +80,7 @@ Stronger habits for deploying, troubleshooting, and managing ZeroClaw projects
 | 9 | Production Hardening | Install Fail2ban intrusion protection, protect API endpoints, configure rate limits | |
 | 10 | Automated Backups & Logs | Create automated backup scripts, setup log rotation routines, system health monitoring | |
 | **Week 2** | 11 | Maintenance & Updates | Execute safe ZeroClaw update workflows, system health check automation |
-| 12 | Client Support & Alerts | Set up uptime monitoring services, build client-facing support routines | |
+| 12 | Project Support & Alerts | Set up uptime monitoring services, build client-facing support routines | |
 | 13 | Portfolio Live Deployment | Publish a live public demo instance of ZeroClaw to showcase to clients | |
 | 14 | GitHub Proof of Work | Build and publish custom deployment scripts to a clean GitHub repository | |
 | 15 | Marketplace Profile Setup | Create high-converting profiles on Upwork, Guru, and Freelancer.com | |

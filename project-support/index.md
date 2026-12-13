@@ -1,8 +1,8 @@
-# Linux and Cloud Client Support
+# Linux and Cloud Project Support
 
 Top-Rated Remote Tech Support for Your Business
 
-All ServicesLinuxDevOpsAIVoIPSMS![DigitalOcean Client Support](/assets/images/digitalocean.svg)
+All ServicesLinuxDevOpsAIVoIPSMS![DigitalOcean Project Support](/assets/images/digitalocean.svg)
 
 ## [DigitalOcean Cloud Support](/project-support/digitalocean-cloud-support)
 

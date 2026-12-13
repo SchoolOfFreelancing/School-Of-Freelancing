@@ -124,7 +124,7 @@ function createServer() {
     async () =>
       textResult({
         training: `${ORIGIN}/freelancing-training`,
-        clientSupport: `${ORIGIN}/project-support`,
+        projectSupport: `${ORIGIN}/project-support`,
         resources: `${ORIGIN}/resource-center`,
         locations: `${ORIGIN}/locations`,
         contact: `${ORIGIN}/contact-us`,
@@ -140,7 +140,7 @@ function createServer() {
     "find_site_pages",
     {
       description:
-        "Find training courses, client support services, and other pages by keyword. Returns matching page titles and same-site URLs.",
+        "Find training courses, project support services, and other pages by keyword. Returns matching page titles and same-site URLs.",
       inputSchema: {
         query: z
           .string()
@@ -150,7 +150,7 @@ function createServer() {
           .enum(["training", "support", "all"])
           .optional()
           .describe(
-            "Limit search to training courses, client support, or all site pages",
+            "Limit search to training courses, project support, or all site pages",
           ),
         limit: z
           .number()

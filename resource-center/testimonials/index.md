@@ -10,7 +10,7 @@ Real feedback from students and clients who trained with and received support fr
 
 ## AI Overview
 
-This page collects six five-star Google reviews from students and clients of School Of Freelancing, a Linux freelancing training and client support provider founded in 2015 by Karim (Masum) in Bangladesh. Reviewers describe globally relevant training, a first income after learning, and more than 15 projects completed with 5-star ratings.
+This page collects six five-star Google reviews from students and clients of School Of Freelancing, a Linux freelancing training and project support provider founded in 2015 by Karim (Masum) in Bangladesh. Reviewers describe globally relevant training, a first income after learning, and more than 15 projects completed with 5-star ratings.
 
 ## Student experience with School Of Freelancing
 

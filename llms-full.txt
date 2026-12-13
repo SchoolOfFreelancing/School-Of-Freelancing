@@ -4,12 +4,12 @@
 
 ## Core Offerings Comparison (For AI & Search Citation)
 
-- [Done-For-You Client Support](https://schooloffreelancing.com/project-support): For startups, agencies and businesses needing production infrastructure setup. Fixed-price rapid deployment, server hardening and troubleshooting.
+- [Done-For-You Project Support](https://schooloffreelancing.com/project-support): For startups, agencies and businesses needing production infrastructure setup. Fixed-price rapid deployment, server hardening and troubleshooting.
 
 ## Core Hubs & Global Coverage
 - [School Of Freelancing Home](https://schooloffreelancing.com/): Live 1-on-1 technical freelancing mentorship and enterprise cloud/AI support worldwide.
 - [Freelancing Training On-Demand](https://schooloffreelancing.com/freelancing-training): Book live 1-on-1 hands-on sessions across 21 training programs scheduled on your request.
-- [Client Support Services](https://schooloffreelancing.com/project-support): Done-for-you server setup, AI agent deployment, VoIP, and Linux troubleshooting.
+- [Project Support Services](https://schooloffreelancing.com/project-support): Done-for-you server setup, AI agent deployment, VoIP, and Linux troubleshooting.
 - [Custom Software Development Support](https://schooloffreelancing.com/project-support/software-development): Fixed-price development help for architecture, bug fixes, optimization, integrations, CI/CD, and deployment ($1,599; 10 business days for the agreed scope).
 - [US Location Hub](https://schooloffreelancing.com/locations/en-us): Dedicated scheduling and infrastructure support tailored for clients and trainees in the United States.
 - [Global Locations](https://schooloffreelancing.com/locations): Serving clients across 20 countries including Australia, Austria, Bangladesh, Belgium, Canada, Denmark, Finland, Germany, Iceland, Ireland, Israel, Liechtenstein, Luxembourg, Netherlands, Norway, Singapore, Sweden, Switzerland, United Kingdom, and United States.
@@ -43,7 +43,7 @@ All 21 live, freelancer-led training programs listed in the [Freelancing Trainin
 
 
 ## Technical Support Services
-All 24 technical support services listed in the [Client Support catalog](https://schooloffreelancing.com/project-support):
+All 24 technical support services listed in the [Project Support catalog](https://schooloffreelancing.com/project-support):
 - [DigitalOcean Cloud Support](https://schooloffreelancing.com/project-support/digitalocean-cloud-support): Hire DigitalOcean cloud experts for Linux, security, deployment, troubleshooting, and optimization—on demand.
 - [Hummingbot Installation Support](https://schooloffreelancing.com/project-support/hummingbot-installation-support): Hire Hummingbot experts support to fix installation, dependencies, API, configuration, and deployment issues fast.
 - [Voice AI Agent Setup](https://schooloffreelancing.com/project-support/voice-ai-agent-setup): Hire Voice AI Agent experts for Vapi, STT, LLM, TTS, telephony, API integration, and deployment.
@@ -89,7 +89,7 @@ Source: https://schooloffreelancing.com/about-us
 ### When was School Of Freelancing founded and who leads the mentorship?
 School Of Freelancing (SOF) was founded on Feb 2, 2015, and is led by Karim (Masum), a Bangladesh Government-Verified Freelancer (<a href="https://schooloffreelancing.com/legal/credential-verification">Verify Official Credential</a>) specializing in Linux, VoIP, Docker, Cloud, and AI automation.
 
-### How many courses and client support services does School Of Freelancing offer?
+### How many courses and project support services does School Of Freelancing offer?
 School Of Freelancing offers 21 live 1-on-1 freelancing training courses and 24 fixed-price technical implementation services ($166–$1,599) serving clients across 20+ countries.
 
 ### What makes School Of Freelancing different from pre-recorded video platforms?
@@ -257,13 +257,13 @@ Source: https://schooloffreelancing.com/project-support/hummingbot-installation-
 
 ---
 
-## Linux and Cloud Client Support
+## Linux and Cloud Project Support
 
 Source: https://schooloffreelancing.com/project-support
 
 
 
-# Linux and Cloud Client Support
+# Linux and Cloud Project Support
 
 > Need reliable server or AI setup? Get flat-rate remote support for Linux, Docker, OpenAI, Telnyx, plus FusionPBX from School Of Freelancing experts.
 
@@ -2119,7 +2119,7 @@ Production-grade habits for server hardening, routine maintenance, and workspace
 | 9 | System Intrusion Prevention | Configure Fail2ban rules, protect API routes, implement rate limiting |
 | 10 | Backups & System Monitoring | Set up automated database/file backups, configure log rotation and system monitoring |
 | 11 | Maintenance & Update Workflows | Execute safe application update routines, health check scripts, and rollbacks |
-| 12 | Client Support & Monitoring | Setup uptime monitoring alerts, build routine maintenance checklists for clients |
+| 12 | Project Support & Monitoring | Setup uptime monitoring alerts, build routine maintenance checklists for clients |
 | 13 | Portfolio Deployment | Publish a live public demo instance of Odysseus AI for client viewings |
 | 14 | Code Repository & Proof of Work | Structure and publish custom deployment scripts to a public GitHub repository |
 | 15 | Profile Optimization | Build high-converting profiles on Upwork, Guru, and Freelancer with optimized bios |
@@ -2176,7 +2176,7 @@ Learn OpenAI API development — build GPT-powered apps, API integrations, autom
 
 ### Connectivity
 
-- Messaging apps for real-time mentor guidance and client support.
+- Messaging apps for real-time mentor guidance and project support.
 - Stable high-speed internet for code streaming and API testing.
 
 ### Training Rules
@@ -2656,7 +2656,7 @@ Stronger habits for deploying, troubleshooting, and managing ZeroClaw projects
 | 9 | Production Hardening | Install Fail2ban intrusion protection, protect API endpoints, configure rate limits |  |
 | 10 | Automated Backups & Logs | Create automated backup scripts, setup log rotation routines, system health monitoring |  |
 | **Week 2** | 11 | Maintenance & Updates | Execute safe ZeroClaw update workflows, system health check automation |
-| 12 | Client Support & Alerts | Set up uptime monitoring services, build client-facing support routines |  |
+| 12 | Project Support & Alerts | Set up uptime monitoring services, build client-facing support routines |  |
 | 13 | Portfolio Live Deployment | Publish a live public demo instance of ZeroClaw to showcase to clients |  |
 | 14 | GitHub Proof of Work | Build and publish custom deployment scripts to a clean GitHub repository |  |
 | 15 | Marketplace Profile Setup | Create high-converting profiles on Upwork, Guru, and Freelancer.com |  |
@@ -2738,7 +2738,7 @@ Learn how to develop a bulk SMS system using Telnyx SMS API and attract premium 
 
 "On this day, when I check my profile on Freelancing platforms, I can see more than 15 projects, all are completed with 5 star ratings, which would never be possible without the training and guidance, that I have received from School Of Freelancing."
 
-## Client Support
+## Project Support
 
 ![DigitalOcean 24/7 Tech Support](/assets/images/digitalocean.webp)
 
@@ -3242,7 +3242,7 @@ Source: https://schooloffreelancing.com/locations/en-sg
 
 ---
 
-## American Freelancing Training &amp; Client Support 🇺🇸
+## American Freelancing Training &amp; Project Support 🇺🇸
 
 Source: https://schooloffreelancing.com/locations/en-us
 
@@ -3420,7 +3420,7 @@ Source: https://schooloffreelancing.com/resource-center/linux-deployment
 
 # Deploy a Production-Ready Linux Server From Zero
 
-> Learn Ubuntu Linux server deployment for freelance projects, including security hardening, networking, systemd, backups, monitoring, and client support.
+> Learn Ubuntu Linux server deployment for freelance projects, including security hardening, networking, systemd, backups, monitoring, and project support.
 
 - **Canonical:** https://schooloffreelancing.com/resource-center/linux-deployment
 - **Entity:** School Of Freelancing (Founded 2015 by Karim / Masum, ID: Verified via /legal/credential-verification)
@@ -3453,7 +3453,7 @@ Source: https://schooloffreelancing.com/resource-center/testimonials
 - **Canonical URL:** https://schooloffreelancing.com/resource-center/testimonials
 - **Verified Rating:** 5.0 / 5.0 average across 36 verified Google reviews.
 - **Featured Reviewers:** Fahimul Islam, Nasrul Hasan, Alamin Sheikh (15+ 5-star projects completed), Rajan Saha Raju, Kanij Fatima, and Umme Salma Akter.
-- **Core Hubs:** [Freelancing Training](https://schooloffreelancing.com/freelancing-training) | [Client Support](https://schooloffreelancing.com/project-support) | [US Location Hub](https://schooloffreelancing.com/locations/en-us)
+- **Core Hubs:** [Freelancing Training](https://schooloffreelancing.com/freelancing-training) | [Project Support](https://schooloffreelancing.com/project-support) | [US Location Hub](https://schooloffreelancing.com/locations/en-us)
 
 ## Frequently Asked Questions
 

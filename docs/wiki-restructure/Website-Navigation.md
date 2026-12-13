@@ -14,7 +14,7 @@ The homepage source contains these primary navigation links. There are **no drop
 |---:|---|---|
 | 1 | Home (logo) | https://schooloffreelancing.com/ |
 | 2 | Freelancing Training | https://schooloffreelancing.com/freelancing-training |
-| 3 | Client Support | https://schooloffreelancing.com/project-support |
+| 3 | Project Support | https://schooloffreelancing.com/project-support |
 | 4 | Testimonials | https://schooloffreelancing.com/resource-center/testimonials |
 | 5 | About Us | https://schooloffreelancing.com/about-us |
 | 6 | Contact Us | https://schooloffreelancing.com/contact-us |
@@ -63,7 +63,7 @@ The full catalogue currently contains **21 training program detail pages**:
 
 See [Training Programs](Training-Programs.md) for the Wiki's categorized catalogue.
 
-### Client Support
+### Project Support
 
 The homepage footer highlights these services:
 
@@ -104,7 +104,7 @@ The full catalogue currently contains **24 project-support service detail pages*
 | 23 | Jasmin SMS Gateway Setup | https://schooloffreelancing.com/project-support/jasmin-sms-gateway-setup |
 | 24 | Custom Software Development Support | https://schooloffreelancing.com/project-support/software-development |
 
-See [Client Support Services](Client-Support-Services.md) for the Wiki's service descriptions and ordering guidance.
+See [Project Support Services](Project-Support-Services.md) for the Wiki's service descriptions and ordering guidance.
 
 ### Legal & Resources
 

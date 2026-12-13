@@ -24,7 +24,7 @@ license: gpl-3.0
 - Delivery model: online-only, live 1-on-1 screen-sharing on cloud servers
 - Rating: 5.0 / 5.0 across 36 Google reviews (https://schooloffreelancing.com/resource-center/testimonials)
 - Training catalog: 21 live 1-on-1 courses
-- Client support catalog: 23 fixed-price services. Each service page states its own price and SLA; prices and SLAs differ by service.
+- Project support catalog: 24 fixed-price services. Each service page states its own price and SLA; prices and SLAs differ by service.
 - Support desk: 24/7 (Monday to Sunday)
 - Contact email: support@schooloffreelancing.com
 - WhatsApp: +8801748973769
@@ -33,7 +33,7 @@ license: gpl-3.0
 
 - [Homepage](https://schooloffreelancing.com/)
 - [All Freelancing Training Courses (21)](https://schooloffreelancing.com/freelancing-training)
-- [All Client Support Services (23)](https://schooloffreelancing.com/project-support)
+- [All Project Support Services (24)](https://schooloffreelancing.com/project-support)
 - [Country Hubs (20)](https://schooloffreelancing.com/locations)
 - [Resource Center (9)](https://schooloffreelancing.com/resource-center)
 - [About Us](https://schooloffreelancing.com/about-us)
@@ -66,7 +66,7 @@ All courses are live 1-on-1 on real Linux cloud servers.
 - [Ubuntu Linux Freelancing Training](https://schooloffreelancing.com/freelancing-training/ubuntu-linux-training)
 - [ZeroClaw Freelancing Training](https://schooloffreelancing.com/freelancing-training/zeroclaw-training)
 
-## Fixed-Price Client Support Services
+## Fixed-Price Project Support Services
 
 - [CentOS Linux Support](https://schooloffreelancing.com/project-support/centos-linux-support)
 - [Claude Platform](https://schooloffreelancing.com/project-support/claude-platform-support)

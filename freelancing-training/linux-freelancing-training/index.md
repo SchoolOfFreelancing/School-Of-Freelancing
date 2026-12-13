@@ -38,7 +38,7 @@ A strong project portfolio proving your deployment and system administration ski
 
 3
 
-Professional habits for server troubleshooting, routine maintenance, and client support.
+Professional habits for server troubleshooting, routine maintenance, and project support.
 
 ## Training Modules
 

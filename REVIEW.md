@@ -13,7 +13,7 @@ Use this checklist when reviewing changes to the School Of Freelancing website.
 ## Content and Site Integrity
 
 - Check that statements about pricing, service-level agreements, contact details, and credentials match their canonical pages.
-- For page edits, confirm that canonical HTML, Markdown mirrors, AMP pages, and structured data stay consistent where affected.
+- For page edits, confirm that canonical HTML, Markdown mirrors, and structured data stay consistent where affected.
 - Check internal links, page metadata, and JSON-LD for accuracy and validity.
 - Keep sitemap and machine-readable discovery files in sync when canonical pages or their content change.
 - Confirm that new URLs and page directories follow the existing lowercase, hyphen-separated naming convention.
