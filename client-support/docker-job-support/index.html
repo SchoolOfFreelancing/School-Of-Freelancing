@@ -157,12 +157,13 @@
 
   }
   .footer {
-  background: rgba(0, 9, 60, 0.55);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  padding-top: 56px;
-  border-top: none !important;
-  font-family: var(--mono);
+  margin-top: 70px;
+  background: rgba(2, 5, 25, 0.7);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  padding: 60px 0 30px;
+  border-top: 1px solid var(--line) !important;
+  font-family: var(--body);
   }
   .footer p, .footer a, .footer li, .footer address, .footer cite, .footer strong {
   font-family: var(--mono);
@@ -177,7 +178,7 @@
   .footer-bottom,
   .footer-bottom::after,
   .footer-bottom::before {
-  border: none !important;
+  border-top: 1px solid var(--line) !important;
   box-shadow: none !important;
   background-image: none !important;
   }
@@ -276,7 +277,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/glass.css?v=20261212a">
+  <link rel="stylesheet" href="/assets/css/glass.css?v=20261213a">
   <script>
   document.documentElement.classList.add("js")
   </script>
@@ -295,10 +296,7 @@
   </div>
   <nav aria-label="Main navigation" class="navbar">
     <div class="nav-container">
-      <a aria-label="High-Income Technical Freelancing Training &amp; Linux IT Service | School Of Freelancing" class="nav-logo" href="/">
-      <div aria-hidden="true" class="logo-icon">
-        ⌂
-      </div><span>SCHOOL OF FREELANCING</span></a>
+      <a href="/" class="logo" aria-label="School Of Freelancing Home" style="display:flex;align-items:center;gap:10px;color:#fff"><b aria-hidden="true" style="width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,#0024ed,#4d6bff);box-shadow:0 0 20px rgba(77,107,255,.6);flex:0 0 auto"><svg viewBox="0 0 24 24" width="23" height="23" focusable="false" aria-hidden="true" style="fill:#fff"><path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"></path></svg></b><span>School Of Freelancing</span></a>
       <ul class="nav-links links" id="nav-links">
         <li>
           <a href="/freelancing-training">Freelancing Training</a>

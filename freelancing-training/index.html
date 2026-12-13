@@ -265,7 +265,38 @@
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js [data-r]{opacity:1;transform:none}}
   </style>
   <link rel="stylesheet" href="/assets/css/accessibility.css?v=20261212a">
-</head>
+
+  <style id="training-shared-design">
+  :root{--bg:#050a24;--bg2:#0a1236;--card:#0d1745;--line:#1b2a6b;--text:#e8ecff;--muted:#9aa6d6;--accent:#2f7bff;--accent2:#5ab0ff;--ok:#35d49a;--radius:16px}
+  body{background:#050a24;color:#e8ecff;font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  body>nav.navbar{position:sticky;top:0;z-index:20;background:rgba(5,10,36,.88);backdrop-filter:blur(12px);border-bottom:1px solid #1b2a6b}
+  main .page-hero{padding:56px 0 36px!important;background:radial-gradient(900px 400px at 20% -10%,rgba(47,123,255,.25),transparent 60%);border-bottom:1px solid rgba(255,255,255,.08)}
+  main .page-hero .detail-wrap{max-width:1120px;width:min(1120px,92%);padding:0 20px 12px}
+  main .page-hero h1{font-size:clamp(2rem,5vw,3.4rem)!important;line-height:1.1;margin:0 0 10px!important;font-weight:800}
+  main .page-hero .lead-line{font-size:1.2rem;color:#5ab0ff;font-weight:600}
+  main .detail-wrap{max-width:1120px}
+  main .section{padding:36px 0}
+  main .card,main article.card,main .feature-card,main .road-card,main .week-box,main .requirement-card{background:linear-gradient(180deg,rgba(13,23,69,.92),rgba(10,18,54,.92));border:1px solid #1b2a6b;border-radius:16px;color:#e8ecff;box-shadow:0 16px 44px rgba(0,0,0,.18)}
+  main h2,main h3{color:#e8ecff}
+  main p,main li,main td{color:inherit}
+  main .spec-table{border-color:#1b2a6b;background:rgba(13,23,69,.72);color:#e8ecff}
+  main .faq-acc,main details.faq{background:rgba(13,23,69,.68);border:1px solid #1b2a6b;border-radius:12px;margin:10px 0;padding:14px 18px}
+  main .payment-box,main .final,main .cta-banner{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(135deg,#0e2570,#0a1236);border:1px solid #1b2a6b;border-radius:22px;color:#e8ecff}
+  main .payment-box::before,main .final::before,main .cta-banner::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse 80% 80% at 50% 30%,#000,transparent 100%);mask-image:radial-gradient(ellipse 80% 80% at 50% 30%,#000,transparent 100%)}
+  main .payment-box>*,main .final>*,main .cta-banner>*{position:relative;z-index:1}
+  footer{margin-top:70px;border-top:1px solid #1b2a6b;background:rgba(2,5,25,.7);padding:60px 0 30px;color:#e8ecff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  footer .wrap{max-width:1200px;width:92%;margin:0 auto;padding:0}
+  .fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+  .fg p{color:#9aa6d6;font-size:.9rem;margin-bottom:14px}
+  .fg h3{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:.85rem;letter-spacing:.1em;margin:0 0 16px;color:#fff}
+  .fg ul{list-style:none;margin:0;padding:0}.fg li{margin-bottom:9px}.fg li a{color:#9aa6d6;font-size:.9rem;transition:.2s}.fg li a:hover{color:#fff;padding-left:4px}
+  footer .logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800}footer .logo b{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,#0024ed,#4d6bff);box-shadow:0 0 20px rgba(77,107,255,.6);flex:none}footer .logo svg{width:20px;height:20px;fill:#fff;display:block}
+  .soc{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}.soc a{padding:7px 13px;border-radius:999px;border:1px solid #1b2a6b;font-size:.8rem;color:#9aa6d6;transition:.2s}.soc a:hover{color:#fff;border-color:#5ab0ff}
+  .copy{margin-top:40px;padding-top:22px;border-top:1px solid #1b2a6b;color:#9aa6d6;font-size:.85rem}
+  @media(max-width:900px){.fg{grid-template-columns:1fr 1fr;gap:28px}}
+  @media(max-width:600px){.fg{grid-template-columns:1fr;gap:24px}footer{margin-top:48px;padding:46px 0 26px}main .detail-wrap{width:calc(100% - 32px)}main .payment-box,main .final{padding:32px 18px}}
+  </style>
+  </head>
 <body>
   <a class="skip" href="#main">Skip to main content</a>
   <div class="bg" aria-hidden="true">
@@ -275,8 +306,7 @@
   </div>
   <nav class="nav" aria-label="Main navigation">
     <div class="bar">
-      <a href="/" class="logo" aria-label="School Of Freelancing Home"><b><svg viewbox="0 0 24 24" aria-hidden="true">
-      <path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"></path></svg></b>School Of Freelancing</a>
+      <a href="/" class="logo" aria-label="School Of Freelancing Home" style="display:flex;align-items:center;gap:10px;color:#fff"><b aria-hidden="true" style="width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,#0024ed,#4d6bff);box-shadow:0 0 20px rgba(77,107,255,.6);flex:0 0 auto"><svg viewBox="0 0 24 24" width="23" height="23" focusable="false" aria-hidden="true" style="fill:#fff"><path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"></path></svg></b><span>School Of Freelancing</span></a>
       <ul class="links" id="links">
         <li>
           <a href="/freelancing-training" aria-current="page">Freelancing Training</a>
@@ -680,19 +710,19 @@
       </div>
     </section>
   </main>
-  <footer>
+    <footer>
     <div class="wrap">
       <div class="fg">
         <div>
-          <a href="/" class="logo"><b><svg viewbox="0 0 24 24" aria-hidden="true">
+          <a href="/" class="logo"><b><svg viewbox="0 0 24 24">
           <path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"></path></svg></b>School Of Freelancing</a>
-          <p style="margin-top:16px">AI-driven Linux training for freelancers and elite professional support for businesses. Founded in <time datetime="2015-02-02">2015</time> by <strong><a href="https://www.linkedin.com/in/anythinglinux/" target="_blank" rel="author noopener noreferrer">Karim (Masum)</a></strong>, Government-Verified Freelancer (Bangladesh, ID: F126196700864).</p>
-          <address class="soc" aria-label="Follow us">
-            <a href="https://github.com/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer">GitHub</a> <a href="https://www.youtube.com/@SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer">YouTube</a> <a href="https://www.linkedin.com/company/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer">LinkedIn</a> <a href="https://www.facebook.com/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer">Facebook</a> <a href="https://wa.me/8801748973769" target="_blank" rel="noopener noreferrer">WhatsApp</a> <a href="https://t.me/SchoolOfFreelancingTraining" target="_blank" rel="me noopener noreferrer">Telegram</a> <a href="https://x.com/SchoolOfFreelan" target="_blank" rel="me noopener noreferrer">X</a> <a href="https://www.pinterest.com/schooloffreelancing/" target="_blank" rel="me noopener noreferrer">Pinterest</a> <a href="https://gitlab.com/AnythingLinux/school-of-freelancing" target="_blank" rel="me noopener noreferrer">GitLab</a>
-          </address>
+          <p style="margin-top:16px">AI-driven Linux training for freelancers and elite professional support for businesses. Founded in <time datetime="2015-02-02">2015</time> by <strong><a href="https://www.linkedin.com/in/anythinglinux/" target="_blank" rel="author noopener noreferrer nofollow">Karim (Masum)</a></strong>, Government-Verified Freelancer (Bangladesh, ID: F126196700864).</p>
+          <div class="soc">
+            <a href="https://github.com/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer nofollow">GitHub</a> <a href="https://www.youtube.com/@SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer nofollow">YouTube</a> <a href="https://www.linkedin.com/company/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer nofollow">LinkedIn</a> <a href="https://www.facebook.com/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer nofollow">Facebook</a> <a href="https://wa.me/8801748973769" target="_blank" rel="noopener noreferrer nofollow">WhatsApp</a> <a href="https://t.me/SchoolOfFreelancingTraining" target="_blank" rel="me noopener noreferrer nofollow">Telegram</a> <a href="https://x.com/SchoolOfFreelan" target="_blank" rel="me noopener noreferrer nofollow">X</a> <a href="https://www.pinterest.com/schooloffreelancing/" target="_blank" rel="me noopener noreferrer nofollow">Pinterest</a> <a href="https://gitlab.com/AnythingLinux/school-of-freelancing" target="_blank" rel="me noopener noreferrer nofollow">GitLab</a>
+          </div>
         </div>
         <nav aria-label="Footer: Freelancing Training">
-          <h2>FREELANCING TRAINING</h2>
+          <h3>FREELANCING TRAINING</h3>
           <ul>
             <li>
               <a href="/freelancing-training/hermes-agent-training">Hermes Agent Training</a>
@@ -718,7 +748,7 @@
           </ul>
         </nav>
         <nav aria-label="Footer: Client Support">
-          <h2>CLIENT SUPPORT</h2>
+          <h3>CLIENT SUPPORT</h3>
           <ul>
             <li>
               <a href="/client-support/telnyx-voip-setup">Telnyx SIP Trunking</a>
@@ -744,7 +774,7 @@
           </ul>
         </nav>
         <nav aria-label="Footer: Legal and Resources">
-          <h2>LEGAL & RESOURCES</h2>
+          <h3>LEGAL & RESOURCES</h3>
           <ul>
             <li>
               <a href="/resource-center/faqs">FAQs</a>
