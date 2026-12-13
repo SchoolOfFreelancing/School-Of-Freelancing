@@ -583,6 +583,63 @@ async function fetchAssetWithTimeout(
   }
 }
 
+async function fetchPageWithFallback(request, ctx, env) {
+  const url = new URL(request.url);
+  let assetResponse;
+
+  try {
+    assetResponse = await fetchAssetWithTimeout(request, env);
+  } catch (error) {
+    const cachedResponse = await cacheGet(request.url);
+    if (cachedResponse) {
+      const headers = new Headers(cachedResponse.headers);
+      headers.set("Warning", '110 - "Response is stale"');
+      headers.set("X-Worker-Fallback", "stale-cache");
+      return new Response(request.method === "HEAD" ? null : cachedResponse.body, {
+        status: cachedResponse.status,
+        statusText: cachedResponse.statusText,
+        headers,
+      });
+    }
+
+    return new Response("Page temporarily unavailable", {
+      status: 503,
+      headers: {
+        "Cache-Control": "no-store",
+        "Content-Type": "text/plain; charset=utf-8",
+        "Retry-After": "10",
+      },
+    });
+  }
+
+  if (assetResponse.status >= 500) {
+    const cachedResponse = await cacheGet(request.url);
+    if (cachedResponse) {
+      const headers = new Headers(cachedResponse.headers);
+      headers.set("Warning", '110 - "Response is stale"');
+      headers.set("X-Worker-Fallback", "stale-cache");
+      return new Response(request.method === "HEAD" ? null : cachedResponse.body, {
+        status: cachedResponse.status,
+        statusText: cachedResponse.statusText,
+        headers,
+      });
+    }
+  }
+
+  const response = setClientCacheHeaders(assetResponse, url);
+  const ttlSeconds = parseMaxAge(response.headers.get("Cache-Control"));
+  if (
+    request.method === "GET" &&
+    isCacheSafeRequest(request) &&
+    ttlSeconds !== null &&
+    isCacheableHtmlResponse(response, url)
+  ) {
+    ctx.waitUntil(cachePut(request.url, response.clone(), ttlSeconds));
+  }
+
+  return response;
+}
+
 async function readRequestBodyWithinLimit(request, maxBytes) {
   const body = request.body;
   const contentLength = request.headers.get("Content-Length");
