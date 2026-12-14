@@ -1,0 +1,32 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+/* Faint 64px grid overlay for site CTA panels. */
+.final,
+.cta-banner,
+.payment-box {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.final::before,
+.cta-banner::before,
+.payment-box::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, .045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, .045) 1px, transparent 1px);
+  background-size: 64px 64px;
+  -webkit-mask-image: radial-gradient(ellipse 80% 80% at 50% 30%, #000, transparent 100%);
+  mask-image: radial-gradient(ellipse 80% 80% at 50% 30%, #000, transparent 100%);
+}
+
+.final > *,
+.cta-banner > *,
+.payment-box > * {
+  position: relative;
+  z-index: 1;
+}
