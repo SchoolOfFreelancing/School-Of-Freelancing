@@ -463,7 +463,10 @@ function setClientCacheHeaders(response, url) {
       headers.set("Cache-Control", "public, max-age=2592000, immutable");
     } else if (url.pathname === "/project-support") {
       headers.set("Cache-Control", "no-cache, max-age=0, must-revalidate");
-    } else if (!/(?:^|,)\s*(?:private|no-store|no-cache|must-revalidate)\b/i.test(headers.get("Cache-Control") || "")) {
+    } else if (
+      !/(?:^|,)\s*(?:private|no-store|no-cache|must-revalidate)\b/i.test(headers.get("Cache-Control") || "") &&
+      parseMaxAge(headers.get("Cache-Control")) !== null
+    ) {
       headers.set("Cache-Control", "public, max-age=300, s-maxage=86400");
     }
   } else {
@@ -609,12 +612,12 @@ async function fetchPageWithFallback(request, ctx, env) {
       });
     }
 
-    return new Response("Page temporarily unavailable", {
+    return new Response("Site temporarily unavailable. Please retry shortly.", {
       status: 503,
       headers: {
         "Cache-Control": "no-store",
         "Content-Type": "text/plain; charset=utf-8",
-        "Retry-After": "10",
+        "Retry-After": "60",
       },
     });
   }
@@ -631,15 +634,24 @@ async function fetchPageWithFallback(request, ctx, env) {
         headers,
       });
     }
+
+    return new Response("Site temporarily unavailable. Please retry shortly.", {
+      status: 503,
+      headers: {
+        "Cache-Control": "no-store",
+        "Content-Type": "text/plain; charset=utf-8",
+        "Retry-After": "60",
+      },
+    });
   }
 
   const response = setClientCacheHeaders(assetResponse, url);
-  const ttlSeconds = parseMaxAge(response.headers.get("Cache-Control"));
+  const ttlSeconds = parseMaxAge(assetResponse.headers.get("Cache-Control"));
   if (
     request.method === "GET" &&
     isCacheSafeRequest(request) &&
     ttlSeconds !== null &&
-    isCacheableHtmlResponse(response, url)
+    isCacheableHtmlResponse(assetResponse, url)
   ) {
     ctx.waitUntil(cachePut(request.url, response.clone(), ttlSeconds));
   }
