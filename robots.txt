@@ -91,6 +91,12 @@ Disallow: /
 
 Sitemap: https://schooloffreelancing.com/sitemap.xml
 
+# AI discovery documents
+# AI discovery: https://schooloffreelancing.com/ai.txt
+# LLM index: https://schooloffreelancing.com/llms.txt
+# Compact index: https://schooloffreelancing.com/llms-small.txt
+# Full corpus: https://schooloffreelancing.com/llms-full.txt
+
 # AI and LLM discovery documents
 # llms.txt:          https://schooloffreelancing.com/llms.txt
 # llms-small.txt:    https://schooloffreelancing.com/llms-small.txt

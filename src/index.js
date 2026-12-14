@@ -1107,7 +1107,9 @@ export default {
         headers.set("Content-Type", CRAWLER_DOCUMENTS[url.pathname]);
         headers.set("Access-Control-Allow-Origin", "*");
         headers.set("X-Content-Type-Options", "nosniff");
-        headers.set("Cache-Control", "public, max-age=300, s-maxage=3600");
+        // Keep discovery documents revalidated by crawlers so recent source
+        // updates are visible promptly at the edge and to clients.
+        headers.set("Cache-Control", "no-cache, max-age=0, must-revalidate");
         return new Response(request.method === "HEAD" ? null : response.body, {
           status: response.status,
           statusText: response.statusText,
