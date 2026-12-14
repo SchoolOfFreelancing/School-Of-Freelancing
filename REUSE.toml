@@ -6,7 +6,7 @@ path = [
   "**/*.css", "**/*.svg", "**/*.png", "**/*.jpg", "**/*.webp", "**/*.ico",
   "**/*.yml", "**/*.yaml", "**/*.toml", "**/*.woff2", "**/*.webmanifest",
   "**/*.js", "**/*.d.ts", "**/*.sh", "**/*.csv", "**/*.ignore",
-  ".assetsignore", ".gitignore", ".gitlab-ci.yml",
+  ".assetsignore", ".gitignore", ".huggingfaceignore", ".gitlab-ci.yml",
   "_headers", "_redirects",
   ".well-known/**", "oauth-authorization-server",
   "LICENSE", "REUSE.toml", "COPYRIGHT.md", "CITATION.cff", "c0326e255f0b4d45a96a9c7205d53fca.txt"
