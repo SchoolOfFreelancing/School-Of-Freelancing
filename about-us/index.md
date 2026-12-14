@@ -67,7 +67,7 @@ School Of Freelancing (SOF) was founded on Feb 2, 2015, and is led by Karim (Mas
 
 ### How many courses and project support services does School Of Freelancing offer?
 
-School Of Freelancing offers 21 live 1-on-1 freelancing training courses and 24 fixed-price technical implementation services ($166–$599) serving clients across 20+ countries.
+School Of Freelancing offers 21 live 1-on-1 freelancing training courses and 24 fixed-price technical implementation services serving clients across 20+ countries. See the [Project Support catalog](/project-support) for current services, scope, and pricing.
 
 ### What makes School Of Freelancing different from pre-recorded video platforms?
 
