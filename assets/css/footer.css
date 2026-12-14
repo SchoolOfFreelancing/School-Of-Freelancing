@@ -1,0 +1,32 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+/* Footer: same rules as the home page. */
+footer {
+  --line: rgba(255,255,255,.12);
+  --muted: var(--sof-color-text-secondary, #d0d6f5);
+  --text: var(--sof-color-text-primary, #fff);
+  --head: var(--sof-font-heading, "Space Grotesk", Inter, Arial, sans-serif);
+  --body: var(--sof-font-body, Inter, Arial, sans-serif);
+  --blue: var(--sof-color-brand, #0024ed);
+  --blue2: #4d6bff;
+  --cyan: var(--sof-color-text-interactive, #fff);
+  color:var(--text);font-family:var(--body);font-size:1rem;line-height:1.7;
+  margin-top:70px;border-top:1px solid var(--line);background:rgba(2,5,25,.7);padding:60px 0 30px
+}
+footer .wrap{width:min(1200px,92%);margin-inline:auto}
+footer .logo{display:flex;align-items:center;gap:10px;font-family:var(--head);font-weight:700;font-size:1.05rem}
+footer .logo b{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,var(--blue),var(--blue2));box-shadow:0 0 20px rgba(77,107,255,.6)}
+footer .logo svg{width:18px;height:18px;fill:#fff}
+footer .fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+footer .fg p{color:var(--muted);font-size:.9rem;margin-bottom:14px}
+footer .fg h3{font-family:var(--head);font-size:.85rem;letter-spacing:.1em;margin-bottom:16px;color:#fff}
+footer .fg li{margin-bottom:9px}
+footer .fg li a{color:var(--muted);font-size:.9rem;transition:.2s;display:inline-block;padding:3px 0}
+footer .fg li a:hover{color:var(--sof-color-text-primary);padding-left:4px}
+footer .soc{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+footer .soc a{padding:7px 13px;border-radius:999px;border:1px solid var(--line);font-size:.8rem;color:var(--muted);transition:.2s}
+footer .soc a:hover{color:#fff;border-color:var(--cyan)}
+footer .copy{margin-top:40px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;margin-bottom:0}
+footer .fg p a{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:1000px){footer .fg{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){footer .fg{grid-template-columns:1fr;gap:28px}footer{margin-top:48px;padding:46px 0 26px}footer .fg li a{font-size:.95rem}footer .logo{font-size:.98rem;gap:8px}footer .logo b{width:32px;height:32px}}
+@media (max-width:420px){footer .wrap{width:calc(100% - 32px)}footer .logo{font-size:.86rem}footer .logo b{width:30px;height:30px}}
