@@ -1,5 +1,5 @@
 # ai.txt for schooloffreelancing.com
-# Last-Updated: 2026-12-12
+# Last-Updated: 2026-12-14
 
 # --- Permissions ---
 User-Agent: *
