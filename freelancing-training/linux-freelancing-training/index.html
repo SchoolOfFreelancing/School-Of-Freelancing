@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Linux Freelancing Training | School Of Freelancing</title>
 <meta name="description" content="Learn Linux system administration in 100% live, freelancer-led training. Build a portfolio and win high-value international clients.">
-<meta name="theme-color" content="#050a24">
-<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="author" content="School Of Freelancing">
 <meta name="keywords" content="Linux training, Linux freelancing training, Linux system administration course, Ubuntu Server course, Linux freelancing course, live Linux training online, Linux sysadmin freelancing, learn Linux online, freelancing training, Linux server administration, Nginx Docker training, server security hardening course">
@@ -44,396 +44,450 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[{"@type":"Course","name":"Linux Freelancing Training","description":"100% live, freelancer-led Linux system administration training: 90 sessions over 6 months.","provider":{"@type":"Organization","name":"School Of Freelancing","sameAs":"https://schooloffreelancing.com/"},"offers":{"@type":"Offer","price":"599","priceCurrency":"USD","category":"Paid"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online","courseWorkload":"PT180H"}},{"@type":"BreadcrumbList","@id":"https://schooloffreelancing.com/freelancing-training/linux-freelancing-training#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://schooloffreelancing.com/"},{"@type":"ListItem","position":2,"name":"All Training","item":"https://schooloffreelancing.com/freelancing-training"},{"@type":"ListItem","position":3,"name":"Linux Freelancing Training","item":"https://schooloffreelancing.com/freelancing-training/linux-freelancing-training"}]}]}
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;500;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;500;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;500;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet"></noscript>
 <style>
 :root{
-  --bg:#050a24; --bg2:#0a1236; --card:#0d1745; --line:#1b2a6b; --text:#e8ecff; --muted:#9aa6d6;
-  --accent:#2f7bff; --accent2:#5ab0ff; --ok:#35d49a; --radius:16px;
+--rack:#ECEFF2;--rack2:#DEE3E8;--ink:#0C1118;--ink2:#18202A;--cobalt:#1F3BFF;--signal:#2BD576;--amber:#FFB020;
+--muted:#475160;--line:#C3CAD2;--onink:#C9D1DB;
+--f:'Bricolage Grotesque',system-ui,-apple-system,'Segoe UI',sans-serif;--m:'IBM Plex Mono',ui-monospace,Menlo,monospace
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-a{color:var(--accent2);text-decoration:none}
-a:hover{text-decoration:underline}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:92px;scroll-padding-bottom:96px;text-size-adjust:100%}
+body{background:var(--rack);color:var(--ink);font-family:var(--f);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}ul,ol{list-style:none}img,svg{max-width:100%}
+h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1.08;text-wrap:balance}
+.wrap{width:min(1160px,100% - 48px);margin-inline:auto}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 26px;border-radius:4px;font:700 1rem/1.2 var(--f);border:2px solid var(--ink);cursor:pointer;text-align:center;transition:background .2s,color .2s,border-color .2s}
+.btn-g{background:transparent;color:var(--ink)}
+.btn-g:hover{background:var(--ink);color:#fff}
+.btn-w{background:#fff;border-color:#fff;color:var(--ink)}
+.btn-w:hover{background:var(--amber);border-color:var(--amber)}
+.btn-o{background:transparent;border-color:#fff;color:#fff}
+.btn-o:hover{background:#fff;color:var(--ink)}
+
 /* nav */
-body>nav{position:sticky;top:0;z-index:20;background:rgba(5,10,36,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-body>nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-.brand{display:flex;align-items:center;gap:10px}
-.logo-ico{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,#0024ed,#4d6bff);box-shadow:0 0 20px rgba(77,107,255,.6);flex:none}
-.logo-ico svg{fill:#fff;display:block}
-body>nav .brand{font-weight:800;color:#fff;font-size:16px}
-body>nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:14px}
-body>nav ul a{color:var(--muted)}
-body>nav ul a:hover{color:#fff;text-decoration:none}
-@media(max-width:720px){body>nav ul li:not(:last-child){display:none}}
+.nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.1rem;letter-spacing:-.02em}
+.logo b{width:34px;height:34px;border-radius:6px;background:var(--cobalt);display:grid;place-items:center;flex:none}
+.logo svg{width:18px;height:18px;fill:#fff}
+.links{display:flex;gap:6px;align-items:center}
+.links a{display:block;padding:10px 16px;border-radius:999px;font-weight:600;font-size:.97rem;transition:background .2s,color .2s}
+.links a:hover{background:var(--ink)}
+.links a[aria-current="page"]{background:var(--rack2)}
+.links a.cta{margin-left:8px;padding:11px 22px;background:var(--cobalt)}
+.links a.cta:hover{background:var(--ink)}
+.burger{display:none;background:none;border:2px solid var(--ink);border-radius:999px;width:46px;height:46px;color:var(--ink);cursor:pointer;font-size:1.2rem}
+.burger[aria-expanded="true"]{background:var(--ink)}
+
+/* layout: content column + sticky enrollment card */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:64px;align-items:start;padding-top:56px}
+.col>section,.col>.glance{margin-top:80px}
+.col h2{font-size:clamp(1.8rem,3.6vw,2.6rem);margin-bottom:22px}
+
 /* hero */
-.hero{padding:56px 0 36px;background:radial-gradient(900px 400px at 20% -10%,rgba(47,123,255,.25),transparent 60%)}
-.crumbs{font-size:13px;color:var(--muted);margin-bottom:14px}
-.badge{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--accent2);border:1px solid var(--line);background:var(--bg2);padding:5px 12px;border-radius:99px;margin-bottom:16px}
-h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;margin:0 0 10px;font-weight:800}
-.tag{font-size:1.2rem;color:var(--accent2);font-weight:600;margin:0 0 16px}
-.lead{color:var(--muted);max-width:100ch;margin:0}
-/* layout */
-.layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:40px;align-items:start;padding-bottom:60px}
-@media(max-width:940px){.layout{grid-template-columns:1fr}}
-section{margin-top:48px;scroll-margin-top:80px}
-h2{font-size:1.6rem;margin:0 0 18px}
-/* enroll card */
-.enroll{position:sticky;top:84px;background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:0 20px 60px rgba(0,0,0,.4)}
-.price{font-size:2.6rem;font-weight:800;line-height:1}
-.price small{font-size:.9rem;color:var(--muted);font-weight:500;margin-left:6px}
-.enroll ul{list-style:none;margin:18px 0;padding:0}
-.enroll li{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid rgba(27,42,107,.6);font-size:15px}
-.enroll li:last-child{border:0}
-.enroll li b{color:#fff}
-.ico{color:var(--ok)}
-.btn{display:block;text-align:center;font-weight:700;padding:13px 18px;border-radius:12px;margin-top:10px;transition:.15s}
-.btn:hover{text-decoration:none;transform:translateY(-1px)}
-.btn-primary{background:var(--accent);color:#fff}
-.btn-primary:hover{background:#4a8cff}
-.btn-ghost{border:1px solid var(--line);color:var(--text);background:transparent}
-.btn-ghost:hover{background:var(--card)}
-.note{font-size:13px;color:var(--muted);margin:14px 0 0;text-align:center}
-.card-rating{display:inline-flex;gap:6px;align-items:center;font-size:13px;color:var(--ok);margin-bottom:12px}
-/* tiles */
-.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-@media(max-width:720px){.tiles{grid-template-columns:repeat(2,1fr)}}
-.tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
-.tile span{display:block;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
-.tile b{font-size:1.15rem}
-/* trio */
-.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-@media(max-width:720px){.trio{grid-template-columns:1fr}}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
-.panel .e{font-size:1.7rem}
-.panel h3{margin:8px 0 6px;font-size:1.05rem}
-.panel p{margin:0;color:var(--muted);font-size:15px}
-/* accordion */
-details.phase{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
-details.phase summary{cursor:pointer;list-style:none;padding:18px 20px;display:flex;justify-content:space-between;gap:16px;align-items:center}
-details.phase summary::-webkit-details-marker{display:none}
-details.phase summary::after{content:"+";font-size:1.5rem;color:var(--accent2);transition:.2s}
-details.phase[open] summary::after{content:"\2212"}
-.ph-title{font-weight:700}
-.ph-sub{display:block;color:var(--muted);font-size:14px;font-weight:400;margin-top:2px}
-.ph-range{font-size:12px;color:var(--accent2);border:1px solid var(--line);padding:3px 10px;border-radius:99px;white-space:nowrap;margin-left:auto}
-.sessions{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;padding:0 20px 20px}
-.sessions a{display:block;text-align:center;padding:8px;border:1px solid var(--line);border-radius:10px;font-size:13px;color:var(--text);background:var(--bg2)}
-.sessions a:hover{background:var(--accent);border-color:var(--accent);text-decoration:none}
-/* prereq */
-.check{list-style:none;padding:0;margin:0;display:grid;gap:10px}
-.check li{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 16px}
-.check li::before{content:"\2713";color:var(--ok);font-weight:800}
+.crumbs{font-size:.95rem;margin-bottom:34px}
+.crumbs ol{display:flex;flex-wrap:wrap;gap:4px 10px}
+.crumbs li+li::before{content:"/";content:"/" / "";margin-right:10px;color:var(--muted)}
+.hero .tag{font-weight:500;margin-bottom:14px}
+.hero h1{font-size:clamp(2.6rem,6vw,4.9rem);margin-bottom:20px}
+.hero .tagline{font-size:clamp(1.25rem,2.2vw,1.6rem);font-weight:700;letter-spacing:-.02em;line-height:1.25;margin-bottom:18px;max-width:24em}
+.hero .lead{font-size:1.12rem;max-width:38em}
+
+/* at a glance */
+.specs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink)}
+.specs>div{display:flex;flex-direction:column-reverse;justify-content:flex-end;padding:14px 16px 0 0}
+.specs>div+div{padding-left:20px;border-left:1px solid var(--line)}
+.specs dd{font-size:1.4rem;font-weight:800;letter-spacing:-.03em;line-height:1.2}
+.specs dt{font-size:.92rem}
+
+/* overview */
+.ov{display:grid;grid-template-columns:repeat(3,1fr);gap:36px 32px}
+.ov>div{border-top:2px solid var(--ink);padding-top:22px}
+.ov h3{font-size:1.35rem;margin-bottom:10px}
+
+/* accordions: curriculum + faq */
+.acc>summary{display:flex;align-items:center;gap:16px;min-height:44px;padding:20px 0;cursor:pointer;list-style:none}
+.acc>summary::-webkit-details-marker{display:none}
+.acc>summary::after{content:"+";content:"+" / "";flex:none;width:28px;text-align:center;font:800 1.6rem/1 var(--f)}
+.acc[open]>summary::after{content:"\2212";content:"\2212" / ""}
+.phase{border-top:2px solid var(--ink)}
+.phase:last-of-type{border-bottom:2px solid var(--ink)}
+.ph-main{flex:1;min-width:0}
+.ph-t{display:block;font-weight:800;font-size:1.25rem;letter-spacing:-.02em;line-height:1.25}
+.ph-s{display:block;font-size:.97rem;margin-top:2px}
+.ph-r{font:500 .85rem var(--m);white-space:nowrap}
+.sessions{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px;padding:0 0 26px}
+.sessions li{background:#fff;border:1px solid var(--line);border-radius:4px;padding:9px 8px;text-align:center;font:500 .85rem var(--m)}
+.sessions li a{display:block;margin:-9px -8px;padding:9px 8px;border-radius:4px}
+.sessions li a:hover{background:var(--cobalt)}
+.faq{border-top:1px solid var(--line)}
+.faq:first-of-type{border-top:2px solid var(--ink)}
+.faq:last-of-type{border-bottom:1px solid var(--line)}
+.faq>summary{font-weight:700;font-size:1.08rem;justify-content:space-between}
+.faq>p{padding:0 44px 22px 0;max-width:46em}
+
+/* requirements */
+.check{border-top:2px solid var(--ink)}
+.check li{position:relative;padding:14px 0 14px 26px;border-bottom:1px solid var(--line)}
+.check li::before{content:"";position:absolute;left:0;top:calc(14px + .72em);width:11px;height:2px;background:var(--cobalt)}
+
 /* instructor */
-.inst{display:flex;gap:20px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
-.avatar{flex:none;width:84px;height:84px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;font-size:2rem;font-weight:800}
-.inst h3{margin:0}
-.inst p{margin:6px 0 0;color:var(--muted)}
-.chip{display:inline-block;margin-top:8px;font-size:12px;color:var(--ok);border:1px solid rgba(53,212,154,.4);padding:3px 10px;border-radius:99px}
-@media(max-width:560px){.inst{flex-direction:column;text-align:center}}
+.inst{display:flex;gap:22px;align-items:flex-start;border-left:4px solid var(--cobalt);padding-left:26px}
+.avatar{flex:none;width:64px;height:64px;border-radius:6px;background:var(--cobalt);color:#fff;display:grid;place-items:center;font-size:1.8rem;font-weight:800}
+.inst h3{font-size:1.5rem;margin-bottom:8px}
+.verified{position:relative;margin-top:12px;padding-left:22px;font-weight:700}
+.verified::before{content:"";position:absolute;left:0;top:.72em;width:11px;height:2px;background:var(--cobalt)}
+
 /* proof */
-.proof{background:var(--bg2);border:1px dashed var(--line);border-radius:var(--radius);padding:24px;text-align:center}
-/* faq */
-details.faq{border-bottom:1px solid var(--line);padding:14px 0}
-details.faq summary{cursor:pointer;font-weight:600}
-details.faq p{color:var(--muted);margin:10px 0 0}
-/* final cta */
-.final{margin:60px 0 0;text-align:center;background:linear-gradient(135deg,#0e2570,#0a1236);border:1px solid var(--line);border-radius:22px;padding:44px 20px}
-.final{position:relative;isolation:isolate;overflow:hidden}
-.final::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse 80% 80% at 50% 30%,#000,transparent 100%);mask-image:radial-gradient(ellipse 80% 80% at 50% 30%,#000,transparent 100%)}
-.final h2{margin-bottom:8px}
-.final .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
-.final .btn{display:inline-block;margin:0;padding:13px 26px}
-footer{border-top:1px solid var(--line);margin-top:60px;padding:30px 0;color:var(--muted);font-size:14px}
-footer a{color:var(--muted)}
-.foot-links{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px}
-/* mobile bar */
+.proof{background:var(--rack2);border-radius:4px;padding:32px}
+.proof p{margin-bottom:18px}
+
+/* enrollment card: the one bold moment */
+.enroll{position:sticky;top:96px;background:var(--ink);color:#fff;border-radius:10px;padding:30px 28px 28px;box-shadow:14px 14px 0 var(--cobalt)}
+.status{display:flex;align-items:center;gap:10px;font-weight:500;margin-bottom:18px}
+.led{width:9px;height:9px;border-radius:50%;background:var(--signal);box-shadow:0 0 8px var(--signal);flex:none}
+.price{display:flex;align-items:baseline;gap:10px;font-size:3.4rem;font-weight:800;letter-spacing:-.04em;line-height:1}
+.price small{font-size:.95rem;font-weight:500;letter-spacing:0}
+.enroll .feat{margin:22px 0 26px}
+.enroll .feat li{position:relative;padding:11px 0 11px 22px;border-bottom:1px solid #2A3440;font-size:.97rem}
+.enroll .feat li:last-child{border-bottom:0}
+.enroll .feat li::before{content:"";position:absolute;left:0;top:calc(11px + .72em);width:11px;height:2px;background:var(--signal)}
+.enroll .btn{display:flex;width:100%}
+.enroll .btn+.btn{margin-top:10px}
+.enroll .note{margin-top:18px;font-size:.9rem;text-align:center}
+
+/* final */
+.final{background:var(--cobalt);color:#fff;padding:96px 0;margin-top:96px}
+.final h2{font-size:clamp(2.3rem,5.6vw,4.4rem);max-width:12em;margin-bottom:16px}
+.final p{font-size:1.2rem;max-width:30em;margin-bottom:34px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+
+/* mobile enroll bar */
 .mbar{display:none}
-@media(max-width:940px){
-  .enroll{position:static}
-  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(5,10,36,.96);border-top:1px solid var(--line);padding:10px 16px;gap:12px;align-items:center;justify-content:space-between}
-  .mbar b{font-size:1.3rem}
-  .mbar small{display:block;color:var(--muted);font-size:12px}
-  .mbar .btn{margin:0;padding:11px 22px}
-  body{padding-bottom:72px}
+
+/* footer */
+footer{background:var(--ink);color:var(--onink);padding:64px 0 32px}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:44px}
+.fg p{font-size:.95rem;margin-bottom:14px}
+.fg h3{font-size:1.05rem;letter-spacing:-.01em;margin-bottom:16px;color:#fff}
+.fg li a{display:inline-block;padding:4px 0;font-size:.95rem}
+.fg li a:hover,.fg p a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.fg p a{text-decoration:underline;text-underline-offset:3px}
+footer .logo{color:#fff}
+.soc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.soc a{padding:7px 13px;border-radius:4px;border:1px solid #3A4552;font-size:.85rem}
+.soc a:hover{border-color:#fff;color:#fff}
+.copy{margin-top:44px;padding-top:22px;border-top:1px solid #2A3440;font-size:.88rem}
+
+/* accessibility */
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:4px}
+.enroll :focus-visible,.final :focus-visible,footer :focus-visible,.mbar :focus-visible,.links a.cta:focus-visible{outline-color:#fff}
+.links a.cta:focus-visible{outline-color:var(--ink)}
+.skip{position:absolute;left:12px;top:-64px;z-index:100;padding:12px 18px;border-radius:4px;background:var(--ink);color:#fff;font-weight:700;transition:top .2s}
+.skip:focus{top:12px}
+main:focus{outline:none}
+@media (forced-colors:active){.btn{border:2px solid ButtonText}.led{forced-color-adjust:none}}
+
+@media (max-width:1000px){
+.layout{grid-template-columns:minmax(0,1fr);gap:72px;padding-top:40px}
+.enroll{position:static;box-shadow:10px 10px 0 var(--cobalt)}
+.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;align-items:center;justify-content:space-between;gap:16px;padding:12px 24px;background:var(--ink);border-top:1px solid #2A3440}
+.mbar b{display:block;font-size:1.4rem;line-height:1.1}
+.mbar small{display:block;font-size:.85rem}
+body{padding-bottom:84px}
+.fg{grid-template-columns:1fr 1fr}
 }
+@media (max-width:760px){
+.links{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;background:#fff;padding:10px 16px 16px;border-radius:0 0 16px 16px;box-shadow:0 18px 30px rgba(12,17,24,.16)}
+.links.open{display:flex}.burger{display:block}
+.links a{padding:14px 12px;border-radius:10px}
+.links a.cta{margin:8px 0 0;text-align:center}
+.col>section,.col>.glance{margin-top:64px}
+.ov{grid-template-columns:1fr}
+.final{padding:72px 0;margin-top:72px}
+.fg{grid-template-columns:1fr}
+.ph-r{display:none}
+}
+@media (max-width:560px){
+.specs{grid-template-columns:1fr 1fr}
+.specs>div{padding:14px 12px 0 0}
+.specs>div+div{padding-left:0;border-left:0}
+.specs>div:nth-child(even){padding-left:16px;border-left:1px solid var(--line)}
+.specs>div:nth-child(n+3){margin-top:6px}
+.inst{flex-direction:column;gap:16px}
+.enroll{padding:26px 20px 24px;box-shadow:8px 8px 0 var(--cobalt)}
+.faq>p{padding-right:0}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
-
-/* footer (home page style) */
-footer{margin-top:70px;border-top:1px solid rgba(255,255,255,.12);background:rgba(2,5,25,.7);padding:60px 0 30px;color:#c3cbf0;font-size:1rem}
-footer .fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
-footer .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem;color:#fff}
-footer .fg p{color:#c3cbf0;font-size:.9rem;margin:0 0 14px;line-height:1.7}
-footer .fg p a{color:#fff;text-decoration:underline;text-underline-offset:3px}
-footer .fg h3{font-size:.85rem;letter-spacing:.1em;margin:0 0 16px;color:#fff;font-weight:700;line-height:1.3}
-footer .fg ul{list-style:none;margin:0;padding:0;display:block}
-footer .fg li{margin-bottom:9px}
-footer .fg li a{display:inline-block;padding:3px 0;color:#c3cbf0;font-size:.9rem;transition:.2s}
-footer .fg li a:hover{color:#fff;padding-left:4px;text-decoration:none}
-footer .soc{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
-footer .soc a{padding:7px 13px;border-radius:999px;border:1px solid rgba(255,255,255,.12);font-size:.8rem;color:#c3cbf0;transition:.2s}
-footer .soc a:hover{color:#fff;border-color:#00ffe1;text-decoration:none}
-footer .copy{margin:40px 0 0;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);color:#c3cbf0;font-size:.85rem}
-@media(max-width:1000px){footer .fg{grid-template-columns:1fr 1fr}}
-@media(max-width:760px){footer{margin-top:48px;padding:46px 0 26px}footer .fg{grid-template-columns:1fr;gap:28px}footer .fg li a{font-size:.95rem}}
+/* The shared accessibility.css forces white text and links for the old dark theme.
+   ID-based selectors outrank it, so the colors below always win. */
+#main :where(h1,h2,h3,li,dt,dd,summary,strong,b,p,a[href]),
+#site-nav :where(a[href]){color:inherit!important;text-decoration:none!important}
+#main{color:var(--ink)}
+#main :is(.lead,.crumbs,.crumbs a,.specs dt,.ov p,.ph-s,.faq>p,.inst p,.proof p){color:var(--muted)!important}
+#main .crumbs [aria-current]{color:var(--ink)!important}
+#main :is(.check,.faq>p,.inst,.proof,.enroll .note) a[href]{text-decoration:underline!important;text-underline-offset:3px}
+#main :is(.check,.faq>p,.inst,.proof) a[href]:not(.btn){color:var(--cobalt)!important}
+#main .crumbs a:hover{text-decoration:underline!important;text-underline-offset:3px}
+#main .sessions li a[href]{color:var(--ink)!important}
+#main .sessions li a[href]:hover{color:#fff!important}
+#main .enroll,#main .final{color:#fff!important}
+#main .enroll .note,#main .enroll .price small{color:var(--onink)!important}
+#main .final p{color:rgba(255,255,255,.92)!important}
+#main .btn-w{color:var(--ink)!important}
+#main .btn-o{color:#fff!important}
+#main .btn-o:hover{color:var(--ink)!important}
+#main .btn-g{color:var(--ink)!important}
+#main .btn-g:hover{color:#fff!important}
+#site-nav .links a[href],#site-nav .logo{color:var(--ink)!important}
+#site-nav .links a[href]:hover,#site-nav .links a.cta[href]{color:#fff!important}
+#site-nav .burger[aria-expanded="true"]{color:#fff}
+#mbar,#mbar b{color:#fff!important}
+#mbar small{color:var(--onink)!important}
+#mbar .btn-w{color:var(--ink)!important;text-decoration:none!important}
+#site-footer,#site-footer p,#site-footer li,#site-footer a[href]{color:var(--onink)!important;text-decoration:none!important}
+#site-footer h3,#site-footer .logo,#site-footer strong,#site-footer a:hover{color:#fff!important}
+#site-footer p a[href]{text-decoration:underline!important;text-underline-offset:3px}
+#site-footer .soc a:hover{color:#fff!important}
 </style>
-
-  <style id="training-shared-design">
-  :root{--bg:#050a24;--bg2:#0a1236;--card:#0d1745;--line:#1b2a6b;--text:#e8ecff;--muted:#9aa6d6;--accent:#2f7bff;--accent2:#5ab0ff;--ok:#35d49a;--radius:16px}
-  body{background:#050a24;color:#e8ecff;font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-  body>nav.navbar{position:sticky;top:0;z-index:20;background:rgba(5,10,36,.88);backdrop-filter:blur(12px);border-bottom:1px solid #1b2a6b}
-  main .page-hero{padding:56px 0 36px!important;background:radial-gradient(900px 400px at 20% -10%,rgba(47,123,255,.25),transparent 60%);border-bottom:1px solid rgba(255,255,255,.08)}
-  main .page-hero .detail-wrap{max-width:1120px;width:min(1120px,92%);padding:0 20px 12px}
-  main .page-hero h1{font-size:clamp(2rem,5vw,3.4rem)!important;line-height:1.1;margin:0 0 10px!important;font-weight:800}
-  main .page-hero .lead-line{font-size:1.2rem;color:#5ab0ff;font-weight:600}
-  main .detail-wrap{max-width:1120px}
-  main .section{padding:36px 0}
-  main .card,main article.card,main .feature-card,main .road-card,main .week-box,main .requirement-card{background:linear-gradient(180deg,rgba(13,23,69,.92),rgba(10,18,54,.92));border:1px solid #1b2a6b;border-radius:16px;color:#e8ecff;box-shadow:0 16px 44px rgba(0,0,0,.18)}
-  main h2,main h3{color:#e8ecff}
-  main p,main li,main td{color:inherit}
-  main .spec-table{border-color:#1b2a6b;background:rgba(13,23,69,.72);color:#e8ecff}
-  main .faq-acc,main details.faq{background:rgba(13,23,69,.68);border:1px solid #1b2a6b;border-radius:12px;margin:10px 0;padding:14px 18px}
-  main .payment-box,main .final,main .cta-banner{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(135deg,#0e2570,#0a1236);border:1px solid #1b2a6b;border-radius:22px;color:#e8ecff}
-  main .payment-box::before,main .final::before,main .cta-banner::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse 80% 80% at 50% 30%,#000,transparent 100%);mask-image:radial-gradient(ellipse 80% 80% at 50% 30%,#000,transparent 100%)}
-  main .payment-box>*,main .final>*,main .cta-banner>*{position:relative;z-index:1}
-  footer{margin-top:70px;border-top:1px solid #1b2a6b;background:rgba(2,5,25,.7);padding:60px 0 30px;color:#e8ecff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-  footer .wrap{max-width:1200px;width:92%;margin:0 auto;padding:0}
-  .fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
-  .fg p{color:#9aa6d6;font-size:.9rem;margin-bottom:14px}
-  .fg h3{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:.85rem;letter-spacing:.1em;margin:0 0 16px;color:#fff}
-  .fg ul{list-style:none;margin:0;padding:0}.fg li{margin-bottom:9px}.fg li a{color:#9aa6d6;font-size:.9rem;transition:.2s}.fg li a:hover{color:#fff;padding-left:4px}
-  footer .logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800}footer .logo b{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,#0024ed,#4d6bff);box-shadow:0 0 20px rgba(77,107,255,.6);flex:none}footer .logo svg{width:20px;height:20px;fill:#fff;display:block}
-  .soc{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}.soc a{padding:7px 13px;border-radius:999px;border:1px solid #1b2a6b;font-size:.8rem;color:#9aa6d6;transition:.2s}.soc a:hover{color:#fff;border-color:#5ab0ff}
-  .copy{margin-top:40px;padding-top:22px;border-top:1px solid #1b2a6b;color:#9aa6d6;font-size:.85rem}
-  @media(max-width:900px){.fg{grid-template-columns:1fr 1fr;gap:28px}}
-  @media(max-width:600px){.fg{grid-template-columns:1fr;gap:24px}footer{margin-top:48px;padding:46px 0 26px}main .detail-wrap{width:calc(100% - 32px)}main .payment-box,main .final{padding:32px 18px}}
-  </style>
-    <link rel="stylesheet" href="/assets/css/accessibility.css?v=20261212a">
-  <link rel="stylesheet" href="/assets/css/cta-grid.css">
-  <link rel="stylesheet" href="/assets/css/training-grid.css">
-  <link rel="stylesheet" href="/assets/css/footer.css">
+<link rel="stylesheet" href="/assets/css/accessibility.css?v=20261212a">
+<link rel="stylesheet" href="/assets/css/cta-grid.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to main content</a>
 
-<nav>
-  <div class="wrap">
-    <a class="brand" href="https://schooloffreelancing.com/"><b class="logo-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false" aria-hidden="true"><path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"/></svg></b><span>School Of Freelancing</span></a>
-    <ul>
-      <li><a href="https://schooloffreelancing.com/freelancing-training">Freelancing Training</a></li>
+<nav class="nav" id="site-nav" aria-label="Main navigation">
+  <div class="wrap bar">
+    <a class="logo" href="https://schooloffreelancing.com/" aria-label="School Of Freelancing Home"><b><svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true" focusable="false"><path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"/></svg></b>School Of Freelancing</a>
+    <ul class="links" id="links" role="list">
+      <li><a href="https://schooloffreelancing.com/freelancing-training" aria-current="page">Freelancing Training</a></li>
       <li><a href="https://schooloffreelancing.com/project-support">Project Support</a></li>
       <li><a href="https://schooloffreelancing.com/resource-center/testimonials">Testimonials</a></li>
       <li><a href="https://schooloffreelancing.com/about-us">About Us</a></li>
-      <li><a href="https://schooloffreelancing.com/contact-us">Contact Us</a></li>
+      <li><a href="https://schooloffreelancing.com/contact-us" class="cta">Contact Us</a></li>
     </ul>
+    <button class="burger" id="burger" type="button" aria-label="Toggle menu" aria-controls="links" aria-expanded="false"><span aria-hidden="true">&#9776;</span></button>
   </div>
 </nav>
 
-<header class="hero">
-  <div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="https://schooloffreelancing.com/">Home</a> / <a href="https://schooloffreelancing.com/freelancing-training">All Training</a> / <span aria-current="page">Linux Freelancing Training</span></nav>
-    <span class="badge">100% LIVE &middot; FREELANCER-LED</span>
-    <h1>Linux Freelancing Training</h1>
-    <p class="tag">Learn Linux. Run Production Servers. Freelance Globally.</p>
-    <p class="lead">Build an international freelancing career in Linux System Administration with 100% live, freelancer-led training. Over six months, deploy open-source apps, secure and maintain production-ready Ubuntu servers, and create a project portfolio with screenshots and videos to showcase your skills. Learn to market your services, win international clients, and secure high-value projects via freelance marketplaces, LinkedIn, and tech company career pages.</p>
-  </div>
-</header>
+<main id="main" tabindex="-1">
+  <div class="wrap layout">
+    <div class="col">
+      <header class="hero">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <ol role="list">
+            <li><a href="https://schooloffreelancing.com/">Home</a></li>
+            <li><a href="https://schooloffreelancing.com/freelancing-training">All Training</a></li>
+            <li><span aria-current="page">Linux Freelancing Training</span></li>
+          </ol>
+        </nav>
+        <p class="tag">100% live, freelancer-led</p>
+        <h1>Linux Freelancing Training</h1>
+        <p class="tagline">Learn Linux. Run Production Servers. Freelance Globally.</p>
+        <p class="lead">Build an international freelancing career in Linux System Administration with 100% live, freelancer-led training. Over six months, deploy open-source apps, secure and maintain production-ready Ubuntu servers, and create a project portfolio with screenshots and videos to showcase your skills. Learn to market your services, win international clients, and secure high-value projects via freelance marketplaces, LinkedIn, and tech company career pages.</p>
+      </header>
 
-<main class="wrap layout">
-  <div>
-    <section style="margin-top:8px">
-      <div class="tiles">
-        <div class="tile"><span>Price</span><b>$599 USD</b></div>
-        <div class="tile"><span>Duration</span><b>6 months</b></div>
-        <div class="tile"><span>Sessions</span><b>90 live &middot; 180 hrs</b></div>
-        <div class="tile"><span>Level</span><b>Beginner</b></div>
-      </div>
-    </section>
+      <section class="glance" aria-labelledby="gl">
+        <h2 class="vh" id="gl">Course at a glance</h2>
+        <dl class="specs">
+          <div><dt>Price</dt><dd>$599 USD</dd></div>
+          <div><dt>Duration</dt><dd>6 months</dd></div>
+          <div><dt>Sessions</dt><dd>90 live, 180 hrs</dd></div>
+          <div><dt>Level</dt><dd>Beginner</dd></div>
+        </dl>
+      </section>
 
-    <section id="overview">
-      <div class="trio">
-        <div class="panel"><div class="e">&#127919;</div><h3>Who it's for</h3><p>Beginners comfortable with any operating system who want hands-on Linux system administration skills and a freelance career.</p></div>
-        <div class="panel"><div class="e">&#128736;&#65039;</div><h3>What you'll learn</h3><p>Ubuntu Server, security hardening, Nginx, Docker, DNS, mail, monitoring, and how to market your services.</p></div>
-        <div class="panel"><div class="e">&#128640;</div><h3>What you'll leave with</h3><p>Real production experience, a project portfolio, and your first proposals sent to international clients.</p></div>
-      </div>
-    </section>
-
-    <section id="curriculum">
-      <h2>Training modules</h2>
-      <p style="color:var(--muted);margin-top:-8px">90 live sessions &middot; 2 hours each &middot; 4 phases. Open a phase to see its session guides.</p>
-      <div id="phases"></div>
-    </section>
-
-    <section id="requirements">
-      <h2>Before you start</h2>
-      <ul class="check">
-        <li>PC running Ubuntu Desktop (24.04 or 26.04 LTS): 64-bit 4 GHz dual-core, 8 GB RAM (16 GB recommended), 200 GB free disk</li>
-        <li>Fiber-optic internet connection</li>
-        <li>A <a href="https://digitalocean.com" rel="noopener">DigitalOcean VPS</a> and a domain or subdomain</li>
-        <li>Verified freelance marketplace, LinkedIn, and GitHub profiles</li>
-      </ul>
-    </section>
-
-    <section id="instructor">
-      <h2>Your instructor</h2>
-      <div class="inst">
-        <div class="avatar">K</div>
-        <div>
-          <h3>Karim (Masum)</h3>
-          <p>Founder &amp; Lead Instructor of School Of Freelancing since 2015. Working Linux system administrator teaching from real client experience.</p>
-          <span class="chip">&#10003; Government-Verified Freelancer (Bangladesh)</span>
-          <p style="margin-top:10px"><a href="https://www.linkedin.com/in/anythinglinux/" rel="noopener">LinkedIn</a> &middot; <a href="https://github.com/SchoolOfFreelancing" rel="noopener">GitHub</a> &middot; <a href="https://schooloffreelancing.com/legal/credential-verification">Verify credentials</a></p>
+      <section id="overview" aria-labelledby="ovh">
+        <h2 class="vh" id="ovh">Overview</h2>
+        <div class="ov">
+          <div><h3>Who it's for</h3><p>Beginners comfortable with any operating system who want hands-on Linux system administration skills and a freelance career.</p></div>
+          <div><h3>What you'll learn</h3><p>Ubuntu Server, security hardening, Nginx, Docker, DNS, mail, monitoring, and how to market your services.</p></div>
+          <div><h3>What you'll leave with</h3><p>Real production experience, a project portfolio, and your first proposals sent to international clients.</p></div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section id="proof">
-      <h2>Student results</h2>
-      <!--
-        Add 3-6 real student cards here (photo, name, country, result).
-        Example markup:
-        <div class="panel"><p>"Quote..."</p><h3>Name, Country</h3></div>
-      -->
-      <div class="proof">
-        <p style="margin:0 0 12px">See what our students say and the portfolios they've built.</p>
-        <a class="btn btn-ghost" style="display:inline-block" href="https://schooloffreelancing.com/resource-center/testimonials">Read testimonials</a>
-      </div>
-    </section>
+      <section id="curriculum" aria-labelledby="ch">
+        <h2 id="ch">Training modules</h2>
+        <p style="color:var(--muted);margin:-8px 0 22px">90 live sessions, 2 hours each, across 4 phases. Open a phase to see its session guides.</p>
+        <div id="phases">
+          <details class="phase acc">
+            <summary><span class="ph-main"><span class="ph-t">Phase 1: Foundation</span><span class="ph-s">Ubuntu Server and command-line mastery</span></span><span class="ph-r">Sessions 1&ndash;25</span></summary>
+            <ol class="sessions" role="list">
+              <li data-n="1">Session 01</li><li data-n="2">Session 02</li><li data-n="3">Session 03</li><li data-n="4">Session 04</li><li data-n="5">Session 05</li>
+              <li data-n="6">Session 06</li><li data-n="7">Session 07</li><li data-n="8">Session 08</li><li data-n="9">Session 09</li><li data-n="10">Session 10</li>
+              <li data-n="11">Session 11</li><li data-n="12">Session 12</li><li data-n="13">Session 13</li><li data-n="14">Session 14</li><li data-n="15">Session 15</li>
+              <li data-n="16">Session 16</li><li data-n="17">Session 17</li><li data-n="18">Session 18</li><li data-n="19">Session 19</li><li data-n="20">Session 20</li>
+              <li data-n="21">Session 21</li><li data-n="22">Session 22</li><li data-n="23">Session 23</li><li data-n="24">Session 24</li><li data-n="25">Session 25</li>
+            </ol>
+          </details>
+          <details class="phase acc">
+            <summary><span class="ph-main"><span class="ph-t">Phase 2: Security</span><span class="ph-s">Production server security and hardening</span></span><span class="ph-r">Sessions 26&ndash;50</span></summary>
+            <ol class="sessions" role="list">
+              <li data-n="26">Session 26</li><li data-n="27">Session 27</li><li data-n="28">Session 28</li><li data-n="29">Session 29</li><li data-n="30">Session 30</li>
+              <li data-n="31">Session 31</li><li data-n="32">Session 32</li><li data-n="33">Session 33</li><li data-n="34">Session 34</li><li data-n="35">Session 35</li>
+              <li data-n="36">Session 36</li><li data-n="37">Session 37</li><li data-n="38">Session 38</li><li data-n="39">Session 39</li><li data-n="40">Session 40</li>
+              <li data-n="41">Session 41</li><li data-n="42">Session 42</li><li data-n="43">Session 43</li><li data-n="44">Session 44</li><li data-n="45">Session 45</li>
+              <li data-n="46">Session 46</li><li data-n="47">Session 47</li><li data-n="48">Session 48</li><li data-n="49">Session 49</li><li data-n="50">Session 50</li>
+            </ol>
+          </details>
+          <details class="phase acc">
+            <summary><span class="ph-main"><span class="ph-t">Phase 3: Hosting &amp; DevOps</span><span class="ph-s">Web hosting, containers, Nginx, Docker, DNS, mail, monitoring</span></span><span class="ph-r">Sessions 51&ndash;75</span></summary>
+            <ol class="sessions" role="list">
+              <li data-n="51">Session 51</li><li data-n="52">Session 52</li><li data-n="53">Session 53</li><li data-n="54">Session 54</li><li data-n="55">Session 55</li>
+              <li data-n="56">Session 56</li><li data-n="57">Session 57</li><li data-n="58">Session 58</li><li data-n="59">Session 59</li><li data-n="60">Session 60</li>
+              <li data-n="61">Session 61</li><li data-n="62">Session 62</li><li data-n="63">Session 63</li><li data-n="64">Session 64</li><li data-n="65">Session 65</li>
+              <li data-n="66">Session 66</li><li data-n="67">Session 67</li><li data-n="68">Session 68</li><li data-n="69">Session 69</li><li data-n="70">Session 70</li>
+              <li data-n="71">Session 71</li><li data-n="72">Session 72</li><li data-n="73">Session 73</li><li data-n="74">Session 74</li><li data-n="75">Session 75</li>
+            </ol>
+          </details>
+          <details class="phase acc">
+            <summary><span class="ph-main"><span class="ph-t">Phase 4: Marketplace Launch</span><span class="ph-s">Profiles, first proposals, outreach, client acquisition</span></span><span class="ph-r">Sessions 76&ndash;90</span></summary>
+            <ol class="sessions" role="list">
+              <li data-n="76">Session 76</li><li data-n="77">Session 77</li><li data-n="78">Session 78</li><li data-n="79">Session 79</li><li data-n="80">Session 80</li>
+              <li data-n="81">Session 81</li><li data-n="82">Session 82</li><li data-n="83">Session 83</li><li data-n="84">Session 84</li><li data-n="85">Session 85</li>
+              <li data-n="86">Session 86</li><li data-n="87">Session 87</li><li data-n="88">Session 88</li><li data-n="89">Session 89</li><li data-n="90">Session 90</li>
+            </ol>
+          </details>
+        </div>
+      </section>
 
-    <section id="faq">
-      <h2>Frequently asked questions</h2>
-      <details class="faq" id="faq-main"><summary>What is this training, who is it for, and what does it cost?</summary><p>A 100% live, freelancer-led online course with no pre-recorded videos: 90 hands-on sessions over 6 months (180 hours) for $599 USD, one-time. Beginners learn to deploy, secure, and maintain production Ubuntu servers and win international clients. See the <a href="https://schooloffreelancing.com/legal/refund-policy">Refund Policy</a>.</p></details>
-      <details class="faq"><summary>What do I need before starting?</summary><p>An Ubuntu Desktop PC (24.04 or 26.04 LTS; 8 GB RAM minimum, 200 GB free disk), fiber internet, a DigitalOcean VPS, a domain or subdomain, and verified marketplace, LinkedIn, and GitHub profiles.</p></details>
-      <details class="faq"><summary>What will I learn?</summary><p>Sessions 1&ndash;25: Ubuntu Server and command line. 26&ndash;50: production security and hardening. 51&ndash;75: web hosting, containers, and infrastructure (Nginx, Docker, DNS, mail, monitoring). 76&ndash;90: freelance launch and client acquisition, including your first proposals.</p></details>
-      <details class="faq"><summary>How do I enroll or ask a question first?</summary><p>Join the <a href="https://t.me/SchoolOfFreelancingTraining">Telegram group</a> to enroll, or message a mentor on <a href="https://wa.me/8801748973769">WhatsApp</a>.</p></details>
-    </section>
+      <section id="requirements" aria-labelledby="rq">
+        <h2 id="rq">Before you start</h2>
+        <ul class="check" role="list">
+          <li>PC running Ubuntu Desktop (24.04 or 26.04 LTS): 64-bit 4 GHz dual-core, 8 GB RAM (16 GB recommended), 200 GB free disk</li>
+          <li>Fiber-optic internet connection</li>
+          <li>A <a href="https://digitalocean.com" rel="noopener">DigitalOcean VPS</a> and a domain or subdomain</li>
+          <li>Verified freelance marketplace, LinkedIn, and GitHub profiles</li>
+        </ul>
+      </section>
 
-    <div class="final">
-      <h2>Secure your seat now</h2>
-      <p style="color:var(--muted);margin:0">90 live sessions &middot; 6 months &middot; $599 one-time</p>
-      <div class="row">
-        <a class="btn btn-primary" href="https://t.me/SchoolOfFreelancingTraining">Enroll Now</a>
-        <a class="btn btn-ghost" href="https://wa.me/8801748973769">Ask a Mentor</a>
-        <a class="btn btn-ghost" href="https://github.com/SchoolOfFreelancing/Linux-Freelancing-Training">Technical Docs</a>
-      </div>
-    </div>
-  </div>
-
-  <aside>
-    <div class="enroll" id="enroll">
-      <div class="card-rating">&#9679; Enrollment open</div>
-      <div class="price">$599<small>one-time</small></div>
-      <ul>
-        <li><span class="ico">&#10003;</span><span><b>90 live sessions</b> (180 hours)</span></li>
-        <li><span class="ico">&#10003;</span><span><b>6 months</b>, 100% live, no pre-recorded videos</span></li>
-        <li><span class="ico">&#10003;</span><span>Hands-on <b>server projects</b></span></li>
-        <li><span class="ico">&#10003;</span><span><b>Portfolio</b> with screenshots and videos</span></li>
-        <li><span class="ico">&#10003;</span><span><b>Marketplace launch</b> and first proposals</span></li>
-      </ul>
-      <a class="btn btn-primary" href="https://t.me/SchoolOfFreelancingTraining">Enroll Now</a>
-      <a class="btn btn-ghost" href="https://wa.me/8801748973769">Ask a Mentor</a>
-      <p class="note"><a href="https://schooloffreelancing.com/legal/refund-policy">Refund policy</a> &middot; Check requirements below first</p>
-    </div>
-  </aside>
-</main>
-
-<div class="mbar">
-  <div><b>$599</b><small>90 live sessions</small></div>
-  <a class="btn btn-primary" href="https://t.me/SchoolOfFreelancingTraining">Enroll Now</a>
-</div>
-
-  <footer>
-    <div class="wrap">
-      <div class="fg">
-        <div>
-          <a href="/" class="logo"><b><svg viewbox="0 0 24 24">
-          <path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"></path></svg></b>School Of Freelancing</a>
-          <p style="margin-top:16px">AI-driven Linux training for freelancers and elite professional support for businesses. Founded in <time datetime="2015-02-02">2015</time> by <strong><a href="https://www.linkedin.com/in/anythinglinux/" target="_blank" rel="author noopener noreferrer nofollow">Karim (Masum)</a></strong>, Government-Verified Freelancer (Bangladesh, ID: F126196700864).</p>
-          <div class="soc">
-            <a href="https://github.com/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer nofollow">GitHub</a> <a href="https://www.youtube.com/@SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer nofollow">YouTube</a> <a href="https://www.linkedin.com/company/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer nofollow">LinkedIn</a> <a href="https://www.facebook.com/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer nofollow">Facebook</a> <a href="https://wa.me/8801748973769" target="_blank" rel="noopener noreferrer nofollow">WhatsApp</a> <a href="https://t.me/SchoolOfFreelancingTraining" target="_blank" rel="me noopener noreferrer nofollow">Telegram</a> <a href="https://x.com/SchoolOfFreelan" target="_blank" rel="me noopener noreferrer nofollow">X</a> <a href="https://www.pinterest.com/schooloffreelancing/" target="_blank" rel="me noopener noreferrer nofollow">Pinterest</a> <a href="https://gitlab.com/AnythingLinux/school-of-freelancing" target="_blank" rel="me noopener noreferrer nofollow">GitLab</a> <a rel="me noopener noreferrer" href="https://mastodon.social/@schooloffreelancing" target="_blank">Mastodon</a>
+      <section id="instructor" aria-labelledby="ih">
+        <h2 id="ih">Your instructor</h2>
+        <div class="inst">
+          <div class="avatar" aria-hidden="true">K</div>
+          <div>
+            <h3>Karim (Masum)</h3>
+            <p>Founder &amp; Lead Instructor of School Of Freelancing since 2015. Working Linux system administrator teaching from real client experience.</p>
+            <p class="verified">Government-Verified Freelancer (Bangladesh)</p>
           </div>
         </div>
-        <nav aria-label="Footer: Freelancing Training">
-          <h3>FREELANCING TRAINING</h3>
-          <ul>
-            <li>
-              <a href="/freelancing-training/hermes-agent-training">Hermes Agent Training</a>
-            </li>
-            <li>
-              <a href="/freelancing-training/fusionpbx-training">FusionPBX VoIP Training</a>
-            </li>
-            <li>
-              <a href="/freelancing-training/telnyx-sms-api-training">Telnyx SMS API Training</a>
-            </li>
-            <li>
-              <a href="/freelancing-training/openai-training">OpenAI Developer Training</a>
-            </li>
-            <li>
-              <a href="/freelancing-training/claude-training">Claude Developer Training</a>
-            </li>
-            <li>
-              <a href="/freelancing-training/twilio-sms-api-training">Twilio Developer Training</a>
-            </li>
-            <li>
-              <a href="/freelancing-training">View All Training</a>
-            </li>
-          </ul>
-        </nav>
-        <nav aria-label="Footer: Project Support">
-          <h3>PROJECT SUPPORT</h3>
-          <ul>
-            <li>
-              <a href="/project-support/telnyx-voip-setup">Telnyx SIP Trunking</a>
-            </li>
-            <li>
-              <a href="/project-support/odysseus-ai-setup">Odysseus AI Support</a>
-            </li>
-            <li>
-              <a href="/project-support/linux-server-support">Linux Server Support</a>
-            </li>
-            <li>
-              <a href="/project-support/ubuntu-linux-support">Ubuntu Linux Support</a>
-            </li>
-            <li>
-              <a href="/project-support/voice-ai-agent-setup">Voice AI Agent Setup</a>
-            </li>
-            <li>
-              <a href="/project-support/goautodial-voip-setup">GOautodial VoIP Support</a>
-            </li>
-            <li>
-              <a href="/project-support">View All Support</a>
-            </li>
-          </ul>
-        </nav>
-        <nav aria-label="Footer: Legal and Resources">
-          <h3>LEGAL & RESOURCES</h3>
-          <ul>
-            <li>
-              <a href="/resource-center/faqs">FAQs</a>
-            </li>
-            <li>
-              <a href="/locations">Locations</a>
-            </li>
-            <li>
-              <a href="/legal/refund-policy">Refund Policy</a>
-            </li>
-            <li>
-              <a href="/legal/privacy-policy">Privacy Policy</a>
-            </li>
-            <li>
-              <a href="/resource-center">Resource Center</a>
-            </li>
-            <li>
-              <a href="/legal/terms-and-conditions">Terms & Conditions</a>
-            </li>
-            <li>
-              <a href="/legal/credential-verification">Credential Verification</a>
-            </li>
-          </ul>
-        </nav>
-      </div>
-      <p class="copy">© <time datetime="2026">2015-2026</time> by School Of Freelancing.</p>
+      </section>
+
+      <section id="proof" aria-labelledby="ph">
+        <h2 id="ph">Student results</h2>
+        <!--
+          Add 3-6 real student cards here (photo, name, country, result).
+          Example markup:
+          <div class="panel"><p>"Quote..."</p><h3>Name, Country</h3></div>
+        -->
+        <div class="proof">
+          <p>See what our students say and the portfolios they've built.</p>
+          <a class="btn btn-g" href="https://schooloffreelancing.com/resource-center/testimonials">Read testimonials</a>
+        </div>
+      </section>
+
+      <section id="faq" aria-labelledby="fh">
+        <h2 id="fh">Frequently asked questions</h2>
+        <details class="faq acc" id="faq-main"><summary>What is this training, who is it for, and what does it cost?</summary><p>A 100% live, freelancer-led online course with no pre-recorded videos: 90 hands-on sessions over 6 months (180 hours) for $599 USD, one-time. Beginners learn to deploy, secure, and maintain production Ubuntu servers and win international clients. See the <a href="https://schooloffreelancing.com/legal/refund-policy">Refund Policy</a>.</p></details>
+        <details class="faq acc"><summary>What do I need before starting?</summary><p>An Ubuntu Desktop PC (24.04 or 26.04 LTS; 8 GB RAM minimum, 200 GB free disk), fiber internet, a DigitalOcean VPS, a domain or subdomain, and verified marketplace, LinkedIn, and GitHub profiles.</p></details>
+        <details class="faq acc"><summary>What will I learn?</summary><p>Sessions 1&ndash;25: Ubuntu Server and command line. 26&ndash;50: production security and hardening. 51&ndash;75: web hosting, containers, and infrastructure (Nginx, Docker, DNS, mail, monitoring). 76&ndash;90: freelance launch and client acquisition, including your first proposals.</p></details>
+        <details class="faq acc"><summary>How do I enroll or ask a question first?</summary><p>Join the <a href="https://t.me/SchoolOfFreelancingTraining">Telegram group</a> to enroll, or message a mentor on <a href="https://wa.me/8801748973769">WhatsApp</a>.</p></details>
+      </section>
     </div>
-  </footer>
+
+    <aside class="enroll" id="enroll" aria-labelledby="eh">
+      <h2 class="vh" id="eh">Enroll in Linux Freelancing Training</h2>
+      <p class="status"><span class="led" aria-hidden="true"></span>Enrollment open</p>
+      <p class="price">$599<small>one-time</small></p>
+      <ul class="feat" role="list">
+        <li><b>90 live sessions</b> (180 hours)</li>
+        <li><b>6 months</b>, 100% live, no pre-recorded videos</li>
+        <li>Hands-on <b>server projects</b></li>
+        <li><b>Portfolio</b> with screenshots and videos</li>
+        <li><b>Marketplace launch</b> and first proposals</li>
+      </ul>
+      <a class="btn btn-w" href="https://t.me/SchoolOfFreelancingTraining">Enroll Now</a>
+      <a class="btn btn-o" href="https://wa.me/8801748973769">Ask a Mentor</a>
+      <p class="note"><a href="https://schooloffreelancing.com/legal/refund-policy">Refund policy</a> and check <a href="#requirements">requirements</a> first</p>
+    </aside>
+  </div>
+
+  <section class="final" aria-labelledby="fnh">
+    <div class="wrap">
+      <h2 id="fnh">Secure your seat now</h2>
+      <p>90 live sessions, 6 months, $599 one-time</p>
+      <div class="actions">
+        <a class="btn btn-w" href="https://t.me/SchoolOfFreelancingTraining">Enroll Now</a>
+        <a class="btn btn-o" href="https://wa.me/8801748973769">Ask a Mentor</a>
+        <a class="btn btn-o" href="https://github.com/SchoolOfFreelancing/Linux-Freelancing-Training">Technical Docs</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="mbar" id="mbar">
+  <div><b>$599</b><small>90 live sessions</small></div>
+  <a class="btn btn-w" href="https://t.me/SchoolOfFreelancingTraining">Enroll Now</a>
+</div>
+
+<footer id="site-footer">
+  <div class="wrap">
+    <div class="fg">
+      <div>
+        <a href="/" class="logo"><b><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"></path></svg></b>School Of Freelancing</a>
+        <p style="margin-top:16px">AI-driven Linux training for freelancers and elite professional support for businesses. Founded in <time datetime="2015-02-02">2015</time> by <strong><a href="https://www.linkedin.com/in/anythinglinux/" target="_blank" rel="author noopener noreferrer nofollow">Karim (Masum)</a></strong>, Government-Verified Freelancer (Bangladesh, ID: F126196700864).</p>
+        <div class="soc">
+          <a href="https://github.com/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer nofollow">GitHub</a> <a href="https://www.youtube.com/@SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer nofollow">YouTube</a> <a href="https://www.linkedin.com/company/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer nofollow">LinkedIn</a> <a href="https://www.facebook.com/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer nofollow">Facebook</a> <a href="https://wa.me/8801748973769" target="_blank" rel="noopener noreferrer nofollow">WhatsApp</a> <a href="https://t.me/SchoolOfFreelancingTraining" target="_blank" rel="me noopener noreferrer nofollow">Telegram</a> <a href="https://x.com/SchoolOfFreelan" target="_blank" rel="me noopener noreferrer nofollow">X</a> <a href="https://www.pinterest.com/schooloffreelancing/" target="_blank" rel="me noopener noreferrer nofollow">Pinterest</a> <a href="https://gitlab.com/AnythingLinux/school-of-freelancing" target="_blank" rel="me noopener noreferrer nofollow">GitLab</a> <a rel="me noopener noreferrer" href="https://mastodon.social/@schooloffreelancing" target="_blank">Mastodon</a>
+        </div>
+      </div>
+      <nav aria-label="Footer: Freelancing Training">
+        <h3>Freelancing Training</h3>
+        <ul role="list">
+          <li><a href="/freelancing-training/hermes-agent-training">Hermes Agent Training</a></li>
+          <li><a href="/freelancing-training/fusionpbx-training">FusionPBX VoIP Training</a></li>
+          <li><a href="/freelancing-training/telnyx-sms-api-training">Telnyx SMS API Training</a></li>
+          <li><a href="/freelancing-training/openai-training">OpenAI Developer Training</a></li>
+          <li><a href="/freelancing-training/claude-training">Claude Developer Training</a></li>
+          <li><a href="/freelancing-training/twilio-sms-api-training">Twilio Developer Training</a></li>
+          <li><a href="/freelancing-training">View All Training</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Footer: Project Support">
+        <h3>Project Support</h3>
+        <ul role="list">
+          <li><a href="/project-support/telnyx-voip-setup">Telnyx SIP Trunking</a></li>
+          <li><a href="/project-support/odysseus-ai-setup">Odysseus AI Support</a></li>
+          <li><a href="/project-support/linux-server-support">Linux Server Support</a></li>
+          <li><a href="/project-support/ubuntu-linux-support">Ubuntu Linux Support</a></li>
+          <li><a href="/project-support/voice-ai-agent-setup">Voice AI Agent Setup</a></li>
+          <li><a href="/project-support/goautodial-voip-setup">GOautodial VoIP Support</a></li>
+          <li><a href="/project-support">View All Support</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Footer: Legal and Resources">
+        <h3>Legal &amp; Resources</h3>
+        <ul role="list">
+          <li><a href="/resource-center/faqs">FAQs</a></li>
+          <li><a href="/locations">Locations</a></li>
+          <li><a href="/legal/refund-policy">Refund Policy</a></li>
+          <li><a href="/legal/privacy-policy">Privacy Policy</a></li>
+          <li><a href="/resource-center">Resource Center</a></li>
+          <li><a href="/legal/terms-and-conditions">Terms &amp; Conditions</a></li>
+          <li><a href="/legal/credential-verification">Credential Verification</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="copy">&copy; <time datetime="2026">2015-2026</time> by School Of Freelancing.</p>
+  </div>
+</footer>
 
 <script>
 // Paste your 90 Google Doc IDs here, in session order (1..90).
@@ -442,23 +496,25 @@ footer .copy{margin:40px 0 0;padding-top:22px;border-top:1px solid rgba(255,255,
 var DOCS=[];
 </script>
 <script>
-var PHASES=[
- {t:"Phase 1: Foundation",s:"Ubuntu Server and command-line mastery",a:1,b:25},
- {t:"Phase 2: Security",s:"Production server security and hardening",a:26,b:50},
- {t:"Phase 3: Hosting & DevOps",s:"Web hosting, containers, Nginx, Docker, DNS, mail, monitoring",a:51,b:75},
- {t:"Phase 4: Marketplace Launch",s:"Profiles, first proposals, outreach, client acquisition",a:76,b:90}
-];
 (function(){
-  var root=document.getElementById("phases"),html="";
-  PHASES.forEach(function(p,i){
-    var links="";
-    for(var n=p.a;n<=p.b;n++){
-      var id=DOCS[n-1],label="Session "+(n<10?"0":"")+n;
-      links+=id?'<a href="https://docs.google.com/document/d/'+id+'/edit?usp=sharing" target="_blank" rel="noopener">'+label+'</a>':'<a>'+label+'</a>';
-    }
-    html+='<details class="phase"'+''+'><summary><span><span class="ph-title">'+p.t+'</span><span class="ph-sub">'+p.s+'</span></span><span class="ph-range">Sessions '+p.a+'&ndash;'+p.b+'</span></summary><div class="sessions">'+links+'</div></details>';
+  // Mobile menu
+  var b=document.getElementById('burger'),l=document.getElementById('links');
+  function closeMenu(){l.classList.remove('open');b.setAttribute('aria-expanded','false')}
+  b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false')});
+  l.addEventListener('click',function(e){if(e.target.closest('a'))closeMenu()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&l.classList.contains('open')){closeMenu();b.focus()}});
+
+  // Sessions render as plain text in the HTML. Once a Google Doc ID exists, turn that session into a link.
+  var items=document.querySelectorAll('.sessions [data-n]');
+  Array.prototype.forEach.call(items,function(li){
+    var id=DOCS[parseInt(li.getAttribute('data-n'),10)-1];
+    if(!id)return;
+    var a=document.createElement('a'),label=li.textContent,hint=document.createElement('span');
+    a.href='https://docs.google.com/document/d/'+encodeURIComponent(id)+'/edit?usp=sharing';
+    a.target='_blank';a.rel='noopener';a.textContent=label;
+    hint.className='vh';hint.textContent=' (opens in a new tab)';
+    a.appendChild(hint);li.textContent='';li.appendChild(a);
   });
-  root.innerHTML=html;
 })();
 </script>
 </body>
