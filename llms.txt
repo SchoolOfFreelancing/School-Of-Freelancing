@@ -82,4 +82,7 @@ All 24 technical support services listed in the [Project Support catalog](https:
 ## Machine-Readable Catalogs
 - [Full page content](https://schooloffreelancing.com/llms-full.txt): complete Markdown content for all site pages.
 - [Compact page summaries](https://schooloffreelancing.com/llms-small.txt): concise discovery version.
+- [Markdown site map](https://schooloffreelancing.com/sitemap.md): canonical pages with direct links to their Markdown mirrors.
 - [Sitemap](https://schooloffreelancing.com/sitemap.xml): canonical URL inventory.
+
+If you are looking for site information, use the [Markdown site map](https://schooloffreelancing.com/sitemap.md) to find the relevant topic and its linked Markdown page. Use that page's canonical HTML URL and source links; if the requested information is absent, report the gap rather than inferring missing facts.

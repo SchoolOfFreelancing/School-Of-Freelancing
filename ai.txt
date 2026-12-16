@@ -35,5 +35,6 @@ Llms-Txt: https://schooloffreelancing.com/llms.txt
 Llms-Full: https://schooloffreelancing.com/llms-full.txt
 Llms-Small: https://schooloffreelancing.com/llms-small.txt
 Markdown-Homepage: https://schooloffreelancing.com/index.md
+Markdown-Site-Map: https://schooloffreelancing.com/sitemap.md
 Sitemap: https://schooloffreelancing.com/sitemap.xml
 Robots: https://schooloffreelancing.com/robots.txt

@@ -49,7 +49,7 @@ As Captain, Karim designs and personally teaches every training in the School Of
 
 #### Training Methodology
 
-Courses follow a learn-by-doing model: live sessions on real servers and APIs, project-based assignments mirroring actual freelance gigs, and direct mentorship until a student lands paid work. Content is continuously updated based on live project-support cases handled by the School.
+Courses follow a learn-by-doing model: live sessions on real servers and APIs, project-based assignments that develop practical technical skills, and direct mentorship to help students prepare for freelance work. Content is updated using current project-support experience.
 
 #### Project-Support Experience
 

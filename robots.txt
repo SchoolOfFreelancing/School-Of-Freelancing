@@ -96,6 +96,8 @@ Sitemap: https://schooloffreelancing.com/sitemap.xml
 # LLM index: https://schooloffreelancing.com/llms.txt
 # Compact index: https://schooloffreelancing.com/llms-small.txt
 # Full corpus: https://schooloffreelancing.com/llms-full.txt
+# Markdown page map: https://schooloffreelancing.com/sitemap.md
+# Markdown homepage: https://schooloffreelancing.com/index.md
 
 # AI and LLM discovery documents
 # llms.txt:          https://schooloffreelancing.com/llms.txt

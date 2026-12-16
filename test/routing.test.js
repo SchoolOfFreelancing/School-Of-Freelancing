@@ -1,5 +1,39 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { dirname, extname, join, relative, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const repoRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const ignoredSiteDirs = new Set(['.git', '.cloudflare', '.wrangler', '.responsive-backup', 'node_modules', 'test']);
+
+function publicHtmlFiles(dir = repoRoot) {
+  return readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
+    if (entry.isDirectory()) {
+      return ignoredSiteDirs.has(entry.name) ? [] : publicHtmlFiles(join(dir, entry.name));
+    }
+    return entry.isFile() && extname(entry.name).toLowerCase() === '.html'
+      ? [join(dir, entry.name)]
+      : [];
+  });
+}
+
+function parseAttributes(tag) {
+  return Object.fromEntries(
+    [...tag.matchAll(/([\w:-]+)\s*=\s*(["'])(.*?)\2/gs)].map((match) => [match[1].toLowerCase(), match[3]]),
+  );
+}
+
+function resolveLocalHref(href) {
+  const path = decodeURIComponent(new URL(href, 'https://schooloffreelancing.com/').pathname);
+  if (path === '/' || path === '/index.html') return join(repoRoot, 'index.html');
+  const target = join(repoRoot, path.replace(/^\//, ''));
+  if (existsSync(target)) return target;
+  if (!extname(target)) return join(target, 'index.html');
+  return target;
+}
+
+const htmlFiles = publicHtmlFiles();
 
 const stored = new Map();
 const cacheCalls = { match: [], put: [] };
@@ -321,4 +355,162 @@ test('MTA-STS hostname remains isolated from site assets and MCP', async () => {
   assert.equal(response.status, 200); assert.match(await response.text(), /Disallow: \/\n/); assert.equal(assetCalls.length, 0);
   const missing = await worker.fetch(new Request('https://mta-sts.schooloffreelancing.com/mcp/example.js'), env, ctx);
   assert.equal(missing.status, 404); assert.equal(assetCalls.length, 0);
+});
+
+test('www requests permanently redirect to the HTTPS apex and preserve path and query', async () => {
+  reset();
+  const response = await worker.fetch(
+    new Request('http://www.schooloffreelancing.com/freelancing-training?source=www'),
+    env,
+    ctx,
+  );
+  assert.equal(response.status, 301);
+  assert.equal(response.headers.get('Location'), 'https://schooloffreelancing.com/freelancing-training?source=www');
+  assert.equal(assetCalls.length, 0);
+});
+
+test('legacy support, training, deleted resource, registration, and AMP URLs redirect to current canonicals', async () => {
+  const redirects = [
+    ['/client-support', '/project-support'],
+    ['/client-support/digitalocean-cloud-support?ref=old', '/project-support/digitalocean-cloud-support?ref=old'],
+    ['/client-support/ubuntu-linux-support/amp/', '/project-support/ubuntu-linux-support'],
+    ['/linux-freelancing-training.html', '/freelancing-training/linux-freelancing-training'],
+    ['/resource-center/intro-video/', '/resource-center'],
+    ['/register/', '/contact-us'],
+    ['/amp', '/'],
+  ];
+
+  for (const [path, expected] of redirects) {
+    reset();
+    const response = await worker.fetch(request(path), env, ctx);
+    assert.equal(response.status, 301, path);
+    assert.equal(response.headers.get('Location'), `https://schooloffreelancing.com${expected}`, path);
+    assert.equal(assetCalls.length, 0, `${path} redirects before fetching an asset`);
+  }
+});
+
+test('public HTML pages have unique titles, descriptions, and canonical metadata', () => {
+  const titleOwners = new Map();
+  const descriptionOwners = new Map();
+
+  for (const file of htmlFiles) {
+    const html = readFileSync(file, 'utf8');
+    const title = html.match(/<title\b[^>]*>([\s\S]*?)<\/title\s*>/i)?.[1]?.replace(/\s+/g, ' ').trim();
+    const metas = [...html.matchAll(/<meta\b[^>]*>/gi)].map(([tag]) => parseAttributes(tag));
+    const descriptions = metas.filter((meta) => meta.name?.toLowerCase() === 'description');
+    const canonicals = [...html.matchAll(/<link\b[^>]*>/gi)]
+      .map(([tag]) => parseAttributes(tag))
+      .filter((link) => link.rel?.toLowerCase().split(/\s+/).includes('canonical'));
+    const name = relative(repoRoot, file);
+
+    assert.ok(title, `${name} has a title`);
+    assert.equal(descriptions.length, 1, `${name} has one meta description`);
+    assert.ok(descriptions[0].content?.trim(), `${name} description is nonempty`);
+    assert.equal(canonicals.length, 1, `${name} has one canonical`);
+    assert.match(canonicals[0].href, /^https:\/\/schooloffreelancing\.com(?:\/|$)/, `${name} uses HTTPS apex canonical`);
+    assert.ok(!canonicals[0].href.endsWith('/index.html'), `${name} canonical is extensionless`);
+    for (const [, attrs] of html.matchAll(/<img\b([^>]*)>/gi)) {
+      assert.ok(Object.hasOwn(parseAttributes(`<img ${attrs}>`), 'alt'), `${name} image has an alt attribute`);
+    }
+
+    titleOwners.set(title, [...(titleOwners.get(title) || []), name]);
+    descriptionOwners.set(descriptions[0].content.trim(), [...(descriptionOwners.get(descriptions[0].content.trim()) || []), name]);
+
+    const schemaScripts = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script\s*>/gi)]
+      .filter(([, attrs]) => parseAttributes(`<script ${attrs}>`).type?.toLowerCase() === 'application/ld+json');
+    for (const [, , json] of schemaScripts) {
+      assert.doesNotThrow(() => JSON.parse(json), `${name} contains valid JSON-LD`);
+    }
+  }
+
+  assert.deepEqual([...titleOwners].filter(([, owners]) => owners.length > 1), [], 'HTML titles are unique');
+  assert.deepEqual([...descriptionOwners].filter(([, owners]) => owners.length > 1), [], 'HTML descriptions are unique');
+});
+
+test('sitemap is valid XML and exactly lists indexable canonical pages', () => {
+  const sitemap = readFileSync(join(repoRoot, 'sitemap.xml'), 'utf8');
+  const xmlTokens = [...sitemap.matchAll(/<!--[\s\S]*?-->|<\?[^?]*\?>|<\/?[\w:.-]+(?:\s[^<>]*?)?\s*\/?>/g)];
+  assert.doesNotMatch(sitemap.replace(/<!--[\s\S]*?-->|<\?[^?]*\?>|<\/?[\w:.-]+(?:\s[^<>]*?)?\s*\/?>/g, ''), /[<>]/, 'sitemap has no malformed markup');
+  const xmlStack = [];
+  for (const [token] of xmlTokens) {
+    if (token.startsWith('<!--') || token.startsWith('<?')) continue;
+    const closing = token.match(/^<\/([\w:.-]+)/);
+    const opening = token.match(/^<([\w:.-]+)/);
+    if (closing) assert.equal(xmlStack.pop(), closing[1], `closing tag ${closing[1]} matches`);
+    else if (opening && !/\/\s*>$/.test(token)) xmlStack.push(opening[1]);
+  }
+  assert.deepEqual(xmlStack, []);
+  assert.match(sitemap, /^<\?xml\b[^>]*\?>\s*<urlset\b/);
+  const sitemapUrls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, url]) => url.trim());
+  assert.equal(new Set(sitemapUrls).size, sitemapUrls.length, 'sitemap URLs are unique');
+
+  const canonicalPages = [];
+  for (const file of htmlFiles) {
+    const html = readFileSync(file, 'utf8');
+    const meta = [...html.matchAll(/<meta\b[^>]*>/gi)].map(([tag]) => parseAttributes(tag));
+    const robots = meta.find((item) => item.name?.toLowerCase() === 'robots')?.content || '';
+    if (/\bnoindex\b/i.test(robots)) continue;
+    const canonical = [...html.matchAll(/<link\b[^>]*>/gi)]
+      .map(([tag]) => parseAttributes(tag))
+      .find((link) => link.rel?.toLowerCase().split(/\s+/).includes('canonical'))?.href;
+    canonicalPages.push(canonical);
+  }
+
+  assert.deepEqual([...sitemapUrls].sort(), [...canonicalPages].sort());
+  assert.ok(sitemapUrls.every((url) => url.startsWith('https://schooloffreelancing.com/')));
+});
+
+test('HTML internal links, Markdown mirrors, and discovery resources resolve locally', () => {
+  const htmlData = new Map(htmlFiles.map((file) => [file, readFileSync(file, 'utf8')]));
+  const idsByFile = new Map([...htmlData].map(([file, html]) => [
+    file,
+    new Set([...html.matchAll(/\bid\s*=\s*(["'])(.*?)\1/gi)].map(([, , id]) => id)),
+  ]));
+
+  for (const [file, html] of htmlData) {
+    for (const [, attrs] of html.matchAll(/<a\b([^>]*)>/gi)) {
+      const href = parseAttributes(`<a ${attrs}>`).href;
+      if (!href || href.startsWith('//') || href.startsWith('#')) {
+        if (href?.startsWith('#') && href.length > 1) assert.ok(idsByFile.get(file).has(decodeURIComponent(href.slice(1))), `${relative(repoRoot, file)}#${href.slice(1)} exists`);
+        continue;
+      }
+      if (!href.startsWith('/')) continue;
+      const target = resolveLocalHref(href);
+      assert.ok(existsSync(target), `${relative(repoRoot, file)} links to existing ${relative(repoRoot, target)}`);
+      const fragment = new URL(href, 'https://schooloffreelancing.com/').hash.slice(1);
+      if (fragment && htmlData.has(target)) assert.ok(idsByFile.get(target).has(decodeURIComponent(fragment)), `${href} fragment exists`);
+    }
+  }
+
+  const pageIndexes = htmlFiles.filter((file) => file.endsWith(`${join('', 'index.html')}`));
+  for (const file of pageIndexes) assert.ok(existsSync(file.replace(/index\.html$/, 'index.md')), `${relative(repoRoot, file)} has a Markdown mirror`);
+  for (const resource of ['robots.txt', 'sitemap.xml', 'sitemap.md', 'llms.txt', 'llms-small.txt', 'llms-full.txt', 'ai.txt', 'index.md']) {
+    assert.ok(existsSync(join(repoRoot, resource)), `${resource} exists`);
+  }
+  assert.match(readFileSync(join(repoRoot, 'index.md'), 'utf8'), /^canonical_url: "https:\/\/schooloffreelancing\.com\/"$/m);
+  assert.match(readFileSync(join(repoRoot, 'llms.txt'), 'utf8'), /sitemap\.md/);
+
+  const aboutBody = 'direct mentorship to help students prepare for freelance work';
+  for (const resource of ['about-us/index.html', 'about-us/index.md', 'llms-full.txt']) {
+    const body = readFileSync(join(repoRoot, resource), 'utf8');
+    assert.ok(body.includes(aboutBody), `${resource} contains the reviewed About wording`);
+    assert.doesNotMatch(body, /direct mentorship until a student lands paid work/i, `${resource} has no employment-outcome promise`);
+  }
+});
+
+test('public repository content contains no GMI or earnings-guarantee claims', () => {
+  const extensions = new Set(['.html', '.md', '.json', '.js', '.xml', '.txt', '.toml', '.ts']);
+  const prohibited = /guaranteed\s+minimum\s+income|\bG\.?M\.?I\.?\b|guaranteed.{0,50}(?:income|earnings|employment|clients|freelanc)|(?:first[- ]income|first income).{0,35}guarantee|guarantee.{0,35}(?:first[- ]income|income)|direct mentorship.{0,70}until.{0,70}(?:lands?|gets?).{0,30}(?:paid work|job|client|income)/i;
+  function checkDir(dir) {
+    for (const entry of readdirSync(dir, { withFileTypes: true })) {
+      if (entry.isDirectory()) {
+        if (!ignoredSiteDirs.has(entry.name)) checkDir(join(dir, entry.name));
+        continue;
+      }
+      if (!entry.isFile() || !extensions.has(extname(entry.name).toLowerCase())) continue;
+      const file = join(dir, entry.name);
+      assert.doesNotMatch(readFileSync(file, 'utf8'), prohibited, `${relative(repoRoot, file)} has no outdated GMI/income guarantee`);
+    }
+  }
+  checkDir(repoRoot);
 });

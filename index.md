@@ -3,6 +3,7 @@ title: "Linux, AI Training & Tech Support | School Of Freelancing"
 author: "Karim (Masum)"
 date: 2026-12-07
 description: "Learn Linux, cloud, VoIP, and AI through live freelancer-led training on real servers, or hire expert technical support for your business worldwide."
+canonical_url: "https://schooloffreelancing.com/"
 ---
 
 # Linux, AI Training & Tech Support
@@ -116,3 +117,13 @@ Total control over your voice agents. Build, deploy, and improve voice agents as
 - Detailed Analytics & Call Analytics Setup
 SUPPORT INVESTMENT**Starting at $569**SLA: 4-5 Business Days[View Support Details](/project-support/voice-ai-agent-setup)
 [View All Support →](/project-support)
+
+## Discovery and site maps
+
+- [Freelancing training catalog](/freelancing-training/index.md)
+- [Project support catalog](/project-support/index.md)
+- [About the founder](/about-us/index.md)
+- [Contact information](/contact-us/index.md)
+- [Legal policies](/legal/index.md)
+- [Complete canonical page map](/sitemap.md)
+- [AI-readable site guide](/llms.txt)

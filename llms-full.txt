@@ -1,6 +1,6 @@
 # School Of Freelancing — Full Page Content
 
-Complete Markdown mirrors for all 86 indexable canonical pages. Source: each page’s current `index.md` mirror. The noindex AI chat utility is excluded.
+Complete Markdown mirrors for all 86 indexable canonical pages. Source: each page’s current `index.md` mirror. The noindex AI chat utility is excluded. See the [Markdown site map](https://schooloffreelancing.com/sitemap.md) for the canonical page-to-mirror map.
 
 ## Linux, AI Training & Tech Support | School Of Freelancing
 
@@ -179,7 +179,7 @@ As Captain, Karim designs and personally teaches every training in the School Of
 
 #### Training Methodology
 
-Courses follow a learn-by-doing model: live sessions on real servers and APIs, project-based assignments mirroring actual freelance gigs, and direct mentorship until a student lands paid work. Content is continuously updated based on live project-support cases handled by the School.
+Courses follow a learn-by-doing model: live sessions on real servers and APIs, project-based assignments that develop practical technical skills, and direct mentorship to help students prepare for freelance work. Content is updated using current project-support experience.
 
 #### Project-Support Experience
 

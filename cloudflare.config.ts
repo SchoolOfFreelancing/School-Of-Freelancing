@@ -32,7 +32,6 @@ export default defineConfig({
 		},
 		domains: [
 			"schooloffreelancing.com",
-			"www.schooloffreelancing.com",
 		],
 		env: {
 			AI: bindings.ai({}),

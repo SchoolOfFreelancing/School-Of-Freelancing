@@ -700,11 +700,50 @@ async function readRequestBodyWithinLimit(request, maxBytes) {
   return { tooLarge: false, bytes };
 }
 
+const LEGACY_TRAINING_SLUGS = new Set([
+  "bulk-sms-setup-training",
+  "call-center-setup-training",
+  "centos-linux-training",
+  "claude-training",
+  "debian-linux-training",
+  "docker-training",
+  "fusionpbx-training",
+  "github-training",
+  "gitlab-training",
+  "goautodial-training",
+  "hermes-agent-training",
+  "jasmin-sms-gateway-training",
+  "linux-freelancing-training",
+  "local-ai-training",
+  "odysseus-ai-training",
+  "openai-training",
+  "openclaw-training",
+  "telnyx-sms-api-training",
+  "twilio-sms-api-training",
+  "ubuntu-linux-training",
+  "zeroclaw-training",
+]);
+
 function resolveRedirect(url) {
   const incomingPath = url.pathname;
   if (isGoogleTagGatewayPath(incomingPath)) return null;
-  const trimmedPath = incomingPath.replace(/\/+$/, "") || "/";
-  let cleanPath = trimmedPath;
+
+  let cleanPath = incomingPath.replace(/\/+$/, "") || "/";
+
+  // Retain useful redirects from the previous URL structure and retired pages.
+  if (cleanPath === "/amp") {
+    cleanPath = "/";
+  } else if (cleanPath.endsWith("/amp")) {
+    cleanPath = cleanPath.slice(0, -4) || "/";
+  }
+
+  if (cleanPath === "/client-support" || cleanPath.startsWith("/client-support/")) {
+    cleanPath = "/project-support" + cleanPath.slice("/client-support".length);
+  } else if (cleanPath === "/resource-center/intro-video") {
+    cleanPath = "/resource-center";
+  } else if (cleanPath === "/register") {
+    cleanPath = "/contact-us";
+  }
 
   if (/\/index\.html$/i.test(cleanPath)) {
     cleanPath = cleanPath.replace(/\/index\.html$/i, "") || "/";
@@ -713,6 +752,11 @@ function resolveRedirect(url) {
   } else if (/\.[a-z0-9]+$/i.test(cleanPath)) {
     // Static and discovery files keep their exact paths.
     return null;
+  }
+
+  const legacyTrainingSlug = cleanPath.slice(1);
+  if (LEGACY_TRAINING_SLUGS.has(legacyTrainingSlug)) {
+    cleanPath = "/freelancing-training/" + legacyTrainingSlug;
   }
 
   cleanPath = cleanPath.replace(/\/+$/, "") || "/";

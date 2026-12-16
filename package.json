@@ -7,5 +7,6 @@
   "devDependencies": {
     "cf": "^1.1.0",
     "wrangler": "^4.174.0"
-  }
+  },
+  "type": "module"
 }
