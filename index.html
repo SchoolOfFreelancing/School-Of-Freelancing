@@ -116,124 +116,141 @@ SPDX-License-Identifier: GPL-3.0-or-later
   </script>
   <script type="application/ld+json">
   {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": [
-        "Organization",
-        "EducationalOrganization"
-      ],
-      "@id": "https://schooloffreelancing.com/#organization",
-      "name": "School Of Freelancing",
-      "alternateName": [
-        "SOF",
-        "স্কুল অফ ফ্রিল্যান্সিং"
-      ],
-      "url": "https://schooloffreelancing.com/",
-      "description": "School Of Freelancing provides live, freelancer-led Linux, AI, DevOps, VoIP and freelancing training, along with professional technical support for businesses worldwide.",
-      "foundingDate": "2015-02-02",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://schooloffreelancing.com/assets/icons/apple-touch-icon.png"
-      },
-      "image": "https://schooloffreelancing.com/assets/images/logo.jpg",
-      "email": "support@schooloffreelancing.com",
-      "telephone": "+8801748973769",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Ward no: 12, City Corporation, 278 Nobab Bari Rd",
-        "addressLocality": "Cumilla",
-        "addressRegion": "Chattogram",
-        "postalCode": "3500",
-        "addressCountry": "BD"
-      },
-      "areaServed": "Worldwide",
-      "sameAs": [
-        "https://github.com/SchoolOfFreelancing",
-        "https://gitlab.com/AnythingLinux/school-of-freelancing",
-        "https://huggingface.co/SchoolOfFreelancing/School-Of-Freelancing",
-        "https://www.linkedin.com/company/SchoolOfFreelancing",
-        "https://www.youtube.com/@SchoolOfFreelancing",
-        "https://www.facebook.com/SchoolOfFreelancing",
-        "https://www.pinterest.com/schooloffreelancing/",
-        "https://t.me/SchoolOfFreelancingTraining",
-        "https://x.com/SchoolOfFreelan"
-      ],
-      "founder": {
-        "@id": "https://schooloffreelancing.com/#founder"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "contactType": "customer support",
-        "telephone": "+8801748973769",
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["Organization", "EducationalOrganization"],
+        "@id": "https://schooloffreelancing.com/#organization",
+        "name": "School Of Freelancing",
+        "alternateName": ["SOF", "স্কুল অফ ফ্রিল্যান্সিং"],
+        "url": "https://schooloffreelancing.com/",
+        "description": "School Of Freelancing provides live, freelancer-led Linux, AI, DevOps, VoIP and freelancing training, along with professional technical support for businesses worldwide.",
+        "foundingDate": "2015-02-02",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://schooloffreelancing.com/assets/icons/apple-touch-icon.png"
+        },
+        "image": "https://schooloffreelancing.com/assets/images/logo.jpg",
         "email": "support@schooloffreelancing.com",
-        "availableLanguage": [
-          "English",
-          "Bengali"
+        "telephone": "+8801748973769",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Ward no: 12, City Corporation, 278 Nobab Bari Rd",
+          "addressLocality": "Cumilla",
+          "addressRegion": "Chattogram",
+          "postalCode": "3500",
+          "addressCountry": "BD"
+        },
+        "areaServed": "Worldwide",
+        "sameAs": [
+          "https://github.com/SchoolOfFreelancing",
+          "https://gitlab.com/AnythingLinux/school-of-freelancing",
+          "https://huggingface.co/SchoolOfFreelancing/School-Of-Freelancing",
+          "https://www.linkedin.com/company/SchoolOfFreelancing",
+          "https://www.youtube.com/@SchoolOfFreelancing",
+          "https://www.facebook.com/SchoolOfFreelancing",
+          "https://www.pinterest.com/schooloffreelancing/",
+          "https://t.me/SchoolOfFreelancingTraining",
+          "https://x.com/SchoolOfFreelan"
+        ],
+        "founder": {
+          "@id": "https://schooloffreelancing.com/#founder"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "telephone": "+8801748973769",
+          "email": "support@schooloffreelancing.com",
+          "availableLanguage": ["English", "Bengali"]
+        },
+        "knowsAbout": [
+          "Linux System Administration",
+          "Ubuntu Server Administration",
+          "DigitalOcean Cloud Infrastructure",
+          "Docker and DevOps",
+          "Cloud Infrastructure",
+          "VoIP and SIP Trunking",
+          "Telnyx SMS API",
+          "SMS API Integration",
+          "FusionPBX and GOautodial",
+          "AI Agent Deployment",
+          "Hermes AI Agent",
+          "Voice AI Agents",
+          "Hummingbot Trading Infrastructure",
+          "Freelancing Career Training"
+        ],
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5.0",
+          "reviewCount": "36",
+          "bestRating": "5",
+          "worstRating": "1"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://schooloffreelancing.com/#founder",
+        "name": "Karim (Masum)",
+        "jobTitle": "Founder & Captain",
+        "worksFor": {
+          "@id": "https://schooloffreelancing.com/#organization"
+        },
+        "url": "https://schooloffreelancing.com/about-us",
+        "sameAs": ["https://www.linkedin.com/in/anythinglinux/"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://schooloffreelancing.com/#website",
+        "url": "https://schooloffreelancing.com/",
+        "name": "School Of Freelancing",
+        "alternateName": "SOF",
+        "publisher": {
+          "@id": "https://schooloffreelancing.com/#organization"
+        },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://schooloffreelancing.com/#webpage",
+        "url": "https://schooloffreelancing.com/",
+        "name": "Linux, AI Training & Tech Support",
+        "isPartOf": {
+          "@id": "https://schooloffreelancing.com/#website"
+        },
+        "about": {
+          "@id": "https://schooloffreelancing.com/#organization"
+        },
+        "publisher": {
+          "@id": "https://schooloffreelancing.com/#organization"
+        },
+        "inLanguage": "en",
+        "description": "Learn Linux, cloud, VoIP, and AI through live freelancer-led training on real servers, or hire expert technical support for your business worldwide.",
+        "mainEntity": {
+          "@id": "https://schooloffreelancing.com/#organization"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What kind of training does School Of Freelancing provide?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "School Of Freelancing provides 100% live, freelancer-led hands-on training in Linux, cloud, VoIP, and AI on real servers with no pre-recorded videos and includes credential verification support."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What technical support services are offered?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Expert technical support for businesses worldwide including DigitalOcean cloud, Hummingbot installation, Voice AI agent setup, and Linux server support with 24/7 emergency response where listed."
+            }
+          }
         ]
-      },
-      "knowsAbout": [
-        "Linux System Administration",
-        "Ubuntu Server Administration",
-        "DigitalOcean Cloud Infrastructure",
-        "Docker and DevOps",
-        "Cloud Infrastructure",
-        "VoIP and SIP Trunking",
-        "Telnyx SMS API",
-        "SMS API Integration",
-        "FusionPBX and GOautodial",
-        "AI Agent Deployment",
-        "Hermes AI Agent",
-        "Voice AI Agents",
-        "Hummingbot Trading Infrastructure",
-        "Freelancing Career Training"
-      ]
-    },
-    {
-      "@type": "Person",
-      "@id": "https://schooloffreelancing.com/#founder",
-      "name": "Karim (Masum)",
-      "jobTitle": "Founder & Captain",
-      "worksFor": {
-        "@id": "https://schooloffreelancing.com/#organization"
-      },
-      "url": "https://schooloffreelancing.com/about-us",
-      "sameAs": [
-        "https://www.linkedin.com/in/anythinglinux/"
-      ]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://schooloffreelancing.com/#website",
-      "url": "https://schooloffreelancing.com/",
-      "name": "School Of Freelancing",
-      "alternateName": "SOF",
-      "publisher": {
-        "@id": "https://schooloffreelancing.com/#organization"
-      },
-      "inLanguage": "en"
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://schooloffreelancing.com/#webpage",
-      "url": "https://schooloffreelancing.com/",
-      "name": "Linux, AI Training & Tech Support",
-      "isPartOf": {
-        "@id": "https://schooloffreelancing.com/#website"
-      },
-      "about": {
-        "@id": "https://schooloffreelancing.com/#organization"
-      },
-      "publisher": {
-        "@id": "https://schooloffreelancing.com/#organization"
-      },
-      "inLanguage": "en",
-      "description": "Learn Linux, cloud, VoIP, and AI through live freelancer-led training on real servers, or hire expert technical support for your business worldwide.",
-      "mainEntity": {
-        "@id": "https://schooloffreelancing.com/#organization"
       }
-    }
-  ]
+    ]
   }
   </script>
   <style>
