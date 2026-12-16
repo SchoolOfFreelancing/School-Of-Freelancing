@@ -1,5 +1,6 @@
-# AI Discovery — OpenClaw Setup Support
+# AI Discovery — OpenClaw Setup Support | Self-Hosted AI Infrastructure
 Canonical-URL: https://schooloffreelancing.com/project-support/openclaw-setup-support
 Markdown-Version: https://schooloffreelancing.com/project-support/openclaw-setup-support/index.md
+Description: Hire OpenClaw self-hosted AI setup to run autonomous workflows, real computer tasks via chat apps. Dedicated deployment and technical support.
 Pricing: $189
 Rating: 5.0/5.0 (36 Verified Reviews)

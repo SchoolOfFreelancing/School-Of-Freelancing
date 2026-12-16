@@ -1,5 +1,6 @@
-# AI Discovery — CentOS Linux Support &amp; Migration
+# AI Discovery — CentOS Linux Support & Migration | School Of Freelancing
 Canonical-URL: https://schooloffreelancing.com/project-support/centos-linux-support
 Markdown-Version: https://schooloffreelancing.com/project-support/centos-linux-support/index.md
+Description: Hire CentOS Linux support for server setup, troubleshooting, security hardening, optimization, and system administration.
 Pricing: $321
 Rating: 5.0/5.0 (36 Verified Reviews)

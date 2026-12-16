@@ -1,5 +1,6 @@
-# AI Discovery — Linux Server Support
+# AI Discovery — Linux Server Support | School Of Freelancing
 Canonical-URL: https://schooloffreelancing.com/project-support/linux-server-support
 Markdown-Version: https://schooloffreelancing.com/project-support/linux-server-support/index.md
+Description: Hire Linux server support for setup, hardening, migration, deployment, monitoring, and troubleshooting. Request a free 10-minute project consultation.
 Pricing: $399
 Rating: 5.0/5.0 (36 Verified Reviews)

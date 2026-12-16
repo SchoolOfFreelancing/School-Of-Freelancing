@@ -1,6 +1,7 @@
-# AI Discovery — Custom Software Development Support
+# AI Discovery — Custom Software Development Support | School Of Freelancing
 Canonical-URL: https://schooloffreelancing.com/project-support/software-development
 Markdown-Version: https://schooloffreelancing.com/project-support/software-development/index.md
+Description: Hire a remote engineer for custom software architecture, bug fixes, API and database integrations, CI/CD, production deployment and handover. $1,599 flat rate.
 Pricing: $1,599 USD flat rate
 Delivery: 10-business-day target, including testing, for the scope agreed after review
 Format: Remote delivery, available worldwide

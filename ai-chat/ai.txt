@@ -23,3 +23,5 @@ Current: https://schooloffreelancing.com/ai-chat
 
 # HTML DISCOVERY
 # Optional HTML relationship: <link rel="alternate" type="text/plain" href="/ai.txt">
+
+Indexing: noindex

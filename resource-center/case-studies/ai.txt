@@ -1,4 +1,5 @@
-# AI Discovery — Case Studies: Real Client Transformations
+# AI Discovery — Linux & AI Case Studies | School Of Freelancing
 Canonical-URL: https://schooloffreelancing.com/resource-center/case-studies
 Markdown-Version: https://schooloffreelancing.com/resource-center/case-studies/index.md
+Description: See real client case studies in Docker, AI, VoIP, and trading infrastructure, then get expert support to deploy reliable solutions for your business.
 Rating: 5.0/5.0 (36 Verified Reviews)

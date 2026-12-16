@@ -1,5 +1,6 @@
-# AI Discovery — GitLab Installation Support
+# AI Discovery — GitLab — Installation | Hire Support
 Canonical-URL: https://schooloffreelancing.com/project-support/gitlab-installation-support
 Markdown-Version: https://schooloffreelancing.com/project-support/gitlab-installation-support/index.md
+Description: Hire GitLab Installation Support for self-managed server setup, repository migration, CI/CD runners, backups, and security hardening ($315 flat rate).
 Pricing: $315
 Rating: 5.0/5.0 (36 Verified Reviews)

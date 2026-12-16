@@ -1,5 +1,6 @@
-# AI Discovery — Ubuntu Linux Support
+# AI Discovery — Ubuntu Linux — Support | Hire Support
 Canonical-URL: https://schooloffreelancing.com/project-support/ubuntu-linux-support
 Markdown-Version: https://schooloffreelancing.com/project-support/ubuntu-linux-support/index.md
+Description: Hire Ubuntu Linux Support for production server setup, troubleshooting, security hardening, performance tuning, and system administration ($311 flat rate).
 Pricing: $311
 Rating: 5.0/5.0 (36 Verified Reviews)

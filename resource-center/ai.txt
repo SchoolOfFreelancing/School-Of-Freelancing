@@ -1,4 +1,5 @@
-# AI Discovery — Resource Center
+# AI Discovery — Resource Center | School Of Freelancing
 Canonical-URL: https://schooloffreelancing.com/resource-center
 Markdown-Version: https://schooloffreelancing.com/resource-center/index.md
+Description: The School Of Freelancing Resource Center: FAQs, testimonials, case studies, and free how-to guides on Linux, Docker, VoIP, and AI.
 Rating: 5.0/5.0 (36 Verified Reviews)

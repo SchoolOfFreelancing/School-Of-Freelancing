@@ -1,6 +1,7 @@
-# AI Discovery — Linux and Cloud Project Support
+# AI Discovery — Linux and Cloud Project Support | School Of Freelancing
 Canonical-URL: https://schooloffreelancing.com/project-support
 Markdown-Version: https://schooloffreelancing.com/project-support/index.md
+Description: Need reliable server or AI setup? Get flat-rate remote support for Linux, Docker, OpenAI, Telnyx, plus FusionPBX from School Of Freelancing experts.
 Entity: School Of Freelancing (Founded 2015 by Karim / Masum)
 Packages: 24 Fixed-Price Packages (Starting at $166)
 Rating: 5.0/5.0 (36 Verified Reviews)
