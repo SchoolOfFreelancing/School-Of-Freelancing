@@ -3,5 +3,9 @@
     "@modelcontextprotocol/server": "^2.3.1",
     "agents": "^0.36.0",
     "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "cf": "^1.1.0",
+    "wrangler": "^4.174.0"
   }
 }
