@@ -4,6 +4,16 @@ compatibility_date = "2026-09-20"
 workers_dev = false
 preview_urls = false
 
+# Serve the production site on its canonical apex domain.
+[[routes]]
+pattern = "schooloffreelancing.com"
+custom_domain = true
+
+# Route www requests through the Worker so it can redirect them to the apex.
+[[routes]]
+pattern = "www.schooloffreelancing.com"
+custom_domain = true
+
 [ai]
 binding = "AI"
 

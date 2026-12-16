@@ -1,23 +1,23 @@
+# Local Python environments and dependencies
 venv/
 .venv/
+
+# Node.js dependencies
 node_modules/
+
+# Wrangler local state and secrets
 .wrangler/
-.git/
-.github/
 .dev.vars
+.dev.vars.*
+
+# Environment files (keep examples/templates trackable)
 .env
 .env.*
-*.py
-*.bak
-*.bak.*
+!.env.example
+!.env.*.example
+
+# Local logs, temporary files, and backups
 *.log
 *.tmp
-.assetsignore
-wrangler.toml
-package.json
-package-lock.json
-CHANGELOG.md
-CONTRIBUTING.md
-SEO_AEO_GEO_MASTER_BLUEPRINT.md
-REUSE.toml
-worker-configuration.d.ts
+*.bak
+*.bak.*

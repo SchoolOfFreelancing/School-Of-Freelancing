@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.3.1",
+    "agents": "^0.36.0",
+    "zod": "^4.6.7"
+  }
+}

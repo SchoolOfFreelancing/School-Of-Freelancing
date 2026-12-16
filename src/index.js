@@ -27,12 +27,13 @@
 // ===========================================================================
 
 const SITE_HOST = "schooloffreelancing.com";
+const WWW_HOST = "www." + SITE_HOST;
 const MTA_STS_HOST = "mta-sts.schooloffreelancing.com";
 const GOOGLE_TAG_PATH = "/8cqd";
 
 // Hosts allowed to reach the AI endpoint. *.workers.dev and preview URLs are
 // deliberately excluded so they cannot bypass zone WAF and bot rules.
-const AI_ALLOWED_HOSTS = new Set([SITE_HOST, "www." + SITE_HOST]);
+const AI_ALLOWED_HOSTS = new Set([SITE_HOST, WWW_HOST]);
 
 function isGoogleTagGatewayPath(pathname) {
   return pathname === GOOGLE_TAG_PATH || pathname.startsWith(GOOGLE_TAG_PATH + "/");
@@ -846,6 +847,13 @@ export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const isRead = request.method === "GET" || request.method === "HEAD";
+
+    // Keep the apex hostname canonical for every path and query string.
+    if (url.hostname === WWW_HOST) {
+      url.hostname = SITE_HOST;
+      url.protocol = "https:";
+      return Response.redirect(url.toString(), 301);
+    }
 
     // 1. MTA-STS host. Checked before the static fast path so that a request
     //    for e.g. /favicon.ico on this host still returns the 404 branch.
