@@ -1,3 +1,9 @@
+/*
+ * SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
+ *
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
 /* GPL-3.0-or-later */
 :root{--bg:var(--sof-color-bg-primary);--bg2:var(--sof-color-bg-secondary);--panel:rgba(255,255,255,.05);--line:rgba(255,255,255,.12);--blue:var(--sof-color-brand);--blue2:#4d6bff;--cyan:var(--sof-color-text-interactive);--text:var(--sof-color-text-primary);--muted:var(--sof-color-text-secondary);--on-surface:#fff;--on-surface-variant:var(--sof-color-text-tertiary);--focus:var(--sof-color-focus);--r:20px;--head:var(--sof-font-heading);--body:var(--sof-font-body);--mono:var(--sof-font-mono)}
 *,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px;text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);font-size:1rem;line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}ul{list-style:none}img{max-width:100%;display:block}h1,h2,h3{font-family:var(--head);line-height:1.1;letter-spacing:-.02em}.wrap{width:min(1200px,92%);margin-inline:auto}

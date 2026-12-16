@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
 # Training Programs
 
 School Of Freelancing provides live, instructor-led, hands-on technical training for people developing practical IT, Linux, AI, software infrastructure, VoIP and messaging skills for freelance service work.

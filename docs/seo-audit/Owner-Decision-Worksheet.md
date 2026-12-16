@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
 # Phase 4 Owner-Decision Worksheet
 
 Owner confirmation “GO Green” was received, followed by approval to remove the range from the About FAQ and direct readers to the catalog. Decisions and implementation status are recorded below.

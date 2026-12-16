@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
 # Phase 4 — SEO Remediation Planning and Owner Decision Register
 
 **Status:** Complete; accepted as a read-only remediation plan.

@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
 # SEO, AEO, GEO, Entity SEO, and AI Discovery Remediation Audit
 
 **Audit date:** 2026-12-14  

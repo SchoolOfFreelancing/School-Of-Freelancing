@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
 # AI Discovery — How to Create Your First AI Chatbot | School Of Freelancing
 Canonical-URL: https://schooloffreelancing.com/resource-center/ai-chatbot
 Markdown-Version: https://schooloffreelancing.com/resource-center/ai-chatbot/index.md

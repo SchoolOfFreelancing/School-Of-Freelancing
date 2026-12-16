@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
 # School Of Freelancing — Enterprise SEO, AEO, GEO & Agentic Web Master Blueprint
 
 **Last Verified:** 2026-11-25 | **Canonical Scope:** 86 Pages + 86 AMP Equivalents (172 Files)

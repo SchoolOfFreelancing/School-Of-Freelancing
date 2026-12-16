@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
 /* shared behaviour: mobile menu, scroll reveal (+ home-page video/terminal when present) */
 (function(){
   var b=document.getElementById('burger'),l=document.getElementById('links');

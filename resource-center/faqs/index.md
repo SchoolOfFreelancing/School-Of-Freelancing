@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
 # Frequently Asked Questions
 
 Direct answers on technical training programs, enrollment policies, 24/7 server support SLAs, and freelancing career development.

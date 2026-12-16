@@ -9,7 +9,20 @@ path = [
   ".assetsignore", ".gitignore", ".huggingfaceignore", ".gitlab-ci.yml",
   "_headers", "_redirects",
   ".well-known/**", "oauth-authorization-server",
-  "LICENSE", "REUSE.toml", "COPYRIGHT.md", "CITATION.cff", "c0326e255f0b4d45a96a9c7205d53fca.txt"
+  "LICENSE", "REUSE.toml", "COPYRIGHT.md", "CITATION.cff", "c0326e255f0b4d45a96a9c7205d53fca.txt",
+  ".github/**", "docs/**", "schemas/**", "scripts/**", "test/**",
+  "src/**", "ai-chat/**", "about-us/**", "contact-us/**", "legal/**",
+  "locations/**", "freelancing-training/**", "project-support/**",
+  "resource-center/**", "assets/**", "favicon.ico", "ads.txt",
+  "rss.xml", "atom.xml", "sitemap.xml", "sitemap.md", "llms.txt",
+  "llms-small.txt", "llms-full.txt", "agents.json",
+  "auth.md", "index.html", "index.md", "404.html", "404.md",
+  "AGENTS.md", "CHANGELOG.md", "CONTRIBUTING.md", "README.md",
+  "REVIEW.md", "SECURITY.md", "SEO_AEO_GEO_MASTER_BLUEPRINT.md",
+  "SEO_AEO_GEO_REMEDIATION_AUDIT.md", "package.json", "package-lock.json",
+  "wrangler.toml", "wrangler.config.ts", "cloudflare.config.ts",
+  "worker-configuration.d.ts", "openapi.json",
+  ".responsive-backup/**"
 ]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2015-2026 SOF (School Of Freelancing)"

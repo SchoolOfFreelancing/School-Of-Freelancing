@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
 # OpenAI Platform Support
 
 Production-Ready OpenAI Platform Support. Fast Turnaround. Global Remote Delivery.

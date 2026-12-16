@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
 # OpenClaw Setup Support
 
 Production-Ready OpenClaw Setup Support. Fast Turnaround. Global Remote Delivery.

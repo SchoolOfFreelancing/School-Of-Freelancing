@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
 # Credential Verification Support
 
 Effective date: September 5, 2026 · Last updated: November 13, 2026 · School Of Freelancing (schooloffreelancing.com)

@@ -1,1 +1,7 @@
+<!--
+SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
 google.com, pub-7890652048703158, DIRECT, f08c47fec0942fa0

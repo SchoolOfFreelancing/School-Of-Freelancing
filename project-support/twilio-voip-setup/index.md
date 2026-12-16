@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
 # Twilio VoIP Setup
 
 Production-Ready Twilio VoIP Setup. Fast Turnaround. Global Remote Delivery.

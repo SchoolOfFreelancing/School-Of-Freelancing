@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
 # School Of Freelancing Wiki Content
 
 This directory contains the structured content source for the School Of Freelancing GitHub Wiki.

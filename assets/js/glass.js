@@ -1,4 +1,7 @@
-/* SPDX-License-Identifier: GPL-3.0-or-later */
+// SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
+//
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 (function(){
   var burger=document.getElementById('burger')||document.querySelector('.nav-toggle,.burger'),links=document.getElementById('links')||document.getElementById('nav-links')||document.querySelector('.links,.nav-links');
   if(burger&&links){burger.addEventListener('click',function(){var open=links.classList.toggle('open');burger.setAttribute('aria-expanded',String(open))});links.addEventListener('click',function(e){if(e.target.closest('a')){links.classList.remove('open');burger.setAttribute('aria-expanded','false')}})}

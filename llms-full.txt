@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
 # School Of Freelancing — Full Page Content
 
 Complete Markdown mirrors for all 86 indexable canonical pages. Source: each page’s current `index.md` mirror. The noindex AI chat utility is excluded. See the [Markdown site map](https://schooloffreelancing.com/sitemap.md) for the canonical page-to-mirror map.

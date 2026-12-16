@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
 # Project Support Services
 
 School Of Freelancing provides remote technical implementation, installation, configuration, troubleshooting and infrastructure support for freelancers, startups and businesses.

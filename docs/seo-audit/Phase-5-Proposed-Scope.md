@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
 # Proposed Phase 5 — Owner-Approved SEO Remediation
 
 **Status:** Owner authorized Phase 5 (“GO Green”) on 2026-12-14. The approved About FAQ content update is complete. Remaining work is proposed or deferred based on evidence availability and scope.

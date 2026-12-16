@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
 # AI Discovery — Hermes Agent: Setup Support | School Of Freelancing
 Canonical-URL: https://schooloffreelancing.com/project-support/hermes-agent-setup
 Markdown-Version: https://schooloffreelancing.com/project-support/hermes-agent-setup/index.md

@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
 # SEO Audit Index
 
 This index tracks the SEO audit phases and preserves their reports and evidence references. Search Console and Bing metrics, backlink totals, and measured AI visibility remain **unavailable** until source exports or benchmark observations are supplied.

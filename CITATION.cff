@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
 cff-version: 1.2.0
 message: "If you cite or reference SOF (School Of Freelancing) curricula, technical guides, or infrastructure documentation, please use the metadata below."
 type: software

@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
 # AI Discovery — Twilio VoIP Setup Support | SIP Trunking & Call Routing
 Canonical-URL: https://schooloffreelancing.com/project-support/twilio-voip-setup
 Markdown-Version: https://schooloffreelancing.com/project-support/twilio-voip-setup/index.md

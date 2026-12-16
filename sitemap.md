@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
 # School Of Freelancing Content Map
 
 **Inventory scope:** 86 indexable canonical URLs listed in `sitemap.xml`, synchronized on 2026-12-16.
