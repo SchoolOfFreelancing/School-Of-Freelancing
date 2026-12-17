@@ -224,4 +224,5 @@ function createServer() {
 export const mcpHandler = createMcpHandler(createServer, {
   route: "/mcp",
   allowedHostnames: ["schooloffreelancing.com"],
+  allowedOriginHostnames: ["schooloffreelancing.com", "www.schooloffreelancing.com"],
 });
