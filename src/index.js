@@ -929,6 +929,28 @@ export default {
       });
     }
 
+    // Web Bot Auth key directory. This origin does not currently sign
+    // outbound requests, so publish an empty JWKS rather than falling through
+    // to the HTML page handler.
+    if (
+      url.hostname === SITE_HOST &&
+      (request.method === "GET" || request.method === "HEAD") &&
+      url.pathname === "/.well-known/http-message-signatures-directory"
+    ) {
+      return new Response(
+        request.method === "HEAD" ? null : JSON.stringify({ keys: [] }),
+        {
+          status: 200,
+          headers: {
+            "Content-Type":
+              "application/http-message-signatures-directory+json",
+            "Cache-Control": "public, max-age=3600",
+            "Access-Control-Allow-Origin": "*",
+          },
+        }
+      );
+    }
+
     // 2. MCP endpoint. Keep this before static fast path so extension-bearing
     //    MCP paths still reach validation in the lazy handler.
     // Lazy-load the MCP module so other requests do not load its dependency graph.
