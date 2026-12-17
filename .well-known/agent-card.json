@@ -19,7 +19,17 @@
   "documentationUrl": "https://schooloffreelancing.com/auth.md",
   "capabilities": {
     "streaming": false,
-    "pushNotifications": false
+    "pushNotifications": false,
+    "extensions": [
+      {
+        "uri": "https://github.com/google-agentic-commerce/AP2/tree/v0.1.0",
+        "description": "Agent Payments Protocol support for securely handling transactions with cryptographically signed mandates.",
+        "required": true,
+        "params": {
+          "roles": ["merchant"]
+        }
+      }
+    ]
   },
   "defaultInputModes": ["text/plain"],
   "defaultOutputModes": ["text/plain"],
