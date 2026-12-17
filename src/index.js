@@ -516,8 +516,10 @@ function setClientCacheHeaders(response, url) {
     if (isDiscoveryPath(url.pathname)) {
       headers.set("Cache-Control", "public, max-age=60, must-revalidate");
     } else if (isStatic) {
-      headers.set("Cache-Control", "public, max-age=2592000, immutable");
+      headers.set("Cache-Control", "public, max-age=300, must-revalidate");
     } else if (url.pathname === "/project-support") {
+      headers.set("Cache-Control", "no-cache, max-age=0, must-revalidate");
+    } else if (isEligibleHtmlPageUrl(url)) {
       headers.set("Cache-Control", "no-cache, max-age=0, must-revalidate");
     } else if (
       !/(?:^|,)\s*(?:private|no-store|no-cache|must-revalidate)\b/i.test(headers.get("Cache-Control") || "") &&
