@@ -220,3 +220,26 @@ If registration or authorization fails in a way this document does not cover, co
 `linuxguns@gmail.com` with the `client_id`, the failing request, and the full error
 response.
 
+## 10. Web Bot Auth for outbound agent requests
+
+The site publishes its Web Bot Auth public key at
+`https://schooloffreelancing.com/.well-known/http-message-signatures-directory`.
+Worker outbound requests that identify as this site must be signed using the
+matching Ed25519 private key and include `Signature-Agent`, `Signature-Input`,
+and `Signature` headers. The Worker signing helper uses the site's canonical
+origin as `Signature-Agent` and short-lived signatures.
+
+The keypair is stored as Cloudflare Worker secrets, never in this repository:
+
+- `WEB_BOT_AUTH_PRIVATE_JWK`: Ed25519 private JWK containing `d` and `x`.
+- `WEB_BOT_AUTH_PUBLIC_JWK`: matching public JWK containing `kty`, `crv`, and `x` only.
+
+Generate the pair with WebCrypto or another Ed25519/JWK tool, then set the
+secrets for the production Worker. Verify the public directory contains exactly
+the matching public key. Rotate keys by publishing both active public keys until
+all clients have switched to the new private key, then remove the old pair.
+
+Requests are not automatically signed unless the Worker code explicitly passes
+them through the Web Bot Auth signing helper. Do not identify unrelated third
+party or user initiated traffic as this site's bot traffic.
+

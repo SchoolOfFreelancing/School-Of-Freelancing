@@ -63,6 +63,61 @@ function hasOwn(obj, key) {
   return Object.prototype.hasOwnProperty.call(obj, key);
 }
 
+function base64Url(bytes) {
+  let binary = "";
+  for (const byte of bytes) binary += String.fromCharCode(byte);
+  return btoa(binary).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/g, "");
+}
+
+async function getWebBotAuthKeys(env) {
+  if (!env.WEB_BOT_AUTH_PRIVATE_JWK || !env.WEB_BOT_AUTH_PUBLIC_JWK) {
+    return null;
+  }
+  try {
+    const privateJwk = JSON.parse(env.WEB_BOT_AUTH_PRIVATE_JWK);
+    const publicJwk = JSON.parse(env.WEB_BOT_AUTH_PUBLIC_JWK);
+    if (
+      privateJwk.kty !== "OKP" || privateJwk.crv !== "Ed25519" ||
+      !privateJwk.d || !privateJwk.x ||
+      publicJwk.kty !== "OKP" || publicJwk.crv !== "Ed25519" ||
+      !publicJwk.x || publicJwk.d
+    ) return null;
+
+    const thumbprintInput = JSON.stringify({ crv: "Ed25519", kty: "OKP", x: publicJwk.x });
+    const thumbprint = base64Url(await crypto.subtle.digest(
+      "SHA-256", new TextEncoder().encode(thumbprintInput)
+    ));
+    const privateKey = await crypto.subtle.importKey(
+      "jwk", privateJwk, { name: "Ed25519" }, false, ["sign"]
+    );
+    return { publicJwk: { kty: "OKP", crv: "Ed25519", kid: thumbprint, x: publicJwk.x, use: "sig" }, thumbprint, privateKey };
+  } catch (err) {
+    return null;
+  }
+}
+
+async function signWebBotAuthRequest(request, env) {
+  const keys = await getWebBotAuthKeys(env);
+  if (!keys) throw new Error("Web Bot Auth signing key is not configured");
+  const created = Math.floor(Date.now() / 1000);
+  const expires = created + 60;
+  const nonce = base64Url(crypto.getRandomValues(new Uint8Array(16)));
+  const signatureAgent = '"https://schooloffreelancing.com"';
+  const signatureParams = `("@authority" "signature-agent");created=${created};expires=${expires};keyid="${keys.thumbprint}";alg="ed25519";nonce="${nonce}";tag="web-bot-auth"`;
+  const base = `"@authority": ${new URL(request.url).host}\n"signature-agent": ${signatureAgent}\n"@signature-params": ${signatureParams}`;
+  const signature = new Uint8Array(await crypto.subtle.sign(
+    { name: "Ed25519" }, keys.privateKey, new TextEncoder().encode(base)
+  ));
+  const headers = new Headers(request.headers);
+  headers.set("Signature-Agent", signatureAgent);
+  headers.set("Signature-Input", `sig1=${signatureParams}`);
+  headers.set("Signature", `sig1=:${btoa(String.fromCharCode(...signature))}:`);
+  return new Request(request, { headers });
+}
+
+// Use this helper for outbound bot/agent fetches made by the Worker:
+// fetch(await signWebBotAuthRequest(new Request(url), env)).
+
 // ---------------------------------------------------------------------------
 // Markdown content negotiation
 // ---------------------------------------------------------------------------
@@ -929,26 +984,42 @@ export default {
       });
     }
 
-    // Web Bot Auth key directory. This origin does not currently sign
-    // outbound requests, so publish an empty JWKS rather than falling through
-    // to the HTML page handler.
+    // Web Bot Auth key directory. The public JWK is served only when a
+    // matching signing keypair has been configured in Worker secrets.
     if (
       url.hostname === SITE_HOST &&
       (request.method === "GET" || request.method === "HEAD") &&
       url.pathname === "/.well-known/http-message-signatures-directory"
     ) {
-      return new Response(
-        request.method === "HEAD" ? null : JSON.stringify({ keys: [] }),
-        {
-          status: 200,
-          headers: {
-            "Content-Type":
-              "application/http-message-signatures-directory+json",
-            "Cache-Control": "public, max-age=3600",
-            "Access-Control-Allow-Origin": "*",
-          },
-        }
-      );
+      const keys = await getWebBotAuthKeys(env);
+      if (!keys) {
+        return Response.json(
+          { error: "Web Bot Auth key directory is not configured" },
+          { status: 503, headers: { "Cache-Control": "no-store" } }
+        );
+      }
+      const body = JSON.stringify({ keys: [keys.publicJwk] });
+      const created = Math.floor(Date.now() / 1000);
+      const expires = created + 60;
+      const digestBytes = new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(body)));
+      const digest = `sha-256=:${btoa(String.fromCharCode(...digestBytes))}:`;
+      const signatureParams = `("@authority";req "content-digest");created=${created};expires=${expires};keyid="${keys.thumbprint}";tag="http-message-signatures-directory"`;
+      const host = request.headers.get("Host") || url.host;
+      const signatureBase = `"@authority";req: ${host}\n"content-digest": ${digest}\n"@signature-params": ${signatureParams}`;
+      const signature = new Uint8Array(await crypto.subtle.sign(
+        { name: "Ed25519" }, keys.privateKey, new TextEncoder().encode(signatureBase)
+      ));
+      return new Response(request.method === "HEAD" ? null : body, {
+        status: 200,
+        headers: {
+          "Content-Type": "application/http-message-signatures-directory+json",
+          "Cache-Control": "public, max-age=3600",
+          "Access-Control-Allow-Origin": "*",
+          "Content-Digest": digest,
+          "Signature-Input": `binding=${signatureParams}`,
+          "Signature": `binding=:${btoa(String.fromCharCode(...signature))}:`,
+        },
+      });
     }
 
     // 2. MCP endpoint. Keep this before static fast path so extension-bearing
