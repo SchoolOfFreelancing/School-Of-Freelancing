@@ -58,7 +58,9 @@ SPDX-License-Identifier: GPL-3.0-or-later
       "name": "Linux Freelancing Training",
       "description": "100% live, freelancer-led Linux system administration training: 90 sessions over 6 months.",
       "image": "https://schooloffreelancing.com/assets/images/og-home.jpg",
-      "provider": {"@id":"https://schooloffreelancing.com/#organization"},
+      "provider": {
+        "@id": "https://schooloffreelancing.com/#organization"
+      },
       "offers": {
         "@type": "Offer",
         "price": "599",
@@ -93,7 +95,8 @@ SPDX-License-Identifier: GPL-3.0-or-later
       "name": "Linux Freelancing Training",
       "description": "100% live, freelancer-led Linux system administration training: 90 sessions over 6 months.",
       "brand": {
-        "@id": "https://schooloffreelancing.com/#organization"
+        "@type": "Brand",
+        "name": "School Of Freelancing"
       },
       "offers": {
         "@type": "Offer",
@@ -105,6 +108,42 @@ SPDX-License-Identifier: GPL-3.0-or-later
         "url": "https://schooloffreelancing.com/freelancing-training/linux-freelancing-training",
         "seller": {
           "@id": "https://schooloffreelancing.com/#organization"
+        },
+        "validFrom": "2026-01-01",
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": "0",
+            "currency": "USD"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "BD"
+          },
+          "deliveryTime": {
+            "@type": "ShippingDeliveryTime",
+            "handlingTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 0,
+              "maxValue": 0,
+              "unitCode": "DAY"
+            },
+            "transitTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 0,
+              "maxValue": 0,
+              "unitCode": "DAY"
+            }
+          }
+        },
+        "hasMerchantReturnPolicy": {
+          "@type": "MerchantReturnPolicy",
+          "@id": "https://schooloffreelancing.com/legal/refund-policy#digital-services",
+          "url": "https://schooloffreelancing.com/legal/refund-policy",
+          "applicableCountry": "BD",
+          "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+          "merchantReturnDays": 0
         }
       },
       "aggregateRating": {
@@ -113,7 +152,8 @@ SPDX-License-Identifier: GPL-3.0-or-later
         "reviewCount": "36",
         "bestRating": "5",
         "worstRating": "1"
-      }
+      },
+      "image": "https://schooloffreelancing.com/assets/images/og-home.jpg"
     },
     {
       "@type": "FAQPage",
