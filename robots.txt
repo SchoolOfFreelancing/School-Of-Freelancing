@@ -59,6 +59,8 @@ Disallow: /cdn-cgi/
 # ==============================================================================
 
 User-agent: AwarioSmartBot
+Disallow: /
+
 User-agent: AwarioRssBot
 Disallow: /
 

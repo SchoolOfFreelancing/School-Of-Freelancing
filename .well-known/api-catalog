@@ -1,81 +1,24 @@
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
-
-SPDX-License-Identifier: GPL-3.0-or-later
--->
-
 {
   "linkset": [
     {
       "anchor": "https://schooloffreelancing.com",
-      "item": [
-        {
-          "href": "https://schooloffreelancing.com",
-          "type": "application/json",
-          "title": "AI Support Chat API"
-        },
-        {
-          "href": "https://schooloffreelancing.com",
-          "type": "application/json",
-          "title": "Remote MCP Server (Streamable HTTP)"
-        }
-      ],
       "service-desc": [
         {
-          "href": "https://schooloffreelancing.com",
-          "type": "application/openapi+json",
+          "href": "https://schooloffreelancing.com/openapi.json",
+          "type": "application/vnd.oai.openapi+json;version=3.1",
           "title": "OpenAPI Specification"
-        },
-        {
-          "href": "https://schooloffreelancing.com",
-          "type": "application/json",
-          "title": "MCP Server Card"
         }
       ],
       "service-doc": [
         {
-          "href": "https://schooloffreelancing.com",
+          "href": "https://schooloffreelancing.com/llms.txt",
           "type": "text/plain",
           "title": "LLM-friendly site overview"
         },
         {
-          "href": "https://schooloffreelancing.com",
+          "href": "https://schooloffreelancing.com/llms-full.txt",
           "type": "text/plain",
           "title": "Full LLM-friendly site content"
-        }
-      ],
-      "describedby": [
-        {
-          "href": "https://schooloffreelancing.com",
-          "type": "application/xml",
-          "title": "XML sitemap"
-        },
-        {
-          "href": "https://schooloffreelancing.com",
-          "type": "application/json",
-          "title": "Agent discovery endpoints"
-        },
-        {
-          "href": "https://schooloffreelancing.com",
-          "type": "application/json",
-          "title": "Agent skills index"
-        },
-        {
-          "href": "https://schooloffreelancing.com",
-          "type": "application/json",
-          "title": "MCP server configuration"
-        },
-        {
-          "href": "https://schooloffreelancing.com",
-          "type": "application/json",
-          "title": "Web-based MCP configuration"
-        }
-      ],
-      "security": [
-        {
-          "href": "https://schooloffreelancing.com",
-          "type": "text/plain",
-          "title": "Security disclosure policy"
         }
       ],
       "status": [
@@ -88,4 +31,3 @@ SPDX-License-Identifier: GPL-3.0-or-later
     }
   ]
 }
-
