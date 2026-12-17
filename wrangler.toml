@@ -26,7 +26,7 @@ namespace_id = "1001"
   period = 10
 
 [assets]
-directory = "."
+directory = "dist"
 binding = "ASSETS"
 html_handling = "drop-trailing-slash"
 not_found_handling = "404-page"

@@ -30,3 +30,6 @@ node_modules/
 
 # CloudFlare
 .cloudflare/
+
+# Compiled static site output
+dist/
