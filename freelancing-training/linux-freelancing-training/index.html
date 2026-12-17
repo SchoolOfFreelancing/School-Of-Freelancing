@@ -53,14 +53,12 @@ SPDX-License-Identifier: GPL-3.0-or-later
   "@graph": [
     {
       "@type": "Course",
+      "@id": "https://schooloffreelancing.com/freelancing-training/linux-freelancing-training#course",
+      "url": "https://schooloffreelancing.com/freelancing-training/linux-freelancing-training",
       "name": "Linux Freelancing Training",
       "description": "100% live, freelancer-led Linux system administration training: 90 sessions over 6 months.",
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://schooloffreelancing.com/#organization",
-        "name": "School Of Freelancing",
-        "sameAs": "https://schooloffreelancing.com/"
-      },
+      "image": "https://schooloffreelancing.com/assets/images/og-home.jpg",
+      "provider": {"@id":"https://schooloffreelancing.com/#organization"},
       "offers": {
         "@type": "Offer",
         "price": "599",
@@ -75,6 +73,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
       },
       "hasCourseInstance": {
         "@type": "CourseInstance",
+        "name": "Linux Freelancing Training — Online Cohort",
         "courseMode": "Online",
         "courseWorkload": "PT180H"
       },
