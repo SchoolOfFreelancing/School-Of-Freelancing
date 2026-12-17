@@ -807,9 +807,11 @@
   (function(){
   document.documentElement.classList.add('js');
   var b=document.getElementById('burger'),l=document.getElementById('links');
-  b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o)});
-  l.addEventListener('click',function(e){if(e.target.tagName==='A')l.classList.remove('open');b.setAttribute('aria-expanded','false')});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&l.classList.contains('open')){l.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus()}});
+  if(b&&l){
+    b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+    l.addEventListener('click',function(e){if(e.target.closest('a'))l.classList.remove('open');b.setAttribute('aria-expanded','false')});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&l.classList.contains('open')){l.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus()}});
+  }
   var p=document.getElementById('pause'),t=document.getElementById('track');
   if(p&&t){p.addEventListener('click',function(){
     var x=t.classList.toggle('paused');
@@ -818,7 +820,8 @@
   })}
   var v=document.getElementById('vid');
   if(v){
-    v.querySelector('.vidbtn').addEventListener('click',function(){
+    var playButton=v.querySelector('.vidbtn');
+    if(playButton)playButton.addEventListener('click',function(){
       var src=(v.getAttribute('data-video')||'').trim();
       if(!src){location.href=v.getAttribute('data-fallback');return}
       var yt=src.match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/)||src.match(/^([\w-]{11})$/);
@@ -842,6 +845,7 @@
 
   (function () {
     var loaded = false;
+    var observer = null;
     var fallbackTimer = window.setTimeout(loadChatWidget, 12000);
 
     function loadChatWidget() {
