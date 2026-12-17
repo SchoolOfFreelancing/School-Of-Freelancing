@@ -21,6 +21,18 @@ Hire School Of Freelancing for done-for-you DigitalOcean AI-native cloud support
 | Best for | Individuals, teams, and businesses requiring urgent DigitalOcean troubleshooting or ongoing infrastructure support without a full-time hire. |
 | What you provide | Team access to your DigitalOcean account infrastructure/droplets, along with the domain and application files ready for production deployment. |
 
+## Scope, inputs, and handover
+
+A useful support request names the outcome you need: deploy an application, resolve a server issue, improve performance, or review security and backups. The free 10-minute consultation is used to confirm the DigitalOcean resources and work included in the fixed scope.
+Work is carried out on the agreed droplets, Linux configuration, domain, and application files. Deployment, troubleshooting, security hardening, performance optimization, firewall changes, and backup verification are selected to match that scope. Completion includes production checks for the agreed outcome and configuration handover notes.
+
+For the fixed price and stated turnaround, confirm this task and its boundaries during the free consultation.
+
+Before work begins:
+
+- Before work: share the DigitalOcean team or droplet access, domain, application files, and the result you want.
+- During work: changes stay focused on the approved server or deployment task; the exact configuration depends on the existing application and infrastructure.
+- At handover: receive the tested production result and notes describing the configuration changes made.
 ## Frequently Asked Questions
 
 ### How much does DigitalOcean Cloud Support cost, and how does billing work?

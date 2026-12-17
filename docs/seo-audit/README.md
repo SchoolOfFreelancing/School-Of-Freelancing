@@ -23,6 +23,7 @@ This index tracks the SEO audit phases and preserves their reports and evidence 
 - [Owner decision worksheet](Owner-Decision-Worksheet.md): OD-1 through OD-5 have been recorded; OD-2 approved the About FAQ change.
 - [Phase 4 remediation plan](Phase-4-Remediation-Plan.md): report, evidence references, export requirements, benchmark specification, backlog, and regression plan.
 - [Phase 5 scope and status](Phase-5-Proposed-Scope.md): authorized implementation record, completed About FAQ change, and deferred data-dependent items.
+- [Thin-content review and actions](Thin-Content-Audit.md): page-by-page disposition of the ten Phase 4 priority URLs, with four support-page expansions completed.
 
 ## Evidence availability
 

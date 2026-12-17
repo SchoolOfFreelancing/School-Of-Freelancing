@@ -23,6 +23,18 @@ Hire Linux server support for setup, hardening, migration, deployment, monitorin
 | Best for: | Individuals, teams, and businesses requiring Linux server support or ongoing infrastructure support without a full-time hire. |
 | What you provide: | VPS infrastructure/droplets access or Linux SSH access, along with the domain and application files ready for production deployment. |
 
+## Scope, inputs, and handover
+
+Linux server requests vary, so the consultation should identify whether the work is a new setup, a migration, a security-hardening task, a deployment, or troubleshooting. For an existing fault, include the symptoms and any relevant error details so the work can be scoped before access is granted.
+The agreed task may cover server setup, migration, hardening, DevOps or cloud deployment, troubleshooting, and maintenance. Work is checked against the requested outcome, then handed over with configuration notes. The published $399 fixed price and three-business-day turnaround apply to the defined service scope; confirm requirements first if several servers or unrelated tasks are involved.
+
+For the fixed price and stated turnaround, confirm this task and its boundaries during the free consultation.
+
+Before work begins:
+
+- Provide the VPS or SSH access, operating-system details, domain and application files relevant to the task.
+- Identify the intended result and any production constraints, such as a preferred maintenance window.
+- Expect a tested setup or fix and a configuration handover for the agreed work.
 ## Frequently Asked Questions
 
 ### How much does Linux Server Support cost, and how does billing work?

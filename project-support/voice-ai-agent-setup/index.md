@@ -23,6 +23,18 @@ Hire Voice AI Agent experts for Vapi, STT, LLM, TTS, SIP telephony, custom funct
 | Best for: | Businesses, agencies, and developers seeking production-ready Vapi voice bots, seamless CRM integrations, or expert infrastructure troubleshooting. |
 | What you provide: | Vapi dashboard access, telephony provider credentials (e.g. Twilio/Telnyx SIP), and API specifications for required tool calls or webhooks. |
 
+## Scope, inputs, and handover
+
+A voice-agent setup is easier to scope when the call path is clear: how a caller reaches the agent, which Vapi assistant handles the call, which telephony or SIP connection is used, and what the agent should do with a webhook or function call. Share the API specifications for those functions before implementation.
+The agreed work can include Vapi configuration, speech and language-model connections, text-to-speech, telephony/SIP integration, webhook routing, custom function calling, and troubleshooting. The setup is tested against the call flow and integrations included in the scope; handover notes describe the configuration delivered. CRM or other external integrations need their own requirements and access to be included in the agreed scope.
+
+For the fixed price and stated turnaround, confirm this task and its boundaries during the free consultation.
+
+Before work begins:
+
+- Provide Vapi dashboard access, telephony-provider details or credentials, and the expected call flow.
+- List each webhook or function the agent must call, with its API specification and an example of the expected input and response.
+- Name the call scenarios that should be checked before handover, such as a successful call and the expected tool response.
 ## Frequently Asked Questions
 
 ### How much does Voice AI Agent Setup cost, and how does billing work?

@@ -23,6 +23,18 @@ Hire Hummingbot Installation Support for Linux server configuration, API exchang
 | Best for: | Algorithmic traders, crypto fund managers, and businesses needing rapid, production-ready bot architecture and post-installation troubleshooting. |
 | What you provide: | Linux server from DigitalOcean, sub domains, and along with exchange API keys configured with appropriate trading permissions. |
 
+## Scope, inputs, and handover
+
+Before work starts, identify whether the request is a new installation, an existing deployment that needs troubleshooting, or configuration of a specific exchange connection and strategy. The agreed scope uses the supplied Linux server, exchange API access, and any requested subdomains; the required API permissions depend on the task.
+The service covers Hummingbot installation and configuration, secure exchange connectivity, Tailscale, Telegram alerts, and liquidity-mining or arbitrage strategy configuration where agreed. Completion checks focus on the requested deployment, exchange connection, and alerts, followed by configuration handover notes. This is technical setup support: it does not promise trading performance, returns, or strategy profitability.
+
+For the fixed price and stated turnaround, confirm this task and its boundaries during the free consultation.
+
+Before work begins:
+
+- Provide the DigitalOcean Linux server, relevant subdomains, exchange name, and the specific setup or fault to address.
+- Describe the intended bot workflow and strategy configuration so the scope can be confirmed before API access is shared.
+- Use API credentials limited to the permissions needed for the approved setup; do not share withdrawal-enabled credentials for configuration work.
 ## Frequently Asked Questions
 
 ### How much does Hummingbot Installation Support cost, and how does billing work?
