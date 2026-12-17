@@ -41,7 +41,6 @@ declare module "*.wasm?module" {
 
 // Copyright (c) Cloudflare. All rights reserved.
 // Copyright (c) Microsoft Corporation. All rights reserved.
-// SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
