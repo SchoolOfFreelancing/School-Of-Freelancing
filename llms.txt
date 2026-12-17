@@ -1,8 +1,4 @@
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 # School Of Freelancing
 
 > Founded in 2015 by Karim (Masum) in Cumilla, Bangladesh. School Of Freelancing provides live, freelancer-led training and expert technical support worldwide.

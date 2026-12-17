@@ -1,8 +1,4 @@
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 # School Of Freelancing — Full Page Content
 
 Complete Markdown mirrors for all 86 indexable canonical pages. Source: each page’s current `index.md` mirror. Pages without an indexable canonical URL are excluded.
@@ -13,11 +9,7 @@ Complete Markdown mirrors for all 86 indexable canonical pages. Source: each pag
 - **Markdown mirror:** https://schooloffreelancing.com/index.md
 - **Description:** Learn freelancing with Linux, cloud, VoIP, and AI through live, hands-on training on real servers, or hire expert technical support for your business worldwide.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 ---
 title: "Linux, AI Training & Tech Support | School Of Freelancing"
@@ -155,11 +147,7 @@ SUPPORT INVESTMENT**Starting at $569**SLA: 4-5 Business Days[View Support Detail
 - **Markdown mirror:** https://schooloffreelancing.com/about-us/index.md
 - **Description:** School Of Freelancing offers live Linux, AI training with global technical support for freelancers, startups, businesses worldwide.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # About Us: Expert Linux Training & Global Support
 
@@ -242,11 +230,7 @@ Every training program is taught 100% live 1-on-1 on real production Linux serve
 - **Markdown mirror:** https://schooloffreelancing.com/contact-us/index.md
 - **Description:** Contact School Of Freelancing via Telegram, WhatsApp, Facebook Messenger, phone, or email. Support is available 24/7; typical response time is 15–60 minutes.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # Contact Us
 
@@ -276,11 +260,7 @@ Include your Linux distribution, target software stack (such as FusionPBX, Jasmi
 - **Markdown mirror:** https://schooloffreelancing.com/freelancing-training/index.md
 - **Description:** Join Freelancing Training On-Demand at School Of Freelancing. Book live 1-on-1 hands-on sessions in Linux, AI, and VoIP scheduled on your request.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 ---
 title: "Linux & AI Freelancing Courses | School Of Freelancing"
@@ -604,11 +584,7 @@ Allocation: 20 Training Hours / 2 Weeks[View Sessions & Enroll](/freelancing-tra
 - **Markdown mirror:** https://schooloffreelancing.com/freelancing-training/bulk-sms-setup-training/index.md
 - **Description:** Learn how to build bulk SMS systems with SMS APIs — automate CSV messaging, deploy production workflows, land freelance clients.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 ---
 title: "Bulk SMS - Setup Training | School Of Freelancing"
@@ -728,11 +704,7 @@ Week 4 ends with you launching your marketplace profiles and submitting a real p
 - **Markdown mirror:** https://schooloffreelancing.com/freelancing-training/call-center-setup-training/index.md
 - **Description:** Learn call center deployment, predictive dialers, IVR, SIP trunking, and CRM integration, then build a profitable freelance business.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 ---
 title: "Call Center Setup — Freelancing Training"
@@ -852,11 +824,7 @@ Week 4 ends with you launching your marketplace profiles and submitting a real p
 - **Markdown mirror:** https://schooloffreelancing.com/freelancing-training/centos-linux-training/index.md
 - **Description:** Learn CentOS Linux administration, deploy LEMP, Django, Hadoop, MEAN, Next.js, troubleshoot issues, and build a client-ready portfolio.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 ---
 title: "CentOS Linux - Freelancing Training | School Of Freelancing"
@@ -976,11 +944,7 @@ Week 4 ends with you launching your marketplace profiles and submitting a real p
 - **Markdown mirror:** https://schooloffreelancing.com/freelancing-training/claude-training/index.md
 - **Description:** Learn Claude AI development — build AI agents, automate workflows, integrate Claude API. Build a portfolio to land direct and marketplace freelance.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 ---
 title: "Claude AI - Freelancing Training | School Of Freelancing"
@@ -1100,11 +1064,7 @@ Week 4 ends with you launching your marketplace profiles and submitting a real p
 - **Markdown mirror:** https://schooloffreelancing.com/freelancing-training/debian-linux-training/index.md
 - **Description:** Learn Debian Linux admin — set up LEMP stacks, deploy Vtiger CRM, Odoo ERP & Attendize, troubleshoot LEMP stack errors, build portfolios, land clients.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 ---
 title: "Debian Linux - Freelancing Training | School Of Freelancing"
@@ -1224,11 +1184,7 @@ Week 4 ends with you launching your marketplace profiles and submitting a real p
 - **Markdown mirror:** https://schooloffreelancing.com/freelancing-training/docker-training/index.md
 - **Description:** Comprehensive Docker Freelancing Training designed to take you from a container practitioner to a high-earning DevOps freelancer with live projects.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 ---
 title: "Docker Freelancing Training | Learn & Get Support"
@@ -1348,11 +1304,7 @@ Week 4 ends with you launching your marketplace profiles and submitting a real p
 - **Markdown mirror:** https://schooloffreelancing.com/freelancing-training/fusionpbx-training/index.md
 - **Description:** Learn FusionPBX VoIP deployment, FreeSWITCH tuning, SIP trunking, and call routing to build a profitable global freelance telecom service.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 ---
 title: "FusionPBX: Freelancing Training"
@@ -1472,11 +1424,7 @@ Week 4 ends with you launching your marketplace profiles and submitting a real p
 - **Markdown mirror:** https://schooloffreelancing.com/freelancing-training/github-training/index.md
 - **Description:** Learn GitHub production setup, repository migration, version control, Actions CI/CD, and workflow management to win high-paying freelance jobs.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 ---
 title: "GitHub Freelancing Training | Setup, CI/CD & Jobs"
@@ -1596,11 +1544,7 @@ Week 4 ends with you launching your marketplace profiles and submitting a real p
 - **Markdown mirror:** https://schooloffreelancing.com/freelancing-training/gitlab-training/index.md
 - **Description:** GitLab training for freelancers. Gain practical skills with self-hosted setup, code hosting, migration, CI/CD, plus DevSecOps for client work.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 ---
 title: "GitLab Training for Freelancers: Hands-on Course | $239"
@@ -1720,11 +1664,7 @@ Week 4 ends with you launching your marketplace profiles and submitting a real p
 - **Markdown mirror:** https://schooloffreelancing.com/freelancing-training/goautodial-training/index.md
 - **Description:** Learn GOautodial, Asterisk,, VICIdial call center setup, predictive dialers, SIP trunking, and CRM integration for freelancing.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 ---
 title: "GOautodial — Freelancing Training"
@@ -1844,11 +1784,7 @@ Week 4 ends with you launching your marketplace profiles and submitting a real p
 - **Markdown mirror:** https://schooloffreelancing.com/freelancing-training/hermes-agent-training/index.md
 - **Description:** Hands-on Hermes Agent training: deploy on Ubuntu VPS, configure Nginx/SSL, Ollama and cloud LLMs, bots, and freelance client delivery.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 ---
 title: "Hermes Agent Training | School Of Freelancing"
@@ -1945,11 +1881,7 @@ Across 20 live sessions, you deploy Hermes Agent with Nginx/SSL, connect Ollama 
 - **Markdown mirror:** https://schooloffreelancing.com/freelancing-training/jasmin-sms-gateway-training/index.md
 - **Description:** Learn Jasmin SMS Gateway — deploy bulk SMS on Ubuntu, integrate SMPP/HTTP APIs, troubleshoot delivery, land freelance clients.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 ---
 title: "Jasmin SMS Gateway — Freelancing Training"
@@ -2069,11 +2001,7 @@ Week 4 ends with you launching your marketplace profiles and submitting a real p
 - **Markdown mirror:** https://schooloffreelancing.com/freelancing-training/linux-freelancing-training/index.md
 - **Description:** Learn Linux system administration in 100% live, freelancer-led training. Build a portfolio and win high-value international clients.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 ---
 title: "Linux Freelancing Training | School Of Freelancing"
@@ -2149,11 +2077,7 @@ The 90 live sessions follow four stages: Sessions 1–25 Ubuntu Server and comma
 - **Markdown mirror:** https://schooloffreelancing.com/freelancing-training/local-ai-training/index.md
 - **Description:** Learn LocalAI deployment on Ubuntu Linux VPS, configure GGUF models, secure AI APIs and build practical self-hosted AI projects for freelance clients.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 ---
 title: "LocalAI Training | School Of Freelancing"
@@ -2282,11 +2206,7 @@ Week 1 deploys LocalAI, Week 2 runs private models, Week 3 secures multimodal se
 - **Markdown mirror:** https://schooloffreelancing.com/freelancing-training/odysseus-ai-training/index.md
 - **Description:** Learn Odysseus AI deployment, workspace configuration, and practical workflows for offering AI services as a freelancer.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 ---
 title: "Odysseus AI Training | School Of Freelancing"
@@ -2406,11 +2326,7 @@ Week 4 ends with you launching your marketplace profiles and submitting a real p
 - **Markdown mirror:** https://schooloffreelancing.com/freelancing-training/openai-training/index.md
 - **Description:** Learn OpenAI APIs, GPT apps, AI automation, RAG pipelines,, autonomous agents with live mentorship to build your portfolio and win clients.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 ---
 title: "OpenAI: Freelancing Training | School Of Freelancing"
@@ -2531,11 +2447,7 @@ Week 4 ends with you launching your marketplace profiles and submitting a real p
 - **Markdown mirror:** https://schooloffreelancing.com/freelancing-training/openclaw-training/index.md
 - **Description:** Learn to deploy self-hosted OpenClaw Linux servers for autonomous AI agents, build your engineering portfolio, and get hired on freelance platforms.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 ---
 title: "OpenClaw Training | School Of Freelancing"
@@ -2655,11 +2567,7 @@ Week 4 ends with you launching your marketplace profiles and submitting a real p
 - **Markdown mirror:** https://schooloffreelancing.com/freelancing-training/telnyx-sms-api-training/index.md
 - **Description:** Learn to build enterprise bulk SMS systems and A2P 10DLC workflows with the Telnyx SMS API to attract high-value global freelance clients.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 ---
 title: "Telnyx SMS API Training"
@@ -2764,11 +2672,7 @@ Businesses actively hire freelancers to solve complex 10DLC compliance and bulk 
 - **Markdown mirror:** https://schooloffreelancing.com/freelancing-training/twilio-sms-api-training/index.md
 - **Description:** Learn Twilio SMS API setup, integration, automation, troubleshooting, and real-world freelancing skills through hands-on project-based training.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 ---
 title: "Twilio SMS — Freelancing Training"
@@ -2898,11 +2802,7 @@ Week 4 ends with you launching your marketplace profiles and submitting a real p
 - **Markdown mirror:** https://schooloffreelancing.com/freelancing-training/ubuntu-linux-training/index.md
 - **Description:** Learn Ubuntu Linux admin: setup web servers, CRMs & harden security. Build a portfolio for freelance clients for Ubuntu support.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 ---
 title: "Ubuntu Linux Freelancing Training | School Of Freelancing"
@@ -3022,11 +2922,7 @@ Week 4 ends with you launching your marketplace profiles and submitting a real p
 - **Markdown mirror:** https://schooloffreelancing.com/freelancing-training/zeroclaw-training/index.md
 - **Description:** Learn ZeroClaw AI runtime deployment, multi-LLM routing, and low-latency agent architecture to develop practical skills for global freelance work.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 ---
 title: "ZeroClaw Freelancing Training | School Of Freelancing"
@@ -3146,11 +3042,7 @@ Week 4 ends with you launching your marketplace profiles and submitting a real p
 - **Markdown mirror:** https://schooloffreelancing.com/legal/index.md
 - **Description:** School Of Freelancing legal: Privacy Policy, Terms, Conditions, Refund Policy, Training Rules, and Credential Verification Support.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / Legal
 
@@ -3192,11 +3084,7 @@ School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 
 - **Markdown mirror:** https://schooloffreelancing.com/legal/credential-verification/index.md
 - **Description:** Employers, clients can verify official student certificates, graduation credentials, and founder verification records from School Of Freelancing.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # Credential Verification Support
 
@@ -3304,11 +3192,7 @@ Tell us which organization will reach out and what information you are comfortab
 - **Markdown mirror:** https://schooloffreelancing.com/legal/privacy-policy/index.md
 - **Description:** Privacy Policy for School Of Freelancing — how we collect, use,, protect your data across our training and tech support services.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / Privacy Policy
 
@@ -3402,11 +3286,7 @@ For any legal, billing, or policy inquiries, email support@schooloffreelancing.c
 - **Markdown mirror:** https://schooloffreelancing.com/legal/refund-policy/index.md
 - **Description:** Refund Policy for School Of Freelancing — when refunds are available for our Linux freelancing training and tech support services.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / Refund Policy
 
@@ -3486,11 +3366,7 @@ For any legal, billing, or policy inquiries, email support@schooloffreelancing.c
 - **Markdown mirror:** https://schooloffreelancing.com/legal/terms-and-conditions/index.md
 - **Description:** Official Terms, Conditions for School Of Freelancing covering live Linux & AI freelancing training programs and 24/7 professional tech support.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / Terms and Conditions
 
@@ -3606,11 +3482,7 @@ For any legal, billing, or policy inquiries, email support@schooloffreelancing.c
 - **Markdown mirror:** https://schooloffreelancing.com/legal/training-rules/index.md
 - **Description:** Training Rules (Ground Rules) for School Of Freelancing — enrollment, attendance, communication, and conduct requirements for our Linux freelancing training.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / Training Rules
 
@@ -3717,11 +3589,7 @@ For any legal, billing, or policy inquiries, email support@schooloffreelancing.c
 - **Markdown mirror:** https://schooloffreelancing.com/locations/index.md
 - **Description:** Explore School Of Freelancing global locations across 20 countries for live Linux & AI freelancing training and 24/7 remote enterprise tech support.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 ---
 title: "Locations We Serve | School Of Freelancing"
@@ -3748,11 +3616,7 @@ Message us to schedule a time that works for your time zone.
 - **Markdown mirror:** https://schooloffreelancing.com/locations/en-at/index.md
 - **Description:** Top Austria freelance training & trusted business IT services. Level up your career and tech. Enrol now for live 1-on-1 mentorship!
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Locations](/locations) / Austria
 
@@ -3796,11 +3660,7 @@ Book a free 10-minute consultation to scope your training or tech support.
 - **Markdown mirror:** https://schooloffreelancing.com/locations/en-au/index.md
 - **Description:** Live Linux, DevOps, AI & VoIP freelancing training, 24/7 done-for-you remote IT infrastructure support for professionals and businesses in Australia.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Locations](/locations) / Australia
 
@@ -3860,11 +3720,7 @@ Founded in 2015 by Government-Verified Freelancer Karim (Masum) ([Verify Officia
 - **Markdown mirror:** https://schooloffreelancing.com/locations/en-bd/index.md
 - **Description:** Top Bangladesh freelance training & trusted business IT services. Level up your career and tech. Enrol now for live 1-on-1 mentorship!
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Locations](/locations) / Bangladesh
 
@@ -3920,11 +3776,7 @@ Founded in 2015 by Government-Verified Freelancer Karim (Masum) ([Verify Officia
 - **Markdown mirror:** https://schooloffreelancing.com/locations/en-be/index.md
 - **Description:** Build your freelancing career with live Linux, VoIP, DevOps,, AI training, or get remote IT support for professionals and businesses in Belgium.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Locations](/locations) / Belgium
 
@@ -3984,11 +3836,7 @@ Founded in 2015 by Government-Verified Freelancer Karim (Masum) ([Verify Officia
 - **Markdown mirror:** https://schooloffreelancing.com/locations/en-ca/index.md
 - **Description:** Live Linux, DevOps, AI & VoIP freelancing training, 24/7 done-for-you remote IT infrastructure support for professionals and businesses in Canada.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Locations](/locations) / Canada
 
@@ -4044,11 +3892,7 @@ Founded in 2015 by Government-Verified Freelancer Karim (Masum) ([Verify Officia
 - **Markdown mirror:** https://schooloffreelancing.com/locations/en-ch/index.md
 - **Description:** Top Switzerland freelance training & trusted business IT services. Level up your career and tech. Enrol now for live 1-on-1 mentorship!
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Locations](/locations) / Switzerland
 
@@ -4104,11 +3948,7 @@ Founded in 2015 by Government-Verified Freelancer Karim (Masum) ([Verify Officia
 - **Markdown mirror:** https://schooloffreelancing.com/locations/en-de/index.md
 - **Description:** Top Germany freelance training & trusted business IT services. Level up your career and tech. Enrol now for live 1-on-1 mentorship!
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Locations](/locations) / Germany
 
@@ -4152,11 +3992,7 @@ Book a free 10-minute consultation to scope your training or tech support.
 - **Markdown mirror:** https://schooloffreelancing.com/locations/en-dk/index.md
 - **Description:** Denmark freelancers, businesses: get expert Linux, DevOps, VoIP, and AI training plus remote IT support tailored to your professional needs.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Locations](/locations) / Denmark
 
@@ -4204,11 +4040,7 @@ Book a free 10-minute consultation to scope your training or tech support.
 - **Markdown mirror:** https://schooloffreelancing.com/locations/en-fi/index.md
 - **Description:** Top Finland freelance training & trusted business IT services. Level up your career and tech. Enrol now for live 1-on-1 mentorship!
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Locations](/locations) / Finland
 
@@ -4252,11 +4084,7 @@ Book a free 10-minute consultation to scope your training or tech support.
 - **Markdown mirror:** https://schooloffreelancing.com/locations/en-gb/index.md
 - **Description:** Top United Kingdom freelance training & trusted business IT services. Level up your career and tech. Enrol now for live 1-on-1 mentorship!
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Locations](/locations) / United Kingdom
 
@@ -4300,11 +4128,7 @@ Book a free 10-minute consultation to scope your training or tech support.
 - **Markdown mirror:** https://schooloffreelancing.com/locations/en-ie/index.md
 - **Description:** Top Ireland freelance training & trusted business IT services. Level up your career and tech. Enrol now for live 1-on-1 mentorship!
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Locations](/locations) / Ireland
 
@@ -4348,11 +4172,7 @@ Book a free 10-minute consultation to scope your training or tech support.
 - **Markdown mirror:** https://schooloffreelancing.com/locations/en-il/index.md
 - **Description:** Live Linux, DevOps, AI & VoIP freelancing training, 24/7 done-for-you remote IT infrastructure support for professionals and businesses in Israel.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Locations](/locations) / Israel
 
@@ -4396,11 +4216,7 @@ Book a free 10-minute consultation to scope your training or tech support.
 - **Markdown mirror:** https://schooloffreelancing.com/locations/en-is/index.md
 - **Description:** Top Iceland freelance training & trusted business IT services. Level up your career and tech. Enrol now for live 1-on-1 mentorship!
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Locations](/locations) / Iceland
 
@@ -4444,11 +4260,7 @@ Book a free 10-minute consultation to scope your training or tech support.
 - **Markdown mirror:** https://schooloffreelancing.com/locations/en-li/index.md
 - **Description:** Top Liechtenstein freelance training & trusted business IT services. Level up your career and tech. Enrol now for live 1-on-1 mentorship!
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Locations](/locations) / Liechtenstein
 
@@ -4492,11 +4304,7 @@ Book a free 10-minute consultation to scope your training or tech support.
 - **Markdown mirror:** https://schooloffreelancing.com/locations/en-lu/index.md
 - **Description:** Top Luxembourg freelance training & trusted business IT services. Level up your career and tech. Enrol now for live 1-on-1 mentorship!
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Locations](/locations) / Luxembourg
 
@@ -4540,11 +4348,7 @@ Book a free 10-minute consultation to scope your training or tech support.
 - **Markdown mirror:** https://schooloffreelancing.com/locations/en-nl/index.md
 - **Description:** Top Netherlands freelance training & trusted business IT services. Level up your career and tech. Enrol now for live 1-on-1 mentorship!
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Locations](/locations) / Netherlands
 
@@ -4588,11 +4392,7 @@ Book a free 10-minute consultation to scope your training or tech support.
 - **Markdown mirror:** https://schooloffreelancing.com/locations/en-no/index.md
 - **Description:** Live Linux, DevOps, AI & VoIP freelancing training, 24/7 done-for-you remote IT infrastructure support for professionals and businesses in Norway.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Locations](/locations) / Norway
 
@@ -4636,11 +4436,7 @@ Book a free 10-minute consultation to scope your training or tech support.
 - **Markdown mirror:** https://schooloffreelancing.com/locations/en-se/index.md
 - **Description:** Live Linux, DevOps, AI & VoIP freelancing training, 24/7 done-for-you remote IT infrastructure support for professionals and businesses in Sweden.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Locations](/locations) / Sweden
 
@@ -4684,11 +4480,7 @@ Book a free 10-minute consultation to scope your training or tech support.
 - **Markdown mirror:** https://schooloffreelancing.com/locations/en-sg/index.md
 - **Description:** Top Singapore freelance training & trusted business IT services. Level up your career and tech in Singapore. Enrol now for live 1-on-1 mentorship!
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Locations](/locations) / Singapore
 
@@ -4732,11 +4524,7 @@ Book a free 10-minute consultation to scope your training or tech support.
 - **Markdown mirror:** https://schooloffreelancing.com/locations/en-us/index.md
 - **Description:** Top US freelance training & trusted business IT support. Elevate your tech skills and enterprise systems. Get started today!
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Locations](/locations) / United States
 
@@ -4780,11 +4568,7 @@ Book a free 10-minute consultation to scope your training or tech support.
 - **Markdown mirror:** https://schooloffreelancing.com/project-support/index.md
 - **Description:** Need reliable server or AI setup? Get flat-rate remote support for Linux, Docker, OpenAI, Telnyx, plus FusionPBX from School Of Freelancing experts.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # Linux and Cloud Project Support
 
@@ -5135,11 +4919,7 @@ Delivery: 10 Business Days (Fully Tested)[View Support Details](/project-support
 - **Markdown mirror:** https://schooloffreelancing.com/project-support/centos-linux-support/index.md
 - **Description:** Hire CentOS Linux support for server setup, troubleshooting, security hardening, optimization, and system administration.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # CentOS Linux Support & Migration
 
@@ -5186,11 +4966,7 @@ Book a free 10-minute consultation to scope your project.
 - **Markdown mirror:** https://schooloffreelancing.com/project-support/claude-platform-support/index.md
 - **Description:** Hire Claude Platform Support for Anthropic API setup, RAG pipelines, autonomous agents, troubleshooting, and secure production deployment ($241 flat rate).
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # Claude Platform Support
 
@@ -5238,11 +5014,7 @@ Book a free 10-minute consultation to scope your project.
 - **Markdown mirror:** https://schooloffreelancing.com/project-support/digitalocean-cloud-support/index.md
 - **Description:** Hire DigitalOcean cloud experts for Linux setup, security hardening, app deployment, troubleshooting, and optimization ($499 flat rate).
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # DigitalOcean Cloud Support
 
@@ -5299,11 +5071,7 @@ Book a free 10-minute consultation to scope your project.
 - **Markdown mirror:** https://schooloffreelancing.com/project-support/docker-job-support/index.md
 - **Description:** Hire Docker Job Support for production deployment, troubleshooting, Docker Compose, container networking, security, and CI/CD pipelines ($329 flat rate).
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # Docker Job Support
 
@@ -5350,11 +5118,7 @@ Book a free 10-minute consultation to scope your project.
 - **Markdown mirror:** https://schooloffreelancing.com/project-support/fusionpbx-voip-setup/index.md
 - **Description:** Hire FusionPBX VoIP Setup support for SIP trunking, FreeSWITCH tuning, call routing, extensions, IVR, and global call center integration ($529 flat rate).
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # FusionPBX VoIP Setup
 
@@ -5401,11 +5165,7 @@ Book a free 10-minute consultation to scope your project.
 - **Markdown mirror:** https://schooloffreelancing.com/project-support/github-installation-support/index.md
 - **Description:** Hire GitHub Installation Support for secure on-premise setup, repository migration, Actions CI/CD workflows, and diagnostics ($319 flat rate).
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # GitHub Installation Support
 
@@ -5452,11 +5212,7 @@ Book a free 10-minute consultation to scope your project.
 - **Markdown mirror:** https://schooloffreelancing.com/project-support/gitlab-installation-support/index.md
 - **Description:** Hire GitLab Installation Support for self-managed server setup, repository migration, CI/CD runners, backups, and security hardening ($315 flat rate).
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # GitLab Installation Support
 
@@ -5503,11 +5259,7 @@ Book a free 10-minute consultation to scope your project.
 - **Markdown mirror:** https://schooloffreelancing.com/project-support/goautodial-voip-setup/index.md
 - **Description:** Hire GOAutoDial VoIP Setup support for SIP trunks, predictive dialers, call routing, IVRs, and call center integrations.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # GOAutoDial VoIP Setup
 
@@ -5554,11 +5306,7 @@ Book a free 10-minute consultation to scope your project.
 - **Markdown mirror:** https://schooloffreelancing.com/project-support/hermes-agent-setup/index.md
 - **Description:** Hire a Hermes Agent expert for production setup on your server: task automation, chat workflows, code and messaging control. $199 fixed, 2 days.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # Hermes Agent Setup Support
 
@@ -5605,11 +5353,7 @@ Book a free 10-minute consultation to scope your project.
 - **Markdown mirror:** https://schooloffreelancing.com/project-support/hummingbot-installation-support/index.md
 - **Description:** Hire Hummingbot Installation Support for Linux server configuration, API exchange integrations, strategy deployment, troubleshooting, and optimization.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # Hummingbot Installation Support
 
@@ -5668,11 +5412,7 @@ Book a free 10-minute consultation to scope your project.
 - **Markdown mirror:** https://schooloffreelancing.com/project-support/jasmin-sms-gateway-setup/index.md
 - **Description:** Hire Jasmin SMS Gateway Setup support for SMPP routing, REST APIs, high-volume delivery, and enterprise bulk SMS integration ($599 flat rate).
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # Jasmin SMS Gateway Setup
 
@@ -5719,11 +5459,7 @@ Book a free 10-minute consultation to scope your project.
 - **Markdown mirror:** https://schooloffreelancing.com/project-support/linux-server-support/index.md
 - **Description:** Hire Linux server support for setup, hardening, migration, deployment, monitoring, and troubleshooting. Request a free 10-minute project consultation.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # Linux Server Support
 
@@ -5782,11 +5518,7 @@ Book a free 10-minute consultation to scope your project.
 - **Markdown mirror:** https://schooloffreelancing.com/project-support/localai-setup-support/index.md
 - **Description:** Get LocalAI Self-Hosted LLM setup to run open-source LLMs, vision, voice, and video engines locally on your existing hardware.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # LocalAI Setup Support
 
@@ -5833,11 +5565,7 @@ Book a free 10-minute consultation to scope your project.
 - **Markdown mirror:** https://schooloffreelancing.com/project-support/odysseus-ai-setup/index.md
 - **Description:** Get Odysseus AI production setup to run private LLMs, autonomous agents, and secure AI productivity tools on your own server hardware ($185 flat rate).
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # Odysseus AI Setup
 
@@ -5884,11 +5612,7 @@ Book a free 10-minute consultation to scope your project.
 - **Markdown mirror:** https://schooloffreelancing.com/project-support/openai-platform-support/index.md
 - **Description:** Hire OpenAI Platform Support for enterprise API integration, structured outputs, custom AI agents, troubleshooting, and deployment ($235 flat rate).
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # OpenAI Platform Support
 
@@ -5935,11 +5659,7 @@ Book a free 10-minute consultation to scope your project.
 - **Markdown mirror:** https://schooloffreelancing.com/project-support/openclaw-setup-support/index.md
 - **Description:** Hire OpenClaw self-hosted AI setup to run autonomous workflows, real computer tasks via chat apps. Dedicated deployment and technical support.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # OpenClaw Setup Support
 
@@ -5986,11 +5706,7 @@ Book a free 10-minute consultation to scope your project.
 - **Markdown mirror:** https://schooloffreelancing.com/project-support/software-development/index.md
 - **Description:** Hire a remote engineer for custom software architecture, bug fixes, API and database integrations, CI/CD, production deployment and handover. $1,599 flat rate.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # Custom Software Development Support
 
@@ -6044,11 +5760,7 @@ Book a free 10-minute consultation and get your scope confirmed.
 - **Markdown mirror:** https://schooloffreelancing.com/project-support/telnyx-sms-setup/index.md
 - **Description:** Hire Telnyx SMS Setup support for messaging APIs, webhooks, phone numbers, and business SMS integration. Professional deployment & technical support.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # Telnyx SMS Setup Support
 
@@ -6095,11 +5807,7 @@ Book a free 10-minute consultation to scope your project.
 - **Markdown mirror:** https://schooloffreelancing.com/project-support/telnyx-voip-setup/index.md
 - **Description:** Hire Telnyx VoIP Setup support for SIP trunking, call routing, phone numbers, and call center integration. Professional deployment & technical support.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # Telnyx VoIP Setup
 
@@ -6146,11 +5854,7 @@ Book a free 10-minute consultation to scope your project.
 - **Markdown mirror:** https://schooloffreelancing.com/project-support/twilio-sms-setup/index.md
 - **Description:** Hire Twilio SMS Setup support for messaging APIs, webhooks, phone numbers, and business SMS integration. Professional deployment & technical support.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # Twilio SMS Setup
 
@@ -6198,11 +5902,7 @@ Book a free 10-minute consultation to scope your project.
 - **Markdown mirror:** https://schooloffreelancing.com/project-support/twilio-voip-setup/index.md
 - **Description:** Hire Twilio VoIP Setup support for SIP trunking, call routing, phone numbers, and call center integration. Professional deployment & technical support.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # Twilio VoIP Setup
 
@@ -6249,11 +5949,7 @@ Book a free 10-minute consultation to scope your project.
 - **Markdown mirror:** https://schooloffreelancing.com/project-support/ubuntu-linux-support/index.md
 - **Description:** Hire Ubuntu Linux Support for production server setup, troubleshooting, security hardening, performance tuning, and system administration ($311 flat rate).
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # Ubuntu Linux Support
 
@@ -6300,11 +5996,7 @@ Book a free 10-minute consultation to scope your project.
 - **Markdown mirror:** https://schooloffreelancing.com/project-support/voice-ai-agent-setup/index.md
 - **Description:** Hire Voice AI Agent experts for Vapi, STT, LLM, TTS, SIP telephony, custom function calling, and production call center deployment ($569 flat rate).
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # Voice AI Agent Setup
 
@@ -6363,11 +6055,7 @@ Book a free 10-minute consultation to scope your project.
 - **Markdown mirror:** https://schooloffreelancing.com/project-support/zeroclaw-setup-support/index.md
 - **Description:** Hire ZeroClaw self-hosted AI agent setup for autonomous server tasks, workflow automation, chat operations, & local LLM integration.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # ZeroClaw Setup Support
 
@@ -6414,11 +6102,7 @@ Book a free 10-minute consultation to scope your project.
 - **Markdown mirror:** https://schooloffreelancing.com/resource-center/index.md
 - **Description:** The School Of Freelancing Resource Center: FAQs, testimonials, case studies, and free how-to guides on Linux, Docker, VoIP, and AI.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / Resource Center
 
@@ -6485,11 +6169,7 @@ School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 
 - **Markdown mirror:** https://schooloffreelancing.com/resource-center/ai-chatbot/index.md
 - **Description:** Step-by-step guide to building an AI chatbot using Claude API: authentication, prompt engineering, and deployment to production.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Resource Center](/resource-center) / AI Chatbot Guide
 
@@ -6648,11 +6328,7 @@ School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 
 - **Markdown mirror:** https://schooloffreelancing.com/resource-center/automation/index.md
 - **Description:** Step-by-step guide to automating business tasks: email, file processing, data entry, plus scheduling with Python and cron on Linux.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Resource Center](/resource-center) / Task Automation Guide
 
@@ -6790,11 +6466,7 @@ School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 
 - **Markdown mirror:** https://schooloffreelancing.com/resource-center/case-studies/index.md
 - **Description:** See real client case studies in Docker, AI, VoIP, and trading infrastructure, then get expert support to deploy reliable solutions for your business.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Resource Center](/resource-center) / Case Studies
 
@@ -6901,11 +6573,7 @@ Whether you need Docker deployment, AI integration, VoIP infrastructure, or Linu
 - **Markdown mirror:** https://schooloffreelancing.com/resource-center/docker-containerize/index.md
 - **Description:** Step-by-step guide to containerizing legacy web applications with Docker, Docker Compose: Dockerfile creation, multi-stage builds, and production.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Resource Center](/resource-center) / Docker Containerize Guide
 
@@ -7070,11 +6738,7 @@ School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 
 - **Markdown mirror:** https://schooloffreelancing.com/resource-center/faqs/index.md
 - **Description:** Answers to common questions about School of Freelancing's training programs and Linux/IT support services: pricing, payment, and remote support.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # Frequently Asked Questions
 
@@ -7241,11 +6905,7 @@ A modern engineering methodology uniting system operations and development throu
 - **Markdown mirror:** https://schooloffreelancing.com/resource-center/linux-deployment/index.md
 - **Description:** Learn Ubuntu Linux server deployment for freelance projects, including security hardening, networking, systemd, backups, monitoring, and project support.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Resource Center](/resource-center) / Linux Deployment Guide
 
@@ -7543,11 +7203,7 @@ School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 
 - **Markdown mirror:** https://schooloffreelancing.com/resource-center/testimonials/index.md
 - **Description:** Read verified 5.0-star Google reviews, success stories from Linux, AI & VoIP students and global clients of School Of Freelancing (36 verified reviews).
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Resource Center](/resource-center) / Testimonials
 
@@ -7617,11 +7273,7 @@ Umme Salma Akter — via Google Reviews
 - **Markdown mirror:** https://schooloffreelancing.com/resource-center/voip-setup/index.md
 - **Description:** Complete guide to setting up FusionPBX/FreeSWITCH for a professional VoIP phone system: installation, extensions, IVR, call routing, and SIP trunking.
 
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 [Home](/) / [Resource Center](/resource-center) / VoIP Setup Guide
 

@@ -1,8 +1,4 @@
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 
 # AI Discovery — ZeroClaw Setup Support | Hire Self-Hosted AI Agent Setup
 Canonical-URL: https://schooloffreelancing.com/project-support/zeroclaw-setup-support

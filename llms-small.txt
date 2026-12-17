@@ -1,8 +1,4 @@
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
 
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 # School Of Freelancing — Compact Page Index
 
 Short descriptions for all 86 indexable canonical pages. Pages without an indexable canonical URL are excluded. Full Markdown page content is in [https://schooloffreelancing.com/llms-full.txt](https://schooloffreelancing.com/llms-full.txt).
