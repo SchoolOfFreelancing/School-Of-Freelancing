@@ -61,15 +61,6 @@
   <link rel="llms" href="https://schooloffreelancing.com/llms.txt">
   <link href="/assets/icons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png">
   <link href="/assets/icons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png">
-  <script type="speculationrules">
-  {"prerender":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/legal/*"}},{"not":{"href_matches":"/*.xml"}},{"not":{"href_matches":"/*.txt"}},{"not":{"href_matches":"/*.json"}}]},"eagerness":"conservative"}]}
-  </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-  <link rel="preload" as="image" href="/assets/images/video-thumb.webp" fetchpriority="high">
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet"></noscript>
   <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -80,13 +71,11 @@
 
   function loadDeferredAnalytics() {
     var analyticsLoaded = false;
-    var observer = null;
 
     function injectAnalytics() {
       if (analyticsLoaded) return;
       analyticsLoaded = true;
       window.clearTimeout(fallbackTimer);
-      if (observer) observer.disconnect();
 
       var clarityScript = document.createElement('script');
       clarityScript.async = true;
@@ -99,13 +88,10 @@
       document.head.appendChild(tagManager);
     }
 
-    var fallbackTimer = window.setTimeout(injectAnalytics, 5000);
-    if ('PerformanceObserver' in window && PerformanceObserver.supportedEntryTypes && PerformanceObserver.supportedEntryTypes.includes('largest-contentful-paint')) {
-      observer = new PerformanceObserver(function (entries) {
-        if (entries.getEntries().length) injectAnalytics();
-      });
-      observer.observe({ type: 'largest-contentful-paint', buffered: true });
-    }
+    var fallbackTimer = window.setTimeout(injectAnalytics, 12000);
+    ['pointerdown', 'keydown', 'touchstart', 'scroll'].forEach(function (eventName) {
+      window.addEventListener(eventName, injectAnalytics, { once: true, passive: true });
+    });
   }
 
   loadDeferredAnalytics();
@@ -491,7 +477,8 @@
   .facts span{font-size:.65rem}
   }
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-  .track{width:auto;flex-wrap:wrap;padding-inline:24px}.track ul[aria-hidden]{display:none}.track ul{flex-wrap:wrap}}
+  .track{width:auto;flex-wrap:wrap;padding-inline:24px}.track ul[aria-hidden]{display:none}.track ul{flex-wrap:wrap}
+  .stack .track,.stack .cur{animation:none!important}.stack .pause{display:none}}
 
   /* The shared accessibility.css forces white text/links for the old dark theme.
      ID-based selectors outrank it, so colors below always win. */
@@ -550,7 +537,6 @@
   @media (prefers-reduced-motion:reduce){.pause{display:none}}
 
   </style>
-  <link rel="stylesheet" href="/assets/css/accessibility.css?v=1.0.0">
   <template data-include="head-common"></template>
   <script src="/assets/js/partials-loader.js?v=1.0.0" defer></script>
 </head>
@@ -575,7 +561,7 @@
           </div>
         </div>
         <div class="vid" id="vid" data-video="https://youtu.be/bbJCBn_vUzs" data-fallback="/resource-center/intro-video">
-          <button type="button" class="vidbtn" aria-label="Play the School Of Freelancing intro video"><img src="/assets/images/video-thumb.webp" alt="School Of Freelancing intro video" width="480" height="288" fetchpriority="high"> <span class="play" aria-hidden="true"><span>▶</span></span></button>
+          <button type="button" class="vidbtn" aria-label="Play the School Of Freelancing intro video"><img src="/assets/images/video-thumb.webp" alt="School Of Freelancing intro video" width="480" height="288" fetchpriority="high" decoding="async"> <span class="play" aria-hidden="true"><span>▶</span></span></button>
         </div>
       </div>
     </header>
@@ -617,7 +603,7 @@
           <h2 id="th">What Freelancing Training Programs Do We Provide?</h2>
         </div>
         <article class="program">
-          <div class="pic"><img src="/assets/images/linux.webp" alt="Linux Freelancing Training" width="120" height="120" loading="lazy" onerror="this.style.display='none'"></div>
+          <div class="pic"><img src="/assets/images/linux.webp" alt="Linux Freelancing Training" width="120" height="120" loading="lazy" decoding="async"></div>
           <div class="info">
             <h3><a href="/freelancing-training/linux-freelancing-training">Linux Freelancing Training</a></h3>
             <p>Become an in-demand Linux System Administrator, build a freelance business, and win high-paying global clients.</p>
@@ -634,7 +620,7 @@
           </div>
         </article>
         <article class="program">
-          <div class="pic"><img src="/assets/images/hermesagent.webp" alt="Hermes Agent Freelancing Training" width="120" height="120" loading="lazy" onerror="this.style.display='none'"></div>
+          <div class="pic"><img src="/assets/images/hermesagent.webp" alt="Hermes Agent Freelancing Training" width="120" height="120" loading="lazy" decoding="async"></div>
           <div class="info">
             <h3><a href="/freelancing-training/hermes-agent-training">Hermes Agent Training</a></h3>
             <p>Build an in-demand freelance career as a Hermes AI Agent Engineer and attract premium global projects.</p>
@@ -651,7 +637,7 @@
           </div>
         </article>
         <article class="program">
-          <div class="pic"><img src="/assets/images/telnyx.webp" alt="Telnyx SMS API Freelancing Training" width="140" height="100" loading="lazy" onerror="this.style.display='none'"></div>
+          <div class="pic"><img src="/assets/images/telnyx.webp" alt="Telnyx SMS API Freelancing Training" width="140" height="100" loading="lazy" decoding="async"></div>
           <div class="info">
             <h3><a href="/freelancing-training/telnyx-sms-api-training">Telnyx SMS API Training</a></h3>
             <p>Learn how to develop a bulk SMS system using Telnyx SMS API and attract premium global clients now!</p>
@@ -733,7 +719,7 @@
         </div>
         <div class="svc">
           <article>
-            <div class="pic"><img src="/assets/images/digitalocean.webp" alt="DigitalOcean 24/7 Tech Support" width="140" height="100" loading="lazy" onerror="this.style.display='none'"></div>
+            <div class="pic"><img src="/assets/images/digitalocean.webp" alt="DigitalOcean 24/7 Tech Support" width="140" height="100" loading="lazy" decoding="async"></div>
             <div class="info">
               <h3><a href="/project-support/digitalocean-cloud-support">DigitalOcean Cloud Support</a></h3>
               <p>DigitalOcean cloud support for Linux servers, AI workloads, Kubernetes, VPS networking, and production automation.</p>
@@ -751,7 +737,7 @@
             </div>
           </article>
           <article>
-            <div class="pic"><img src="/assets/images/blackhummingbot.svg" alt="Hummingbot Setup Support" width="120" height="120" loading="lazy" onerror="this.style.display='none'"></div>
+            <div class="pic"><img src="/assets/images/blackhummingbot.svg" alt="Hummingbot Setup Support" width="120" height="120" loading="lazy" decoding="async"></div>
             <div class="info">
               <h3><a href="/project-support/hummingbot-installation-support">Hummingbot Setup Support</a></h3>
               <p>Can't get Hummingbot running? Get expert help fixing installation, dependency, API, and configuration bugs.</p>
@@ -856,7 +842,7 @@
 
   (function () {
     var loaded = false;
-    var fallbackTimer = window.setTimeout(loadChatWidget, 3000);
+    var fallbackTimer = window.setTimeout(loadChatWidget, 12000);
 
     function loadChatWidget() {
       if (loaded) return;
@@ -869,13 +855,9 @@
       document.body.appendChild(script);
     }
 
-    var observer = null;
-    if ('PerformanceObserver' in window && PerformanceObserver.supportedEntryTypes && PerformanceObserver.supportedEntryTypes.includes('largest-contentful-paint')) {
-      observer = new PerformanceObserver(function (entries) {
-        if (entries.getEntries().length) loadChatWidget();
-      });
-      observer.observe({ type: 'largest-contentful-paint', buffered: true });
-    }
+    ['pointerdown', 'keydown', 'touchstart', 'scroll'].forEach(function (eventName) {
+      window.addEventListener(eventName, loadChatWidget, { once: true, passive: true });
+    });
   })();
   </script>
 </body>
