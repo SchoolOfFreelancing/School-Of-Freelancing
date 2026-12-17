@@ -71,9 +71,9 @@ SPDX-License-Identifier: GPL-3.0-or-later
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
   <link rel="preload" as="image" href="/assets/images/video-thumb.webp" fetchpriority="high">
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;500;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;500;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;500;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet"></noscript>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet"></noscript>
   <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -295,10 +295,12 @@ SPDX-License-Identifier: GPL-3.0-or-later
   .hero h1{font-size:clamp(2.7rem,6.2vw,5.3rem);margin-bottom:24px}
   .lead{font-size:1.2rem;color:var(--muted);max-width:33em;margin-bottom:32px}
   .actions{display:flex;gap:12px;flex-wrap:nowrap}
-  .actions .btn{flex:1 1 0;min-width:0;white-space:nowrap;padding-inline:14px}
-  .facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;margin-top:44px;border-top:2px solid var(--ink)}
-  .facts>div{padding:14px 28px 0 0}
-  .facts>div+div{padding-left:28px;border-left:1px solid var(--line)}
+  .actions .btn{flex:0 1 auto;min-width:0;white-space:nowrap;padding-inline:32px}
+  .cta-col{width:fit-content;max-width:100%}
+  .cta-col .facts{width:0;min-width:100%}
+  .facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;margin-top:14px;border-top:3px solid var(--ink)}
+  .facts>div{padding:14px 12px 0 0}
+  .facts>div+div{padding-left:14px;border-left:1px solid var(--line)}
   .facts strong{display:block;font-size:1.7rem;font-weight:800;letter-spacing:-.03em;line-height:1.2}
   .facts span{font-size:.9rem;color:var(--muted)}
 
@@ -345,7 +347,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
   .program{display:grid;grid-template-columns:120px 1fr 270px;gap:36px;padding:34px 0;border-top:2px solid var(--ink)}
   .program:last-of-type{border-bottom:2px solid var(--ink)}
   .pic{width:120px;height:120px;border-radius:6px;background:transparent;border:0;display:grid;place-items:center}
-  .pic img{max-width:70%;max-height:70%;width:auto;height:auto;object-fit:contain;background:transparent}
+  .pic img{width:70%;height:70%;object-fit:contain;background:transparent}
   .pic svg{width:70%;height:70%}
   .program h3{font-size:1.8rem;margin-bottom:10px}
   .program h3 a:hover,.svc h3 a:hover{color:var(--cobalt)}
@@ -457,14 +459,17 @@ SPDX-License-Identifier: GPL-3.0-or-later
   .links.open{display:flex}.burger{display:block}
   .links a{padding:14px 8px}
   .hero{padding:48px 0 48px}
-  .actions{gap:8px}
-  .actions .btn{font-size:.92rem;padding-inline:8px}
-  .facts{grid-template-columns:repeat(3,1fr);justify-content:stretch}
-  .facts>div{padding:12px 6px 0 0}
-  .facts>div+div{padding-left:10px}
-  .facts>div:last-child{grid-column:auto;padding-top:12px;border-left:1px solid var(--line)}
+  .hero .wrap>div:first-child{text-align:center}
+  .lead,.cta-col{margin-inline:auto}
+  .actions{gap:8px;justify-content:center}
+  .actions .btn{font-size:.9rem;padding:12px 16px}
+  .facts{grid-template-columns:1fr auto 1fr;text-align:center}
+  .facts>div{padding:12px 2px 0}
+  .facts>div+div{padding-left:4px}
+  .facts>div:nth-child(2){padding-inline:6px}
+  .facts>div:last-child{padding-right:0;grid-column:auto;padding-top:12px;border-left:1px solid var(--line)}
   .facts strong{font-size:1.15rem}
-  .facts span{font-size:.72rem}
+  .facts span{font-size:.7rem;white-space:nowrap}
   section{padding:64px 0}
   .after-btn-src{padding-bottom:0}.whysec{padding-top:80px}
   .paths{grid-template-columns:1fr}.path{padding:32px 24px;min-height:0}
@@ -479,8 +484,15 @@ SPDX-License-Identifier: GPL-3.0-or-later
   .vid{box-shadow:8px 8px 0 var(--ink)}
   .play span{width:64px;height:64px;font-size:1.3rem}
   }
+  @media (max-width:760px){
+  .hero .cta-col{width:min(100%,336px)}
+  .hero .cta-col .actions .btn{flex:1 1 auto;padding-inline:10px}
+  }
+  @media (max-width:760px){
+  .program h3{font-size:min(1.8rem,calc((100vw - 48px) / 13));white-space:nowrap}
+  }
   @media (max-width:400px){
-  .actions .btn{font-size:.82rem;padding-inline:4px;letter-spacing:-.01em}
+  .actions .btn{font-size:.9rem;padding:12px 16px;letter-spacing:-.01em}
   .facts strong{font-size:1rem}
   .facts span{font-size:.65rem}
   }
@@ -568,6 +580,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
         <div>
           <h1>Linux, AI Training &amp; Tech Support</h1>
           <p class="lead">Learn Linux, cloud, VoIP, and AI through live freelancer-led training, or hire expert technical support for your business worldwide.</p>
+          <div class="cta-col">
           <div class="actions">
             <a href="/freelancing-training" class="btn btn-p">Start Learning</a>
             <a href="/project-support" class="btn btn-g">Get Support Now</a>
@@ -576,6 +589,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
             <div><strong>5.0★</strong><span>Top Rated</span></div>
             <div><strong data-count="2015">2015</strong><span>Established</span></div>
             <div><strong>Worldwide</strong><span>Training &amp; Support</span></div>
+          </div>
           </div>
         </div>
         <div class="vid" id="vid" data-video="https://youtu.be/bbJCBn_vUzs" data-fallback="/resource-center/intro-video">
