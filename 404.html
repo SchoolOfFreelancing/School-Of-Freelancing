@@ -1,13 +1,7 @@
-<!--
-SPDX-FileCopyrightText: 2026 2015-2026 SOF (School Of Freelancing)
-
-SPDX-License-Identifier: GPL-3.0-or-later
--->
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="robots" content="noindex, nofollow">
   <link rel="canonical" href="https://schooloffreelancing.com/404.html">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -43,483 +37,6 @@ SPDX-License-Identifier: GPL-3.0-or-later
   <meta name="facebook-domain-verification" content="2304476026236470">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""><noscript></noscript>
-  <style>
-  /* =========================================================
-  404 DINO GAME
-  ========================================================= */
-
-  .dino-404 {
-  width: 100%;
-  min-height: 720px;
-  padding: 90px 20px 70px;
-  background: #0024ED;
-  color: #fff;
-  text-align: center;
-  overflow: hidden;
-  }
-
-  .dino-404 h1 {
-  margin: 0 0 10px;
-  font-family: var(--head);
-  font-size: clamp(30px, 5vw, 52px);
-  font-weight: 900;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  }
-
-  .dino-404 .subtitle {
-  margin: 0 auto 25px;
-  max-width: 700px;
-  color: #d9e2ff;
-  font-family: var(--mono);
-  font-size: 16px;
-  line-height: 1.7;
-  }
-
-  /* Game container */
-
-  .dino-game {
-  position: relative;
-  width: min(100%, 900px);
-  height: 400px;
-  margin: 30px auto 25px;
-  background: #f7f7f7;
-  border: 4px solid #111;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow:
-  0 15px 45px rgba(0, 0, 0, 0.35),
-  inset 0 0 0 2px rgba(255,255,255,0.5);
-  touch-action: manipulation;
-  user-select: none;
-  }
-
-  /* Sky */
-
-  .dino-sky {
-  position: absolute;
-  inset: 0;
-  background:
-  linear-gradient(
-  to bottom,
-  #f7f7f7 0%,
-  #ffffff 65%,
-  #f1f1f1 100%
-  );
-  }
-
-  /* Clouds */
-
-  .cloud {
-  position: absolute;
-  width: 70px;
-  height: 24px;
-  background: #dedede;
-  border-radius: 30px;
-  opacity: 0.75;
-  }
-
-  .cloud::before,
-  .cloud::after {
-  content: "";
-  position: absolute;
-  background: #dedede;
-  border-radius: 50%;
-  }
-
-  .cloud::before {
-  width: 30px;
-  height: 30px;
-  left: 12px;
-  top: -12px;
-  }
-
-  .cloud::after {
-  width: 38px;
-  height: 38px;
-  right: 8px;
-  top: -18px;
-  }
-
-  .cloud-1 {
-  top: 65px;
-  left: 75%;
-  animation: cloudMove 18s linear infinite;
-  }
-
-  .cloud-2 {
-  top: 125px;
-  left: 40%;
-  transform: scale(0.75);
-  animation: cloudMove 26s linear infinite;
-  }
-
-  @keyframes cloudMove {
-  from {
-  transform: translateX(100px);
-  }
-
-  to {
-  transform: translateX(-850px);
-  }
-  }
-
-  /* Score */
-
-  .dino-score {
-  position: absolute;
-  top: 18px;
-  right: 22px;
-  z-index: 20;
-  color: #555;
-  font-family: var(--mono);
-  font-size: 22px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  }
-
-  .dino-hi {
-  margin-right: 15px;
-  color: #888;
-  }
-
-  /* Ground */
-
-  .dino-ground {
-  position: absolute;
-  left: 0;
-  bottom: 62px;
-  width: 100%;
-  height: 3px;
-  background: #535353;
-  }
-
-  .ground-pattern {
-  position: absolute;
-  left: 0;
-  bottom: 45px;
-  width: 100%;
-  height: 10px;
-  background:
-  repeating-linear-gradient(
-  90deg,
-  transparent 0 20px,
-  #777 20px 27px,
-  transparent 27px 60px
-  );
-  animation: groundMove 0.35s linear infinite;
-  }
-
-  @keyframes groundMove {
-  from {
-  background-position: 0 0;
-  }
-
-  to {
-  background-position: -60px 0;
-  }
-  }
-
-  /* Dino */
-
-  .dino {
-  position: absolute;
-  z-index: 10;
-  left: 75px;
-  bottom: 65px;
-  width: 58px;
-  height: 65px;
-  background: #222;
-  border-radius: 4px 5px 2px 2px;
-  transition: height 0.08s;
-  }
-
-  /* Dino head */
-
-  .dino::before {
-  content: "";
-  position: absolute;
-  width: 45px;
-  height: 39px;
-  right: -15px;
-  top: 0;
-  background: #222;
-  border-radius: 5px 8px 2px 2px;
-  }
-
-  /* Eye */
-
-  .dino::after {
-  content: "";
-  position: absolute;
-  width: 6px;
-  height: 6px;
-  right: -5px;
-  top: 8px;
-  background: #fff;
-  box-shadow: inset -2px 0 0 #111;
-  }
-
-  /* Legs */
-
-  .dino-leg {
-  position: absolute;
-  bottom: -13px;
-  width: 10px;
-  height: 16px;
-  background: #222;
-  }
-
-  .dino-leg-1 {
-  left: 9px;
-  }
-
-  .dino-leg-2 {
-  left: 37px;
-  }
-
-  /* Tail */
-
-  .dino-tail {
-  position: absolute;
-  left: -25px;
-  bottom: 10px;
-  width: 35px;
-  height: 10px;
-  background: #222;
-  transform: rotate(-25deg);
-  transform-origin: right center;
-  }
-
-  /* Dino arm */
-
-  .dino-arm {
-  position: absolute;
-  right: -12px;
-  top: 40px;
-  width: 25px;
-  height: 8px;
-  background: #222;
-  transform: rotate(18deg);
-  }
-
-  /* Jump */
-
-  .dino.jumping {
-  animation: none;
-  }
-
-  /* Duck */
-
-  .dino.duck {
-  height: 38px;
-  bottom: 65px;
-  }
-
-  .dino.duck::before {
-  top: 2px;
-  }
-
-  .dino.duck .dino-leg {
-  bottom: -10px;
-  }
-
-  /* Obstacles */
-
-  .obstacle {
-  position: absolute;
-  z-index: 8;
-  bottom: 65px;
-  right: -80px;
-  width: 28px;
-  height: 55px;
-  background: #333;
-  border-radius: 3px 3px 0 0;
-  }
-
-  .obstacle::before,
-  .obstacle::after {
-  content: "";
-  position: absolute;
-  background: #333;
-  }
-
-  .obstacle::before {
-  width: 15px;
-  height: 30px;
-  left: -9px;
-  bottom: 10px;
-  }
-
-  .obstacle::after {
-  width: 13px;
-  height: 25px;
-  right: -8px;
-  bottom: 20px;
-  }
-
-  /* Cactus variation */
-
-  .obstacle.small {
-  width: 22px;
-  height: 38px;
-  }
-
-  .obstacle.tall {
-  width: 32px;
-  height: 72px;
-  }
-
-  /* Game Over */
-
-  .game-over {
-  position: absolute;
-  inset: 0;
-  z-index: 50;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-direction: column;
-  background: rgba(247, 247, 247, 0.94);
-  color: #333;
-  opacity: 0;
-  visibility: hidden;
-  transition: opacity 0.2s ease;
-  }
-
-  .game-over.show {
-  opacity: 1;
-  visibility: visible;
-  }
-
-  .game-over h2 {
-  margin: 0 0 8px;
-  font-family: var(--head);
-  font-size: 34px;
-  font-weight: 900;
-  }
-
-  .game-over p {
-  margin: 5px 0 20px;
-  font-family: var(--mono);
-  color: #555;
-  }
-
-  .restart-btn {
-  border: 0;
-  padding: 14px 28px;
-  background: #0024ED;
-  color: #fff;
-  border-radius: 30px;
-  font-family: var(--head);
-  font-size: 15px;
-  font-weight: 700;
-  cursor: pointer;
-  box-shadow: 0 5px 0 #00158a;
-  }
-
-  .restart-btn:hover,
-  .restart-btn:focus {
-  background: #1739ff;
-  }
-
-  .restart-btn:active {
-  transform: translateY(3px);
-  box-shadow: 0 2px 0 #00158a;
-  }
-
-  /* Instructions */
-
-  .game-instructions {
-  margin: 0 auto 20px;
-  color: #e0e7ff;
-  font-family: var(--mono);
-  font-size: 14px;
-  line-height: 1.7;
-  }
-
-  .game-instructions strong {
-  color: #fff;
-  }
-
-  /* Home button */
-
-  .dino-home {
-  display: inline-block;
-  margin-top: 15px;
-  padding: 15px 32px;
-  border-radius: 30px;
-  background: #f95801;
-  color: #fff;
-  font-family: var(--head);
-  font-size: 16px;
-  font-weight: 700;
-  text-decoration: none;
-  box-shadow: 0 5px 0 #9c1007;
-  transition: 0.2s ease;
-  }
-
-  .dino-home:hover,
-  .dino-home:focus {
-  background: #ff7400;
-  transform: translateY(-2px);
-  }
-
-  .dino-home:active {
-  transform: translateY(3px);
-  box-shadow: 0 2px 0 #9c1007;
-  }
-
-  /* Mobile */
-
-  @media (max-width: 600px) {
-  .dino-404 {
-  min-height: 650px;
-  padding: 70px 10px 50px;
-  }
-
-  .dino-404 h1 {
-  font-size: 30px;
-  }
-
-  .dino-404 .subtitle {
-  font-size: 14px;
-  }
-
-  .dino-game {
-  height: 330px;
-  border-width: 3px;
-  }
-
-  .dino {
-  left: 45px;
-  transform: scale(0.85);
-  transform-origin: bottom left;
-  }
-
-  .obstacle {
-  transform: scale(0.9);
-  transform-origin: bottom right;
-  }
-
-  .dino-score {
-  top: 12px;
-  right: 12px;
-  font-size: 16px;
-  }
-
-  .game-over h2 {
-  font-size: 27px;
-  }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-  .ground-pattern,
-  .cloud {
-  animation: none;
-  }
-  }
-  </style>
   <link rel="ard" href="https://schooloffreelancing.com/.well-known/ard.json">
   <script type="application/ld+json">
   {
@@ -545,146 +62,281 @@ SPDX-License-Identifier: GPL-3.0-or-later
   ]
   }
   </script>
-  <style>
-  :root {
-
-
-  }
-  .footer {
-  background: rgba(0, 9, 60, 0.55);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  padding-top: 56px;
-  border-top: none !important;
-  font-family: var(--mono);
-  }
-  .footer p, .footer a, .footer li, .footer address, .footer cite, .footer strong {
-  font-family: var(--mono);
-  font-style: normal;
-  }
-  .footer a:hover {
-  color: var(--sof-color-text-primary);
-  }
-  .footer::before {
-  display: none !important;
-  }
-  .footer-bottom,
-  .footer-bottom::after,
-  .footer-bottom::before {
-  border: none !important;
-  box-shadow: none !important;
-  background-image: none !important;
-  }
-  .footer .footer-social {
-  display: flex !important;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 15px !important;
-  }
-  .footer .footer-social a {
-  margin: 0 !important;
-  font-size: 1.5rem !important;
-  line-height: 1;
-  }
-  .footer .footer-social a i,
-  .footer .footer-social a svg {
-  font-size: inherit;
-  }
-  .footer-col h2 {
-  font-family: var(--head);
-  font-size: inherit;
-  font-weight: 700;
-  margin: 0 0 1rem 0;
-  }
-  .float-contact {
-  position: fixed;
-  right: 18px;
-  bottom: 24px;
-  z-index: 1100;
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  }
-  .float-contact a {
-  width: 50px;
-  height: 50px;
-  border-radius: 50%;
-  background: #0024ed;
-  color: #fff;
-  border: 2px solid #fff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-  }
-  .float-contact a:hover {
-  transform: scale(1.1);
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
-  }
-  .float-contact svg {
-  width: 28px;
-  height: 28px;
-  fill: currentColor;
-  }
-  @media (prefers-reduced-motion: reduce) {
-  .float-contact a { transition: none; }
-  .float-contact a:hover { transform: none; }
-  }
-  </style>
   <meta property="article:published_time" content="2015-02-02T00:00:00+00:00">
   <meta property="article:modified_time" content="2026-11-25T00:00:00+00:00">
-  <meta name="theme-color" content="#050a24">
-  <meta name="color-scheme" content="dark">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/glass.css?v=20261212a">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;500;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;500;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;500;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet"></noscript>
+  <link rel="stylesheet" href="/assets/css/accessibility.css?v=20261212a">
+  <link rel="stylesheet" href="/assets/css/cta-grid.css">
   <script>
   document.documentElement.classList.add("js")
   </script>
-  <script src="/assets/js/glass.js" defer></script>
   <script>
   window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());window.clarity=window.clarity||function(){(window.clarity.q=window.clarity.q||[]).push(arguments)};(function(){var done=false;function load(){if(done)return;done=true;var c=document.createElement('script');c.async=true;c.src='https://www.clarity.ms/tag/xpbr03hkw6';document.head.appendChild(c);var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtm.js?id=G-1LNS69YXG5';document.head.appendChild(g)}['pointerdown','keydown','scroll','touchstart'].forEach(function(e){window.addEventListener(e,load,{once:true,passive:true})});setTimeout(load,5000)})();
   </script>
+
   <style>
-  .dino-404{background:transparent;padding-top:145px}.dino-404 h1{font-family:var(--head);letter-spacing:-.02em;text-transform:none}.dino-404 .subtitle{font-family:var(--body);color:var(--muted)}.dino-home{font-family:var(--body)}@media(max-width:760px){.dino-404{padding-top:125px}}
+
+:root{
+--rack:#ECEFF2;--rack2:#DEE3E8;--ink:#0C1118;--ink2:#18202A;--cobalt:#1F3BFF;--signal:#2BD576;--amber:#FFB020;
+--muted:#475160;--line:#C3CAD2;--onink:#C9D1DB;
+--f:'Bricolage Grotesque',system-ui,-apple-system,'Segoe UI',sans-serif;--m:'IBM Plex Mono',ui-monospace,Menlo,monospace
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:92px;scroll-padding-bottom:96px;text-size-adjust:100%}
+body{background:var(--rack);color:var(--ink);font-family:var(--f);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}ul,ol{list-style:none}img,svg{max-width:100%}
+h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1.08;text-wrap:balance}
+.wrap{width:min(1160px,100% - 48px);margin-inline:auto}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 26px;border-radius:4px;font:700 1rem/1.2 var(--f);border:2px solid var(--ink);cursor:pointer;text-align:center;transition:background .2s,color .2s,border-color .2s}
+.btn-w{background:#fff;border-color:#fff;color:var(--ink)}
+.btn-w:hover{background:var(--amber);border-color:var(--amber)}
+.btn-o{background:transparent;border-color:#fff;color:#fff}
+.btn-o:hover{background:#fff;color:var(--ink)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.1rem;letter-spacing:-.02em}
+.logo b{width:34px;height:34px;border-radius:6px;background:var(--cobalt);display:grid;place-items:center;flex:none}
+.logo svg{width:18px;height:18px;fill:#fff}
+.links{display:flex;gap:6px;align-items:center}
+.links a{display:block;padding:10px 16px;border-radius:999px;font-weight:600;font-size:.97rem;transition:background .2s,color .2s}
+.links a:hover{background:var(--ink)}
+.links a[aria-current="page"]{background:var(--rack2)}
+.links a.cta{margin-left:8px;padding:11px 22px;background:var(--cobalt)}
+.links a.cta:hover{background:var(--ink)}
+.burger{display:none;background:none;border:2px solid var(--ink);border-radius:999px;width:46px;height:46px;color:var(--ink);cursor:pointer;font-size:1.2rem}
+.burger[aria-expanded="true"]{background:var(--ink)}
+
+/* layout: content column + sticky engagement card */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:64px;align-items:start;padding-top:56px}
+.col>section{margin-top:80px}
+.col h2{font-size:clamp(1.8rem,3.6vw,2.6rem);margin-bottom:22px}
+.lead{font-size:1.12rem;max-width:38em}
+
+/* hero */
+.crumbs{font-size:.95rem;margin-bottom:34px}
+.crumbs ol{display:flex;flex-wrap:wrap;gap:4px 10px}
+.crumbs li:not(:last-child)::after{content:"/";content:"/" / "";margin-left:10px;color:var(--muted)}
+.hero .tag{font-weight:500;margin-bottom:14px}
+.hero h1{font-size:clamp(2.6rem,6vw,4.9rem);margin-bottom:22px}
+
+/* key facts */
+.specs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink)}
+.specs>div{display:flex;flex-direction:column-reverse;justify-content:flex-end;padding:14px 16px 0 0}
+.specs>div+div{padding-left:20px;border-left:1px solid var(--line)}
+.specs dd{font-size:1.4rem;font-weight:800;letter-spacing:-.03em;line-height:1.2;overflow-wrap:anywhere}
+.specs dt{font-size:.92rem}
+
+/* overview rows */
+.rows{margin-top:44px;border-top:2px solid var(--ink)}
+.rows>div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 28px;padding:22px 0;border-bottom:1px solid var(--line)}
+.rows h3{font-size:1.2rem}
+.rows p{max-width:40em}
+
+/* faq accordion */
+.acc>summary{display:flex;align-items:center;gap:16px;min-height:44px;padding:20px 0;cursor:pointer;list-style:none}
+.acc>summary::-webkit-details-marker{display:none}
+.acc>summary::after{content:"+";content:"+" / "";flex:none;width:28px;text-align:center;font:800 1.6rem/1 var(--f)}
+.acc[open]>summary::after{content:"\2212";content:"\2212" / ""}
+.faq{border-top:1px solid var(--line)}
+.faq:first-of-type{border-top:2px solid var(--ink)}
+.faq:last-of-type{border-bottom:1px solid var(--line)}
+.faq>summary{font-weight:700;font-size:1.08rem;justify-content:space-between}
+.faq>p{padding:0 44px 22px 0;max-width:46em}
+
+/* engagement card */
+.enroll{position:sticky;top:96px;background:var(--ink);color:#fff;border-radius:10px;padding:30px 28px 28px}
+.status{display:flex;align-items:center;gap:10px;font-weight:500;margin-bottom:18px}
+.led{width:9px;height:9px;border-radius:50%;background:var(--signal);box-shadow:0 0 8px var(--signal);flex:none}
+.price{display:flex;align-items:baseline;gap:10px;font-size:3.4rem;font-weight:800;letter-spacing:-.04em;line-height:1}
+.price small{font-size:.95rem;font-weight:500;letter-spacing:0}
+.enroll .feat{margin:22px 0 26px}
+.enroll .feat li{position:relative;padding:11px 0 11px 22px;border-bottom:1px solid #2A3440;font-size:.97rem}
+.enroll .feat li:last-child{border-bottom:0}
+.enroll .feat li::before{content:"";position:absolute;left:0;top:calc(11px + .72em);width:11px;height:2px;background:var(--signal)}
+.enroll .btn{display:flex;width:100%}
+.enroll .btn+.btn{margin-top:10px}
+.enroll .note{margin-top:18px;font-size:.9rem;text-align:center}
+
+/* final */
+.final{background:var(--cobalt);color:#fff;padding:96px 0;margin-top:96px}
+.final h2{font-size:clamp(2.3rem,5.6vw,4.4rem);max-width:12em;margin-bottom:16px}
+.final p{font-size:1.2rem;max-width:30em;margin-bottom:34px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+
+/* mobile engagement bar */
+.mbar{display:none}
+
+/* footer */
+footer{background:var(--ink);color:var(--onink);padding:64px 0 32px}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:44px}
+.fg p{font-size:.95rem;margin-bottom:14px}
+.fg h3{font-size:1.05rem;letter-spacing:-.01em;margin-bottom:16px;color:#fff}
+.fg li a{display:inline-block;padding:4px 0;font-size:.95rem}
+.fg li a:hover,.fg p a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.fg p a{text-decoration:underline;text-underline-offset:3px}
+footer .logo{color:#fff}
+.soc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.soc a{padding:7px 13px;border-radius:4px;border:1px solid #3A4552;font-size:.85rem}
+.soc a:hover{border-color:#fff;color:#fff}
+.copy{margin-top:44px;padding-top:22px;border-top:1px solid #2A3440;font-size:.88rem}
+
+/* accessibility */
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:4px}
+.enroll :focus-visible,.final :focus-visible,footer :focus-visible,.mbar :focus-visible{outline-color:#fff}
+.links a.cta:focus-visible{outline-color:var(--ink)}
+.skip{position:absolute;left:12px;top:-64px;z-index:100;padding:12px 18px;border-radius:4px;background:var(--ink);color:#fff;font-weight:700;transition:top .2s}
+.skip:focus{top:12px}
+main:focus{outline:none}
+@media (forced-colors:active){.btn{border:2px solid ButtonText}.led{forced-color-adjust:none}}
+
+@media (max-width:1000px){
+.layout{grid-template-columns:minmax(0,1fr);gap:72px;padding-top:40px}
+.enroll{position:static}
+.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;align-items:center;justify-content:space-between;gap:16px;padding:12px 24px;background:var(--ink);border-top:1px solid #2A3440}
+.mbar b{display:block;font-size:1.4rem;line-height:1.1}
+.mbar small{display:block;font-size:.85rem}
+body{padding-bottom:84px}
+.fg{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+.links{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;background:#fff;padding:10px 16px 16px;border-radius:0 0 16px 16px;box-shadow:0 18px 30px rgba(12,17,24,.16)}
+.links.open{display:flex}.burger{display:block}
+.links a{padding:14px 12px;border-radius:10px}
+.links a.cta{margin:8px 0 0;text-align:center}
+.col>section{margin-top:64px}
+.final{padding:72px 0;margin-top:72px}
+.fg{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+.specs{grid-template-columns:1fr 1fr}
+.specs>div{padding:14px 12px 0 0}
+.specs>div+div{padding-left:0;border-left:0}
+.specs>div:nth-child(even){padding-left:16px;border-left:1px solid var(--line)}
+.specs>div:nth-child(n+3){margin-top:6px}
+.specs dd{font-size:1.2rem}
+.rows>div{grid-template-columns:minmax(0,1fr)}
+.enroll{padding:26px 20px 24px}
+.faq>p{padding-right:0}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* The shared accessibility.css forces white text and links for the old dark theme.
+   ID-based selectors outrank it, so the colors below always win. */
+#main :where(h1,h2,h3,li,dt,dd,summary,strong,b,p,a[href]),
+#site-nav :where(a[href]){color:inherit!important;text-decoration:none!important}
+#main{color:var(--ink)}
+#main :is(.lead,.crumbs,.crumbs a,.specs dt,.rows p,.faq>p){color:var(--muted)!important}
+#main .crumbs [aria-current]{color:var(--ink)!important}
+#main :is(.faq>p,.enroll .note,.final p) a[href]{text-decoration:underline!important;text-underline-offset:3px}
+#main .faq>p a[href]:not(.btn){color:var(--cobalt)!important}
+#main .crumbs a:hover{text-decoration:underline!important;text-underline-offset:3px}
+#main .enroll,#main .final{color:#fff!important}
+#main .enroll .note,#main .enroll .price small{color:var(--onink)!important}
+#main .final p{color:rgba(255,255,255,.92)!important}
+#main .btn-w{color:var(--ink)!important}
+#main .btn-o{color:#fff!important}
+#main .btn-o:hover{color:var(--ink)!important}
+#site-nav .links a[href],#site-nav .logo{color:var(--ink)!important}
+#site-nav .links a[href]:hover,#site-nav .links a.cta[href]{color:#fff!important}
+#site-nav .burger[aria-expanded="true"]{color:#fff}
+#mbar,#mbar b{color:#fff!important}
+#mbar small{color:var(--onink)!important}
+#mbar .btn-w{color:var(--ink)!important;text-decoration:none!important}
+#site-footer,#site-footer p,#site-footer li,#site-footer a[href]{color:var(--onink)!important;text-decoration:none!important}
+#site-footer h3,#site-footer .logo,#site-footer strong,#site-footer a:hover{color:#fff!important}
+#site-footer p a[href]{text-decoration:underline!important;text-underline-offset:3px}
+#site-footer .soc a:hover{color:#fff!important}
+
+/* 404 dino game, reskinned to the light theme */
+.dino-404{width:100%;min-height:640px;padding:150px 20px 80px;background:var(--rack);color:var(--ink);text-align:center;overflow:hidden}
+.dino-404 h1{margin:0 0 10px;font-family:var(--f);font-size:clamp(2.6rem,6vw,4.4rem);font-weight:800;letter-spacing:-.03em}
+.dino-404 .subtitle{margin:0 auto 25px;max-width:640px;color:var(--muted);font-size:1.05rem;line-height:1.7}
+.dino-game{position:relative;width:min(100%,900px);height:400px;margin:30px auto 25px;background:#fff;border:2px solid var(--ink);border-radius:10px;overflow:hidden;box-shadow:0 20px 50px rgba(12,17,24,.12);touch-action:manipulation;user-select:none}
+.dino-sky{position:absolute;inset:0;background:linear-gradient(to bottom,#fff 0%,#fff 65%,var(--rack) 100%)}
+.cloud{position:absolute;width:70px;height:24px;background:var(--rack2);border-radius:30px;opacity:.9}
+.cloud::before,.cloud::after{content:"";position:absolute;background:var(--rack2);border-radius:50%}
+.cloud::before{width:30px;height:30px;left:12px;top:-12px}
+.cloud::after{width:38px;height:38px;right:8px;top:-18px}
+.cloud-1{top:65px;left:75%;animation:cloudMove 18s linear infinite}
+.cloud-2{top:125px;left:40%;transform:scale(.75);animation:cloudMove 26s linear infinite}
+@keyframes cloudMove{from{transform:translateX(100px)}to{transform:translateX(-850px)}}
+.dino-score{position:absolute;top:18px;right:22px;z-index:20;color:var(--muted);font-family:var(--m);font-size:22px;font-weight:700;letter-spacing:2px}
+.dino-hi{margin-right:15px;color:var(--line)}
+.dino-ground{position:absolute;left:0;bottom:62px;width:100%;height:3px;background:var(--line)}
+.ground-pattern{position:absolute;left:0;bottom:45px;width:100%;height:10px;background:repeating-linear-gradient(90deg,transparent 0 20px,var(--muted) 20px 27px,transparent 27px 60px);animation:groundMove .35s linear infinite}
+@keyframes groundMove{from{background-position:0 0}to{background-position:-60px 0}}
+.dino{position:absolute;z-index:10;left:75px;bottom:65px;width:58px;height:65px;background:var(--ink);border-radius:4px 5px 2px 2px;transition:height .08s}
+.dino::before{content:"";position:absolute;width:45px;height:39px;right:-15px;top:0;background:var(--ink);border-radius:5px 8px 2px 2px}
+.dino::after{content:"";position:absolute;width:6px;height:6px;right:-5px;top:8px;background:#fff;box-shadow:inset -2px 0 0 var(--ink2)}
+.dino-leg{position:absolute;bottom:-13px;width:10px;height:16px;background:var(--ink)}
+.dino-leg-1{left:9px}
+.dino-leg-2{left:37px}
+.dino-tail{position:absolute;left:-25px;bottom:10px;width:35px;height:10px;background:var(--ink);transform:rotate(-25deg);transform-origin:right center}
+.dino-arm{position:absolute;right:-12px;top:40px;width:25px;height:8px;background:var(--ink);transform:rotate(18deg)}
+.dino.jumping{animation:none}
+.dino.duck{height:38px;bottom:65px}
+.dino.duck::before{top:2px}
+.dino.duck .dino-leg{bottom:-10px}
+.obstacle{position:absolute;z-index:8;bottom:65px;right:-80px;width:28px;height:55px;background:var(--ink2);border-radius:3px 3px 0 0}
+.obstacle::before,.obstacle::after{content:"";position:absolute;background:var(--ink2)}
+.obstacle::before{width:15px;height:30px;left:-9px;bottom:10px}
+.obstacle::after{width:13px;height:25px;right:-8px;bottom:20px}
+.obstacle.small{width:22px;height:38px}
+.obstacle.tall{width:32px;height:72px}
+.game-over{position:absolute;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;flex-direction:column;background:rgba(255,255,255,.94);color:var(--ink);opacity:0;visibility:hidden;transition:opacity .2s ease}
+.game-over.show{opacity:1;visibility:visible}
+.game-over h2{margin:0 0 8px;font-family:var(--f);font-size:1.9rem;font-weight:800}
+.game-over p{margin:5px 0 20px;font-family:var(--m);color:var(--muted)}
+.restart-btn{border:2px solid var(--ink);padding:13px 26px;background:var(--cobalt);border-color:var(--cobalt);color:#fff;border-radius:4px;font-family:var(--f);font-size:15px;font-weight:700;cursor:pointer}
+.restart-btn:hover,.restart-btn:focus{background:var(--ink);border-color:var(--ink)}
+.game-instructions{margin:0 auto 20px;color:var(--muted);font-family:var(--m);font-size:14px;line-height:1.7}
+.game-instructions strong{color:var(--ink)}
+.dino-home{display:inline-flex;align-items:center;gap:8px;margin-top:15px;padding:15px 30px;border-radius:4px;background:var(--ink);border:2px solid var(--ink);color:#fff!important;font-family:var(--f);font-size:1rem;font-weight:700;text-decoration:none!important;transition:.2s ease}
+.dino-home:hover,.dino-home:focus{background:var(--amber);border-color:var(--amber);color:#fff!important}
+#main .dino-home,#main .dino-home:hover,#main .dino-home:focus{color:#fff!important;text-decoration:none!important}
+.float-contact{position:fixed;right:18px;bottom:24px;z-index:1100;display:flex;flex-direction:column;gap:14px}
+.float-contact a{width:50px;height:50px;border-radius:50%;background:var(--cobalt);color:#fff;border:2px solid #fff;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(12,17,24,.3);transition:transform .2s ease,box-shadow .2s ease}
+.float-contact a:hover{transform:scale(1.1);box-shadow:0 6px 18px rgba(12,17,24,.4)}
+.float-contact svg{width:28px;height:28px;fill:currentColor}
+@media(max-width:600px){
+.dino-404{min-height:600px;padding:130px 10px 56px}
+.dino-404 h1{font-size:2rem}
+.dino-404 .subtitle{font-size:14px}
+.dino-game{height:330px;border-width:2px}
+.dino{left:45px;transform:scale(.85);transform-origin:bottom left}
+.obstacle{transform:scale(.9);transform-origin:bottom right}
+.dino-score{top:12px;right:12px;font-size:16px}
+.game-over h2{font-size:1.5rem}
+}
+@media(prefers-reduced-motion:reduce){.ground-pattern,.cloud{animation:none}.float-contact a{transition:none}.float-contact a:hover{transform:none}}
+
   </style>
-  <link rel="stylesheet" href="/assets/css/accessibility.css?v=20261212a">
 </head>
 <body>
-  <div class="bg" aria-hidden="true">
-    <div class="blob b1"></div>
-    <div class="blob b2"></div>
-    <div class="blob b3"></div>
-  </div><a class="skip-link" href="#main">Skip to main content</a>
-  <nav class="navbar" aria-label="Main navigation">
-    <div class="nav-container">
-      <a href="/" class="nav-logo" aria-label="High-Income Technical Freelancing Training &amp; Linux IT Service | School Of Freelancing">
-      <div class="logo-icon" aria-hidden="true">
-        ⌂
-      </div><span>SCHOOL OF FREELANCING</span></a>
-      <ul class="nav-links links" id="nav-links">
-        <li>
-          <a href="/freelancing-training">Freelancing Training</a>
-        </li>
-        <li>
-          <a href="/project-support">Project Support</a>
-        </li>
-        <li>
-          <a href="/resource-center/testimonials">Testimonials</a>
-        </li>
-        <li>
-          <a href="/about-us">About Us</a>
-        </li>
-        <li>
-          <a href="/contact-us">Contact Us</a>
-        </li>
-      </ul><button class="nav-toggle burger" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+  <a class="skip" href="#main">Skip to main content</a>
+  <nav class="nav" id="site-nav" aria-label="Main navigation">
+    <div class="wrap bar">
+      <a href="/" class="logo" aria-label="School Of Freelancing Home"><b><svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true" focusable="false"><path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"></path></svg></b>School Of Freelancing</a>
+      <ul class="links" id="links" role="list">
+        <li><a href="/freelancing-training">Freelancing Training</a></li>
+        <li><a href="/project-support" aria-current="page">Project Support</a></li>
+        <li><a href="/resource-center/testimonials">Testimonials</a></li>
+        <li><a href="/about-us">About Us</a></li>
+        <li><a href="/contact-us" class="cta">Contact Us</a></li>
+      </ul>
+      <button class="burger" id="burger" type="button" aria-label="Toggle menu" aria-controls="links" aria-expanded="false"><span aria-hidden="true">&#9776;</span></button>
     </div>
   </nav>
-  <div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div>
-  <main id="main">
+
+  <main id="main" tabindex="-1">
     <section class="dino-404" aria-labelledby="error-title">
       <h1 id="error-title">404 Not Found</h1>
       <p class="subtitle">The page you were looking for doesn't exist. While you're here, play the School Of Freelancing Dino Game!</p>
@@ -708,505 +360,199 @@ SPDX-License-Identifier: GPL-3.0-or-later
           <p>Your score: <strong id="finalScore">00000</strong></p><button class="restart-btn" id="restartButton">PLAY AGAIN</button>
         </div>
       </div>
-      <p class="game-instructions"><strong>SPACE / ↑</strong> Jump &nbsp; • &nbsp; <strong>↓</strong> Duck &nbsp; • &nbsp; <strong>Tap</strong> to jump on mobile</p><a class="dino-home" href="/"><span aria-hidden="true">⌂</span> Back to School Of Freelancing</a>
+      <p class="game-instructions"><strong>SPACE / &uarr;</strong> Jump &nbsp;&bull;&nbsp; <strong>&darr;</strong> Duck &nbsp;&bull;&nbsp; <strong>Tap</strong> to jump on mobile</p><a class="dino-home" href="/"><span aria-hidden="true">&#8962;</span> Back to School</a>
     </section>
   </main>
-  <footer class="footer footer-glass">
+  <footer id="site-footer" class="footer footer-glass">
     <div class="wrap">
       <div class="fg">
         <div>
-          <a href="/" class="logo"><b><svg viewbox="0 0 24 24">
-          <path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"></path></svg></b>School Of Freelancing</a>
+          <a href="/" class="logo"><b><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"></path></svg></b>School Of Freelancing</a>
           <p style="margin-top:16px">AI-driven Linux training for freelancers and elite professional support for businesses. Founded in <time datetime="2015-02-02">2015</time> by <strong><a href="https://www.linkedin.com/in/anythinglinux/" target="_blank" rel="author noopener noreferrer nofollow">Karim (Masum)</a></strong>, Government-Verified Freelancer (Bangladesh, ID: F126196700864).</p>
           <div class="soc">
             <a href="https://github.com/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer nofollow">GitHub</a> <a href="https://www.youtube.com/@SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer nofollow">YouTube</a> <a href="https://www.linkedin.com/company/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer nofollow">LinkedIn</a> <a href="https://www.facebook.com/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer nofollow">Facebook</a> <a href="https://wa.me/8801748973769" target="_blank" rel="noopener noreferrer nofollow">WhatsApp</a> <a href="https://t.me/SchoolOfFreelancingTraining" target="_blank" rel="me noopener noreferrer nofollow">Telegram</a> <a href="https://x.com/SchoolOfFreelan" target="_blank" rel="me noopener noreferrer nofollow">X</a> <a href="https://www.pinterest.com/schooloffreelancing/" target="_blank" rel="me noopener noreferrer nofollow">Pinterest</a> <a href="https://gitlab.com/AnythingLinux/school-of-freelancing" target="_blank" rel="me noopener noreferrer nofollow">GitLab</a> <a rel="me noopener noreferrer" href="https://mastodon.social/@schooloffreelancing" target="_blank">Mastodon</a>
           </div>
         </div>
         <nav aria-label="Footer: Freelancing Training">
-          <h3>FREELANCING TRAINING</h3>
-          <ul>
-            <li>
-              <a href="/freelancing-training/hermes-agent-training">Hermes Agent Training</a>
-            </li>
-            <li>
-              <a href="/freelancing-training/fusionpbx-training">FusionPBX VoIP Training</a>
-            </li>
-            <li>
-              <a href="/freelancing-training/telnyx-sms-api-training">Telnyx SMS API Training</a>
-            </li>
-            <li>
-              <a href="/freelancing-training/openai-training">OpenAI Developer Training</a>
-            </li>
-            <li>
-              <a href="/freelancing-training/claude-training">Claude Developer Training</a>
-            </li>
-            <li>
-              <a href="/freelancing-training/twilio-sms-api-training">Twilio Developer Training</a>
-            </li>
-            <li>
-              <a href="/freelancing-training">View All Training</a>
-            </li>
+          <h3>Freelancing Training</h3>
+          <ul role="list">
+            <li><a href="/freelancing-training/hermes-agent-training">Hermes Agent Training</a></li>
+            <li><a href="/freelancing-training/fusionpbx-training">FusionPBX VoIP Training</a></li>
+            <li><a href="/freelancing-training/telnyx-sms-api-training">Telnyx SMS API Training</a></li>
+            <li><a href="/freelancing-training/openai-training">OpenAI Developer Training</a></li>
+            <li><a href="/freelancing-training/claude-training">Claude Developer Training</a></li>
+            <li><a href="/freelancing-training/twilio-sms-api-training">Twilio Developer Training</a></li>
+            <li><a href="/freelancing-training">View All Training</a></li>
           </ul>
         </nav>
         <nav aria-label="Footer: Project Support">
-          <h3>PROJECT SUPPORT</h3>
-          <ul>
-            <li>
-              <a href="/project-support/telnyx-voip-setup">Telnyx SIP Trunking</a>
-            </li>
-            <li>
-              <a href="/project-support/odysseus-ai-setup">Odysseus AI Support</a>
-            </li>
-            <li>
-              <a href="/project-support/linux-server-support">Linux Server Support</a>
-            </li>
-            <li>
-              <a href="/project-support/ubuntu-linux-support">Ubuntu Linux Support</a>
-            </li>
-            <li>
-              <a href="/project-support/voice-ai-agent-setup">Voice AI Agent Setup</a>
-            </li>
-            <li>
-              <a href="/project-support/goautodial-voip-setup">GOautodial VoIP Support</a>
-            </li>
-            <li>
-              <a href="/project-support">View All Support</a>
-            </li>
+          <h3>Project Support</h3>
+          <ul role="list">
+            <li><a href="/project-support/telnyx-voip-setup">Telnyx SIP Trunking</a></li>
+            <li><a href="/project-support/odysseus-ai-setup">Odysseus AI Support</a></li>
+            <li><a href="/project-support/linux-server-support">Linux Server Support</a></li>
+            <li><a href="/project-support/ubuntu-linux-support">Ubuntu Linux Support</a></li>
+            <li><a href="/project-support/voice-ai-agent-setup">Voice AI Agent Setup</a></li>
+            <li><a href="/project-support/goautodial-voip-setup">GOautodial VoIP Support</a></li>
+            <li><a href="/project-support">View All Support</a></li>
           </ul>
         </nav>
         <nav aria-label="Footer: Legal and Resources">
-          <h3>LEGAL & RESOURCES</h3>
-          <ul>
-            <li>
-              <a href="/resource-center/faqs">FAQs</a>
-            </li>
-            <li>
-              <a href="/locations">Locations</a>
-            </li>
-            <li>
-              <a href="/legal/refund-policy">Refund Policy</a>
-            </li>
-            <li>
-              <a href="/legal/privacy-policy">Privacy Policy</a>
-            </li>
-            <li>
-              <a href="/resource-center">Resource Center</a>
-            </li>
-            <li>
-              <a href="/legal/terms-and-conditions">Terms & Conditions</a>
-            </li>
-            <li>
-              <a href="/legal/credential-verification">Credential Verification</a>
-            </li>
+          <h3>Legal &amp; Resources</h3>
+          <ul role="list">
+            <li><a href="/resource-center/faqs">FAQs</a></li>
+            <li><a href="/locations">Locations</a></li>
+            <li><a href="/legal/refund-policy">Refund Policy</a></li>
+            <li><a href="/legal/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/resource-center">Resource Center</a></li>
+            <li><a href="/legal/terms-and-conditions">Terms &amp; Conditions</a></li>
+            <li><a href="/legal/credential-verification">Credential Verification</a></li>
           </ul>
         </nav>
       </div>
-      <p class="copy">© <time datetime="2026">2015-2026</time> by School Of Freelancing.</p>
+      <p class="copy">&copy; <time datetime="2026">2015-2026</time> by School Of Freelancing.</p>
     </div>
   </footer>
-  <div class="float-contact">
-    <a href="https://wa.me/8801748973769" aria-label="Chat with School Of Freelancing on WhatsApp" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-  </div>
+
+  <script>
+  (function(){
+  var b=document.getElementById('burger'),l=document.getElementById('links');
+  function closeMenu(){l.classList.remove('open');b.setAttribute('aria-expanded','false')}
+  b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false')});
+  l.addEventListener('click',function(e){if(e.target.closest('a'))closeMenu()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&l.classList.contains('open')){closeMenu();b.focus()}});
+  })();
+  </script>
   <script>
   (function () {
-
   "use strict";
-
   const game = document.getElementById("dinoGame");
   const dino = document.getElementById("dino");
   const scoreElement = document.getElementById("score");
   const gameOverScreen = document.getElementById("gameOver");
   const finalScoreElement = document.getElementById("finalScore");
   const restartButton = document.getElementById("restartButton");
-
   let running = true;
   let score = 0;
   let highScore = Number(localStorage.getItem("schoolFreelancingDinoHighScore")) || 0;
-
   let dinoY = 0;
   let velocityY = 0;
   let jumping = false;
   let ducking = false;
-
   let obstacles = [];
   let obstacleTimer = 0;
-
   let lastTime = performance.now();
-
   let gameSpeed = 6;
-
   const gravity = 0.75;
   const jumpStrength = 15;
-
   const hiScoreElement = document.querySelector(".dino-hi");
-
-  hiScoreElement.textContent =
-  "HI " + String(highScore).padStart(5, "0");
-
-  /* =========================================================
-  FORMAT SCORE
-  ========================================================= */
-
-  function formatScore(number) {
-  return String(Math.floor(number)).padStart(5, "0");
-  }
-
-  /* =========================================================
-  JUMP
-  ========================================================= */
-
+  hiScoreElement.textContent = "HI " + String(highScore).padStart(5, "0");
+  function formatScore(number) { return String(Math.floor(number)).padStart(5, "0"); }
   function jump() {
-
-  if (!running) {
-  restartGame();
-  return;
+    if (!running) { restartGame(); return; }
+    if (jumping) return;
+    jumping = true;
+    velocityY = jumpStrength;
+    dino.classList.add("jumping");
   }
-
-  if (jumping) return;
-
-  jumping = true;
-  velocityY = jumpStrength;
-  dino.classList.add("jumping");
-  }
-
-  /* =========================================================
-  DUCK
-  ========================================================= */
-
   function startDuck() {
-
-  if (!running) return;
-
-  if (!jumping) {
-  ducking = true;
-  dino.classList.add("duck");
+    if (!running) return;
+    if (!jumping) { ducking = true; dino.classList.add("duck"); }
   }
-
-  }
-
-  function stopDuck() {
-
-  ducking = false;
-  dino.classList.remove("duck");
-
-  }
-
-  /* =========================================================
-  KEYBOARD
-  ========================================================= */
-
+  function stopDuck() { ducking = false; dino.classList.remove("duck"); }
   document.addEventListener("keydown", function (event) {
-
-  if (
-  event.code === "Space" ||
-  event.code === "ArrowUp"
-  ) {
-
-  event.preventDefault();
-  jump();
-
-  }
-
-  if (event.code === "ArrowDown") {
-
-  event.preventDefault();
-  startDuck();
-
-  }
-
+    if (event.code === "Space" || event.code === "ArrowUp") { event.preventDefault(); jump(); }
+    if (event.code === "ArrowDown") { event.preventDefault(); startDuck(); }
   });
-
-  document.addEventListener("keyup", function (event) {
-
-  if (event.code === "ArrowDown") {
-  stopDuck();
-  }
-
-  });
-
-  /* =========================================================
-  MOBILE / MOUSE
-  ========================================================= */
-
-  game.addEventListener(
-  "pointerdown",
-  function (event) {
-
-  if (
-  event.target === restartButton ||
-  restartButton.contains(event.target)
-  ) {
-  return;
-  }
-
-  jump();
-
-  },
-  { passive: true }
-  );
-
-  /* =========================================================
-  CREATE OBSTACLE
-  ========================================================= */
-
+  document.addEventListener("keyup", function (event) { if (event.code === "ArrowDown") { stopDuck(); } });
+  game.addEventListener("pointerdown", function (event) {
+    if (event.target === restartButton || restartButton.contains(event.target)) { return; }
+    jump();
+  }, { passive: true });
   function createObstacle() {
-
-  const obstacle = document.createElement("div");
-
-  obstacle.className = "obstacle";
-
-  const random = Math.random();
-
-  if (random < 0.25) {
-  obstacle.classList.add("small");
-  } else if (random > 0.75) {
-  obstacle.classList.add("tall");
+    const obstacle = document.createElement("div");
+    obstacle.className = "obstacle";
+    const random = Math.random();
+    if (random < 0.25) { obstacle.classList.add("small"); } else if (random > 0.75) { obstacle.classList.add("tall"); }
+    obstacle.style.right = "-80px";
+    game.appendChild(obstacle);
+    obstacles.push({ element: obstacle, x: game.clientWidth + 80 });
   }
-
-  obstacle.style.right = "-80px";
-
-  game.appendChild(obstacle);
-
-  obstacles.push({
-  element: obstacle,
-  x: game.clientWidth + 80
-  });
-
-  }
-
-  /* =========================================================
-  COLLISION
-  ========================================================= */
-
   function checkCollision(obstacle) {
-
-  const dinoRect = dino.getBoundingClientRect();
-  const obstacleRect = obstacle.element.getBoundingClientRect();
-
-  const padding = 8;
-
-  return !(
-  dinoRect.right - padding < obstacleRect.left ||
-  dinoRect.left + padding > obstacleRect.right ||
-  dinoRect.bottom - padding < obstacleRect.top ||
-  dinoRect.top + padding > obstacleRect.bottom
-  );
-
+    const dinoRect = dino.getBoundingClientRect();
+    const obstacleRect = obstacle.element.getBoundingClientRect();
+    const padding = 8;
+    return !(
+      dinoRect.right - padding < obstacleRect.left ||
+      dinoRect.left + padding > obstacleRect.right ||
+      dinoRect.bottom - padding < obstacleRect.top ||
+      dinoRect.top + padding > obstacleRect.bottom
+    );
   }
-
-  /* =========================================================
-  GAME OVER
-  ========================================================= */
-
   function gameOver() {
-
-  running = false;
-
-  finalScoreElement.textContent = formatScore(score);
-
-  if (score > highScore) {
-
-  highScore = Math.floor(score);
-
-  localStorage.setItem(
-  "schoolFreelancingDinoHighScore",
-  highScore
-  );
-
-  hiScoreElement.textContent =
-  "HI " + formatScore(highScore);
-
+    running = false;
+    finalScoreElement.textContent = formatScore(score);
+    if (score > highScore) {
+      highScore = Math.floor(score);
+      localStorage.setItem("schoolFreelancingDinoHighScore", highScore);
+      hiScoreElement.textContent = "HI " + formatScore(highScore);
+    }
+    gameOverScreen.classList.add("show");
   }
-
-  gameOverScreen.classList.add("show");
-
-  }
-
-  /* =========================================================
-  RESTART
-  ========================================================= */
-
   function restartGame() {
-
-  obstacles.forEach(function (item) {
-
-  if (item.element.parentNode) {
-  item.element.remove();
+    obstacles.forEach(function (item) { if (item.element.parentNode) { item.element.remove(); } });
+    obstacles = [];
+    score = 0;
+    gameSpeed = 6;
+    obstacleTimer = 0;
+    dinoY = 0;
+    velocityY = 0;
+    jumping = false;
+    ducking = false;
+    dino.classList.remove("jumping", "duck");
+    gameOverScreen.classList.remove("show");
+    scoreElement.textContent = formatScore(0);
+    running = true;
+    lastTime = performance.now();
   }
-
+  restartButton.addEventListener("click", function (event) {
+    event.preventDefault();
+    event.stopPropagation();
+    restartGame();
   });
-
-  obstacles = [];
-
-  score = 0;
-  gameSpeed = 6;
-
-  obstacleTimer = 0;
-
-  dinoY = 0;
-  velocityY = 0;
-
-  jumping = false;
-  ducking = false;
-
-  dino.classList.remove(
-  "jumping",
-  "duck"
-  );
-
-  gameOverScreen.classList.remove("show");
-
-  scoreElement.textContent = formatScore(0);
-
-  running = true;
-
-  lastTime = performance.now();
-
-  }
-
-  restartButton.addEventListener(
-  "click",
-  function (event) {
-
-  event.preventDefault();
-  event.stopPropagation();
-
-  restartGame();
-
-  }
-  );
-
-  /* =========================================================
-  GAME LOOP
-  ========================================================= */
-
   function gameLoop(currentTime) {
-
-  const delta =
-  Math.min(
-  (currentTime - lastTime) / 16.666,
-  2
-  );
-
-  lastTime = currentTime;
-
-  if (running) {
-
-  /* -------------------------
-  Dino physics
-  ------------------------- */
-
-  if (jumping) {
-
-  dinoY += velocityY * delta;
-
-  velocityY -= gravity * delta;
-
-  if (dinoY <= 0) {
-
-  dinoY = 0;
-  velocityY = 0;
-
-  jumping = false;
-
-  dino.classList.remove("jumping");
-
+    const delta = Math.min((currentTime - lastTime) / 16.666, 2);
+    lastTime = currentTime;
+    if (running) {
+      if (jumping) {
+        dinoY += velocityY * delta;
+        velocityY -= gravity * delta;
+        if (dinoY <= 0) { dinoY = 0; velocityY = 0; jumping = false; dino.classList.remove("jumping"); }
+      }
+      dino.style.bottom = (65 + dinoY) + "px";
+      score += 0.08 * delta;
+      scoreElement.textContent = formatScore(score);
+      gameSpeed = 6 + Math.min(score / 100, 8);
+      obstacleTimer -= delta;
+      if (obstacleTimer <= 0) {
+        createObstacle();
+        const minimumGap = 70;
+        const randomGap = Math.random() * 90;
+        obstacleTimer = minimumGap + randomGap - gameSpeed * 2;
+      }
+      obstacles.forEach(function (item) {
+        item.x -= gameSpeed * delta;
+        item.element.style.right = (game.clientWidth - item.x) + "px";
+      });
+      for (let i = obstacles.length - 1; i >= 0; i--) {
+        const item = obstacles[i];
+        if (checkCollision(item)) { gameOver(); break; }
+        if (item.x < -100) { if (item.element.parentNode) { item.element.remove(); } obstacles.splice(i, 1); }
+      }
+    }
+    requestAnimationFrame(gameLoop);
   }
-
-  }
-
-  dino.style.bottom =
-  (65 + dinoY) + "px";
-
-  /* -------------------------
-  Score
-  ------------------------- */
-
-  score += 0.08 * delta;
-
-  scoreElement.textContent =
-  formatScore(score);
-
-  /* -------------------------
-  Difficulty
-  ------------------------- */
-
-  gameSpeed =
-  6 + Math.min(score / 100, 8);
-
-  /* -------------------------
-  Create obstacles
-  ------------------------- */
-
-  obstacleTimer -= delta;
-
-  if (obstacleTimer <= 0) {
-
-  createObstacle();
-
-  const minimumGap = 70;
-  const randomGap =
-  Math.random() * 90;
-
-  obstacleTimer =
-  minimumGap +
-  randomGap -
-  gameSpeed * 2;
-
-  }
-
-  /* -------------------------
-  Move obstacles
-  ------------------------- */
-
-  obstacles.forEach(function (item) {
-
-  item.x -= gameSpeed * delta;
-
-  item.element.style.right =
-  (game.clientWidth - item.x) + "px";
-
-  });
-
-  /* -------------------------
-  Collision detection
-  ------------------------- */
-
-  for (let i = obstacles.length - 1; i >= 0; i--) {
-
-  const item = obstacles[i];
-
-  if (checkCollision(item)) {
-
-  gameOver();
-  break;
-
-  }
-
-  if (item.x < -100) {
-
-  if (item.element.parentNode) {
-  item.element.remove();
-  }
-
-  obstacles.splice(i, 1);
-
-  }
-
-  }
-
-  }
-
   requestAnimationFrame(gameLoop);
-
-  }
-
-  /* =========================================================
-  START GAME
-  ========================================================= */
-
-  requestAnimationFrame(gameLoop);
-
   })();
   </script>
   <script src="/assets/js/ai-chat-widget.js" defer></script>

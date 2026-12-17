@@ -294,7 +294,8 @@ SPDX-License-Identifier: GPL-3.0-or-later
   .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
   .hero h1{font-size:clamp(2.7rem,6.2vw,5.3rem);margin-bottom:24px}
   .lead{font-size:1.2rem;color:var(--muted);max-width:33em;margin-bottom:32px}
-  .actions{display:flex;gap:12px;flex-wrap:wrap}
+  .actions{display:flex;gap:12px;flex-wrap:nowrap}
+  .actions .btn{flex:1 1 0;min-width:0;white-space:nowrap;padding-inline:14px}
   .facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;margin-top:44px;border-top:2px solid var(--ink)}
   .facts>div{padding:14px 28px 0 0}
   .facts>div+div{padding-left:28px;border-left:1px solid var(--line)}
@@ -343,8 +344,8 @@ SPDX-License-Identifier: GPL-3.0-or-later
   /* training rows */
   .program{display:grid;grid-template-columns:120px 1fr 270px;gap:36px;padding:34px 0;border-top:2px solid var(--ink)}
   .program:last-of-type{border-bottom:2px solid var(--ink)}
-  .pic{width:120px;height:120px;border-radius:6px;background:#fff;border:1px solid var(--line);display:grid;place-items:center}
-  .pic img{max-width:70%;max-height:70%;width:auto;height:auto;object-fit:contain}
+  .pic{width:120px;height:120px;border-radius:6px;background:transparent;border:0;display:grid;place-items:center}
+  .pic img{max-width:70%;max-height:70%;width:auto;height:auto;object-fit:contain;background:transparent}
   .pic svg{width:70%;height:70%}
   .program h3{font-size:1.8rem;margin-bottom:10px}
   .program h3 a:hover,.svc h3 a:hover{color:var(--cobalt)}
@@ -456,7 +457,14 @@ SPDX-License-Identifier: GPL-3.0-or-later
   .links.open{display:flex}.burger{display:block}
   .links a{padding:14px 8px}
   .hero{padding:48px 0 48px}
-  .facts{grid-template-columns:1fr 1fr}.facts>div:last-child{grid-column:1/-1;padding-left:0;border-left:0;padding-top:14px}
+  .actions{gap:8px}
+  .actions .btn{font-size:.92rem;padding-inline:8px}
+  .facts{grid-template-columns:repeat(3,1fr);justify-content:stretch}
+  .facts>div{padding:12px 6px 0 0}
+  .facts>div+div{padding-left:10px}
+  .facts>div:last-child{grid-column:auto;padding-top:12px;border-left:1px solid var(--line)}
+  .facts strong{font-size:1.15rem}
+  .facts span{font-size:.72rem}
   section{padding:64px 0}
   .after-btn-src{padding-bottom:0}.whysec{padding-top:80px}
   .paths{grid-template-columns:1fr}.path{padding:32px 24px;min-height:0}
@@ -470,6 +478,11 @@ SPDX-License-Identifier: GPL-3.0-or-later
   .term,.vid{box-shadow:8px 8px 0 var(--cobalt)}
   .vid{box-shadow:8px 8px 0 var(--ink)}
   .play span{width:64px;height:64px;font-size:1.3rem}
+  }
+  @media (max-width:400px){
+  .actions .btn{font-size:.82rem;padding-inline:4px;letter-spacing:-.01em}
+  .facts strong{font-size:1rem}
+  .facts span{font-size:.65rem}
   }
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .track{width:auto;flex-wrap:wrap;padding-inline:24px}.track ul[aria-hidden]{display:none}.track ul{flex-wrap:wrap}}
