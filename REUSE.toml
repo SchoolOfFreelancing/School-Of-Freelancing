@@ -2,7 +2,7 @@ version = 1
 
 [[annotations]]
 path = [
-  "**/*.html", "**/*.md", "**/*.json", "**/*.xml", "**/*.txt",
+  "**/*.html", "**/*.md", "*.md", "**/*.json", "**/*.xml", "**/*.txt",
   "**/*.css", "**/*.svg", "**/*.png", "**/*.jpg", "**/*.webp", "**/*.ico",
   "**/*.yml", "**/*.yaml", "**/*.toml", "**/*.woff2", "**/*.webmanifest",
   "**/*.js", "**/*.ts", "**/*.d.ts", "**/*.sh", "**/*.csv", "**/*.ignore",
