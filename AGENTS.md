@@ -33,7 +33,7 @@
 
 - **Stack:** Clean static HTML5, modern CSS, and vanilla JavaScript (no heavy frameworks, no AMP, no Apache `.htaccess`).
 - **Naming:** Use lowercase, hyphen-separated directory names for page slugs (e.g., `linux-freelancing-training/`). Match surrounding HTML indentation and formatting when editing.
-- **Licensing (REUSE):** Every new script must contain `SPDX-License-Identifier: GPL-3.0-or-later`, and any newly introduced file extensions must be declared in `REUSE.toml` so GitHub REUSE and GitLab `reuse_lint` jobs pass. Ensure `REUSE.toml` explicitly covers root-level Markdown files (including `COPYRIGHT.md`), as well as nested Markdown files. `.reuse/dep5` carries equivalent annotations for the installed REUSE 2.1 CLI, which does not read `REUSE.toml`.
+- **Licensing (REUSE):** Every new script must carry the SPDX identifier `GPL-3.0-or-later`, and any newly introduced file extensions must be declared in `REUSE.toml` so GitHub REUSE and GitLab `reuse_lint` jobs pass. Ensure `REUSE.toml` explicitly covers root-level Markdown files (including `COPYRIGHT.md`), as well as nested Markdown files. REUSE 6.3.0 reads the project’s `REUSE.toml` annotations directly; do not maintain a duplicate `.reuse/dep5` file.
 - **Git Commits & PRs:** Use short, descriptive, title-case commit summaries (e.g., `Sitemap Validation Done`, `Twilio SMS Page Update`). Document affected pages, purpose, and validation performed in PRs.
 
 ## Pre-Deploy Local Verification

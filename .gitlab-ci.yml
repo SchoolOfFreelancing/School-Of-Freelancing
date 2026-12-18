@@ -16,7 +16,7 @@ reuse_lint:
   stage: test
   image: python:3.12-slim
   before_script:
-    - apt-get update -qq && apt-get install -y -qq git && pip install -q "reuse[charset-normalizer]>=3,<4"
+    - apt-get update -qq && apt-get install -y -qq git && pip install -q "reuse==6.3.0"
   script:
     - reuse lint
   rules:
