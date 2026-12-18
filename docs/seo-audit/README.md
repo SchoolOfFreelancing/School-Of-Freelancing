@@ -26,6 +26,8 @@ This index tracks the SEO audit phases and preserves their reports and evidence 
 - Google Search Console query, page, indexing, and performance exports: **Unavailable**.
 - Bing Webmaster Tools query, coverage, crawl, and backlink exports: **Unavailable**.
 - Measured ChatGPT, Gemini, Claude, Copilot, or Perplexity citation benchmark: **Unavailable**. Public crawl/search discovery is not a citation benchmark.
+- AI search readiness (robots.txt, XML sitemap, AI crawler access policies): **Source-verified** in the [technical remediation audit](../../SEO_AEO_GEO_REMEDIATION_AUDIT.md). Production GET/HEAD, MIME, CORS, and edge behavior still require a live deployment check.
+- Actual AI citation frequency: **Not independently verified; needs testing**. Collect a repeatable, dated benchmark across the target AI search products before reporting citation rates.
 - Public/repository evidence for the Phase 4 price/count discrepancy: recorded in [Phase 4 report](Phase-4-Remediation-Plan.md).
 
 ## Change boundary

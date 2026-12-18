@@ -2,14 +2,17 @@
 
 .git
 .git/**
+.reuse
+.reuse/**
 .github
 .github/**
 .gitignore
 .gitlab-ci.yml
 .assetsignore
 .huggingfaceignore
+cloudflare.config.ts
+wrangler.config.ts
 
-wrangler.toml
 package.json
 package-lock.json
 worker-configuration.d.ts

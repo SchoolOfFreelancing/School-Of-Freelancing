@@ -5,7 +5,7 @@ path = [
   "**/*.html", "**/*.md", "**/*.json", "**/*.xml", "**/*.txt",
   "**/*.css", "**/*.svg", "**/*.png", "**/*.jpg", "**/*.webp", "**/*.ico",
   "**/*.yml", "**/*.yaml", "**/*.toml", "**/*.woff2", "**/*.webmanifest",
-  "**/*.js", "**/*.d.ts", "**/*.sh", "**/*.csv", "**/*.ignore",
+  "**/*.js", "**/*.ts", "**/*.d.ts", "**/*.sh", "**/*.csv", "**/*.ignore",
   ".assetsignore", ".gitignore", ".huggingfaceignore", ".gitlab-ci.yml",
   "_headers", "_redirects",
   ".well-known/**", "oauth-authorization-server",

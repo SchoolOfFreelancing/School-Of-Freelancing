@@ -135,7 +135,7 @@ test('shared cache TTL prefers s-maxage and keeps client cache headers separate'
     reset(); assetResponse = new Response('<p>ok</p>', { headers: { 'Content-Type': 'text/html', 'Cache-Control': control } });
     const response = await worker.fetch(request('/cache-page'), env, ctx); await flush();
     assert.equal(stored.values().next().value.headers.get('Cache-Control'), `public, max-age=${expected}`, control);
-    assert.equal(response.headers.get('Cache-Control'), 'public, max-age=300, s-maxage=86400', control);
+    assert.equal(response.headers.get('Cache-Control'), 'no-cache, max-age=0, must-revalidate', control);
   }
   reset(); assetResponse = new Response('<p>ok</p>', { headers: { 'Content-Type': 'text/html', 'Cache-Control': 'public, max-age=0, s-maxage=60' } });
   await worker.fetch(request('/cache-page'), env, ctx); await flush();
@@ -357,16 +357,23 @@ test('MTA-STS hostname remains isolated from site assets and MCP', async () => {
   assert.equal(missing.status, 404); assert.equal(assetCalls.length, 0);
 });
 
-test('www requests permanently redirect to the HTTPS apex and preserve path and query', async () => {
-  reset();
-  const response = await worker.fetch(
-    new Request('http://www.schooloffreelancing.com/freelancing-training?source=www'),
-    env,
-    ctx,
-  );
-  assert.equal(response.status, 301);
-  assert.equal(response.headers.get('Location'), 'https://schooloffreelancing.com/freelancing-training?source=www');
-  assert.equal(assetCalls.length, 0);
+test('HTTP and www requests permanently redirect to the HTTPS apex and preserve path and query', async () => {
+  for (const source of [
+    'http://schooloffreelancing.com/freelancing-training?source=http-apex',
+    'http://www.schooloffreelancing.com/freelancing-training?source=http-www',
+    'https://www.schooloffreelancing.com/freelancing-training?source=https-www',
+  ]) {
+    reset();
+    const response = await worker.fetch(new Request(source), env, ctx);
+    const sourceUrl = new URL(source);
+    assert.equal(response.status, 301, source);
+    assert.equal(
+      response.headers.get('Location'),
+      `https://schooloffreelancing.com${sourceUrl.pathname}${sourceUrl.search}`,
+      source,
+    );
+    assert.equal(assetCalls.length, 0, `${source} redirected before asset fetch`);
+  }
 });
 
 test('legacy support, training, deleted resource, registration, and AMP URLs redirect to current canonicals', async () => {

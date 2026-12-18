@@ -711,7 +711,14 @@ async function fetchPageWithFallback(request, ctx, env) {
     ttlSeconds !== null &&
     isCacheableHtmlResponse(assetResponse, url)
   ) {
-    ctx.waitUntil(cachePut(request.url, response.clone(), ttlSeconds));
+    // Cache a separate body stream with the origin policy, before applying the
+    // client-facing revalidation headers to this response.
+    const cacheCandidate = new Response(response.clone().body, {
+      status: assetResponse.status,
+      statusText: assetResponse.statusText,
+      headers: assetResponse.headers,
+    });
+    ctx.waitUntil(cachePut(request.url, cacheCandidate, ttlSeconds));
   }
 
   return response;
@@ -950,7 +957,10 @@ export default {
     const isRead = request.method === "GET" || request.method === "HEAD";
 
     // Keep the apex hostname canonical for every path and query string.
-    if (url.hostname === WWW_HOST) {
+    if (
+      (url.hostname === WWW_HOST || url.protocol !== "https:") &&
+      (url.hostname === SITE_HOST || url.hostname === WWW_HOST)
+    ) {
       url.hostname = SITE_HOST;
       url.protocol = "https:";
       return Response.redirect(url.toString(), 301);
