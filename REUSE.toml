@@ -23,6 +23,8 @@ path = [
   "wrangler.toml", "wrangler.config.ts", "cloudflare.config.ts",
   "worker-configuration.d.ts", "openapi.json",
   ".responsive-backup/**"
+  ,"*.license", "**/*.license", "ai.txt", "robots.txt", "site.webmanifest",
+  "logo.jpg"
 ]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2015-2026 SOF (School Of Freelancing)"
