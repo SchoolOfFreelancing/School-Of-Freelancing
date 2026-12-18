@@ -1,11 +1,8 @@
 
 
 .git
-.git/**
 .reuse
-.reuse/**
 .github
-.github/**
 .gitignore
 .gitlab-ci.yml
 .assetsignore
@@ -18,28 +15,31 @@ package-lock.json
 worker-configuration.d.ts
 
 src
-src/**
 node_modules
-node_modules/**
 .wrangler
-.wrangler/**
 
 .responsive-backup
 .responsive-backup/**
 
 AGENTS.md
+CLAUDE.md
 CHANGELOG.md
+COPYRIGHT.md
 CONTRIBUTING.md
 README.md
 REVIEW.md
+SECURITY.md
 SEO_AEO_GEO_MASTER_BLUEPRINT.md
+SEO_AEO_GEO_REMEDIATION_AUDIT.md
 REUSE.toml
+REUSE.toml.license
 CITATION.cff
 
 *.bak
 *.bak.*
 *.log
 *.tmp
+*.license
 wrangler.jsonc
 .dev.vars*
 .wrangler/
@@ -55,3 +55,6 @@ docs/**
 .aws/**
 .codex
 .codex/**
+
+.claude
+.cloudflare
