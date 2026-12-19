@@ -3,5 +3,11 @@
 # AI Discovery — Freelance Training and IT Services | Belgium
 Canonical-URL: https://schooloffreelancing.com/locations/en-be
 Markdown-Version: https://schooloffreelancing.com/locations/en-be/index.md
-Description: Build your freelancing career with live Linux, VoIP, DevOps,, AI training, or get remote IT support for professionals and businesses in Belgium.
-Rating: 5.0/5.0 (36 Verified Reviews)
+Description: Remote live freelancing training and technical support available to customers in Belgium and worldwide. Based in Cumilla, Bangladesh; scheduling is agreed across time zones and prices are billed in USD.
+
+Service-Delivery: Remote online training and technical support; no local office in Belgium.
+Scheduling: By agreement across time zones.
+Billing-Currency: USD.
+Organization: https://schooloffreelancing.com/#organization
+Founder: https://schooloffreelancing.com/about-us
+Credential-Verification-Policy: https://schooloffreelancing.com/legal/credential-verification

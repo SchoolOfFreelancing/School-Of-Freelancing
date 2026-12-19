@@ -4,13 +4,13 @@
 
 # Freelancing Training & IT Support in the USA
 
-School Of Freelancing provides live, instructor-led online freelancing training and remote enterprise IT support tailored for individuals and businesses across the United States.
+School Of Freelancing is based in Cumilla, Bangladesh and delivers live online training and remote technical support to students and businesses in United States and worldwide. There is no local office in United States; sessions are scheduled by agreement to accommodate the customer’s time zone, and listed prices are billed in USD.
 
-## Dedicated to the United States
+## Remote training and support for United States
 
 ### Freelancing Training
 
-US Timezone-aligned freelancing training. Master Linux, DevOps, VoIP, and AI platforms with live instructor guidance, then apply your skills directly in the global freelance market.
+- Remote, instructor-led training; scheduling is agreed with each learner.
 
 [Explore Freelancing Programs →](/freelancing-training)
 
@@ -20,15 +20,22 @@ Remote enterprise project support for US businesses. Fast, secure Linux server s
 
 [View Business Services →](/project-support)
 
-## Why US Students & Businesses Choose Us
+## Remote delivery for United States
 
-- **US Timezone Alignment:** All live sessions, consultations, and technical support windows are flexibly scheduled across EST, CST, MST, and PST.
-- **High-Value Technical Skills:** Hands-on training focusing on in-demand infrastructure tech like Linux server administration, Docker, FusionPBX, Telnyx, and AI agents.
-- **Enterprise Support SLAs:** Dedicated infrastructure troubleshooting, server security hardening, and proactive system maintenance for US businesses.
+- **Availability:** Online training and remote technical support are available to customers in United States; the organization is based in Cumilla, Bangladesh and has no local office there.
+- **Training:** Live online sessions are scheduled by agreement. No citizenship-based eligibility restriction is stated in the public program information.
+- **Support:** Scope and delivery timing are confirmed for each project; published service pages list fees in USD.
+- **Billing:** Prices are billed in USD, regardless of customer location.
 
 ## Frequently Asked Questions
 
-Do you have a local office in the United States? +No. School Of Freelancing delivers all training and support remotely online — there is no local physical office anywhere, including the United States.What currency is training and support priced in for the United States? +Everything is priced and billed in USD regardless of your location, matching the prices shown on our training and support pages.Can training and project support be scheduled around time zones in the United States? +Yes. Training and project support sessions are scheduled flexibly to overlap natively with your local US business hours.How do I get started from the United States? +Message us directly on Telegram or WhatsApp to pick a training program or project support plan, and we'll confirm scheduling immediately.
+**Do you have an office in United States?** No. School Of Freelancing is based in Bangladesh and provides services remotely.
+
+**Who can enroll in training?** Training is delivered online. Check the relevant program page for prerequisites and availability; public program information does not state a citizenship requirement.
+
+**Can sessions accommodate my time zone?** Scheduling is agreed with each learner or customer. Local business-hour coverage is not guaranteed.
+
+**What currency is used?** Listed prices are billed in USD.
 
 ### Ready for a freelance career or secure tech support?
 

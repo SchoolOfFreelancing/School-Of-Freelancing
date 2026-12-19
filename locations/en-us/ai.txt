@@ -3,5 +3,11 @@
 # AI Discovery — Freelancing Training & IT Support in the USA
 Canonical-URL: https://schooloffreelancing.com/locations/en-us
 Markdown-Version: https://schooloffreelancing.com/locations/en-us/index.md
-Description: Top US freelance training & trusted business IT support. Elevate your tech skills and enterprise systems. Get started today!
-Rating: 5.0/5.0 (36 Verified Reviews)
+Description: Remote live freelancing training and technical support available to customers in United States and worldwide. Based in Cumilla, Bangladesh; scheduling is agreed across time zones and prices are billed in USD.
+
+Service-Delivery: Remote online training and technical support; no local office in United States.
+Scheduling: By agreement across time zones.
+Billing-Currency: USD.
+Organization: https://schooloffreelancing.com/#organization
+Founder: https://schooloffreelancing.com/about-us
+Credential-Verification-Policy: https://schooloffreelancing.com/legal/credential-verification

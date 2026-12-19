@@ -3,5 +3,11 @@
 # AI Discovery — Freelance Training and IT Services | Canada
 Canonical-URL: https://schooloffreelancing.com/locations/en-ca
 Markdown-Version: https://schooloffreelancing.com/locations/en-ca/index.md
-Description: Live Linux, DevOps, AI & VoIP freelancing training, 24/7 done-for-you remote IT infrastructure support for professionals and businesses in Canada.
-Rating: 5.0/5.0 (36 Verified Reviews)
+Description: Remote live freelancing training and technical support available to customers in Canada and worldwide. Based in Cumilla, Bangladesh; scheduling is agreed across time zones and prices are billed in USD.
+
+Service-Delivery: Remote online training and technical support; no local office in Canada.
+Scheduling: By agreement across time zones.
+Billing-Currency: USD.
+Organization: https://schooloffreelancing.com/#organization
+Founder: https://schooloffreelancing.com/about-us
+Credential-Verification-Policy: https://schooloffreelancing.com/legal/credential-verification

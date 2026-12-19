@@ -1,7 +1,13 @@
 
 # School Of Freelancing
 
-> Founded in 2015 by Karim (Masum) in Cumilla, Bangladesh. School Of Freelancing provides live, freelancer-led training and expert technical support worldwide.
+> Founded in 2015 by Karim (Masum) in Cumilla, Bangladesh. School Of Freelancing provides live, freelancer-led training and remote technical support worldwide, with no local offices represented by its location pages.
+
+## Service coverage
+
+Remote online delivery worldwide from Cumilla, Bangladesh. The 20 country pages identify key markets and do not imply local offices. Training sessions are scheduled by agreement across time zones; listed prices are billed in USD.
+
+Founder: [Karim (Masum)](https://www.linkedin.com/in/anythinglinux/), Government-Verified Freelancer (Bangladesh ID F126196700864). [Credential verification policy](https://schooloffreelancing.com/legal/credential-verification).
 
 ## Canonical catalogs
 
