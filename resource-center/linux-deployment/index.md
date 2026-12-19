@@ -1,6 +1,9 @@
-
-
-[Home](/) / [Resource Center](/resource-center) / Linux Deployment Guide
+---
+title: "Deploy a Linux Server from Zero to Production"
+date: 2026-11-25
+description: "Learn Ubuntu Linux server deployment for freelance projects, including security hardening, networking, systemd, backups, monitoring, and project support."
+canonical_url: "https://schooloffreelancing.com/resource-center/linux-deployment"
+---
 
 # Deploy a Production-Ready Linux Server From Zero
 
@@ -23,60 +26,41 @@ This guide walks you through deploying a production-ready Ubuntu Linux server fr
 
 Upon first login, establish a secure connection:
 
-```
-ssh root@your_server_ip
-```
+`ssh root@your_server_ip`
 
 Update your system packages immediately:
 
-```
-apt update && apt upgrade -y
-```
+`apt update && apt upgrade -y`
 
 ### 1.2 Create a Non-Root User
 
 Never run production services as root. Create a dedicated user:
 
-```
-useradd -m -s /bin/bash admin
-usermod -aG sudo admin
-```
+`useradd -m -s /bin/bash admin usermod -aG sudo admin`
 
 ### 1.3 Configure SSH Key-Based Authentication
 
 On your local machine, generate an SSH key if you don't have one:
 
-```
-ssh-keygen -t ed25519 -C "admin@yourserver"
-```
+`ssh-keygen -t ed25519 -C "admin@yourserver"`
 
 Copy the public key to your server:
 
-```
-ssh-copy-id -i ~/.ssh/id_ed25519.pub admin@your_server_ip
-```
+`ssh-copy-id -i ~/.ssh/id_ed25519.pub admin@your_server_ip`
 
 ### 1.4 Disable Password Authentication
 
 Edit SSH configuration to use only keys:
 
-```
-sudo nano /etc/ssh/sshd_config
-```
+`sudo nano /etc/ssh/sshd_config`
 
 Set these options:
 
-```
-PermitRootLogin no
-PasswordAuthentication no
-PubkeyAuthentication yes
-```
+`PermitRootLogin no PasswordAuthentication no PubkeyAuthentication yes`
 
 Restart SSH:
 
-```
-sudo systemctl restart ssh
-```
+`sudo systemctl restart ssh`
 
 ## Step 2: Security Hardening
 
@@ -84,40 +68,23 @@ sudo systemctl restart ssh
 
 Enable the firewall and allow only necessary ports:
 
-```
-sudo ufw default deny incoming
-sudo ufw default allow outgoing
-sudo ufw allow 22/tcp
-sudo ufw allow 80/tcp
-sudo ufw allow 443/tcp
-sudo ufw enable
-```
+`sudo ufw default deny incoming sudo ufw default allow outgoing sudo ufw allow 22/tcp sudo ufw allow 80/tcp sudo ufw allow 443/tcp sudo ufw enable`
 
 ### 2.2 Fail2Ban for Brute-Force Protection
 
 Protect against repeated login attempts:
 
-```
-sudo apt install fail2ban -y
-sudo systemctl enable fail2ban
-sudo systemctl start fail2ban
-```
+`sudo apt install fail2ban -y sudo systemctl enable fail2ban sudo systemctl start fail2ban`
 
 ### 2.3 Automatic Security Updates
 
-```
-sudo apt install unattended-upgrades -y
-sudo systemctl enable unattended-upgrades
-```
+`sudo apt install unattended-upgrades -y sudo systemctl enable unattended-upgrades`
 
 ## Step 3: Networking & Domain Configuration
 
 ### 3.1 Set Hostname
 
-```
-sudo hostnamectl set-hostname myserver.com
-sudo nano /etc/hosts
-```
+`sudo hostnamectl set-hostname myserver.com sudo nano /etc/hosts`
 
 Add your hostname to the hosts file.
 
@@ -129,18 +96,11 @@ In your domain registrar's DNS settings, create an A record pointing your domain
 
 ### 4.1 Install Nginx
 
-```
-sudo apt install nginx -y
-sudo systemctl enable nginx
-sudo systemctl start nginx
-```
+`sudo apt install nginx -y sudo systemctl enable nginx sudo systemctl start nginx`
 
 ### 4.2 Obtain SSL Certificate with Certbot
 
-```
-sudo apt install certbot python3-certbot-nginx -y
-sudo certbot certonly --nginx -d yourdomain.com
-```
+`sudo apt install certbot python3-certbot-nginx -y sudo certbot certonly --nginx -d yourdomain.com`
 
 Certbot automatically configures Nginx for HTTPS. Verify at https://yourdomain.com
 
@@ -148,109 +108,67 @@ Certbot automatically configures Nginx for HTTPS. Verify at https://yourdomain.c
 
 ### 5.1 Install Essential Tools
 
-```
-sudo apt install curl wget git htop net-tools apt-transport-https -y
-```
+`sudo apt install curl wget git htop net-tools apt-transport-https -y`
 
 ### 5.2 Create a Systemd Service (Example)
 
 For custom applications, create a systemd service file:
 
-```
-sudo nano /etc/systemd/system/myapp.service
-```
+`sudo nano /etc/systemd/system/myapp.service`
 
 Add:
 
-```
-[Unit]
-Description=My Application
-After=network.target
-
-[Service]
-Type=simple
-User=admin
-WorkingDirectory=/home/admin/myapp
-ExecStart=/usr/bin/python3 /home/admin/myapp/main.py
-Restart=always
-RestartSec=10
-
-[Install]
-WantedBy=multi-user.target
-```
+`[Unit] Description=My Application After=network.target [Service] Type=simple User=admin WorkingDirectory=/home/admin/myapp ExecStart=/usr/bin/python3 /home/admin/myapp/main.py Restart=always RestartSec=10 [Install] WantedBy=multi-user.target`
 
 Enable and start:
 
-```
-sudo systemctl daemon-reload
-sudo systemctl enable myapp
-sudo systemctl start myapp
-```
+`sudo systemctl daemon-reload sudo systemctl enable myapp sudo systemctl start myapp`
 
 ## Step 6: Backup & Disaster Recovery
 
 ### 6.1 Create a Backup Script
 
-```
-sudo nano /home/admin/backup.sh
-```
+`sudo nano /home/admin/backup.sh`
 
 Add:
 
-```
-#!/bin/bash
-tar -czf /backups/server_backup_$(date +%Y%m%d).tar.gz /home /etc /var/www
-find /backups -name "server_backup_*.tar.gz" -mtime +30 -delete
-```
+`#!/bin/bash tar -czf /backups/server_backup_$(date +%Y%m%d).tar.gz /home /etc /var/www find /backups -name "server_backup_*.tar.gz" -mtime +30 -delete`
 
 Make it executable:
 
-```
-chmod +x /home/admin/backup.sh
-```
+`chmod +x /home/admin/backup.sh`
 
 ### 6.2 Schedule Automated Backups
 
-```
-sudo crontab -e
-```
+`sudo crontab -e`
 
 Add a daily backup at 2 AM:
 
-```
-0 2 * * * /home/admin/backup.sh
-```
+`0 2 * * * /home/admin/backup.sh`
 
 ## Step 7: Monitoring & Logging
 
 ### 7.1 Monitor System Resources
 
-```
-top     # Real-time resource usage
-df -h   # Disk space
-free -h # Memory usage
-```
+`top # Real-time resource usage df -h # Disk space free -h # Memory usage`
 
 ### 7.2 Check System Logs
 
-```
-sudo journalctl -xe         # System logs
-sudo tail -f /var/log/syslog  # System messages
-```
+`sudo journalctl -xe # System logs sudo tail -f /var/log/syslog # System messages`
 
 ## Common Troubleshooting
 
 ### SSH Connection Refused
 
-Verify SSH is running and port 22 is open in your firewall. Check with: `sudo ufw status`
+Verify SSH is running and port 22 is open in your firewall. Check with:`sudo ufw status`
 
 ### Certificate Errors
 
-Verify DNS is pointing to your server: `nslookup yourdomain.com`. Test with: `sudo certbot renew --dry-run`
+Verify DNS is pointing to your server:`nslookup yourdomain.com`. Test with:`sudo certbot renew --dry-run`
 
 ### Out of Disk Space
 
-Check disk usage: `df -h`. Delete old logs or backups as needed.
+Check disk usage:`df -h`. Delete old logs or backups as needed.
 
 ## Next Steps
 
@@ -264,7 +182,7 @@ You now have a production-ready Linux server. Next, you can:
 
 ## Learn More
 
-For hands-on training and expert guidance, check out our [Linux Freelancing Training](/freelancing-training/linux-freelancing-training) program that covers everything from server setup through production operations.
+For hands-on training and expert guidance, check out our[Linux Freelancing Training](/freelancing-training/linux-freelancing-training)program that covers everything from server setup through production operations.
 
 ## Production Architecture Checklist & Official References
 
@@ -278,14 +196,14 @@ Every step in this production implementation guide follows upstream vendor stand
 
 ## Frequently Asked Questions
 
-### What resources and services are available in Deploy a Linux Server from Zero to Production?
+What resources and services are available in Deploy a Linux Server from Zero to Production?
 
 Deploy a Linux Server from Zero to Production provides structured access to School Of Freelancing's 21 live 1-on-1 technical courses, 24 fixed-price engineering services, and verified global compliance policies.
 
-### Are School Of Freelancing services available worldwide?
+Are School Of Freelancing services available worldwide?
 
 Yes, School Of Freelancing serves students and enterprise clients worldwide across 20 primary countries including the United States, United Kingdom, Canada, Germany, Australia, Singapore, and Bangladesh.
 
-### How are School Of Freelancing courses and support services rated?
+How are School Of Freelancing courses and support services rated?
 
 School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 36 student and client reviews.

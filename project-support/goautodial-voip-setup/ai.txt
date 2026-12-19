@@ -1,8 +1,8 @@
-
-
 # AI Discovery — GOAutoDial VoIP Setup & Configuration | Hire Support
 Canonical-URL: https://schooloffreelancing.com/project-support/goautodial-voip-setup
 Markdown-Version: https://schooloffreelancing.com/project-support/goautodial-voip-setup/index.md
 Description: Hire GOAutoDial VoIP Setup support for SIP trunks, predictive dialers, call routing, IVRs, and call center integrations.
-Pricing: $525
-Rating: 5.0/5.0 (36 Verified Reviews)
+Indexability: indexable
+
+Organization: https://schooloffreelancing.com/#organization
+Sitemap: https://schooloffreelancing.com/sitemap.xml

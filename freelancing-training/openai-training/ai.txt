@@ -1,27 +1,8 @@
-
-
-# AI.TXT
-# School Of Freelancing
-# AI-readable website discovery document
-# Generated UTC: 2026-12-14T00:00:00+00:00
-
-Site: https://schooloffreelancing.com/
-Sitemap: https://schooloffreelancing.com/sitemap.xml
-Root-AI: https://schooloffreelancing.com/ai.txt
-Section: https://schooloffreelancing.com/freelancing-training/openai-training
-
-# PURPOSE
-# Lightweight page-discovery information for AI agents, automated clients, browsers and crawlers.
-
-# PAGES
-Page: https://schooloffreelancing.com/freelancing-training/openai-training
-Title: OpenAI: Freelancing Training | School Of Freelancing
-Canonical: https://schooloffreelancing.com/freelancing-training/openai-training
+# AI Discovery — OpenAI: Freelancing Training | School Of Freelancing
+Canonical-URL: https://schooloffreelancing.com/freelancing-training/openai-training
+Markdown-Version: https://schooloffreelancing.com/freelancing-training/openai-training/index.md
 Description: Learn OpenAI APIs, GPT apps, AI automation, RAG pipelines,, autonomous agents with live mentorship to build your portfolio and win clients.
+Indexability: indexable
 
-# RELATIONSHIP
-Parent: https://schooloffreelancing.com/freelancing-training
-Current: https://schooloffreelancing.com/freelancing-training/openai-training
-
-# HTML DISCOVERY
-# Optional HTML relationship: <link rel="alternate" type="text/plain" href="/ai.txt">
+Organization: https://schooloffreelancing.com/#organization
+Sitemap: https://schooloffreelancing.com/sitemap.xml

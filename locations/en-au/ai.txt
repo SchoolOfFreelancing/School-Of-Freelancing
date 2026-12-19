@@ -1,13 +1,8 @@
-
-
 # AI Discovery — AU Freelance Training and IT Services
 Canonical-URL: https://schooloffreelancing.com/locations/en-au
 Markdown-Version: https://schooloffreelancing.com/locations/en-au/index.md
-Description: Remote live freelancing training and technical support available to customers in Australia and worldwide. Based in Cumilla, Bangladesh; scheduling is agreed across time zones and prices are billed in USD.
+Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Australia and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+Indexability: indexable
 
-Service-Delivery: Remote online training and technical support; no local office in Australia.
-Scheduling: By agreement across time zones.
-Billing-Currency: USD.
 Organization: https://schooloffreelancing.com/#organization
-Founder: https://schooloffreelancing.com/about-us
-Credential-Verification-Policy: https://schooloffreelancing.com/legal/credential-verification
+Sitemap: https://schooloffreelancing.com/sitemap.xml

@@ -1,8 +1,8 @@
-
-
 # AI Discovery — ZeroClaw Setup Support | Hire Self-Hosted AI Agent Setup
 Canonical-URL: https://schooloffreelancing.com/project-support/zeroclaw-setup-support
 Markdown-Version: https://schooloffreelancing.com/project-support/zeroclaw-setup-support/index.md
 Description: Hire ZeroClaw self-hosted AI agent setup for autonomous server tasks, workflow automation, chat operations, & local LLM integration.
-Pricing: $166
-Rating: 5.0/5.0 (36 Verified Reviews)
+Indexability: indexable
+
+Organization: https://schooloffreelancing.com/#organization
+Sitemap: https://schooloffreelancing.com/sitemap.xml

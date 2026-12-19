@@ -1,6 +1,9 @@
-
-
-[Home](/) / [Resource Center](/resource-center) / Task Automation Guide
+---
+title: "Automate Your First Repetitive Task"
+date: 2026-11-25
+description: "Step-by-step guide to automating business tasks: email, file processing, data entry, plus scheduling with Python and cron on Linux."
+canonical_url: "https://schooloffreelancing.com/resource-center/automation"
+---
 
 # Automate Your First Repetitive Task
 
@@ -22,71 +25,21 @@ Let's automate sending a daily sales report via email:
 
 ## Step 1: Create the Python Script
 
-```
-#!/usr/bin/env python3
-import smtplib
-import pandas as pd
-from datetime import datetime, timedelta
-from email.mime.text import MIMEText
-from email.mime.multipart import MIMEMultipart
-
-# Read yesterday's sales data
-df = pd.read_csv('/data/sales.csv')
-yesterday = df[df['date'] == (datetime.now().date() - timedelta(days=1))]
-
-# Calculate metrics
-total_sales = yesterday['amount'].sum()
-orders = len(yesterday)
-avg_order = total_sales / orders if orders > 0 else 0
-
-# Create email
-msg = MIMEMultipart()
-msg['From'] = 'support@schooloffreelancing.com'
-msg['To'] = 'support@schooloffreelancing.com'
-msg['Subject'] = f'Daily Sales Report - {datetime.now().date()}'
-
-body = f"""
-Yesterday's Sales Summary:
-- Total Revenue: ${total_sales:,.2f}
-- Number of Orders: {orders}
-- Average Order Value: ${avg_order:,.2f}
-
-View full report at: yourcompany.com/reports
-"""
-
-msg.attach(MIMEText(body, 'plain'))
-
-# Send email
-server = smtplib.SMTP('localhost', 587)
-server.starttls()
-server.login('support@schooloffreelancing.com', 'app-password')
-server.send_message(msg)
-server.quit()
-
-print(f"Report sent successfully at {datetime.now()}")
-```
+`#!/usr/bin/env python3 import smtplib import pandas as pd from datetime import datetime, timedelta from email.mime.text import MIMEText from email.mime.multipart import MIMEMultipart # Read yesterday's sales data df = pd.read_csv('/data/sales.csv') yesterday = df[df['date'] == (datetime.now().date() - timedelta(days=1))] # Calculate metrics total_sales = yesterday['amount'].sum() orders = len(yesterday) avg_order = total_sales / orders if orders > 0 else 0 # Create email msg = MIMEMultipart() msg['From'] = 'support@schooloffreelancing.com' msg['To'] = 'support@schooloffreelancing.com' msg['Subject'] = f'Daily Sales Report - {datetime.now().date()}' body = f""" Yesterday's Sales Summary: - Total Revenue: ${total_sales:,.2f} - Number of Orders: {orders} - Average Order Value: ${avg_order:,.2f} View full report at: yourcompany.com/reports """ msg.attach(MIMEText(body, 'plain')) # Send email server = smtplib.SMTP('localhost', 587) server.starttls() server.login('support@schooloffreelancing.com', 'app-password') server.send_message(msg) server.quit() print(f"Report sent successfully at {datetime.now()}")`
 
 ## Step 2: Save and Test
 
-```
-nano /home/admin/send_report.py
-chmod +x /home/admin/send_report.py
-python3 /home/admin/send_report.py
-```
+`nano /home/admin/send_report.py chmod +x /home/admin/send_report.py python3 /home/admin/send_report.py`
 
 ## Step 3: Schedule with Cron
 
 Edit crontab to run daily at 8 AM:
 
-```
-crontab -e
-```
+`crontab -e`
 
 Add this line:
 
-```
-0 8 * * * /usr/bin/python3 /home/admin/send_report.py >> /var/log/report.log 2>&1
-```
+`0 8 * * * /usr/bin/python3 /home/admin/send_report.py >> /var/log/report.log 2>&1`
 
 ## More Automation Ideas
 
@@ -104,7 +57,7 @@ Add this line:
 - Monitor cron logs: `grep CRON /var/log/syslog`
 - Set proper error handling and email alerts on failure
 
-Learn advanced automation techniques in our [OpenClaw Automation Training](/freelancing-training/openclaw-training) program.
+Learn advanced automation techniques in our[OpenClaw Automation Training](/freelancing-training/openclaw-training)program.
 
 ## Production Architecture Checklist & Official References
 
@@ -118,14 +71,14 @@ Every step in this production implementation guide follows upstream vendor stand
 
 ## Frequently Asked Questions
 
-### What resources and services are available in Automate Your First Repetitive Task?
+What resources and services are available in Automate Your First Repetitive Task?
 
 Automate Your First Repetitive Task provides structured access to School Of Freelancing's 21 live 1-on-1 technical courses, 24 fixed-price engineering services, and verified global compliance policies.
 
-### Are School Of Freelancing services available worldwide?
+Are School Of Freelancing services available worldwide?
 
 Yes, School Of Freelancing serves students and enterprise clients worldwide across 20 primary countries including the United States, United Kingdom, Canada, Germany, Australia, Singapore, and Bangladesh.
 
-### How are School Of Freelancing courses and support services rated?
+How are School Of Freelancing courses and support services rated?
 
 School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 36 student and client reviews.

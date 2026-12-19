@@ -1,10 +1,13 @@
-
-
-[Home](/) / Training Rules
+---
+title: "Training Rules — School Of Freelancing"
+date: 2026-12-07
+description: "Training Rules (Ground Rules) for School Of Freelancing — enrollment, attendance, communication, and conduct requirements for our Linux freelancing training."
+canonical_url: "https://schooloffreelancing.com/legal/training-rules"
+---
 
 # Training Rules
 
-Effective date: December 7, 2026 · School Of Freelancing (schooloffreelancing.com)
+Effective date:December 7, 2026 School Of Freelancing (schooloffreelancing.com)
 
 ## 1. Introduction
 
@@ -87,7 +90,7 @@ These are the current public Training Rules of School Of Freelancing. Any traine
 
 ## 14. Contact Us
 
-Ask any questions about training rules, to our email [support@schooloffreelancing.com](mailto:support@schooloffreelancing.com).
+Ask any questions about training rules, to our email[support@schooloffreelancing.com](mailto:support@schooloffreelancing.com).
 
 ## Frequently Asked Questions
 

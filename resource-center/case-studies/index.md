@@ -1,6 +1,9 @@
-
-
-[Home](/) / [Resource Center](/resource-center) / Case Studies
+---
+title: "Linux & AI Case Studies | School Of Freelancing"
+date: 2026-11-25
+description: "See real client case studies in Docker, AI, VoIP, and trading infrastructure, then get expert support to deploy reliable solutions for your business."
+canonical_url: "https://schooloffreelancing.com/resource-center/case-studies"
+---
 
 # Linux & AI Case Studies
 
@@ -92,6 +95,20 @@ School Of Freelancing designed and implemented Claude API integration into their
 - **Document analysis accuracy at 96%** — specialized prompts optimized for their domain achieved production-grade accuracy
 - **API costs predictable and controlled** — batching and prompt optimization kept Claude costs at ~$200/month despite high volume
 - **Customers report 40% time savings** — automated document analysis replaced manual review processes
+
+## Frequently Asked Questions
+
+What kinds of projects are covered in School Of Freelancing case studies?
+
+Our case studies document real-world production deployments across Linux server hardening, self-hosted AI agents (LocalAI, OpenClaw, Hermes Agent), Docker containerization, and enterprise VoIP/SMS infrastructure for clients worldwide.
+
+Are these case studies based on verified client and student work?
+
+Yes. Every deployment reflects real production architecture built or mentored by founder Karim (Masum) since 2015, backed by a 5.0 out of 5.0 rating across 36 verified Google reviews.
+
+How can I request a similar deployment or 1-on-1 training for my team?
+
+You can explore our fixed-price Project Support packages for done-for-you implementation in 2–4 business days, or book live 1-on-1 Freelancing Training tailored to your exact stack.
 
 ## Ready for Your Own Transformation?
 

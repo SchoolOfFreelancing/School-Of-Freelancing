@@ -1,8 +1,8 @@
-
-
 # AI Discovery — Hermes Agent: Setup Support | School Of Freelancing
 Canonical-URL: https://schooloffreelancing.com/project-support/hermes-agent-setup
 Markdown-Version: https://schooloffreelancing.com/project-support/hermes-agent-setup/index.md
 Description: Hire a Hermes Agent expert for production setup on your server: task automation, chat workflows, code and messaging control. $199 fixed, 2 days.
-Pricing: $199
-Rating: 5.0/5.0 (36 Verified Reviews)
+Indexability: indexable
+
+Organization: https://schooloffreelancing.com/#organization
+Sitemap: https://schooloffreelancing.com/sitemap.xml

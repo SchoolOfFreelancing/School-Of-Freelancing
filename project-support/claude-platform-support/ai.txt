@@ -1,8 +1,8 @@
-
-
 # AI Discovery — Claude Platform Support | School Of Freelancing
 Canonical-URL: https://schooloffreelancing.com/project-support/claude-platform-support
 Markdown-Version: https://schooloffreelancing.com/project-support/claude-platform-support/index.md
 Description: Hire Claude Platform Support for Anthropic API setup, RAG pipelines, autonomous agents, troubleshooting, and secure production deployment ($241 flat rate).
-Pricing: $241
-Rating: 5.0/5.0 (36 Verified Reviews)
+Indexability: indexable
+
+Organization: https://schooloffreelancing.com/#organization
+Sitemap: https://schooloffreelancing.com/sitemap.xml

@@ -1,7 +1,18 @@
-
-
 # AI Discovery — Resource Center | School Of Freelancing
 Canonical-URL: https://schooloffreelancing.com/resource-center
 Markdown-Version: https://schooloffreelancing.com/resource-center/index.md
 Description: The School Of Freelancing Resource Center: FAQs, testimonials, case studies, and free how-to guides on Linux, Docker, VoIP, and AI.
-Rating: 5.0/5.0 (36 Verified Reviews)
+Indexability: indexable
+
+Child-Pages:
+- https://schooloffreelancing.com/resource-center/ai-chatbot — How to Create Your First AI Chatbot | School Of Freelancing
+- https://schooloffreelancing.com/resource-center/automation — Automate Your First Repetitive Task
+- https://schooloffreelancing.com/resource-center/case-studies — Linux & AI Case Studies | School Of Freelancing
+- https://schooloffreelancing.com/resource-center/docker-containerize — How to Containerize a Legacy Web Application
+- https://schooloffreelancing.com/resource-center/faqs — Frequently Asked Questions | School Of Freelancing
+- https://schooloffreelancing.com/resource-center/linux-deployment — Deploy a Linux Server from Zero to Production
+- https://schooloffreelancing.com/resource-center/testimonials — Student & Client Reviews | School Of Freelancing
+- https://schooloffreelancing.com/resource-center/voip-setup — Set Up Your Own VoIP Phone System
+
+Organization: https://schooloffreelancing.com/#organization
+Sitemap: https://schooloffreelancing.com/sitemap.xml

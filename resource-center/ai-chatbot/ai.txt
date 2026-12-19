@@ -1,7 +1,8 @@
-
-
 # AI Discovery — How to Create Your First AI Chatbot | School Of Freelancing
 Canonical-URL: https://schooloffreelancing.com/resource-center/ai-chatbot
 Markdown-Version: https://schooloffreelancing.com/resource-center/ai-chatbot/index.md
 Description: Step-by-step guide to building an AI chatbot using Claude API: authentication, prompt engineering, and deployment to production.
-Rating: 5.0/5.0 (36 Verified Reviews)
+Indexability: indexable
+
+Organization: https://schooloffreelancing.com/#organization
+Sitemap: https://schooloffreelancing.com/sitemap.xml

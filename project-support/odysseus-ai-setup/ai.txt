@@ -1,8 +1,8 @@
-
-
 # AI Discovery — Odysseus — Self-hosted AI workspace setup | Hire Support
 Canonical-URL: https://schooloffreelancing.com/project-support/odysseus-ai-setup
 Markdown-Version: https://schooloffreelancing.com/project-support/odysseus-ai-setup/index.md
 Description: Get Odysseus AI production setup to run private LLMs, autonomous agents, and secure AI productivity tools on your own server hardware ($185 flat rate).
-Pricing: $185
-Rating: 5.0/5.0 (36 Verified Reviews)
+Indexability: indexable
+
+Organization: https://schooloffreelancing.com/#organization
+Sitemap: https://schooloffreelancing.com/sitemap.xml

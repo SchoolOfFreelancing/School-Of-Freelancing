@@ -1,10 +1,13 @@
-
-
-[Home](/) / Refund Policy
+---
+title: "Refund Policy — School Of Freelancing"
+date: 2026-11-25
+description: "Refund Policy for School Of Freelancing — when refunds are available for our Linux freelancing training and tech support services."
+canonical_url: "https://schooloffreelancing.com/legal/refund-policy"
+---
 
 # Refund Policy
 
-Effective date: December 7, 2026 · School Of Freelancing (schooloffreelancing.com)
+Effective date:December 7, 2026 School Of Freelancing (schooloffreelancing.com)
 
 ## 1. Introduction
 
@@ -48,7 +51,7 @@ Refund eligibility remains governed by the specific conditions stated in this Re
 
 ## 8. How to Request a Refund
 
-To request a refund under one of the eligible conditions above — for either training or tech support — contact us via our [contact page](/contact-us) with your order or enrollment details and the reason for your request. We'll review each request individually against the conditions in this policy.
+To request a refund under one of the eligible conditions above — for either training or tech support — contact us via our[contact page](/contact-us)with your order or enrollment details and the reason for your request. We'll review each request individually against the conditions in this policy.
 
 ## 9. Changes to This Policy
 
@@ -56,7 +59,7 @@ We may update this Refund Policy from time to time as our services evolve. Conti
 
 ## 10. Contact Us
 
-Ask any questions about this refund policy to our email [support@schooloffreelancing.com](mailto:support@schooloffreelancing.com).
+Ask any questions about this refund policy to our email[support@schooloffreelancing.com](mailto:support@schooloffreelancing.com).
 
 ## Frequently Asked Questions
 

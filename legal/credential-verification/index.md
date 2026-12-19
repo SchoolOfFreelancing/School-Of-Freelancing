@@ -1,18 +1,24 @@
-
+---
+title: "Credential Verification Support | School Of Freelancing"
+author: "School Of Freelancing"
+date: 2026-11-13
+description: "Employers, clients can verify official student certificates, graduation credentials, and founder verification records from School Of Freelancing."
+canonical_url: "https://schooloffreelancing.com/legal/credential-verification"
+---
 
 # Credential Verification Support
 
-Effective date: September 5, 2026 · Last updated: November 13, 2026 · School Of Freelancing (schooloffreelancing.com)
+Effective date:September 5, 2026 Last updated:November 13, 2026 School Of Freelancing (schooloffreelancing.com)
 
 ## Quick Answer
 
-**Credential Verification Support** lets an employer, client or partner platform confirm that a named student completed training with School Of Freelancing. It is **free ($0) if training was completed within the past year** and **$20 USD (non-refundable) per completed verification** after that. We confirm only what the student has authorized, and standard requests are completed within 2–3 business days. To request it, use the [request form](#orgprocess), our [contact page](/contact-us), or email [support@schooloffreelancing.com](mailto:support@schooloffreelancing.com).
+**Credential Verification Support**lets an employer, client or partner platform confirm that a named student completed training with School Of Freelancing. It is**free ($0) if training was completed within the past year**and**$20 USD (non-refundable) per completed verification**after that. We confirm only what the student has authorized, and standard requests are completed within 2–3 business days. To request it, use the[request form](#orgprocess), our[contact page](/contact-us), or email[support@schooloffreelancing.com](mailto:support@schooloffreelancing.com).
 
 ## 1. What Credential Verification Support Is
 
-Credential Verification Support is the service through which School Of Freelancing confirms directly to a requesting organization that a named student completed one of our [freelancing training programs](/freelancing-training). Prospective employers, clients and partner platforms use it to check a candidate's training record with the school itself.
+Credential Verification Support is the service through which School Of Freelancing confirms directly to a requesting organization that a named student completed one of our[freelancing training programs](/freelancing-training). Prospective employers, clients and partner platforms use it to check a candidate's training record with the school itself.
 
-School Of Freelancing was founded in 2015 by Karim (Masum), a Government-Verified Freelancer (Bangladesh, ID: F126196700864). Learn more [about us](/about-us), or read what graduates say on our [testimonials](/resource-center/testimonials) page.
+School Of Freelancing was founded in 2015 by Karim (Masum), a Government-Verified Freelancer (Bangladesh, ID: F126196700864). Learn more[about us](/about-us), or read what graduates say on our[testimonials](/resource-center/testimonials)page.
 
 ## 2. What We Confirm and What We Don't
 
@@ -22,7 +28,7 @@ We confirm training completion status with School Of Freelancing, limited to wha
 | --- | --- |
 | Enrollment and successful completion of training | A full transcript, performance review, or reference letter |
 | Training dates and completion status | Training content beyond what the student has authorized |
-| — | Personal contact details, payment history, or unrelated training records |
+| — No additional items | Personal contact details, payment history, or unrelated training records |
 
 ## 3. Eligibility & Fees
 
@@ -35,12 +41,34 @@ Students who completed training within the past year receive Credential Verifica
 
 ## 4. How an Organization Requests Verification
 
-1. Complete the request form below, or contact us through our [contact page](/contact-us) or at [support@schooloffreelancing.com](mailto:support@schooloffreelancing.com), stating that you are requesting Credential Verification Support.
+1. Complete the request form below, or contact us through our [contact page](/contact-us) or at [support@schooloffreelancing.com](mailto:support@schooloffreelancing.com) , stating that you are requesting Credential Verification Support.
 2. Provide the student's full name and any identifying details the student gave you (for example, an enrollment ID or approximate training dates) so we can locate the correct record.
 3. If the request falls outside the free 1-year window, arrange payment of the $20 verification fee before we begin processing.
 4. We confirm training completion status directly with your organization, limited to the information the student has authorized us to disclose.
 
 ### Verification Request Form
+
+Fields marked * are required. Submitting opens your email app with these details filled in; send the email to deliver your request.
+
+Requesting Organization / Employer Name
+
+Work Email Address
+
+Student Full Name
+
+Enrollment ID or Approximate Completion Date
+
+Information Requested
+
+Enrollment Status
+
+Completion Date
+
+Core Skill Set
+
+We share only what the student has authorized. See[What Information We Share](#shared).
+
+Submit Verification Request
 
 ## 5. The Student's Role
 
@@ -48,7 +76,7 @@ Students should tell us which organization will be contacting us and what inform
 
 ## 6. What Information We Share
 
-We share only the information the student has authorized for that specific request, typically limited to confirming enrollment and successful completion of training with School Of Freelancing. We do not disclose a student's personal contact details, payment history, or unrelated training records to a requesting organization without the student's direction. See our [Privacy Policy](/legal/privacy-policy) for how we handle personal information more broadly.
+We share only the information the student has authorized for that specific request, typically limited to confirming enrollment and successful completion of training with School Of Freelancing. We do not disclose a student's personal contact details, payment history, or unrelated training records to a requesting organization without the student's direction. See our[Privacy Policy](/legal/privacy-policy)for how we handle personal information more broadly.
 
 ## 7. Fees Are Non-Refundable
 
@@ -64,7 +92,7 @@ We may update this Credential Verification Support policy from time to time. Con
 
 ## 10. Contact Us
 
-Send questions or verification requests to [support@schooloffreelancing.com](mailto:support@schooloffreelancing.com) or use our [contact page](/contact-us).
+Send questions or verification requests to[support@schooloffreelancing.com](mailto:support@schooloffreelancing.com)or use our[contact page](/contact-us).
 
 ## 11. Frequently Asked Questions
 

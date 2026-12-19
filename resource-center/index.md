@@ -1,49 +1,22 @@
-
-
-[Home](/) / Resource Center
+---
+title: "Resource Center | School Of Freelancing"
+date: 2026-11-25
+description: "The School Of Freelancing Resource Center: FAQs, testimonials, case studies, and free how-to guides on Linux, Docker, VoIP, and AI."
+canonical_url: "https://schooloffreelancing.com/resource-center"
+---
 
 # Resource Center
 
 School Of Freelancing maintains comprehensive resources to support both training participants and professional service clients. Whether you're preparing to enroll in hands-on Linux freelancing training, considering our professional Linux infrastructure and AI services, or exploring your freelancing career options, our resources provide transparent information about program structure, expectations, and real student and client outcomes.
 
-[❓
-
-## FAQs
-
-Quick answers about our training programs, payment, technical support, and how registration works.](/resource-center/faqs)[⭐
-
-## Testimonials
-
-Read what past students and support clients say about training with, and getting support from, School Of Freelancing.](/resource-center/testimonials)[📊
-
-## Case Studies
-
-Real case studies from clients: Docker deployments, AI integrations, VoIP systems, and trading infrastructure.](/resource-center/case-studies)
-[🐧
-
-## Guide: Deploy a Linux Server
-
-Step-by-step guide to deploying a production-ready Ubuntu Linux server, from installation to monitoring.](/resource-center/linux-deployment)
-[🐳
-
-## Guide: Containerize a Legacy App
-
-Step-by-step guide to containerizing legacy web applications with Docker and Docker Compose.](/resource-center/docker-containerize)
-[📞
-
-## Guide: Set Up a VoIP Phone System
-
-Complete guide to setting up FusionPBX/FreeSWITCH for a professional VoIP phone system.](/resource-center/voip-setup)
-[🤖
-
-## Guide: Create Your First AI Chatbot
-
-Step-by-step guide to building an AI chatbot using the Claude API, from prompts to production.](/resource-center/ai-chatbot)
-[⚙️
-
-## Guide: Automate a Repetitive Task
-
-Step-by-step guide to automating business tasks with Python and cron: email, files, and data entry.](/resource-center/automation)
+- ## [FAQs](/resource-center/faqs) Quick answers about our training programs, payment, technical support, and how registration works.
+- ## [Testimonials](/resource-center/testimonials) Read what past students and support clients say about training with, and getting support from, School Of Freelancing.
+- ## [Case Studies](/resource-center/case-studies) Real case studies from clients: Docker deployments, AI integrations, VoIP systems, and trading infrastructure.
+- ## [Guide: Deploy a Linux Server](/resource-center/linux-deployment) Step-by-step guide to deploying a production-ready Ubuntu Linux server, from installation to monitoring.
+- ## [Guide: Containerize a Legacy App](/resource-center/docker-containerize) Step-by-step guide to containerizing legacy web applications with Docker and Docker Compose.
+- ## [Guide: Set Up a VoIP Phone System](/resource-center/voip-setup) Complete guide to setting up FusionPBX/FreeSWITCH for a professional VoIP phone system.
+- ## [Guide: Create Your First AI Chatbot](/resource-center/ai-chatbot) Step-by-step guide to building an AI chatbot using the Claude API, from prompts to production.
+- ## [Guide: Automate a Repetitive Task](/resource-center/automation) Step-by-step guide to automating business tasks with Python and cron: email, files, and data entry.
 
 ## Frequently Asked Questions
 

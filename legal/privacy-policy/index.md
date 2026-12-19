@@ -1,10 +1,13 @@
-
-
-[Home](/) / Privacy Policy
+---
+title: "Privacy Policy — School Of Freelancing"
+date: 2026-11-25
+description: "Privacy Policy for School Of Freelancing — how we collect, use,, protect your data across our training and tech support services."
+canonical_url: "https://schooloffreelancing.com/legal/privacy-policy"
+---
 
 # Privacy Policy
 
-Effective date: September 5, 2026 · School Of Freelancing (schooloffreelancing.com)
+Effective date:September 5, 2026 School Of Freelancing (schooloffreelancing.com)
 
 ## 1. Introduction
 
@@ -70,7 +73,7 @@ We may update this Privacy Policy from time to time. Continued use of the Platfo
 
 ## 14. Contact Us
 
-Ask any questions about this privacy policy to our email [support@schooloffreelancing.com](mailto:support@schooloffreelancing.com).
+Ask any questions about this privacy policy to our email[support@schooloffreelancing.com](mailto:support@schooloffreelancing.com).
 
 ## Frequently Asked Questions
 

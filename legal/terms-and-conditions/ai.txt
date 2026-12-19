@@ -1,7 +1,8 @@
-
-
 # AI Discovery — Terms and Conditions — School Of Freelancing
 Canonical-URL: https://schooloffreelancing.com/legal/terms-and-conditions
 Markdown-Version: https://schooloffreelancing.com/legal/terms-and-conditions/index.md
 Description: Official Terms, Conditions for School Of Freelancing covering live Linux & AI freelancing training programs and 24/7 professional tech support.
-Rating: 5.0/5.0 (36 Verified Reviews)
+Indexability: indexable
+
+Organization: https://schooloffreelancing.com/#organization
+Sitemap: https://schooloffreelancing.com/sitemap.xml

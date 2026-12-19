@@ -1,27 +1,8 @@
-
-
-# AI.TXT
-# School Of Freelancing
-# AI-readable website discovery document
-# Generated UTC: 2026-12-14T00:00:00+00:00
-
-Site: https://schooloffreelancing.com/
-Sitemap: https://schooloffreelancing.com/sitemap.xml
-Root-AI: https://schooloffreelancing.com/ai.txt
-Section: https://schooloffreelancing.com/freelancing-training/linux-freelancing-training
-
-# PURPOSE
-# Lightweight page-discovery information for AI agents, automated clients, browsers and crawlers.
-
-# PAGES
-Page: https://schooloffreelancing.com/freelancing-training/linux-freelancing-training
-Title: Linux Freelancing Training | School Of Freelancing
-Canonical: https://schooloffreelancing.com/freelancing-training/linux-freelancing-training
+# AI Discovery — Linux Freelancing Training | School Of Freelancing
+Canonical-URL: https://schooloffreelancing.com/freelancing-training/linux-freelancing-training
+Markdown-Version: https://schooloffreelancing.com/freelancing-training/linux-freelancing-training/index.md
 Description: Learn Linux system administration in 100% live, freelancer-led training. Build a portfolio and win high-value international clients.
+Indexability: indexable
 
-# RELATIONSHIP
-Parent: https://schooloffreelancing.com/freelancing-training
-Current: https://schooloffreelancing.com/freelancing-training/linux-freelancing-training
-
-# HTML DISCOVERY
-# Optional HTML relationship: <link rel="alternate" type="text/plain" href="/ai.txt">
+Organization: https://schooloffreelancing.com/#organization
+Sitemap: https://schooloffreelancing.com/sitemap.xml

@@ -1,7 +1,8 @@
-
-
 # AI Discovery — Refund Policy — School Of Freelancing
 Canonical-URL: https://schooloffreelancing.com/legal/refund-policy
 Markdown-Version: https://schooloffreelancing.com/legal/refund-policy/index.md
 Description: Refund Policy for School Of Freelancing — when refunds are available for our Linux freelancing training and tech support services.
-Rating: 5.0/5.0 (36 Verified Reviews)
+Indexability: indexable
+
+Organization: https://schooloffreelancing.com/#organization
+Sitemap: https://schooloffreelancing.com/sitemap.xml

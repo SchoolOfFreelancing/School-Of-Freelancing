@@ -1,8 +1,8 @@
-
-
 # AI Discovery — LocalAI — Self-Hosted LLM Setup | Hire Support
 Canonical-URL: https://schooloffreelancing.com/project-support/localai-setup-support
 Markdown-Version: https://schooloffreelancing.com/project-support/localai-setup-support/index.md
 Description: Get LocalAI Self-Hosted LLM setup to run open-source LLMs, vision, voice, and video engines locally on your existing hardware.
-Pricing: $169
-Rating: 5.0/5.0 (36 Verified Reviews)
+Indexability: indexable
+
+Organization: https://schooloffreelancing.com/#organization
+Sitemap: https://schooloffreelancing.com/sitemap.xml

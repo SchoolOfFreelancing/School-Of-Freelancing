@@ -1,19 +1,11 @@
-
 # School Of Freelancing
 
-> Founded in 2015 by Karim (Masum) in Cumilla, Bangladesh. School Of Freelancing provides live, freelancer-led training and remote technical support worldwide, with no local offices represented by its location pages.
+> Based in Cumilla, Bangladesh, School Of Freelancing offers live online freelancing training and remote technical support. See canonical pages for current scope, eligibility, scheduling, and pricing.
 
-## Service coverage
+## Organization and verification
 
-Remote online delivery worldwide from Cumilla, Bangladesh. The 20 country pages identify key markets and do not imply local offices. Training sessions are scheduled by agreement across time zones; listed prices are billed in USD.
-
-Founder: [Karim (Masum)](https://www.linkedin.com/in/anythinglinux/), Government-Verified Freelancer (Bangladesh ID F126196700864). [Credential verification policy](https://schooloffreelancing.com/legal/credential-verification).
-
-## Canonical catalogs
-
-- **Freelancing training:** 21 programs at https://schooloffreelancing.com/freelancing-training
-- **Project support:** 24 services at https://schooloffreelancing.com/project-support
-- **Indexable canonical pages:** 86
+- [About](https://schooloffreelancing.com/about-us): School Of Freelancing offers live Linux, AI training with global technical support for freelancers, startups, businesses worldwide.
+- [Credential verification policy](https://schooloffreelancing.com/legal/credential-verification): Employers, clients can verify official student certificates, graduation credentials, and founder verification records from School Of Freelancing.
 
 ## Training programs
 
@@ -39,7 +31,7 @@ Founder: [Karim (Masum)](https://www.linkedin.com/in/anythinglinux/), Government
 - [Ubuntu Linux Freelancing Training | School Of Freelancing](https://schooloffreelancing.com/freelancing-training/ubuntu-linux-training): Learn Ubuntu Linux admin: setup web servers, CRMs & harden security. Build a portfolio for freelance clients for Ubuntu support.
 - [ZeroClaw Freelancing Training | School Of Freelancing](https://schooloffreelancing.com/freelancing-training/zeroclaw-training): Learn ZeroClaw AI runtime deployment, multi-LLM routing, and low-latency agent architecture to develop practical skills for global freelance work.
 
-## Technical support services
+## Project support services
 
 - [CentOS Linux Support & Migration | School Of Freelancing](https://schooloffreelancing.com/project-support/centos-linux-support): Hire CentOS Linux support for server setup, troubleshooting, security hardening, optimization, and system administration.
 - [Claude Platform Support | School Of Freelancing](https://schooloffreelancing.com/project-support/claude-platform-support): Hire Claude Platform Support for Anthropic API setup, RAG pipelines, autonomous agents, troubleshooting, and secure production deployment ($241 flat rate).
@@ -66,9 +58,57 @@ Founder: [Karim (Masum)](https://www.linkedin.com/in/anythinglinux/), Government
 - [Voice AI Agent — Setup | Hire Support](https://schooloffreelancing.com/project-support/voice-ai-agent-setup): Hire Voice AI Agent experts for Vapi, STT, LLM, TTS, SIP telephony, custom function calling, and production call center deployment ($569 flat rate).
 - [ZeroClaw Setup Support | Hire Self-Hosted AI Agent Setup](https://schooloffreelancing.com/project-support/zeroclaw-setup-support): Hire ZeroClaw self-hosted AI agent setup for autonomous server tasks, workflow automation, chat operations, & local LLM integration.
 
-## Discovery files
+## Locations
 
-- [Compact page index](https://schooloffreelancing.com/llms-small.txt)
-- [Full page content](https://schooloffreelancing.com/llms-full.txt)
-- [XML sitemap](https://schooloffreelancing.com/sitemap.xml)
+- [Locations served](https://schooloffreelancing.com/locations): 20 country pages; consult each page for current availability.
+
+- [Austria — Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-at): Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Austria and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- [AU Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-au): Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Australia and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- [Freelance Training and IT Services | Bangladesh](https://schooloffreelancing.com/locations/en-bd): Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Bangladesh and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- [Freelance Training and IT Services | Belgium](https://schooloffreelancing.com/locations/en-be): Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Belgium and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- [Freelance Training and IT Services | Canada](https://schooloffreelancing.com/locations/en-ca): Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Canada and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- [Freelance Training and IT Services | Switzerland](https://schooloffreelancing.com/locations/en-ch): Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Switzerland and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- [Germany Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-de): Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Germany and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- [Denmark Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-dk): Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Denmark and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- [Finland Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-fi): Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Finland and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- [United Kingdom Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-gb): Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in United Kingdom and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- [Ireland Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-ie): Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Ireland and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- [Israel Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-il): Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Israel and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- [Iceland Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-is): Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Iceland and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- [Liechtenstein Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-li): Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Liechtenstein and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- [Luxembourg Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-lu): Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Luxembourg and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- [Netherlands Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-nl): Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Netherlands and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- [Norway Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-no): Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Norway and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- [Sweden Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-se): Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Sweden and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- [Singapore Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-sg): Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Singapore and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- [Freelancing Training & IT Support in the USA](https://schooloffreelancing.com/locations/en-us): Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in United States and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+
+## Other canonical pages
+
+- [About Us: Expert Linux Training | School Of Freelancing](https://schooloffreelancing.com/about-us): School Of Freelancing offers live Linux, AI training with global technical support for freelancers, startups, businesses worldwide.
+- [Contact Us: School Of Freelancing](https://schooloffreelancing.com/contact-us): Contact School Of Freelancing via Telegram, WhatsApp, Facebook Messenger, phone, or email. Support is available 24/7; typical response time is 15–60 minutes.
+- [Legal Documents & Policies | School Of Freelancing](https://schooloffreelancing.com/legal): School Of Freelancing legal: Privacy Policy, Terms, Conditions, Refund Policy, Training Rules, and Credential Verification Support.
+- [Credential Verification Support | School Of Freelancing](https://schooloffreelancing.com/legal/credential-verification): Employers, clients can verify official student certificates, graduation credentials, and founder verification records from School Of Freelancing.
+- [Privacy Policy — School Of Freelancing](https://schooloffreelancing.com/legal/privacy-policy): Privacy Policy for School Of Freelancing — how we collect, use,, protect your data across our training and tech support services.
+- [Refund Policy — School Of Freelancing](https://schooloffreelancing.com/legal/refund-policy): Refund Policy for School Of Freelancing — when refunds are available for our Linux freelancing training and tech support services.
+- [Terms and Conditions — School Of Freelancing](https://schooloffreelancing.com/legal/terms-and-conditions): Official Terms, Conditions for School Of Freelancing covering live Linux & AI freelancing training programs and 24/7 professional tech support.
+- [Training Rules — School Of Freelancing](https://schooloffreelancing.com/legal/training-rules): Training Rules (Ground Rules) for School Of Freelancing — enrollment, attendance, communication, and conduct requirements for our Linux freelancing training.
+- [Locations We Serve | School Of Freelancing](https://schooloffreelancing.com/locations): Explore School Of Freelancing global locations across 20 countries for live Linux & AI freelancing training and 24/7 remote enterprise tech support.
+- [Resource Center | School Of Freelancing](https://schooloffreelancing.com/resource-center): The School Of Freelancing Resource Center: FAQs, testimonials, case studies, and free how-to guides on Linux, Docker, VoIP, and AI.
+- [How to Create Your First AI Chatbot | School Of Freelancing](https://schooloffreelancing.com/resource-center/ai-chatbot): Step-by-step guide to building an AI chatbot using Claude API: authentication, prompt engineering, and deployment to production.
+- [Automate Your First Repetitive Task](https://schooloffreelancing.com/resource-center/automation): Step-by-step guide to automating business tasks: email, file processing, data entry, plus scheduling with Python and cron on Linux.
+- [Linux & AI Case Studies | School Of Freelancing](https://schooloffreelancing.com/resource-center/case-studies): See real client case studies in Docker, AI, VoIP, and trading infrastructure, then get expert support to deploy reliable solutions for your business.
+- [How to Containerize a Legacy Web Application](https://schooloffreelancing.com/resource-center/docker-containerize): Step-by-step guide to containerizing legacy web applications with Docker, Docker Compose: Dockerfile creation, multi-stage builds, and production.
+- [Frequently Asked Questions | School Of Freelancing](https://schooloffreelancing.com/resource-center/faqs): Answers to common questions about School of Freelancing's training programs and Linux/IT support services: pricing, payment, and remote support.
+- [Deploy a Linux Server from Zero to Production](https://schooloffreelancing.com/resource-center/linux-deployment): Learn Ubuntu Linux server deployment for freelance projects, including security hardening, networking, systemd, backups, monitoring, and project support.
+- [Student & Client Reviews | School Of Freelancing](https://schooloffreelancing.com/resource-center/testimonials): Read verified 5.0-star Google reviews, success stories from Linux, AI & VoIP students and global clients of School Of Freelancing (36 verified reviews).
+- [Set Up Your Own VoIP Phone System](https://schooloffreelancing.com/resource-center/voip-setup): Complete guide to setting up FusionPBX/FreeSWITCH for a professional VoIP phone system: installation, extensions, IVR, call routing, and SIP trunking.
+
+## Discovery resources
+
+- [Compact index](https://schooloffreelancing.com/llms-small.txt)
+- [Full corpus](https://schooloffreelancing.com/llms-full.txt)
 - [Markdown sitemap](https://schooloffreelancing.com/sitemap.md)
+- [XML sitemap](https://schooloffreelancing.com/sitemap.xml)
+- [AI manifest](https://schooloffreelancing.com/ai.txt)
+- [Robots policy](https://schooloffreelancing.com/robots.txt)

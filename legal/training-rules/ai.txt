@@ -1,7 +1,8 @@
-
-
 # AI Discovery — Training Rules — School Of Freelancing
 Canonical-URL: https://schooloffreelancing.com/legal/training-rules
 Markdown-Version: https://schooloffreelancing.com/legal/training-rules/index.md
 Description: Training Rules (Ground Rules) for School Of Freelancing — enrollment, attendance, communication, and conduct requirements for our Linux freelancing training.
-Rating: 5.0/5.0 (36 Verified Reviews)
+Indexability: indexable
+
+Organization: https://schooloffreelancing.com/#organization
+Sitemap: https://schooloffreelancing.com/sitemap.xml
