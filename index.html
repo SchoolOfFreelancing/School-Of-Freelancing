@@ -44,6 +44,8 @@
   <meta content="image/jpeg" property="og:image:type">
   <meta content="Freelance training and tech support | School Of Freelancing" property="og:image:alt">
   <meta content="en_US" property="og:locale">
+  <meta property="og:updated_time" content="2026-12-21T00:22:00+06:00">
+  <meta property="article:modified_time" content="2026-12-21T00:22:00+06:00">
   <meta content="School Of Freelancing" property="og:site_name">
   <meta content="@SchoolOfFreelan" name="twitter:site">
   <meta content="https://schooloffreelancing.com/" name="twitter:url">
@@ -93,16 +95,27 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": ["Organization", "EducationalOrganization", "OnlineBusiness"],
+        "@type": [
+          "Organization",
+          "EducationalOrganization"
+        ],
         "@id": "https://schooloffreelancing.com/#organization",
         "name": "School Of Freelancing",
-        "alternateName": ["SOF", "স্কুল অফ ফ্রিল্যান্সিং"],
+        "alternateName": [
+          "SOF",
+          "স্কুল অফ ফ্রিল্যান্সিং"
+        ],
         "url": "https://schooloffreelancing.com/",
         "description": "School Of Freelancing provides live, freelancer-led Linux, AI, DevOps, VoIP and freelancing training, along with professional technical support for businesses worldwide.",
         "foundingDate": "2015-02-02",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://schooloffreelancing.com/assets/icons/apple-touch-icon.png"
+          "@id": "https://schooloffreelancing.com/#logo",
+          "url": "https://schooloffreelancing.com/assets/icons/apple-touch-icon.png",
+          "contentUrl": "https://schooloffreelancing.com/assets/icons/apple-touch-icon.png",
+          "width": 180,
+          "height": 180,
+          "caption": "School Of Freelancing"
         },
         "image": "https://schooloffreelancing.com/assets/images/logo.jpg",
         "email": "support@schooloffreelancing.com",
@@ -125,7 +138,8 @@
           "https://www.facebook.com/SchoolOfFreelancing",
           "https://www.pinterest.com/schooloffreelancing/",
           "https://t.me/SchoolOfFreelancingTraining",
-          "https://x.com/SchoolOfFreelan"
+          "https://x.com/SchoolOfFreelan",
+          "https://mastodon.social/@schooloffreelancing"
         ],
         "founder": {
           "@id": "https://schooloffreelancing.com/#founder"
@@ -138,7 +152,11 @@
           "contactType": "customer support",
           "telephone": "+8801748973769",
           "email": "support@schooloffreelancing.com",
-          "availableLanguage": ["English", "Bengali"]
+          "areaServed": "Worldwide",
+          "availableLanguage": [
+            "English",
+            "Bengali"
+          ]
         },
         "knowsAbout": [
           "Linux System Administration",
@@ -162,18 +180,18 @@
         "@id": "https://schooloffreelancing.com/#founder",
         "name": "Karim (Masum)",
         "jobTitle": "Founder & Captain",
+        "description": "Founder and principal Linux and AI mentor of School Of Freelancing since 2015.",
         "worksFor": {
           "@id": "https://schooloffreelancing.com/#organization"
         },
         "url": "https://schooloffreelancing.com/about-us",
-        "sameAs": ["https://www.linkedin.com/in/anythinglinux/"],
+        "sameAs": [
+          "https://www.linkedin.com/in/anythinglinux/"
+        ],
         "identifier": {
           "@type": "PropertyValue",
           "propertyID": "Bangladesh Government Freelancer ID",
           "value": "F126196700864"
-        },
-        "subjectOf": {
-          "@id": "https://schooloffreelancing.com/legal/credential-verification#credential-policy"
         }
       },
       {
@@ -182,6 +200,7 @@
         "url": "https://schooloffreelancing.com/",
         "name": "School Of Freelancing",
         "alternateName": "SOF",
+        "description": "Learn freelance skills in Linux, cloud, and AI through live training on real servers, or hire expert technical support for your business worldwide.",
         "publisher": {
           "@id": "https://schooloffreelancing.com/#organization"
         },
@@ -192,6 +211,7 @@
         "@id": "https://schooloffreelancing.com/#webpage",
         "url": "https://schooloffreelancing.com/",
         "name": "Freelance training and tech support",
+        "description": "Learn freelance skills in Linux, cloud, and AI through live training on real servers, or hire expert technical support for your business worldwide.",
         "isPartOf": {
           "@id": "https://schooloffreelancing.com/#website"
         },
@@ -202,10 +222,156 @@
           "@id": "https://schooloffreelancing.com/#organization"
         },
         "inLanguage": "en",
-        "description": "Learn freelance skills in Linux, cloud, and AI through live training on real servers, or hire expert technical support for your business worldwide.",
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://schooloffreelancing.com/assets/images/og-home.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        "dateModified": "2026-12-21T00:22:00+06:00",
         "mainEntity": {
           "@id": "https://schooloffreelancing.com/#organization"
+        },
+        "mentions": [
+          {
+            "@id": "https://schooloffreelancing.com/#training-programs"
+          },
+          {
+            "@id": "https://schooloffreelancing.com/#support-services"
+          }
+        ]
+      },
+      {
+        "@type": "Course",
+        "@id": "https://schooloffreelancing.com/#course-linux",
+        "name": "Linux Freelancing Training",
+        "description": "Live Linux system administration training on real servers.",
+        "url": "https://schooloffreelancing.com/freelancing-training/linux-freelancing-training",
+        "provider": {
+          "@id": "https://schooloffreelancing.com/#organization"
         }
+      },
+      {
+        "@type": "Course",
+        "@id": "https://schooloffreelancing.com/#course-hermes-agent",
+        "name": "Hermes Agent Training",
+        "description": "Live hands-on training for Hermes AI agent freelancers.",
+        "url": "https://schooloffreelancing.com/freelancing-training/hermes-agent-training",
+        "provider": {
+          "@id": "https://schooloffreelancing.com/#organization"
+        }
+      },
+      {
+        "@type": "Course",
+        "@id": "https://schooloffreelancing.com/#course-telnyx",
+        "name": "Telnyx SMS API Training",
+        "description": "Live training in Telnyx SMS API development.",
+        "url": "https://schooloffreelancing.com/freelancing-training/telnyx-sms-api-training",
+        "provider": {
+          "@id": "https://schooloffreelancing.com/#organization"
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://schooloffreelancing.com/#service-digitalocean",
+        "name": "DigitalOcean Cloud Support",
+        "description": "Linux, cloud, Kubernetes, VPS networking and production deployment support.",
+        "url": "https://schooloffreelancing.com/project-support/digitalocean-cloud-support",
+        "provider": {
+          "@id": "https://schooloffreelancing.com/#organization"
+        },
+        "areaServed": "Worldwide",
+        "serviceType": "Cloud infrastructure and Linux server support"
+      },
+      {
+        "@type": "Service",
+        "@id": "https://schooloffreelancing.com/#service-hummingbot",
+        "name": "Hummingbot Setup Support",
+        "description": "Installation, configuration, API integration and troubleshooting support for Hummingbot.",
+        "url": "https://schooloffreelancing.com/project-support/hummingbot-installation-support",
+        "provider": {
+          "@id": "https://schooloffreelancing.com/#organization"
+        },
+        "areaServed": "Worldwide",
+        "serviceType": "Software installation and technical support"
+      },
+      {
+        "@type": "Service",
+        "@id": "https://schooloffreelancing.com/#service-voice-ai",
+        "name": "Voice AI Agent Setup Support",
+        "description": "Setup and technical support for voice AI agent solutions.",
+        "url": "https://schooloffreelancing.com/project-support/voice-ai-agent-setup",
+        "provider": {
+          "@id": "https://schooloffreelancing.com/#organization"
+        },
+        "areaServed": "Worldwide",
+        "serviceType": "Voice AI agent deployment and support"
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://schooloffreelancing.com/#training-programs",
+        "name": "Freelancing training programs",
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "numberOfItems": 3,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "url": "https://schooloffreelancing.com/freelancing-training/linux-freelancing-training",
+            "item": {
+              "@id": "https://schooloffreelancing.com/#course-linux"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "url": "https://schooloffreelancing.com/freelancing-training/hermes-agent-training",
+            "item": {
+              "@id": "https://schooloffreelancing.com/#course-hermes-agent"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "url": "https://schooloffreelancing.com/freelancing-training/telnyx-sms-api-training",
+            "item": {
+              "@id": "https://schooloffreelancing.com/#course-telnyx"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://schooloffreelancing.com/#support-services",
+        "name": "Technical project support services",
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "numberOfItems": 3,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "url": "https://schooloffreelancing.com/project-support/digitalocean-cloud-support",
+            "item": {
+              "@id": "https://schooloffreelancing.com/#service-digitalocean"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "url": "https://schooloffreelancing.com/project-support/hummingbot-installation-support",
+            "item": {
+              "@id": "https://schooloffreelancing.com/#service-hummingbot"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "url": "https://schooloffreelancing.com/project-support/voice-ai-agent-setup",
+            "item": {
+              "@id": "https://schooloffreelancing.com/#service-voice-ai"
+            }
+          }
+        ]
       }
     ]
   }
@@ -540,7 +706,7 @@
     <header class="hero">
       <div class="wrap">
         <div>
-          <h1>Linux, AI Training &amp; Tech Support</h1>
+          <h1>Freelance training and tech support</h1>
           <p class="lead">Learn Linux, cloud, VoIP, and AI through live freelancer-led training, or hire expert technical support for your business worldwide.</p>
           <div class="cta-col">
           <div class="actions">
