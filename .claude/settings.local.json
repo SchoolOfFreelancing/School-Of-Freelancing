@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sudo cat /var/www/html/CLAUDE.md)",
+      "Bash(reuse lint *)",
+      "Bash(npx cf *)",
+      "Bash(python3 -)",
+      "Bash(npx wrangler *)",
+      "Bash(node --check src/index.js src/mcp.js)",
+      "Bash(python3 /var/www/html/scripts/audit_code.py)",
+      "Bash(git checkout *)"
+    ]
+  }
+}
