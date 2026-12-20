@@ -29,15 +29,10 @@
 const SITE_HOST = "schooloffreelancing.com";
 const WWW_HOST = "www." + SITE_HOST;
 const MTA_STS_HOST = "mta-sts.schooloffreelancing.com";
-const GOOGLE_TAG_PATH = "/8cqd";
 
 // Hosts allowed to reach the AI endpoint. *.workers.dev and preview URLs are
 // deliberately excluded so they cannot bypass zone WAF and bot rules.
 const AI_ALLOWED_HOSTS = new Set([SITE_HOST, WWW_HOST]);
-
-function isGoogleTagGatewayPath(pathname) {
-  return pathname === GOOGLE_TAG_PATH || pathname.startsWith(GOOGLE_TAG_PATH + "/");
-}
 
 const AI_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 const AI_TIMEOUT_MS = 15000;
@@ -152,7 +147,6 @@ function shouldConvert(url) {
   if (url.hostname !== SITE_HOST) {
     return false;
   }
-  if (isGoogleTagGatewayPath(url.pathname)) return false;
   const excludedPaths = ["/.well-known", "/api", "/mcp", "/assets", "/cdn-cgi"];
   if (
     excludedPaths.some(
@@ -453,7 +447,6 @@ function isDiscoveryPath(pathname) {
 function isEligibleHtmlPageUrl(url) {
   return (
     url.hostname === SITE_HOST &&
-    !isGoogleTagGatewayPath(url.pathname) &&
     !isDiscoveryPath(url.pathname) &&
     url.pathname !== "/project-support" &&
     !url.pathname.startsWith("/mcp") &&
@@ -790,7 +783,6 @@ const LEGACY_TRAINING_SLUGS = new Set([
 
 function resolveRedirect(url) {
   const incomingPath = url.pathname;
-  if (isGoogleTagGatewayPath(incomingPath)) return null;
 
   let cleanPath = incomingPath.replace(/\/+$/, "") || "/";
 
