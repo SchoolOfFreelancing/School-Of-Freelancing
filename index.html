@@ -62,40 +62,32 @@
   <link href="/assets/icons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png">
   <link href="/assets/icons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png">
   <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-1LNS69YXG5');
+
   window.clarity = window.clarity || function(){
     (window.clarity.q = window.clarity.q || []).push(arguments);
   };
 
-  function loadDeferredAnalytics() {
-    var analyticsLoaded = false;
+  function loadDeferredClarity() {
+    var clarityLoaded = false;
 
-    function injectAnalytics() {
-      if (analyticsLoaded) return;
-      analyticsLoaded = true;
+    function injectClarity() {
+      if (clarityLoaded) return;
+      clarityLoaded = true;
       window.clearTimeout(fallbackTimer);
 
       var clarityScript = document.createElement('script');
       clarityScript.async = true;
       clarityScript.src = 'https://www.clarity.ms/tag/xpbr03hkw6';
       document.head.appendChild(clarityScript);
-
-      var tagManager = document.createElement('script');
-      tagManager.async = true;
-      tagManager.src = 'https://www.googletagmanager.com/gtag/js?id=G-1LNS69YXG5';
-      document.head.appendChild(tagManager);
     }
 
-    var fallbackTimer = window.setTimeout(injectAnalytics, 12000);
+    var fallbackTimer = window.setTimeout(injectClarity, 12000);
     ['pointerdown', 'keydown', 'touchstart', 'scroll'].forEach(function (eventName) {
-      window.addEventListener(eventName, injectAnalytics, { once: true, passive: true });
+      window.addEventListener(eventName, injectClarity, { once: true, passive: true });
     });
   }
 
-  loadDeferredAnalytics();
+  loadDeferredClarity();
   </script>
   <script type="application/ld+json">
   {

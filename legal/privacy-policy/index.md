@@ -1,7 +1,7 @@
 ---
 title: "Privacy Policy — School Of Freelancing"
 date: 2026-11-25
-description: "Privacy Policy for School Of Freelancing — how we collect, use,, protect your data across our training and tech support services."
+description: "Privacy Policy for School Of Freelancing — how we collect, use, and protect your data across our training and tech support services."
 canonical_url: "https://schooloffreelancing.com/legal/privacy-policy"
 ---
 
@@ -16,7 +16,7 @@ School Of Freelancing ("we," "us," "our") respects your privacy. This Privacy Po
 ## 2. Information We Collect
 
 - **Information you provide:** name, email, phone number, payment details, and messages sent via enrollment, contact, or support forms.
-- **Automatically collected data:** IP address, browser type, device information, and pages visited, gathered via cookies and analytics tools.
+- **Automatically collected data:** IP address, browser type, device information, and pages visited, gathered through cookies and Microsoft Clarity analytics.
 - **Service-related data:** server access details, configuration information, or credentials you provide for tech support engagements, used solely to complete the agreed work.
 
 ## 3. How We Use Information
@@ -41,7 +41,7 @@ We do not sell your personal information. We may share information with:
 
 ## 6. Third-Party Services
 
-Our Platform may link to or integrate with third-party services (e.g. GitHub, DigitalOcean, Twilio, Telnyx, Google Analytics). These third parties have their own privacy practices, and we encourage you to review their policies.
+Our Platform may link to or integrate with third-party services (e.g. GitHub, DigitalOcean, Twilio, Telnyx, Microsoft Clarity). These third parties have their own privacy practices, and we encourage you to review their policies.
 
 ## 7. Cookies & Tracking
 

@@ -59,17 +59,13 @@
   {"prerender":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/legal/*"}},{"not":{"href_matches":"/*.xml"}},{"not":{"href_matches":"/*.txt"}},{"not":{"href_matches":"/*.json"}}]},"eagerness":"conservative"}]}
   </script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-gtag('config', 'G-1LNS69YXG5');
+
   window.clarity = window.clarity || function(){(window.clarity.q = window.clarity.q || []).push(arguments);};
   (function(){
     var done=false;
     function load(){
       if(done)return;done=true;
       var c=document.createElement('script');c.async=true;c.src='https://www.clarity.ms/tag/xpbr03hkw6';document.head.appendChild(c);
-      var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id=G-1LNS69YXG5';document.head.appendChild(g);
     }
     ['pointerdown','keydown','scroll','touchstart'].forEach(function(e){window.addEventListener(e,load,{once:true,passive:true})});
     setTimeout(load,5000);
@@ -170,7 +166,6 @@ gtag('config', 'G-1LNS69YXG5');
   .hero h1{font-size:clamp(2.7rem,6.2vw,5.3rem);margin-bottom:24px;max-width:10.5em}
   .lead{font-size:1.2rem;color:var(--muted);max-width:33em;margin-bottom:0}
 
-  
   /* rating band */
   .hero{padding:72px 0 48px}
   .rate{margin-top:40px;border-block:2px solid var(--ink);display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;min-height:68px;padding-block:12px}
@@ -241,7 +236,6 @@ gtag('config', 'G-1LNS69YXG5');
   main:focus{outline:none}
   @media (forced-colors:active){.btn{border:2px solid ButtonText}}
 
-  
   @media (max-width:1000px){
   .qgrid{grid-template-columns:1fr 1fr}
   .fg{grid-template-columns:1fr 1fr}

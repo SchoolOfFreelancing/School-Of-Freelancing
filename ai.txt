@@ -18,6 +18,7 @@ Founded: 2015-02-02
 Founder: Karim (Masum); see the About page for published credentials.
 Founder-Profile: https://www.linkedin.com/in/anythinglinux/
 Credential-Verification: https://schooloffreelancing.com/legal/credential-verification
+Privacy-Policy: https://schooloffreelancing.com/legal/privacy-policy
 Organization-Base: Cumilla, Bangladesh
 Catalog-Scope: 21 training programs | 24 project support services
 Service-Delivery: Remote online delivery; confirm availability, scope, scheduling, and price on the relevant canonical page.
