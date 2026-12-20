@@ -1,5 +1,3 @@
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -58,418 +56,386 @@
 
   <link rel="alternate" type="text/plain" href="/freelancing-training/goautodial-training/ai.txt" title="AI-readable website discovery">
   <link rel="alternate" type="text/markdown" href="/freelancing-training/goautodial-training/index.md" title="Markdown version for AI agents">
-  <meta name="theme-color" content="#050a24">
-  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;500;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;500;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;500;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet"></noscript>
+  <link rel="stylesheet" href="/assets/css/accessibility.css?v=20261212a">
+  <link rel="stylesheet" href="/assets/css/cta-grid.css">
   <script>
-window.clarity=window.clarity||function(){(window.clarity.q=window.clarity.q||[]).push(arguments)};(function(){var done=false;function load(){if(done)return;done=true;var c=document.createElement('script');c.async=true;c.src='https://www.clarity.ms/tag/xpbr03hkw6';document.head.appendChild(c);}['pointerdown','keydown','scroll','touchstart'].forEach(function(e){window.addEventListener(e,load,{once:true,passive:true})});setTimeout(load,5000)})();
+  document.documentElement.classList.add("js")
   </script>
+<script type="speculationrules">
+  {"prerender":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/legal/*"}},{"not":{"href_matches":"/*.xml"}},{"not":{"href_matches":"/*.txt"}},{"not":{"href_matches":"/*.json"}}]},"eagerness":"conservative"}]}
+  </script>
+  <script>
+  window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());window.clarity=window.clarity||function(){(window.clarity.q=window.clarity.q||[]).push(arguments)};(function(){var done=false;function load(){if(done)return;done=true;var c=document.createElement('script');c.async=true;c.src='https://www.clarity.ms/tag/xpbr03hkw6';document.head.appendChild(c);var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtm.js?id=G-1LNS69YXG5';document.head.appendChild(g)}['pointerdown','keydown','scroll','touchstart'].forEach(function(e){window.addEventListener(e,load,{once:true,passive:true})});setTimeout(load,5000)})();
+  </script>
+  <style>
 
-
-    <style>
 :root{
-  --bg:#050a24; --bg2:#0a1236; --card:#0d1745; --line:#1b2a6b; --text:#e8ecff; --muted:#9aa6d6;
-  --accent:#2f7bff; --accent2:#5ab0ff; --ok:#35d49a; --radius:16px;
+--rack:#ECEFF2;--rack2:#DEE3E8;--ink:#0C1118;--ink2:#18202A;--cobalt:#1F3BFF;--signal:#2BD576;--amber:#FFB020;
+--muted:#475160;--line:#C3CAD2;--onink:#C9D1DB;
+--f:'Bricolage Grotesque',system-ui,-apple-system,'Segoe UI',sans-serif;--m:'IBM Plex Mono',ui-monospace,Menlo,monospace
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-a{color:var(--accent2);text-decoration:none}
-a:hover{text-decoration:underline}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:92px;scroll-padding-bottom:96px;text-size-adjust:100%}
+body{background:var(--rack);color:var(--ink);font-family:var(--f);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}ul,ol{list-style:none}img,svg{max-width:100%}
+h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1.08;text-wrap:balance}
+.wrap{width:min(1160px,100% - 48px);margin-inline:auto}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 26px;border-radius:4px;font:700 1rem/1.2 var(--f);border:2px solid var(--ink);cursor:pointer;text-align:center;transition:background .2s,color .2s,border-color .2s}
+.btn-w{background:#fff;border-color:#fff;color:var(--ink)}
+.btn-w:hover{background:var(--amber);border-color:var(--amber)}
+.btn-o{background:transparent;border-color:#fff;color:#fff}
+.btn-o:hover{background:#fff;color:var(--ink)}
+
 /* nav */
-body>nav{position:sticky;top:0;z-index:20;background:rgba(5,10,36,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-body>nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-.brand{display:flex;align-items:center;gap:10px}
-.logo-ico{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,#0024ed,#4d6bff);box-shadow:0 0 20px rgba(77,107,255,.6);flex:none}
-.logo-ico svg{fill:#fff;display:block}
-body>nav .brand{font-weight:800;color:#fff;font-size:16px}
-body>nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:14px}
-body>nav ul a{color:var(--muted)}
-body>nav ul a:hover{color:#fff;text-decoration:none}
-@media(max-width:720px){body>nav ul li:not(:last-child){display:none}}
+.nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.1rem;letter-spacing:-.02em}
+.logo b{width:34px;height:34px;border-radius:6px;background:var(--cobalt);display:grid;place-items:center;flex:none}
+.logo svg{width:18px;height:18px;fill:#fff}
+.links{display:flex;gap:6px;align-items:center}
+.links a{display:block;padding:10px 16px;border-radius:999px;font-weight:600;font-size:.97rem;transition:background .2s,color .2s}
+.links a:hover{background:var(--ink)}
+.links a[aria-current="page"]{background:var(--rack2)}
+.links a.cta{margin-left:8px;padding:11px 22px;background:var(--cobalt)}
+.links a.cta:hover{background:var(--ink)}
+.burger{display:none;background:none;border:2px solid var(--ink);border-radius:999px;width:46px;height:46px;color:var(--ink);cursor:pointer;font-size:1.2rem}
+.burger[aria-expanded="true"]{background:var(--ink)}
+
+/* layout: content column + sticky engagement card */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:64px;align-items:start;padding-top:56px}
+.col>section{margin-top:80px}
+.col h2{font-size:clamp(1.8rem,3.6vw,2.6rem);margin-bottom:22px}
+.lead{font-size:1.12rem;max-width:38em}
+
 /* hero */
-.hero{padding:56px 0 36px;background:radial-gradient(900px 400px at 20% -10%,rgba(47,123,255,.25),transparent 60%)}
-.crumbs{font-size:13px;color:var(--muted);margin-bottom:14px}
-.badge{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--accent2);border:1px solid var(--line);background:var(--bg2);padding:5px 12px;border-radius:99px;margin-bottom:16px}
-h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;margin:0 0 10px;font-weight:800}
-.tag{font-size:1.2rem;color:var(--accent2);font-weight:600;margin:0 0 16px}
-.lead{color:var(--muted);max-width:100ch;margin:0}
-/* layout */
-.layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:40px;align-items:start;padding-bottom:60px}
-@media(max-width:940px){.layout{grid-template-columns:1fr}}
-section{margin-top:48px;scroll-margin-top:80px}
-h2{font-size:1.6rem;margin:0 0 18px}
-/* enroll card */
-.enroll{position:sticky;top:84px;background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:0 20px 60px rgba(0,0,0,.4)}
-.price{font-size:2.6rem;font-weight:800;line-height:1}
-.price small{font-size:.9rem;color:var(--muted);font-weight:500;margin-left:6px}
-.enroll ul{list-style:none;margin:18px 0;padding:0}
-.enroll li{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid rgba(27,42,107,.6);font-size:15px}
-.enroll li:last-child{border:0}
-.enroll li b{color:#fff}
-.ico{color:var(--ok)}
-.btn{display:block;text-align:center;font-weight:700;padding:13px 18px;border-radius:12px;margin-top:10px;transition:.15s}
-.btn:hover{text-decoration:none;transform:translateY(-1px)}
-.btn-primary{background:var(--accent);color:#fff}
-.btn-primary:hover{background:#4a8cff}
-.btn-ghost{border:1px solid var(--line);color:var(--text);background:transparent}
-.btn-ghost:hover{background:var(--card)}
-.note{font-size:13px;color:var(--muted);margin:14px 0 0;text-align:center}
-.card-rating{display:inline-flex;gap:6px;align-items:center;font-size:13px;color:var(--ok);margin-bottom:12px}
-/* tiles */
-.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-@media(max-width:720px){.tiles{grid-template-columns:repeat(2,1fr)}}
-.tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
-.tile span{display:block;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
-.tile b{font-size:1.15rem}
-/* trio */
-.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-@media(max-width:720px){.trio{grid-template-columns:1fr}}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
-.panel .e{font-size:1.7rem}
-.panel h3{margin:8px 0 6px;font-size:1.05rem}
-.panel p{margin:0;color:var(--muted);font-size:15px}
-/* accordion */
-details.phase{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
-details.phase summary{cursor:pointer;list-style:none;padding:18px 20px;display:flex;justify-content:space-between;gap:16px;align-items:center}
-details.phase summary::-webkit-details-marker{display:none}
-details.phase summary::after{content:"+";font-size:1.5rem;color:var(--accent2);transition:.2s}
-details.phase[open] summary::after{content:"\2212"}
-.ph-title{font-weight:700}
-.ph-sub{display:block;color:var(--muted);font-size:14px;font-weight:400;margin-top:2px}
-.ph-range{font-size:12px;color:var(--accent2);border:1px solid var(--line);padding:3px 10px;border-radius:99px;white-space:nowrap;margin-left:auto}
-.sessions{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;padding:0 20px 20px}
-.sessions a{display:block;text-align:center;padding:8px;border:1px solid var(--line);border-radius:10px;font-size:13px;color:var(--text);background:var(--bg2)}
-.sessions a:hover{background:var(--accent);border-color:var(--accent);text-decoration:none}
-/* prereq */
-.check{list-style:none;padding:0;margin:0;display:grid;gap:10px}
-.check li{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 16px}
-.check li::before{content:"\2713";color:var(--ok);font-weight:800}
-/* instructor */
-.inst{display:flex;gap:20px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
-.avatar{flex:none;width:84px;height:84px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;font-size:2rem;font-weight:800}
-.inst h3{margin:0}
-.inst p{margin:6px 0 0;color:var(--muted)}
-.chip{display:inline-block;margin-top:8px;font-size:12px;color:var(--ok);border:1px solid rgba(53,212,154,.4);padding:3px 10px;border-radius:99px}
-@media(max-width:560px){.inst{flex-direction:column;text-align:center}}
-/* proof */
-.proof{background:var(--bg2);border:1px dashed var(--line);border-radius:var(--radius);padding:24px;text-align:center}
-/* faq */
-details.faq{border-bottom:1px solid var(--line);padding:14px 0}
-details.faq summary{cursor:pointer;font-weight:600}
-details.faq p{color:var(--muted);margin:10px 0 0}
-/* final cta */
-.final{margin:60px 0 0;text-align:center;background:linear-gradient(135deg,#0e2570,#0a1236);border:1px solid var(--line);border-radius:22px;padding:44px 20px}
-.final{position:relative;isolation:isolate;overflow:hidden}
-.final::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse 80% 80% at 50% 30%,#000,transparent 100%);mask-image:radial-gradient(ellipse 80% 80% at 50% 30%,#000,transparent 100%)}
-.final h2{margin-bottom:8px}
-.final .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
-.final .btn{display:inline-block;margin:0;padding:13px 26px}
-footer{border-top:1px solid var(--line);margin-top:60px;padding:30px 0;color:var(--muted);font-size:14px}
-footer a{color:var(--muted)}
-.foot-links{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px}
-/* mobile bar */
+.crumbs{font-size:.95rem;margin-bottom:34px}
+.crumbs ol{display:flex;flex-wrap:wrap;gap:4px 10px}
+.crumbs li:not(:last-child)::after{content:"/";content:"/" / "";margin-left:10px;color:var(--muted)}
+.hero .tag{font-weight:500;margin-bottom:14px}
+.hero h1{font-size:clamp(2.6rem,6vw,4.9rem);margin-bottom:22px}
+
+/* key facts */
+.specs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink)}
+.specs>div{display:flex;flex-direction:column-reverse;justify-content:flex-end;padding:14px 16px 0 0}
+.specs>div+div{padding-left:20px;border-left:1px solid var(--line)}
+.specs dd{font-size:1.4rem;font-weight:800;letter-spacing:-.03em;line-height:1.2;overflow-wrap:anywhere}
+.specs dt{font-size:.92rem}
+
+/* overview rows */
+.rows{margin-top:44px;border-top:2px solid var(--ink)}
+.rows>div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 28px;padding:22px 0;border-bottom:1px solid var(--line)}
+.rows h3{font-size:1.2rem}
+.rows p{max-width:40em}
+
+/* faq accordion */
+.acc>summary{display:flex;align-items:center;gap:16px;min-height:44px;padding:20px 0;cursor:pointer;list-style:none}
+.acc>summary::-webkit-details-marker{display:none}
+.acc>summary::after{content:"+";content:"+" / "";flex:none;width:28px;text-align:center;font:800 1.6rem/1 var(--f)}
+.acc[open]>summary::after{content:"\2212";content:"\2212" / ""}
+.faq{border-top:1px solid var(--line)}
+.faq:first-of-type{border-top:2px solid var(--ink)}
+.faq:last-of-type{border-bottom:1px solid var(--line)}
+.faq>summary{font-weight:700;font-size:1.08rem;justify-content:space-between}
+.faq>p{padding:0 44px 22px 0;max-width:46em}
+
+/* engagement card */
+.enroll{position:sticky;top:96px;background:var(--ink);color:#fff;border-radius:10px;padding:30px 28px 28px}
+.status{display:flex;align-items:center;gap:10px;font-weight:500;margin-bottom:18px}
+.led{width:9px;height:9px;border-radius:50%;background:var(--signal);box-shadow:0 0 8px var(--signal);flex:none}
+.price{display:flex;align-items:baseline;gap:10px;font-size:3.4rem;font-weight:800;letter-spacing:-.04em;line-height:1}
+.price small{font-size:.95rem;font-weight:500;letter-spacing:0}
+.enroll .feat{margin:22px 0 26px}
+.enroll .feat li{position:relative;padding:11px 0 11px 22px;border-bottom:1px solid #2A3440;font-size:.97rem}
+.enroll .feat li:last-child{border-bottom:0}
+.enroll .feat li::before{content:"";position:absolute;left:0;top:calc(11px + .72em);width:11px;height:2px;background:var(--signal)}
+.enroll .btn{display:flex;width:100%}
+.enroll .btn+.btn{margin-top:10px}
+.enroll .note{margin-top:18px;font-size:.9rem;text-align:center}
+
+/* final */
+.final{background:var(--cobalt);color:#fff;padding:96px 0;margin-top:96px}
+.final h2{font-size:clamp(2.3rem,5.6vw,4.4rem);max-width:12em;margin-bottom:16px}
+.final p{font-size:1.2rem;max-width:30em;margin-bottom:34px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+
+/* mobile engagement bar */
 .mbar{display:none}
-@media(max-width:940px){
-  .enroll{position:static}
-  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(5,10,36,.96);border-top:1px solid var(--line);padding:10px 16px;gap:12px;align-items:center;justify-content:space-between}
-  .mbar b{font-size:1.3rem}
-  .mbar small{display:block;color:var(--muted);font-size:12px}
-  .mbar .btn{margin:0;padding:11px 22px}
-  body{padding-bottom:72px}
+
+/* footer */
+footer{background:var(--ink);color:var(--onink);padding:64px 0 32px}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:44px}
+.fg p{font-size:.95rem;margin-bottom:14px}
+.fg h3{font-size:1.05rem;letter-spacing:-.01em;margin-bottom:16px;color:#fff}
+.fg li a{display:inline-block;padding:4px 0;font-size:.95rem}
+.fg li a:hover,.fg p a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.fg p a{text-decoration:underline;text-underline-offset:3px}
+footer .logo{color:#fff}
+.soc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.soc a{padding:7px 13px;border-radius:4px;border:1px solid #3A4552;font-size:.85rem}
+.soc a:hover{border-color:#fff;color:#fff}
+.copy{margin-top:44px;padding-top:22px;border-top:1px solid #2A3440;font-size:.88rem}
+
+/* accessibility */
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:4px}
+.enroll :focus-visible,.final :focus-visible,footer :focus-visible,.mbar :focus-visible{outline-color:#fff}
+.links a.cta:focus-visible{outline-color:var(--ink)}
+.skip{position:absolute;left:12px;top:-64px;z-index:100;padding:12px 18px;border-radius:4px;background:var(--ink);color:#fff;font-weight:700;transition:top .2s}
+.skip:focus{top:12px}
+main:focus{outline:none}
+@media (forced-colors:active){.btn{border:2px solid ButtonText}.led{forced-color-adjust:none}}
+
+@media (max-width:1000px){
+.layout{grid-template-columns:minmax(0,1fr);gap:72px;padding-top:40px}
+.enroll{position:static}
+.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;align-items:center;justify-content:space-between;gap:16px;padding:12px 24px;background:var(--ink);border-top:1px solid #2A3440}
+.mbar b{display:block;font-size:1.4rem;line-height:1.1}
+.mbar small{display:block;font-size:.85rem}
+body{padding-bottom:84px}
+.fg{grid-template-columns:1fr 1fr}
 }
+@media (max-width:760px){
+.links{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;background:#fff;padding:10px 16px 16px;border-radius:0 0 16px 16px;box-shadow:0 18px 30px rgba(12,17,24,.16)}
+.links.open{display:flex}.burger{display:block}
+.links a{padding:14px 12px;border-radius:10px}
+.links a.cta{margin:8px 0 0;text-align:center}
+.col>section{margin-top:64px}
+.final{padding:72px 0;margin-top:72px}
+.fg{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+.specs{grid-template-columns:1fr 1fr}
+.specs>div{padding:14px 12px 0 0}
+.specs>div+div{padding-left:0;border-left:0}
+.specs>div:nth-child(even){padding-left:16px;border-left:1px solid var(--line)}
+.specs>div:nth-child(n+3){margin-top:6px}
+.specs dd{font-size:1.2rem}
+.rows>div{grid-template-columns:minmax(0,1fr)}
+.enroll{padding:26px 20px 24px}
+.faq>p{padding-right:0}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
-.skip-link{position:absolute;left:-999px;top:0;background:var(--accent);color:#fff;padding:10px 16px;z-index:100}
-.skip-link:focus{left:10px;top:10px}
-.sess{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:12px 20px;border-top:1px solid var(--line)}
-.sess .n{width:30px;height:30px;border-radius:50%;background:var(--bg2);border:1px solid var(--line);display:grid;place-items:center;font-size:13px;color:var(--accent2);font-weight:700}
-.sess b{display:block}
-.sess span{color:var(--muted);font-size:14px}
-.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px}
-@media(max-width:900px){.foot-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.foot-grid{grid-template-columns:1fr}}
-.foot-col h2{font-size:.85rem;margin:0 0 12px;color:#fff;letter-spacing:.05em}
-.foot-col ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.social{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px}
-.foot-bottom{border-top:1px solid var(--line);margin-top:28px;padding-top:18px}
+/* The shared accessibility.css forces white text and links for the old dark theme.
+   ID-based selectors outrank it, so the colors below always win. */
+#main :where(h1,h2,h3,li,dt,dd,summary,strong,b,p,a[href]),
+#site-nav :where(a[href]){color:inherit!important;text-decoration:none!important}
+#main{color:var(--ink)}
+#main :is(.lead,.crumbs,.crumbs a,.specs dt,.rows p,.faq>p){color:var(--muted)!important}
+#main .crumbs [aria-current]{color:var(--ink)!important}
+#main :is(.faq>p,.enroll .note,.final p) a[href]{text-decoration:underline!important;text-underline-offset:3px}
+#main .faq>p a[href]:not(.btn){color:var(--cobalt)!important}
+#main .crumbs a:hover{text-decoration:underline!important;text-underline-offset:3px}
+#main .enroll,#main .final{color:#fff!important}
+#main .enroll .note,#main .enroll .price small{color:var(--onink)!important}
+#main .final p{color:rgba(255,255,255,.92)!important}
+#main .btn-w{color:var(--ink)!important}
+#main .btn-o{color:#fff!important}
+#main .btn-o:hover{color:var(--ink)!important}
+#site-nav .links a[href],#site-nav .logo{color:var(--ink)!important}
+#site-nav .links a[href]:hover,#site-nav .links a.cta[href]{color:#fff!important}
+#site-nav .burger[aria-expanded="true"]{color:#fff}
+#mbar,#mbar b{color:#fff!important}
+#mbar small{color:var(--onink)!important}
+#mbar .btn-w{color:var(--ink)!important;text-decoration:none!important}
+#site-footer,#site-footer p,#site-footer li,#site-footer a[href]{color:var(--onink)!important;text-decoration:none!important}
+#site-footer h3,#site-footer .logo,#site-footer strong,#site-footer a:hover{color:#fff!important}
+#site-footer p a[href]{text-decoration:underline!important;text-underline-offset:3px}
+#site-footer .soc a:hover{color:#fff!important}
 
-
-/* footer (home page style) */
-footer{margin-top:70px;border-top:1px solid rgba(255,255,255,.12);background:rgba(2,5,25,.7);padding:60px 0 30px;color:#c3cbf0;font-size:1rem}
-footer .fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
-footer .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem;color:#fff}
-footer .fg p{color:#c3cbf0;font-size:.9rem;margin:0 0 14px;line-height:1.7}
-footer .fg p a{color:#fff;text-decoration:underline;text-underline-offset:3px}
-footer .fg h3{font-size:.85rem;letter-spacing:.1em;margin:0 0 16px;color:#fff;font-weight:700;line-height:1.3}
-footer .fg ul{list-style:none;margin:0;padding:0;display:block}
-footer .fg li{margin-bottom:9px}
-footer .fg li a{display:inline-block;padding:3px 0;color:#c3cbf0;font-size:.9rem;transition:.2s}
-footer .fg li a:hover{color:#fff;padding-left:4px;text-decoration:none}
-footer .soc{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
-footer .soc a{padding:7px 13px;border-radius:999px;border:1px solid rgba(255,255,255,.12);font-size:.8rem;color:#c3cbf0;transition:.2s}
-footer .soc a:hover{color:#fff;border-color:#00ffe1;text-decoration:none}
-footer .copy{margin:40px 0 0;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);color:#c3cbf0;font-size:.85rem}
-@media(max-width:1000px){footer .fg{grid-template-columns:1fr 1fr}}
-@media(max-width:760px){footer{margin-top:48px;padding:46px 0 26px}footer .fg{grid-template-columns:1fr;gap:28px}footer .fg li a{font-size:.95rem}}
-</style>
-  <style id="training-shared-design">
-  :root{--bg:#050a24;--bg2:#0a1236;--card:#0d1745;--line:#1b2a6b;--text:#e8ecff;--muted:#9aa6d6;--accent:#2f7bff;--accent2:#5ab0ff;--ok:#35d49a;--radius:16px}
-  body{background:#050a24;color:#e8ecff;font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-  body>nav.navbar{position:sticky;top:0;z-index:20;background:rgba(5,10,36,.88);backdrop-filter:blur(12px);border-bottom:1px solid #1b2a6b}
-  main .page-hero{padding:56px 0 36px!important;background:radial-gradient(900px 400px at 20% -10%,rgba(47,123,255,.25),transparent 60%);border-bottom:1px solid rgba(255,255,255,.08)}
-  main .page-hero .detail-wrap{max-width:1120px;width:min(1120px,92%);padding:0 20px 12px}
-  main .page-hero h1{font-size:clamp(2rem,5vw,3.4rem)!important;line-height:1.1;margin:0 0 10px!important;font-weight:800}
-  main .page-hero .lead-line{font-size:1.2rem;color:#5ab0ff;font-weight:600}
-  main .detail-wrap{max-width:1120px}
-  main .section{padding:36px 0}
-  main .card,main article.card,main .feature-card,main .road-card,main .week-box,main .requirement-card{background:linear-gradient(180deg,rgba(13,23,69,.92),rgba(10,18,54,.92));border:1px solid #1b2a6b;border-radius:16px;color:#e8ecff;box-shadow:0 16px 44px rgba(0,0,0,.18)}
-  main h2,main h3{color:#e8ecff}
-  main p,main li,main td{color:inherit}
-  main .spec-table{border-color:#1b2a6b;background:rgba(13,23,69,.72);color:#e8ecff}
-  main .faq-acc,main details.faq{background:rgba(13,23,69,.68);border:1px solid #1b2a6b;border-radius:12px;margin:10px 0;padding:14px 18px}
-  main .payment-box,main .final,main .cta-banner{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(135deg,#0e2570,#0a1236);border:1px solid #1b2a6b;border-radius:22px;color:#e8ecff}
-  main .payment-box::before,main .final::before,main .cta-banner::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse 80% 80% at 50% 30%,#000,transparent 100%);mask-image:radial-gradient(ellipse 80% 80% at 50% 30%,#000,transparent 100%)}
-  main .payment-box>*,main .final>*,main .cta-banner>*{position:relative;z-index:1}
-  footer{margin-top:70px;border-top:1px solid #1b2a6b;background:rgba(2,5,25,.7);padding:60px 0 30px;color:#e8ecff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-  footer .wrap{max-width:1200px;width:92%;margin:0 auto;padding:0}
-  .fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
-  .fg p{color:#9aa6d6;font-size:.9rem;margin-bottom:14px}
-  .fg h3{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:.85rem;letter-spacing:.1em;margin:0 0 16px;color:#fff}
-  .fg ul{list-style:none;margin:0;padding:0}.fg li{margin-bottom:9px}.fg li a{color:#9aa6d6;font-size:.9rem;transition:.2s}.fg li a:hover{color:#fff;padding-left:4px}
-  footer .logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800}footer .logo b{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,#0024ed,#4d6bff);box-shadow:0 0 20px rgba(77,107,255,.6);flex:none}footer .logo svg{width:20px;height:20px;fill:#fff;display:block}
-  .soc{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}.soc a{padding:7px 13px;border-radius:999px;border:1px solid #1b2a6b;font-size:.8rem;color:#9aa6d6;transition:.2s}.soc a:hover{color:#fff;border-color:#5ab0ff}
-  .copy{margin-top:40px;padding-top:22px;border-top:1px solid #1b2a6b;color:#9aa6d6;font-size:.85rem}
-  @media(max-width:900px){.fg{grid-template-columns:1fr 1fr;gap:28px}}
-  @media(max-width:600px){.fg{grid-template-columns:1fr;gap:24px}footer{margin-top:48px;padding:46px 0 26px}main .detail-wrap{width:calc(100% - 32px)}main .payment-box,main .final{padding:32px 18px}}
+.phase>summary{align-items:flex-start}
+.phase .pt{display:block;font-size:1.2rem;letter-spacing:-.02em}
+.phase .ps{display:block;font-weight:400;font-size:1rem;margin-top:4px;max-width:38em}
+.phase .pr{display:block;font-weight:700;font-size:.95rem;margin-top:6px}
+.sess{padding:0 0 22px}
+.sess li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.sess .n{font-weight:800}.sess b{display:block}.sess li span span{font-size:.97rem}
+.check li{position:relative;padding:10px 0 10px 32px;border-bottom:1px solid var(--line)}
+.check li:first-child{border-top:2px solid var(--ink)}
+.check li::before{content:"";position:absolute;left:4px;top:1.05em;width:13px;height:7px;border-left:3px solid var(--cobalt);border-bottom:3px solid var(--cobalt);transform:rotate(-45deg)}
+.fine{margin-top:14px;font-size:.97rem}
+.inst{display:flex;gap:22px;align-items:flex-start;max-width:44em}
+.avatar{flex:none;width:72px;height:72px;border-radius:6px;background:var(--cobalt);color:#fff;font-weight:800;font-size:2rem;display:grid;place-items:center}
+.inst h3{font-size:1.4rem;margin-bottom:6px}
+.chip{display:inline-block;border:2px solid var(--ink);border-radius:999px;padding:3px 14px;font-weight:700;font-size:.92rem;margin:10px 0 4px}
+.btn-d{border-color:var(--ink);background:transparent;color:var(--ink)}.btn-d:hover{background:var(--ink);color:#fff}
+@media (max-width:760px){.inst{flex-direction:column}}
+#main :is(.phase .ps,.sess li span span,.fine){color:var(--muted)!important}
+#main :is(.phase .pr,.sess .n){color:var(--cobalt)!important}
+#main .avatar{color:#fff!important}
+#main .btn-d{color:var(--ink)!important;text-decoration:none!important}#main .btn-d:hover{color:#fff!important}
+#main :is(.lead,.fine,.inst) a[href]:not(.btn){color:var(--cobalt)!important;text-decoration:underline!important;text-underline-offset:3px}
   </style>
-    <link rel="stylesheet" href="/assets/css/accessibility.css?v=1.0.0">
-
-  <link rel="stylesheet" href="/assets/css/training-grid.css?v=1.0.0">
-  <link rel="stylesheet" href="/assets/css/footer.css?v=1.0.0">
-
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to main content</a>
-<nav aria-label="Main navigation">
-  <div class="wrap">
-    <a class="brand" href="/" aria-label="School Of Freelancing Home"><b class="logo-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false" aria-hidden="true"><path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"/></svg></b><span>School Of Freelancing</span></a>
-    <ul>
-      <li><a href="/freelancing-training" aria-current="page">Freelancing Training</a></li>
-      <li><a href="/project-support">Project Support</a></li>
-      <li><a href="/resource-center/testimonials">Testimonials</a></li>
-      <li><a href="/about-us">About Us</a></li>
-      <li><a href="/contact-us">Contact Us</a></li>
-    </ul>
-  </div>
-</nav>
+  <a class="skip" href="#main">Skip to main content</a>
+  <nav class="nav" id="site-nav" aria-label="Main navigation">
+    <div class="wrap bar">
+      <a href="/" class="logo" aria-label="School Of Freelancing Home"><b><svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true" focusable="false"><path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"></path></svg></b>School Of Freelancing</a>
+      <ul class="links" id="links" role="list">
+        <li><a href="/freelancing-training" aria-current="page">Freelancing Training</a></li>
+        <li><a href="/project-support">Project Support</a></li>
+        <li><a href="/resource-center/testimonials">Testimonials</a></li>
+        <li><a href="/about-us">About Us</a></li>
+        <li><a href="/contact-us" class="cta">Contact Us</a></li>
+      </ul>
+      <button class="burger" id="burger" type="button" aria-label="Toggle menu" aria-controls="links" aria-expanded="false"><span aria-hidden="true">&#9776;</span></button>
+    </div>
+  </nav>
 
-<header class="hero">
-  <div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/freelancing-training">All Training</a> / <span aria-current="page">GOautodial Freelancing Training</span></nav>
-    <span class="badge">100% LIVE &middot; FREELANCER-LED</span>
-    <h1>GOautodial Freelancing Training</h1>
-    <p class="tag">Learn GOautodial. Build Real-World Projects. Freelance Globally.</p>
-    <p class="lead">Learn GOautodial call center deployment, predictive dialer setup, Asterisk/VICIdial integration, and carrier trunking, then turn that skill into a profitable freelance service with real client acquisition.</p>
-  </div>
-</header>
-
-<main id="main" class="wrap layout">
-  <div>
-    <section style="margin-top:8px" aria-label="Key facts">
-      <div class="tiles">
-        <div class="tile"><span>Price</span><b>$549 USD</b></div>
-        <div class="tile"><span>Duration</span><b>1 month</b></div>
-        <div class="tile"><span>Sessions</span><b>20 live</b></div>
-        <div class="tile"><span>Format</span><b>100% live</b></div>
-      </div>
-    </section>
-
-    <section id="overview">
-      <div class="trio">
-        <div class="panel"><div class="e">&#127919;</div><h3>Who it's for</h3><p>Call Center Owners & Managers, Linux System Administrators & DevOps Engineers, Telemarketing & Outbound Sales Operations, Managed Service Providers, Enterprise Contact Centers.</p></div>
-        <div class="panel"><div class="e">&#128736;&#65039;</div><h3>What you'll learn</h3><p>Learn GOautodial call center deployment, predictive dialer setup, carrier trunking, and WebRTC agent portal configuration, then build a profitable freelance service.</p></div>
-        <div class="panel"><div class="e">&#128225;</div><h3>Format</h3><p>Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos.</p></div>
-      </div>
-    </section>
-
-    <section id="training-modules">
-      <h2>Training modules</h2>
-      <p style="color:var(--muted);margin-top:-8px">20 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.</p>
-      <details class="phase" id="week-1"><summary><span><span class="ph-title">Week 1: Learn</span><span class="ph-sub">Master GOautodial foundations. Core setup, server configuration, and your first live GOautodial deployment.</span></span><span class="ph-range">Sessions 1–5</span></summary><div class="sess"><div class="n">1</div><div><b>Cloud Infrastructure & Linux Prerequisites</b><span>Deploying DigitalOcean droplets, Linux server preparation, DNS domain mapping, SSH security, and initial system dependencies</span></div></div><div class="sess"><div class="n">2</div><div><b>GOautodial Production Installation</b><span>Installing GOautodial v4 core engine, Asterisk, VICIdial engine, Kamailio, and MariaDB database setup</span></div></div><div class="sess"><div class="n">3</div><div><b>SSL Certificates & WebRTC Setup</b><span>Configuring NGINX proxy, Let's Encrypt SSL certificates, HTTPS domain binding, and WebRTC phone browser engine</span></div></div><div class="sess"><div class="n">4</div><div><b>SIP Carriers & Outbound Dial Plan</b><span>Integrating SIP trunks (Telnyx, Twilio, VoIP.ms), configuring dial rules, custom caller ID setup, and route verification</span></div></div><div class="sess"><div class="n">5</div><div><b>Agent & Admin User Provisioning</b><span>Creating admin, supervisor, and agent accounts, softphone/WebRTC configuration, and permission group settings</span></div></div></details>
-      <details class="phase" id="week-2"><summary><span><span class="ph-title">Week 2: Build</span><span class="ph-sub">Build production workflows. Hands-on labs, security hardening, and real-world GOautodial configurations.</span></span><span class="ph-range">Sessions 6–10</span></summary><div class="sess"><div class="n">6</div><div><b>Outbound Campaigns & Predictive Dialing</b><span>Configuring outbound campaigns, auto-dialer modes (Predictive, Ratio, Manual), drop percentage controls, and dial pacing</span></div></div><div class="sess"><div class="n">7</div><div><b>Lead Management & List Uploading</b><span>Building lead lists, CSV list parsing, field mapping, custom CRM data fields, DNC (Do Not Call) list management, and lead recycling</span></div></div><div class="sess"><div class="n">8</div><div><b>Inbound DID Routing & IVR Queues</b><span>Mapping inbound DIDs, designing IVR call menus, call queues, agent in-groups, and call transfer/park configurations</span></div></div><div class="sess"><div class="n">9</div><div><b>Security Hardening & SIP Defense</b><span>Protecting GOautodial against SIP brute-force attacks, Fail2ban integration, UFW firewall rules, and IP whitelist setup</span></div></div><div class="sess"><div class="n">10</div><div><b>Database Optimization & Recovery</b><span>Automating MariaDB/MySQL database backups, VICIdial log archiving, audio recording storage, and disaster recovery</span></div></div></details>
-      <details class="phase" id="week-3"><summary><span><span class="ph-title">Week 3: Package</span><span class="ph-sub">Package your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.</span></span><span class="ph-range">Sessions 11–15</span></summary><div class="sess"><div class="n">11</div><div><b>Freelancer Service & Technical Portfolio</b><span>Structuring a professional GOautodial contact center consultant portfolio with technical architecture documentation</span></div></div><div class="sess"><div class="n">12</div><div><b>Upwork Profile & Service Creation</b><span>Creating targeted Upwork profile, specialized Call Center/VoIP engineer profile, and Project Catalog for GOautodial setups</span></div></div><div class="sess"><div class="n">13</div><div><b>Freelancer.com Service & Portfolio</b><span>Building a high-converting Freelancer.com profile, listing GOautodial deployment services, and portfolio showcases</span></div></div><div class="sess"><div class="n">14</div><div><b>Guru.com Service & Profile Setup</b><span>Establishing a complete Guru.com profile, service offerings, work agreement templates, and technical pricing tiers</span></div></div><div class="sess"><div class="n">15</div><div><b>Cross-Platform Portfolio Integration</b><span>Embedding live agent web portal demos, carrier configs, and setup documentation across Upwork, Freelancer.com, and Guru</span></div></div></details>
-      <details class="phase" id="week-4"><summary><span><span class="ph-title">Week 4: Earn</span><span class="ph-sub">Deliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal.</span></span><span class="ph-range">Sessions 16–20</span></summary><div class="sess"><div class="n">16</div><div><b>Service Video Content Creation</b><span>Recording professional service video demonstrations of GOautodial campaign setup, agent dialing, and real-time reports</span></div></div><div class="sess"><div class="n">17</div><div><b>YouTube Video Publishing & SEO</b><span>Uploading demonstration videos to YouTube optimized with call center search tags, structured descriptions, and client CTA links</span></div></div><div class="sess"><div class="n">18</div><div><b>Direct Client Outreach & Marketing</b><span>Executing targeted LinkedIn direct outreach to call center managers and BPO owners needing GOautodial setup and support</span></div></div><div class="sess"><div class="n">19</div><div><b>Marketplace Bidding & Proposal Strategy</b><span>Crafting high-converting proposals, fast-response bidding techniques, and project scoping for call center job postings</span></div></div><div class="sess"><div class="n">20</div><div><b>Client Onboarding, Handover & Support</b><span>Managing client onboarding, secure carrier credential handoff, maintenance contracts, requesting 5-star reviews, and final Q&amp;A</span></div></div></details>
-    </section>
-
-    <section id="requirements">
-      <h2>Before you start</h2>
-      <ul class="check">
+  <main id="main" tabindex="-1">
+    <div class="wrap layout">
+      <div class="col">
+        <header class="hero">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <ol role="list">
+              <li><a href="/">Home</a></li>
+              <li><a href="/freelancing-training">All Training</a></li>
+              <li><span aria-current="page">GOautodial Freelancing Training</span></li>
+            </ol>
+          </nav>
+          <p class="tag">100% live &middot; Freelancer-led</p>
+          <h1>GOautodial Freelancing Training</h1>
+          <p class="lead"><strong>Learn GOautodial. Build Real-World Projects. Freelance Globally.</strong></p>
+          <p class="lead">Learn GOautodial call center deployment, predictive dialer setup, Asterisk/VICIdial integration, and carrier trunking, then turn that skill into a profitable freelance service with real client acquisition.</p>
+        </header>
+        <section id="key-facts" aria-labelledby="kf">
+          <h2 class="vh" id="kf">Key facts</h2>
+          <dl class="specs"><div><dt>Price</dt><dd>$549 USD</dd></div><div><dt>Duration</dt><dd>1 month</dd></div><div><dt>Sessions</dt><dd>20 live</dd></div><div><dt>Format</dt><dd>100% live</dd></div></dl>
+          <div class="rows"><div><h3>Who it's for</h3><p>Call Center Owners &amp; Managers, Linux System Administrators &amp; DevOps Engineers, Telemarketing &amp; Outbound Sales Operations, Managed Service Providers, Enterprise Contact Centers.</p></div><div><h3>What you'll learn</h3><p>Learn GOautodial call center deployment, predictive dialer setup, carrier trunking, and WebRTC agent portal configuration, then build a profitable freelance service.</p></div><div><h3>Format</h3><p>Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos.</p></div></div>
+        </section>
+        <section id="training-modules" aria-labelledby="tm">
+          <h2 id="tm">Training modules</h2>
+          <p class="lead">20 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.</p>
+          <details class="faq acc phase" id="week-1"><summary><span><span class="pt">Week 1: Learn</span><span class="ps">Master GOautodial foundations. Core setup, server configuration, and your first live GOautodial deployment.</span><span class="pr">Sessions 1–5</span></span></summary><ul class="sess" role="list"><li><span class="n">1</span><span><b>Cloud Infrastructure &amp; Linux Prerequisites</b><span>Deploying DigitalOcean droplets, Linux server preparation, DNS domain mapping, SSH security, and initial system dependencies</span></span></li><li><span class="n">2</span><span><b>GOautodial Production Installation</b><span>Installing GOautodial v4 core engine, Asterisk, VICIdial engine, Kamailio, and MariaDB database setup</span></span></li><li><span class="n">3</span><span><b>SSL Certificates &amp; WebRTC Setup</b><span>Configuring NGINX proxy, Let's Encrypt SSL certificates, HTTPS domain binding, and WebRTC phone browser engine</span></span></li><li><span class="n">4</span><span><b>SIP Carriers &amp; Outbound Dial Plan</b><span>Integrating SIP trunks (Telnyx, Twilio, VoIP.ms), configuring dial rules, custom caller ID setup, and route verification</span></span></li><li><span class="n">5</span><span><b>Agent &amp; Admin User Provisioning</b><span>Creating admin, supervisor, and agent accounts, softphone/WebRTC configuration, and permission group settings</span></span></li></ul></details>
+          <details class="faq acc phase" id="week-2"><summary><span><span class="pt">Week 2: Build</span><span class="ps">Build production workflows. Hands-on labs, security hardening, and real-world GOautodial configurations.</span><span class="pr">Sessions 6–10</span></span></summary><ul class="sess" role="list"><li><span class="n">6</span><span><b>Outbound Campaigns &amp; Predictive Dialing</b><span>Configuring outbound campaigns, auto-dialer modes (Predictive, Ratio, Manual), drop percentage controls, and dial pacing</span></span></li><li><span class="n">7</span><span><b>Lead Management &amp; List Uploading</b><span>Building lead lists, CSV list parsing, field mapping, custom CRM data fields, DNC (Do Not Call) list management, and lead recycling</span></span></li><li><span class="n">8</span><span><b>Inbound DID Routing &amp; IVR Queues</b><span>Mapping inbound DIDs, designing IVR call menus, call queues, agent in-groups, and call transfer/park configurations</span></span></li><li><span class="n">9</span><span><b>Security Hardening &amp; SIP Defense</b><span>Protecting GOautodial against SIP brute-force attacks, Fail2ban integration, UFW firewall rules, and IP whitelist setup</span></span></li><li><span class="n">10</span><span><b>Database Optimization &amp; Recovery</b><span>Automating MariaDB/MySQL database backups, VICIdial log archiving, audio recording storage, and disaster recovery</span></span></li></ul></details>
+          <details class="faq acc phase" id="week-3"><summary><span><span class="pt">Week 3: Package</span><span class="ps">Package your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.</span><span class="pr">Sessions 11–15</span></span></summary><ul class="sess" role="list"><li><span class="n">11</span><span><b>Freelancer Service &amp; Technical Portfolio</b><span>Structuring a professional GOautodial contact center consultant portfolio with technical architecture documentation</span></span></li><li><span class="n">12</span><span><b>Upwork Profile &amp; Service Creation</b><span>Creating targeted Upwork profile, specialized Call Center/VoIP engineer profile, and Project Catalog for GOautodial setups</span></span></li><li><span class="n">13</span><span><b>Freelancer.com Service &amp; Portfolio</b><span>Building a high-converting Freelancer.com profile, listing GOautodial deployment services, and portfolio showcases</span></span></li><li><span class="n">14</span><span><b>Guru.com Service &amp; Profile Setup</b><span>Establishing a complete Guru.com profile, service offerings, work agreement templates, and technical pricing tiers</span></span></li><li><span class="n">15</span><span><b>Cross-Platform Portfolio Integration</b><span>Embedding live agent web portal demos, carrier configs, and setup documentation across Upwork, Freelancer.com, and Guru</span></span></li></ul></details>
+          <details class="faq acc phase" id="week-4"><summary><span><span class="pt">Week 4: Earn</span><span class="ps">Deliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal.</span><span class="pr">Sessions 16–20</span></span></summary><ul class="sess" role="list"><li><span class="n">16</span><span><b>Service Video Content Creation</b><span>Recording professional service video demonstrations of GOautodial campaign setup, agent dialing, and real-time reports</span></span></li><li><span class="n">17</span><span><b>YouTube Video Publishing &amp; SEO</b><span>Uploading demonstration videos to YouTube optimized with call center search tags, structured descriptions, and client CTA links</span></span></li><li><span class="n">18</span><span><b>Direct Client Outreach &amp; Marketing</b><span>Executing targeted LinkedIn direct outreach to call center managers and BPO owners needing GOautodial setup and support</span></span></li><li><span class="n">19</span><span><b>Marketplace Bidding &amp; Proposal Strategy</b><span>Crafting high-converting proposals, fast-response bidding techniques, and project scoping for call center job postings</span></span></li><li><span class="n">20</span><span><b>Client Onboarding, Handover &amp; Support</b><span>Managing client onboarding, secure carrier credential handoff, maintenance contracts, requesting 5-star reviews, and final Q&amp;A</span></span></li></ul></details>
+        </section>
+        <section id="requirements" aria-labelledby="rq">
+          <h2 id="rq">Before you start</h2>
+          <ul class="check" role="list">
         <li><span>A Linux VPS or required lab environment</span></li>
         <li><span>A domain or subdomain where applicable</span></li>
         <li><span>Verified Upwork, Freelancer or Guru profiles</span></li>
         <li><span>A reliable internet connection for live hands-on labs</span></li>
       </ul>
-      <p style="color:var(--muted);font-size:14px">See the <a href="/legal/training-rules">Training Rules</a>.</p>
-    </section>
-
-    <section id="instructor">
-      <h2>Your instructor</h2>
-      <div class="inst">
-        <div class="avatar">K</div>
+          <p class="fine">See the <a href="/legal/training-rules">Training Rules</a>.</p>
+        </section>
+        <section id="instructor" aria-labelledby="ih">
+          <h2 id="ih">Your instructor</h2>
+          <div class="inst">
+        <div class="avatar" aria-hidden="true">K</div>
         <div>
           <h3>Karim (Masum)</h3>
           <p>Founder &amp; Principal Linux/AI Mentor of School Of Freelancing since 2015, teaching from real client experience.</p>
-          <span class="chip">&#10003; Government-Verified Freelancer (Bangladesh)</span>
-          <p style="margin-top:10px"><a href="https://www.linkedin.com/in/anythinglinux/" rel="author noopener noreferrer" target="_blank">LinkedIn</a> &middot; <a href="https://github.com/SchoolOfFreelancing" rel="noopener noreferrer" target="_blank">GitHub</a> &middot; <a href="/legal/credential-verification">Verify credentials</a></p>
+          <span class="chip"><span aria-hidden="true">&#10003; </span>Government-Verified Freelancer (Bangladesh)</span>
         </div>
       </div>
-    </section>
-
-    <section id="proof">
-      <h2>Student results</h2>
-      <div class="proof">
-        <p style="margin:0 0 12px">See what our students say and the portfolios they've built.</p>
-        <a class="btn btn-ghost" style="display:inline-block" href="/resource-center/testimonials">Read testimonials</a>
+        </section>
+        <section id="proof" aria-labelledby="ph">
+          <h2 id="ph">Student results</h2>
+          <p class="lead">See what our students say and the portfolios they've built.</p>
+          <p><a class="btn btn-d" href="/resource-center/testimonials">Read testimonials</a></p>
+        </section>
+        <section id="faq" aria-labelledby="faq-title">
+          <h2 id="faq-title">Frequently asked questions</h2>
+          <details class="faq acc"><summary>What is GOautodial Freelancing Training, and who is it for?</summary><p>A live, freelancer-led 4-week course ($549 one-time) where freelancers and IT professionals learn GOautodial deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).</p></details>
+          <details class="faq acc"><summary>What do I need before I start?</summary><p>You need a Linux VPS or required lab environment, a domain or subdomain where applicable, and verified Upwork, Freelancer or Guru profiles. See the <a href="/legal/training-rules">Training Rules</a>.</p></details>
+          <details class="faq acc"><summary>How does the course help me prepare for freelance work?</summary><p>Week 4 ends with you launching your marketplace profiles and submitting a real proposal and LinkedIn outreach message reviewed live. The course includes practical training, portfolio work and guided outreach practice. Students who complete training and work hard can use these skills to pursue freelance opportunities; outcomes depend on individual skills and market conditions. Ask your mentor on <a href="https://t.me/SchoolOfFreelancingTraining" rel="noopener" target="_blank">Telegram<span class="vh"> (opens in a new tab)</span></a> or read the <a href="/legal/refund-policy">Refund Policy</a> before enrolling.</p></details>
+        </section>
       </div>
-    </section>
-
-    <section id="faq" aria-labelledby="faq-title">
-      <h2 id="faq-title">Frequently asked questions</h2>
-      <details class="faq"><summary>What is GOautodial Freelancing Training, and who is it for?</summary><p>A live, freelancer-led 4-week course ($549 one-time) where freelancers and IT professionals learn GOautodial deployment and turn it into freelance services. It is 100% live with no pre-recorded videos, taught by Karim (Masum).</p></details>
-      <details class="faq"><summary>What do I need before I start?</summary><p>You need a Linux VPS or required lab environment, a domain or subdomain where applicable, and verified Upwork, Freelancer or Guru profiles. See the <a href="/legal/training-rules">Training Rules</a>.</p></details>
-      <details class="faq"><summary>How does the course help me prepare for freelance work?</summary><p>Week 4 ends with you launching your marketplace profiles and submitting a real proposal and LinkedIn outreach message reviewed live. The course includes practical training, portfolio work and guided outreach practice. Students who complete training and work hard can use these skills to pursue freelance opportunities; outcomes depend on individual skills and market conditions. Ask your mentor on <a href="https://t.me/SchoolOfFreelancingTraining" rel="noopener" target="_blank">Telegram</a> or read the <a href="/legal/refund-policy">Refund Policy</a> before enrolling.</p></details>
-    </section>
-
-    <div class="final" id="enroll">
-      <h2>Secure your seat now</h2>
-      <p style="color:var(--muted);margin:0">20 live sessions &middot; 1 month &middot; $549 one-time. See the <a href="/legal/refund-policy">Refund Policy</a>.</p>
-      <div class="row">
-        <a class="btn btn-primary" href="https://t.me/SchoolOfFreelancingTraining" rel="noopener noreferrer" target="_blank">Enroll Now</a>
-        <a class="btn btn-ghost" href="https://wa.me/8801748973769" rel="noopener noreferrer" target="_blank">Ask a Mentor</a>
-        <a class="btn btn-ghost" href="https://github.com/SchoolOfFreelancing/Linux-Freelancing-Training.git" rel="noopener noreferrer" target="_blank">Technical Docs</a>
-      </div>
+      <aside class="enroll" id="engage" aria-labelledby="eh">
+        <h2 class="vh" id="eh">Enroll in GOautodial Freelancing Training</h2>
+        <p class="status"><span class="led" aria-hidden="true"></span>Enrollment open</p>
+        <p class="price">$549<small>one-time</small></p>
+        <ul class="feat" role="list"><li><b>20 live sessions</b></li><li><b>1 month</b>, 100% live</li><li>Hands-on <b>GOautodial</b> deployment</li><li><b>Portfolio</b>: GitHub repo and marketplace profiles</li><li><b>Marketplace launch</b> and first proposals</li></ul>
+        <a class="btn btn-w" href="https://t.me/SchoolOfFreelancingTraining" rel="noopener noreferrer" target="_blank">Enroll Now<span class="vh"> (opens in a new tab)</span></a>
+        <a class="btn btn-o" href="https://wa.me/8801748973769" rel="noopener noreferrer" target="_blank">Ask a Mentor<span class="vh"> (opens in a new tab)</span></a>
+        <p class="note"><a href="/legal/refund-policy">Refund policy</a> &middot; Check requirements below first</p>
+      </aside>
     </div>
+    <section class="final" id="enroll" aria-labelledby="fnh">
+      <div class="wrap">
+        <h2 id="fnh">Secure your seat now</h2>
+        <p>20 live sessions &middot; 1 month &middot; $549 one-time. See the <a href="/legal/refund-policy">Refund Policy</a>.</p>
+        <div class="actions"><a class="btn btn-w" href="https://t.me/SchoolOfFreelancingTraining" rel="noopener noreferrer" target="_blank">Enroll Now<span class="vh"> (opens in a new tab)</span></a><a class="btn btn-o" href="https://wa.me/8801748973769" rel="noopener noreferrer" target="_blank">Ask a Mentor<span class="vh"> (opens in a new tab)</span></a><a class="btn btn-o" href="https://github.com/SchoolOfFreelancing/Linux-Freelancing-Training.git" rel="noopener noreferrer" target="_blank">Technical Docs<span class="vh"> (opens in a new tab)</span></a></div>
+      </div>
+    </section>
+  </main>
+  <div class="mbar" id="mbar">
+    <div><b>$549</b><small>20 live sessions</small></div>
+    <a class="btn btn-w" href="https://t.me/SchoolOfFreelancingTraining" rel="noopener noreferrer" target="_blank">Enroll Now<span class="vh"> (opens in a new tab)</span></a>
   </div>
 
-  <aside>
-    <div class="enroll">
-      <div class="card-rating">&#9679; Enrollment open</div>
-      <div class="price">$549<small>one-time</small></div>
-      <ul>
-        <li><span class="ico">&#10003;</span><span><b>20 live sessions</b></span></li>
-        <li><span class="ico">&#10003;</span><span><b>1 month</b>, 100% live</span></li>
-        <li><span class="ico">&#10003;</span><span>Hands-on <b>GOautodial</b> deployment</span></li>
-        <li><span class="ico">&#10003;</span><span><b>Portfolio</b>: GitHub repo and marketplace profiles</span></li>
-        <li><span class="ico">&#10003;</span><span><b>Marketplace launch</b> and first proposals</span></li>
-      </ul>
-      <a class="btn btn-primary" href="https://t.me/SchoolOfFreelancingTraining" rel="noopener noreferrer" target="_blank">Enroll Now</a>
-      <a class="btn btn-ghost" href="https://wa.me/8801748973769" rel="noopener noreferrer" target="_blank">Ask a Mentor</a>
-      <p class="note"><a href="/legal/refund-policy">Refund policy</a> &middot; Check requirements below first</p>
-    </div>
-  </aside>
-</main>
-
-<div class="mbar">
-  <div><b>$549</b><small>20 live sessions</small></div>
-  <a class="btn btn-primary" href="https://t.me/SchoolOfFreelancingTraining" rel="noopener noreferrer" target="_blank">Enroll Now</a>
-</div>
-
-  <footer>
+  <footer id="site-footer">
     <div class="wrap">
       <div class="fg">
         <div>
-          <a href="/" class="logo"><b><svg viewbox="0 0 24 24">
-          <path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"></path></svg></b>School Of Freelancing</a>
-          <p style="margin-top:16px">AI-driven Linux training for freelancers and elite professional support for businesses. Founded in <time datetime="2015-02-02">2015</time> by <strong><a href="https://www.linkedin.com/in/anythinglinux/" target="_blank" rel="author noopener noreferrer nofollow">Karim (Masum)</a></strong>, Government-Verified Freelancer (Bangladesh, ID: F126196700864).</p>
+          <a href="/" class="logo"><b><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"></path></svg></b>School Of Freelancing</a>
+          <p style="margin-top:16px">AI-driven Linux training for freelancers and elite professional support for businesses. Founded in <time datetime="2015-02-02">2015</time> by <strong><a href="https://www.linkedin.com/in/anythinglinux/" target="_blank" rel="author noopener noreferrer nofollow">Karim (Masum)<span class="vh"> (opens in a new tab)</span></a></strong>, Government-Verified Freelancer (Bangladesh, ID: F126196700864).</p>
           <div class="soc">
-            <a href="https://github.com/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer nofollow">GitHub</a> <a href="https://www.youtube.com/@SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer nofollow">YouTube</a> <a href="https://www.linkedin.com/company/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer nofollow">LinkedIn</a> <a href="https://www.facebook.com/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer nofollow">Facebook</a> <a href="https://wa.me/8801748973769" target="_blank" rel="noopener noreferrer nofollow">WhatsApp</a> <a href="https://t.me/SchoolOfFreelancingTraining" target="_blank" rel="me noopener noreferrer nofollow">Telegram</a> <a href="https://x.com/SchoolOfFreelan" target="_blank" rel="me noopener noreferrer nofollow">X</a> <a href="https://www.pinterest.com/schooloffreelancing/" target="_blank" rel="me noopener noreferrer nofollow">Pinterest</a> <a href="https://gitlab.com/AnythingLinux/school-of-freelancing" target="_blank" rel="me noopener noreferrer nofollow">GitLab</a> <a rel="me noopener noreferrer" href="https://mastodon.social/@schooloffreelancing" target="_blank">Mastodon</a>
+            <a href="https://github.com/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer nofollow">GitHub<span class="vh"> (opens in a new tab)</span></a> <a href="https://www.youtube.com/@SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer nofollow">YouTube<span class="vh"> (opens in a new tab)</span></a> <a href="https://www.linkedin.com/company/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer nofollow">LinkedIn<span class="vh"> (opens in a new tab)</span></a> <a href="https://www.facebook.com/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer nofollow">Facebook<span class="vh"> (opens in a new tab)</span></a> <a href="https://wa.me/8801748973769" target="_blank" rel="noopener noreferrer nofollow">WhatsApp<span class="vh"> (opens in a new tab)</span></a> <a href="https://t.me/SchoolOfFreelancingTraining" target="_blank" rel="me noopener noreferrer nofollow">Telegram<span class="vh"> (opens in a new tab)</span></a> <a href="https://x.com/SchoolOfFreelan" target="_blank" rel="me noopener noreferrer nofollow">X<span class="vh"> (opens in a new tab)</span></a> <a href="https://www.pinterest.com/schooloffreelancing/" target="_blank" rel="me noopener noreferrer nofollow">Pinterest<span class="vh"> (opens in a new tab)</span></a> <a href="https://gitlab.com/AnythingLinux/school-of-freelancing" target="_blank" rel="me noopener noreferrer nofollow">GitLab<span class="vh"> (opens in a new tab)</span></a> <a rel="me noopener noreferrer" href="https://mastodon.social/@schooloffreelancing" target="_blank">Mastodon<span class="vh"> (opens in a new tab)</span></a>
           </div>
         </div>
         <nav aria-label="Footer: Freelancing Training">
-          <h3>FREELANCING TRAINING</h3>
-          <ul>
-            <li>
-              <a href="/freelancing-training/hermes-agent-training">Hermes Agent Training</a>
-            </li>
-            <li>
-              <a href="/freelancing-training/fusionpbx-training">FusionPBX VoIP Training</a>
-            </li>
-            <li>
-              <a href="/freelancing-training/telnyx-sms-api-training">Telnyx SMS API Training</a>
-            </li>
-            <li>
-              <a href="/freelancing-training/openai-training">OpenAI Developer Training</a>
-            </li>
-            <li>
-              <a href="/freelancing-training/claude-training">Claude Developer Training</a>
-            </li>
-            <li>
-              <a href="/freelancing-training/twilio-sms-api-training">Twilio Developer Training</a>
-            </li>
-            <li>
-              <a href="/freelancing-training">View All Training</a>
-            </li>
+          <h3>Freelancing Training</h3>
+          <ul role="list">
+            <li><a href="/freelancing-training/hermes-agent-training">Hermes Agent Training</a></li>
+            <li><a href="/freelancing-training/fusionpbx-training">FusionPBX VoIP Training</a></li>
+            <li><a href="/freelancing-training/telnyx-sms-api-training">Telnyx SMS API Training</a></li>
+            <li><a href="/freelancing-training/openai-training">OpenAI Developer Training</a></li>
+            <li><a href="/freelancing-training/claude-training">Claude Developer Training</a></li>
+            <li><a href="/freelancing-training/twilio-sms-api-training">Twilio Developer Training</a></li>
+            <li><a href="/freelancing-training">View All Training</a></li>
           </ul>
         </nav>
         <nav aria-label="Footer: Project Support">
-          <h3>PROJECT SUPPORT</h3>
-          <ul>
-            <li>
-              <a href="/project-support/telnyx-voip-setup">Telnyx SIP Trunking</a>
-            </li>
-            <li>
-              <a href="/project-support/odysseus-ai-setup">Odysseus AI Support</a>
-            </li>
-            <li>
-              <a href="/project-support/linux-server-support">Linux Server Support</a>
-            </li>
-            <li>
-              <a href="/project-support/ubuntu-linux-support">Ubuntu Linux Support</a>
-            </li>
-            <li>
-              <a href="/project-support/voice-ai-agent-setup">Voice AI Agent Setup</a>
-            </li>
-            <li>
-              <a href="/project-support/goautodial-voip-setup">GOautodial VoIP Support</a>
-            </li>
-            <li>
-              <a href="/project-support">View All Support</a>
-            </li>
+          <h3>Project Support</h3>
+          <ul role="list">
+            <li><a href="/project-support/telnyx-voip-setup">Telnyx SIP Trunking</a></li>
+            <li><a href="/project-support/odysseus-ai-setup">Odysseus AI Support</a></li>
+            <li><a href="/project-support/linux-server-support">Linux Server Support</a></li>
+            <li><a href="/project-support/ubuntu-linux-support">Ubuntu Linux Support</a></li>
+            <li><a href="/project-support/voice-ai-agent-setup">Voice AI Agent Setup</a></li>
+            <li><a href="/project-support/goautodial-voip-setup">GOautodial VoIP Support</a></li>
+            <li><a href="/project-support">View All Support</a></li>
           </ul>
         </nav>
         <nav aria-label="Footer: Legal and Resources">
-          <h3>LEGAL & RESOURCES</h3>
-          <ul>
-            <li>
-              <a href="/resource-center/faqs">FAQs</a>
-            </li>
-            <li>
-              <a href="/locations">Locations</a>
-            </li>
-            <li>
-              <a href="/legal/refund-policy">Refund Policy</a>
-            </li>
-            <li>
-              <a href="/legal/privacy-policy">Privacy Policy</a>
-            </li>
-            <li>
-              <a href="/resource-center">Resource Center</a>
-            </li>
-            <li>
-              <a href="/legal/terms-and-conditions">Terms & Conditions</a>
-            </li>
-            <li>
-              <a href="/legal/credential-verification">Credential Verification</a>
-            </li>
+          <h3>Legal &amp; Resources</h3>
+          <ul role="list">
+            <li><a href="/resource-center/faqs">FAQs</a></li>
+            <li><a href="/locations">Locations</a></li>
+            <li><a href="/legal/refund-policy">Refund Policy</a></li>
+            <li><a href="/legal/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/resource-center">Resource Center</a></li>
+            <li><a href="/legal/terms-and-conditions">Terms &amp; Conditions</a></li>
+            <li><a href="/legal/credential-verification">Credential Verification</a></li>
           </ul>
         </nav>
       </div>
-      <p class="copy">© <time datetime="2026">2015-2026</time> by School Of Freelancing.</p>
+      <p class="copy">&copy; <time datetime="2026">2015-2026</time> by School Of Freelancing.</p>
     </div>
   </footer>
 
-<script src="/assets/js/ai-chat-widget.js?v=1.0.0" defer></script>
+  <script>
+  (function(){
+  var b=document.getElementById('burger'),l=document.getElementById('links');
+  function closeMenu(){l.classList.remove('open');b.setAttribute('aria-expanded','false')}
+  b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false')});
+  l.addEventListener('click',function(e){if(e.target.closest('a'))closeMenu()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&l.classList.contains('open')){closeMenu();b.focus()}});
+  })();
+  </script>
+  <script src="/assets/js/ai-chat-widget.js" defer></script>
 </body>
 </html>
