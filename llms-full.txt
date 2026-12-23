@@ -2,16 +2,16 @@
 
 Complete Markdown mirrors for all 86 indexable canonical pages. Each mirror is sourced from its corresponding canonical HTML page and its Markdown mirror.
 
-## Linux, AI Training & Tech Support | School Of Freelancing
+## Freelance training and tech support | School Of Freelancing
 
 - Canonical: https://schooloffreelancing.com/
 - Markdown mirror: https://schooloffreelancing.com/index.md
-- Description: Learn freelancing with Linux, cloud, VoIP, and AI through live, hands-on training on real servers, or hire expert technical support for your business worldwide.
+- Description: Learn freelance skills in Linux, cloud, and AI through live training on real servers, or hire expert technical support for your business worldwide.
 
 ---
-title: "Linux, AI Training & Tech Support | School Of Freelancing"
+title: "Freelance training and tech support | School Of Freelancing"
 author: "Karim (Masum), School Of Freelancing"
-description: "Learn freelancing with Linux, cloud, VoIP, and AI through live, hands-on training on real servers, or hire expert technical support for your business worldwide."
+description: "Learn freelance skills in Linux, cloud, and AI through live training on real servers, or hire expert technical support for your business worldwide."
 canonical_url: "https://schooloffreelancing.com/"
 ---
 
@@ -408,17 +408,17 @@ What details should I include when requesting fixed-price server or VoIP support
 
 Include your Linux distribution, target software stack (such as FusionPBX, Jasmin SMS, Docker, or AI agents), and desired deadline so we can confirm scope immediately.
 
-## Linux & AI Freelancing Courses | School Of Freelancing
+## Freelance skills training and courses | School Of Freelancing
 
 - Canonical: https://schooloffreelancing.com/freelancing-training
 - Markdown mirror: https://schooloffreelancing.com/freelancing-training/index.md
-- Description: Join Freelancing Training On-Demand at School Of Freelancing. Book live 1-on-1 hands-on sessions in Linux, AI, and VoIP scheduled on your request.
+- Description: Learn Linux, cloud, and AI through live, hands-on courses on real servers to build your freelance career and technical expertise.
 
 ---
-title: "Linux & AI Freelancing Courses | School Of Freelancing"
+title: "Freelance skills training and courses | School Of Freelancing"
 author: "School Of Freelancing"
 date: 2026-12-03
-description: "Join Freelancing Training On-Demand at School Of Freelancing. Book live 1-on-1 hands-on sessions in Linux, AI, and VoIP scheduled on your request."
+description: "Learn Linux, cloud, and AI through live, hands-on courses on real servers to build your freelance career and technical expertise."
 canonical_url: "https://schooloffreelancing.com/freelancing-training"
 ---
 
@@ -6440,13 +6440,13 @@ Message us to schedule a time that works for your time zone.
 
 - Canonical: https://schooloffreelancing.com/locations/en-at
 - Markdown mirror: https://schooloffreelancing.com/locations/en-at/index.md
-- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Austria and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Austria. Scheduled by agreement, billed in USD.
 
 ---
 title: "Austria — Freelance Training and IT Services"
 author: "School Of Freelancing"
 date: 2026-11-25
-description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Austria and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD."
+description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Austria. Scheduled by agreement, billed in USD."
 canonical_url: "https://schooloffreelancing.com/locations/en-at"
 ---
 
@@ -6512,13 +6512,13 @@ Book a free 10-minute consultation to scope your training or tech support.
 
 - Canonical: https://schooloffreelancing.com/locations/en-au
 - Markdown mirror: https://schooloffreelancing.com/locations/en-au/index.md
-- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Australia and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Australia. Scheduled by agreement, billed in USD.
 
 ---
 title: "AU Freelance Training and IT Services"
 author: "School Of Freelancing"
 date: 2026-11-25
-description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Australia and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD."
+description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Australia. Scheduled by agreement, billed in USD."
 canonical_url: "https://schooloffreelancing.com/locations/en-au"
 ---
 
@@ -6596,13 +6596,13 @@ Book a free 10-minute consultation to scope your training or tech support.
 
 - Canonical: https://schooloffreelancing.com/locations/en-bd
 - Markdown mirror: https://schooloffreelancing.com/locations/en-bd/index.md
-- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Bangladesh and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Bangladesh. Scheduled by agreement, billed in USD.
 
 ---
 title: "Freelance Training and IT Services | Bangladesh"
 author: "School Of Freelancing"
 date: 2026-11-25
-description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Bangladesh and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD."
+description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Bangladesh. Scheduled by agreement, billed in USD."
 canonical_url: "https://schooloffreelancing.com/locations/en-bd"
 ---
 
@@ -6666,13 +6666,13 @@ Book a free 10-minute consultation to scope your training or tech support.
 
 - Canonical: https://schooloffreelancing.com/locations/en-be
 - Markdown mirror: https://schooloffreelancing.com/locations/en-be/index.md
-- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Belgium and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Belgium. Scheduled by agreement, billed in USD.
 
 ---
 title: "Freelance Training and IT Services | Belgium"
 author: "School Of Freelancing"
 date: 2026-11-25
-description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Belgium and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD."
+description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Belgium. Scheduled by agreement, billed in USD."
 canonical_url: "https://schooloffreelancing.com/locations/en-be"
 ---
 
@@ -6740,13 +6740,13 @@ Book a free 10-minute consultation to scope your training or tech support.
 
 - Canonical: https://schooloffreelancing.com/locations/en-ca
 - Markdown mirror: https://schooloffreelancing.com/locations/en-ca/index.md
-- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Canada and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Canada. Scheduled by agreement, billed in USD.
 
 ---
 title: "Freelance Training and IT Services | Canada"
 author: "School Of Freelancing"
 date: 2026-11-25
-description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Canada and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD."
+description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Canada. Scheduled by agreement, billed in USD."
 canonical_url: "https://schooloffreelancing.com/locations/en-ca"
 ---
 
@@ -6810,13 +6810,13 @@ Book a free 10-minute consultation to scope your training or tech support.
 
 - Canonical: https://schooloffreelancing.com/locations/en-ch
 - Markdown mirror: https://schooloffreelancing.com/locations/en-ch/index.md
-- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Switzerland and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Switzerland. Scheduled by agreement, billed in USD.
 
 ---
 title: "Freelance Training and IT Services | Switzerland"
 author: "School Of Freelancing"
 date: 2026-11-25
-description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Switzerland and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD."
+description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Switzerland. Scheduled by agreement, billed in USD."
 canonical_url: "https://schooloffreelancing.com/locations/en-ch"
 ---
 
@@ -6880,13 +6880,13 @@ Book a free 10-minute consultation to scope your training or tech support.
 
 - Canonical: https://schooloffreelancing.com/locations/en-de
 - Markdown mirror: https://schooloffreelancing.com/locations/en-de/index.md
-- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Germany and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Germany. Scheduled by agreement, billed in USD.
 
 ---
 title: "Germany Freelance Training and IT Services"
 author: "School Of Freelancing"
 date: 2026-11-25
-description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Germany and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD."
+description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Germany. Scheduled by agreement, billed in USD."
 canonical_url: "https://schooloffreelancing.com/locations/en-de"
 ---
 
@@ -6952,13 +6952,13 @@ Book a free 10-minute consultation to scope your training or tech support.
 
 - Canonical: https://schooloffreelancing.com/locations/en-dk
 - Markdown mirror: https://schooloffreelancing.com/locations/en-dk/index.md
-- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Denmark and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Denmark. Scheduled by agreement, billed in USD.
 
 ---
 title: "Denmark Freelance Training and IT Services"
 author: "School Of Freelancing"
 date: 2026-11-25
-description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Denmark and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD."
+description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Denmark. Scheduled by agreement, billed in USD."
 canonical_url: "https://schooloffreelancing.com/locations/en-dk"
 ---
 
@@ -7028,13 +7028,13 @@ Book a free 10-minute consultation to scope your training or tech support.
 
 - Canonical: https://schooloffreelancing.com/locations/en-fi
 - Markdown mirror: https://schooloffreelancing.com/locations/en-fi/index.md
-- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Finland and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Finland. Scheduled by agreement, billed in USD.
 
 ---
 title: "Finland Freelance Training and IT Services"
 author: "School Of Freelancing"
 date: 2026-11-25
-description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Finland and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD."
+description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Finland. Scheduled by agreement, billed in USD."
 canonical_url: "https://schooloffreelancing.com/locations/en-fi"
 ---
 
@@ -7100,13 +7100,13 @@ Book a free 10-minute consultation to scope your training or tech support.
 
 - Canonical: https://schooloffreelancing.com/locations/en-gb
 - Markdown mirror: https://schooloffreelancing.com/locations/en-gb/index.md
-- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in United Kingdom and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI support for United Kingdom. Scheduled by agreement, billed in USD.
 
 ---
 title: "United Kingdom Freelance Training and IT Services"
 author: "School Of Freelancing"
 date: 2026-11-25
-description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in United Kingdom and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD."
+description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI support for United Kingdom. Scheduled by agreement, billed in USD."
 canonical_url: "https://schooloffreelancing.com/locations/en-gb"
 ---
 
@@ -7172,13 +7172,13 @@ Book a free 10-minute consultation to scope your training or tech support.
 
 - Canonical: https://schooloffreelancing.com/locations/en-ie
 - Markdown mirror: https://schooloffreelancing.com/locations/en-ie/index.md
-- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Ireland and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Ireland. Scheduled by agreement, billed in USD.
 
 ---
 title: "Ireland Freelance Training and IT Services"
 author: "School Of Freelancing"
 date: 2026-11-25
-description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Ireland and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD."
+description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Ireland. Scheduled by agreement, billed in USD."
 canonical_url: "https://schooloffreelancing.com/locations/en-ie"
 ---
 
@@ -7244,13 +7244,13 @@ Book a free 10-minute consultation to scope your training or tech support.
 
 - Canonical: https://schooloffreelancing.com/locations/en-il
 - Markdown mirror: https://schooloffreelancing.com/locations/en-il/index.md
-- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Israel and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Israel. Scheduled by agreement, billed in USD.
 
 ---
 title: "Israel Freelance Training and IT Services"
 author: "School Of Freelancing"
 date: 2026-11-25
-description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Israel and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD."
+description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Israel. Scheduled by agreement, billed in USD."
 canonical_url: "https://schooloffreelancing.com/locations/en-il"
 ---
 
@@ -7316,13 +7316,13 @@ Book a free 10-minute consultation to scope your training or tech support.
 
 - Canonical: https://schooloffreelancing.com/locations/en-is
 - Markdown mirror: https://schooloffreelancing.com/locations/en-is/index.md
-- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Iceland and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Iceland. Scheduled by agreement, billed in USD.
 
 ---
 title: "Iceland Freelance Training and IT Services"
 author: "School Of Freelancing"
 date: 2026-11-25
-description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Iceland and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD."
+description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Iceland. Scheduled by agreement, billed in USD."
 canonical_url: "https://schooloffreelancing.com/locations/en-is"
 ---
 
@@ -7388,13 +7388,13 @@ Book a free 10-minute consultation to scope your training or tech support.
 
 - Canonical: https://schooloffreelancing.com/locations/en-li
 - Markdown mirror: https://schooloffreelancing.com/locations/en-li/index.md
-- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Liechtenstein and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Liechtenstein. Scheduled by agreement, billed in USD.
 
 ---
 title: "Liechtenstein Freelance Training and IT Services"
 author: "School Of Freelancing"
 date: 2026-11-25
-description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Liechtenstein and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD."
+description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Liechtenstein. Scheduled by agreement, billed in USD."
 canonical_url: "https://schooloffreelancing.com/locations/en-li"
 ---
 
@@ -7460,13 +7460,13 @@ Book a free 10-minute consultation to scope your training or tech support.
 
 - Canonical: https://schooloffreelancing.com/locations/en-lu
 - Markdown mirror: https://schooloffreelancing.com/locations/en-lu/index.md
-- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Luxembourg and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Luxembourg. Scheduled by agreement, billed in USD.
 
 ---
 title: "Luxembourg Freelance Training and IT Services"
 author: "School Of Freelancing"
 date: 2026-11-25
-description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Luxembourg and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD."
+description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Luxembourg. Scheduled by agreement, billed in USD."
 canonical_url: "https://schooloffreelancing.com/locations/en-lu"
 ---
 
@@ -7532,13 +7532,13 @@ Book a free 10-minute consultation to scope your training or tech support.
 
 - Canonical: https://schooloffreelancing.com/locations/en-nl
 - Markdown mirror: https://schooloffreelancing.com/locations/en-nl/index.md
-- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Netherlands and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Netherlands. Scheduled by agreement, billed in USD.
 
 ---
 title: "Netherlands Freelance Training and IT Services"
 author: "School Of Freelancing"
 date: 2026-11-25
-description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Netherlands and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD."
+description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Netherlands. Scheduled by agreement, billed in USD."
 canonical_url: "https://schooloffreelancing.com/locations/en-nl"
 ---
 
@@ -7604,13 +7604,13 @@ Book a free 10-minute consultation to scope your training or tech support.
 
 - Canonical: https://schooloffreelancing.com/locations/en-no
 - Markdown mirror: https://schooloffreelancing.com/locations/en-no/index.md
-- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Norway and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Norway. Scheduled by agreement, billed in USD.
 
 ---
 title: "Norway Freelance Training and IT Services"
 author: "School Of Freelancing"
 date: 2026-11-25
-description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Norway and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD."
+description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Norway. Scheduled by agreement, billed in USD."
 canonical_url: "https://schooloffreelancing.com/locations/en-no"
 ---
 
@@ -7676,13 +7676,13 @@ Book a free 10-minute consultation to scope your training or tech support.
 
 - Canonical: https://schooloffreelancing.com/locations/en-se
 - Markdown mirror: https://schooloffreelancing.com/locations/en-se/index.md
-- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Sweden and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+- Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Sweden. Scheduled by agreement, billed in USD.
 
 ---
 title: "Sweden Freelance Training and IT Services"
 author: "School Of Freelancing"
 date: 2026-11-25
-description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Sweden and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD."
+description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Sweden. Scheduled by agreement, billed in USD."
 canonical_url: "https://schooloffreelancing.com/locations/en-se"
 ---
 
@@ -7888,17 +7888,17 @@ Book a free 10-minute consultation to scope your training or tech support.
 
 [WhatsApp(opens in a new tab)](https://wa.me/8801748973769)
 
-## Linux and Cloud Project Support | School Of Freelancing
+## Get Project Support | School Of Freelancing
 
 - Canonical: https://schooloffreelancing.com/project-support
 - Markdown mirror: https://schooloffreelancing.com/project-support/index.md
-- Description: Need reliable server or AI setup? Get flat-rate remote support for Linux, Docker, OpenAI, Telnyx, plus FusionPBX from School Of Freelancing experts.
+- Description: Get flat-rate remote support for Linux, Docker, OpenAI, Telnyx, and FusionPBX from School Of Freelancing experts.
 
 ---
-title: "Linux and Cloud Project Support | School Of Freelancing"
+title: "Get Project Support | School Of Freelancing"
 author: "School Of Freelancing"
 date: 2026-12-03
-description: "Need reliable server or AI setup? Get flat-rate remote support for Linux, Docker, OpenAI, Telnyx, plus FusionPBX from School Of Freelancing experts."
+description: "Get flat-rate remote support for Linux, Docker, OpenAI, Telnyx, and FusionPBX from School Of Freelancing experts."
 canonical_url: "https://schooloffreelancing.com/project-support"
 ---
 

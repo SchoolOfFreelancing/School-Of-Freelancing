@@ -93,19 +93,13 @@ Disallow: /
 
 Sitemap: https://schooloffreelancing.com/sitemap.xml
 
-# AI discovery documents
-# AI discovery: https://schooloffreelancing.com/ai.txt
-# LLM index: https://schooloffreelancing.com/llms.txt
-# Compact index: https://schooloffreelancing.com/llms-small.txt
-# Full corpus: https://schooloffreelancing.com/llms-full.txt
-# Markdown page map: https://schooloffreelancing.com/sitemap.md
-# Markdown homepage: https://schooloffreelancing.com/index.md
-
 # AI and LLM discovery documents
+# ai.txt:            https://schooloffreelancing.com/ai.txt
 # llms.txt:          https://schooloffreelancing.com/llms.txt
 # llms-small.txt:    https://schooloffreelancing.com/llms-small.txt
 # llms-full.txt:     https://schooloffreelancing.com/llms-full.txt
-# ai.txt:            https://schooloffreelancing.com/ai.txt
+# Markdown page map: https://schooloffreelancing.com/sitemap.md
+# Markdown homepage: https://schooloffreelancing.com/index.md
 # Agent Card:        https://schooloffreelancing.com/.well-known/agent-card.json
 # ARD Manifest:      https://schooloffreelancing.com/.well-known/ard.json
 # MCP Server:        https://schooloffreelancing.com/.well-known/mcp.json

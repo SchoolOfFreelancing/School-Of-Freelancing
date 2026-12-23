@@ -1,8 +1,8 @@
 ---
-title: "Linux and Cloud Project Support | School Of Freelancing"
+title: "Get Project Support | School Of Freelancing"
 author: "School Of Freelancing"
 date: 2026-12-03
-description: "Need reliable server or AI setup? Get flat-rate remote support for Linux, Docker, OpenAI, Telnyx, plus FusionPBX from School Of Freelancing experts."
+description: "Get flat-rate remote support for Linux, Docker, OpenAI, Telnyx, and FusionPBX from School Of Freelancing experts."
 canonical_url: "https://schooloffreelancing.com/project-support"
 ---
 

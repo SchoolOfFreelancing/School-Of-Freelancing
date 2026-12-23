@@ -1,7 +1,7 @@
 ---
-title: "Linux, AI Training & Tech Support | School Of Freelancing"
+title: "Freelance training and tech support | School Of Freelancing"
 author: "Karim (Masum), School Of Freelancing"
-description: "Learn freelancing with Linux, cloud, VoIP, and AI through live, hands-on training on real servers, or hire expert technical support for your business worldwide."
+description: "Learn freelance skills in Linux, cloud, and AI through live training on real servers, or hire expert technical support for your business worldwide."
 canonical_url: "https://schooloffreelancing.com/"
 ---
 

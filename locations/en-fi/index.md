@@ -2,7 +2,7 @@
 title: "Finland Freelance Training and IT Services"
 author: "School Of Freelancing"
 date: 2026-11-25
-description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Finland and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD."
+description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Finland. Scheduled by agreement, billed in USD."
 canonical_url: "https://schooloffreelancing.com/locations/en-fi"
 ---
 

@@ -1,7 +1,7 @@
-# AI Discovery — Linux and Cloud Project Support | School Of Freelancing
+# AI Discovery — Get Project Support | School Of Freelancing
 Canonical-URL: https://schooloffreelancing.com/project-support
 Markdown-Version: https://schooloffreelancing.com/project-support/index.md
-Description: Need reliable server or AI setup? Get flat-rate remote support for Linux, Docker, OpenAI, Telnyx, plus FusionPBX from School Of Freelancing experts.
+Description: Get flat-rate remote support for Linux, Docker, OpenAI, Telnyx, and FusionPBX from School Of Freelancing experts.
 Indexability: indexable
 
 Child-Pages:

@@ -1,5 +1,62 @@
-<?xml version='1.0' encoding='utf-8'?>
-
-
-
-<rss version="2.0"><channel><title>School Of Freelancing</title><link>https://schooloffreelancing.com/</link><description>Linux and AI freelancing training and professional technical support.</description><language>en-us</language><lastBuildDate>Mon, 10 Nov 2026 00:00:00 +0000</lastBuildDate><generator>School Of Freelancing RSS Feed</generator><ttl>60</ttl><atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://schooloffreelancing.com/rss.xml" rel="self" type="application/rss+xml" /><item><title>School Of Freelancing — Linux, AI Freelancing Training &amp; Support</title><link>https://schooloffreelancing.com/</link><description>AI-driven Linux training for freelancers and professional technical support for businesses.</description><guid isPermaLink="true">https://schooloffreelancing.com/</guid><pubDate>Mon, 10 Nov 2026 00:00:00 +0000</pubDate></item><item><title>Telnyx SMS API Freelancing Training</title><link>https://schooloffreelancing.com/freelancing-training/telnyx-sms-api-training</link><description>Live instructor-led Telnyx SMS API freelancing training with hands-on sessions and credential verification support.</description><guid isPermaLink="true">https://schooloffreelancing.com/freelancing-training/telnyx-sms-api-training</guid><pubDate>Mon, 10 Nov 2026 00:00:00 +0000</pubDate></item><item><title>DigitalOcean Tech Support</title><link>https://schooloffreelancing.com/project-support/digitalocean-cloud-support</link><description>DigitalOcean technical support for Linux servers, AI, Kubernetes, VPS, networking, and production automation.</description><guid isPermaLink="true">https://schooloffreelancing.com/project-support/digitalocean-cloud-support</guid><pubDate>Mon, 10 Nov 2026 00:00:00 +0000</pubDate></item><item><title>Hummingbot Setup Support</title><link>https://schooloffreelancing.com/project-support/hummingbot-installation-support</link><description>Expert Hummingbot installation, dependency, API, configuration, MCP, client gateway, Telegram bot, and troubleshooting support.</description><guid isPermaLink="true">https://schooloffreelancing.com/project-support/hummingbot-installation-support</guid><pubDate>Mon, 10 Nov 2026 00:00:00 +0000</pubDate></item><item><title>Voice AI Agent Setup Support</title><link>https://schooloffreelancing.com/project-support/voice-ai-agent-setup</link><description>Voice AI agent setup support covering STT, LLM, TTS, telephony, SIP, APIs, webhooks, campaigns, and CRM integration.</description><guid isPermaLink="true">https://schooloffreelancing.com/project-support/voice-ai-agent-setup</guid><pubDate>Mon, 10 Nov 2026 00:00:00 +0000</pubDate></item><item><title>Student Reviews</title><link>https://schooloffreelancing.com/resource-center/testimonials</link><description>Verified student reviews and testimonials for School Of Freelancing.</description><guid isPermaLink="true">https://schooloffreelancing.com/resource-center/testimonials</guid><pubDate>Mon, 10 Nov 2026 00:00:00 +0000</pubDate></item><item><title>Frequently Asked Questions</title><link>https://schooloffreelancing.com/resource-center/faqs</link><description>Frequently asked questions about School Of Freelancing training, technologies, and support.</description><guid isPermaLink="true">https://schooloffreelancing.com/resource-center/faqs</guid><pubDate>Mon, 10 Nov 2026 00:00:00 +0000</pubDate></item></channel></rss>
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>School Of Freelancing</title>
+    <link>https://schooloffreelancing.com/</link>
+    <description>Linux and AI freelancing training and professional technical support.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 23 Dec 2026 19:26:24 +0000</lastBuildDate>
+    <generator>School Of Freelancing RSS Feed</generator>
+    <ttl>60</ttl>
+    <atom:link href="https://schooloffreelancing.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Freelance training and tech support | School Of Freelancing</title>
+      <link>https://schooloffreelancing.com/</link>
+      <description>Learn freelance skills in Linux, cloud, and AI through live training on real servers, or hire expert technical support for your business worldwide.</description>
+      <guid isPermaLink="true">https://schooloffreelancing.com/</guid>
+      <pubDate>Mon, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Telnyx SMS API Training</title>
+      <link>https://schooloffreelancing.com/freelancing-training/telnyx-sms-api-training</link>
+      <description>Learn to build enterprise bulk SMS systems and A2P 10DLC workflows with the Telnyx SMS API to attract high-value global freelance clients.</description>
+      <guid isPermaLink="true">https://schooloffreelancing.com/freelancing-training/telnyx-sms-api-training</guid>
+      <pubDate>Mon, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>DigitalOcean Cloud Support | School Of Freelancing</title>
+      <link>https://schooloffreelancing.com/project-support/digitalocean-cloud-support</link>
+      <description>Hire DigitalOcean cloud experts for Linux setup, security hardening, app deployment, troubleshooting, and optimization ($499 flat rate).</description>
+      <guid isPermaLink="true">https://schooloffreelancing.com/project-support/digitalocean-cloud-support</guid>
+      <pubDate>Mon, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hummingbot — Installation | Hire Support</title>
+      <link>https://schooloffreelancing.com/project-support/hummingbot-installation-support</link>
+      <description>Hire Hummingbot Installation Support for Linux server configuration, API exchange integrations, strategy deployment, troubleshooting, and optimization.</description>
+      <guid isPermaLink="true">https://schooloffreelancing.com/project-support/hummingbot-installation-support</guid>
+      <pubDate>Mon, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Voice AI Agent — Setup | Hire Support</title>
+      <link>https://schooloffreelancing.com/project-support/voice-ai-agent-setup</link>
+      <description>Hire Voice AI Agent experts for Vapi, STT, LLM, TTS, SIP telephony, custom function calling, and production call center deployment ($569 flat rate).</description>
+      <guid isPermaLink="true">https://schooloffreelancing.com/project-support/voice-ai-agent-setup</guid>
+      <pubDate>Mon, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Student &amp; Client Reviews | School Of Freelancing</title>
+      <link>https://schooloffreelancing.com/resource-center/testimonials</link>
+      <description>Read verified 5.0-star Google reviews, success stories from Linux, AI &amp; VoIP students and global clients of School Of Freelancing (36 verified reviews).</description>
+      <guid isPermaLink="true">https://schooloffreelancing.com/resource-center/testimonials</guid>
+      <pubDate>Mon, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Frequently Asked Questions | School Of Freelancing</title>
+      <link>https://schooloffreelancing.com/resource-center/faqs</link>
+      <description>Answers to common questions about School of Freelancing's training programs and Linux/IT support services: pricing, payment, and remote support.</description>
+      <guid isPermaLink="true">https://schooloffreelancing.com/resource-center/faqs</guid>
+      <pubDate>Mon, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

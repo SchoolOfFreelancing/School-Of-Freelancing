@@ -1,9 +1,9 @@
 # ai.txt for schooloffreelancing.com
-# Last-Updated: 2026-12-20
+# Last-Updated: 2026-12-23
 
 # Permissions
 User-Agent: *
-Allow: *
+Allow: /
 
 # Content policy (matches Cloudflare Content-Signal and robots.txt)
 Content-Signal: search=yes, ai-input=yes, ai-train=yes

@@ -2,7 +2,7 @@
 title: "Freelance Training and IT Services | Switzerland"
 author: "School Of Freelancing"
 date: 2026-11-25
-description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Switzerland and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD."
+description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Switzerland. Scheduled by agreement, billed in USD."
 canonical_url: "https://schooloffreelancing.com/locations/en-ch"
 ---
 

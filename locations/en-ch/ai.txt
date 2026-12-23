@@ -1,7 +1,7 @@
 # AI Discovery — Freelance Training and IT Services | Switzerland
 Canonical-URL: https://schooloffreelancing.com/locations/en-ch
 Markdown-Version: https://schooloffreelancing.com/locations/en-ch/index.md
-Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in Switzerland and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Switzerland. Scheduled by agreement, billed in USD.
 Indexability: indexable
 
 Organization: https://schooloffreelancing.com/#organization

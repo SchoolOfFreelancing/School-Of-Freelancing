@@ -1,7 +1,7 @@
 # AI Discovery — Privacy Policy — School Of Freelancing
 Canonical-URL: https://schooloffreelancing.com/legal/privacy-policy
 Markdown-Version: https://schooloffreelancing.com/legal/privacy-policy/index.md
-Description: Privacy Policy for School Of Freelancing — how we collect, use,, protect your data across our training and tech support services.
+Description: Privacy Policy for School Of Freelancing — how we collect, use, and protect your data across our training and tech support services.
 Indexability: indexable
 
 Organization: https://schooloffreelancing.com/#organization
