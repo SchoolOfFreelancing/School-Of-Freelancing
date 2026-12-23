@@ -1,6 +1,6 @@
 # School Of Freelancing Content Map
 
-**Inventory scope:** 86 indexable canonical URLs listed in sitemap.xml, synchronized on 2026-12-23.
+**Inventory scope:** 87 indexable canonical URLs listed in sitemap.xml, synchronized on 2026-12-24.
 
 Each entry links to the canonical HTML page and its Markdown mirror. Titles and descriptions come from current canonical HTML metadata.
 
@@ -110,3 +110,7 @@ Each entry links to the canonical HTML page and its Markdown mirror. Titles and 
 - **[Refund Policy — School Of Freelancing](https://schooloffreelancing.com/legal/refund-policy)** · [Markdown mirror](/legal/refund-policy/index.md) — Refund Policy for School Of Freelancing — when refunds are available for our Linux freelancing training and tech support services.
 - **[Terms and Conditions — School Of Freelancing](https://schooloffreelancing.com/legal/terms-and-conditions)** · [Markdown mirror](/legal/terms-and-conditions/index.md) — Official Terms, Conditions for School Of Freelancing covering live Linux & AI freelancing training programs and 24/7 professional tech support.
 - **[Training Rules — School Of Freelancing](https://schooloffreelancing.com/legal/training-rules)** · [Markdown mirror](/legal/training-rules/index.md) — Training Rules (Ground Rules) for School Of Freelancing — enrollment, attendance, communication, and conduct requirements for our Linux freelancing training.
+
+## AI chat
+
+- **[AI Chat | School Of Freelancing](https://schooloffreelancing.com/ai-chat)** · [Markdown mirror](/ai-chat/index.md) — Interactive AI chat from School Of Freelancing.
