@@ -715,8 +715,15 @@
   #main .pause:hover{color:#fff!important}
 
   
+  /* list introductions */
+  .program .info>p.intro,.svc .info>p.intro{margin-bottom:8px}
+
+  /* training allocation on one line */
+  .program .alloc{white-space:nowrap}
+  @media (max-width:400px){.program .alloc{font-size:min(.92rem,3.7vw)}}
+
   /* larger program and support logos */
-  .program{grid-template-columns:150px 1fr 270px}
+  .program{grid-template-columns:150px 1fr 330px}
   .program .pic{width:150px;height:150px}
   .pic img,.pic svg{width:92%;height:92%}
   .svc .pic{width:130px;height:130px}
@@ -765,6 +772,7 @@
     <div class="stack" role="group" aria-label="Technologies we teach and support">
       <div class="wrap stack-in">
       <div class="marquee">
+      <p class="vh">We teach and support the following technologies:</p>
       <div class="track" id="track">
         <ul>
           <li>Linux</li><li>Ubuntu Server</li><li>Docker</li><li>DigitalOcean</li><li>Telnyx SMS API</li><li>FusionPBX</li><li>GOautodial</li><li>Hermes Agent</li><li>Voice AI</li><li>Hummingbot</li><li>Kubernetes</li><li>SIP Trunking</li>
@@ -803,7 +811,8 @@
           <div class="pic"><img src="/assets/images/linux.webp" alt="Linux Freelancing Training" width="120" height="120" fetchpriority="high" decoding="async"></div>
           <div class="info">
             <h3><a href="/freelancing-training/linux-freelancing-training">Linux Freelancing Training</a></h3>
-            <p>Build a global Linux SysAdmin freelance career in 6 months of 100% live training. Learn Ubuntu &amp; open-source apps, build portfolio projects &amp; win high-value clients.</p>
+            <p>Start a Linux SysAdmin freelance career with 6 months of live training. Learn Ubuntu, open-source apps, build portfolio projects &amp; attract global clients.</p>
+            <p class="intro">This program includes the following features:</p>
             <ul class="feat">
               <li>90 Hands-on Training Sessions</li>
               <li>No Pre-Recorded Training Videos</li>
@@ -821,6 +830,7 @@
           <div class="info">
             <h3><a href="/freelancing-training/hermes-agent-training">Hermes Agent Training</a></h3>
             <p>Start an in-demand freelance career as a Hermes AI Agent Engineer with live training, build portfolio projects, and attract premium global clients.</p>
+            <p class="intro">This program includes the following features:</p>
             <ul class="feat">
               <li>20 Hands-on Training Sessions</li>
               <li>No Pre-Recorded Training Videos</li>
@@ -838,6 +848,7 @@
           <div class="info">
             <h3><a href="/freelancing-training/telnyx-sms-api-training">Telnyx SMS API Training</a></h3>
             <p>Learn to develop a bulk SMS system with Telnyx SMS API through live training, build portfolio projects, and attract premium global clients.</p>
+            <p class="intro">This program includes the following features:</p>
             <ul class="feat">
               <li>30 Hands-on Training Sessions</li>
               <li>No Pre-Recorded Training Videos</li>
@@ -862,20 +873,20 @@
         </div>
         <div class="why">
           <div>
-            <h3>100% Live</h3>
-            <p>No pre-recorded videos. Real instructors, real-time answers.</p>
+            <h3>Join Live Classes</h3>
+            <p>Get live 1-to-1 guidance, never pre-recorded videos.</p>
           </div>
           <div>
-            <h3>Real Servers</h3>
-            <p>Hands-on sessions on live infrastructure, not slides.</p>
+            <h3>Deploy Production Apps</h3>
+            <p>Build and launch apps on Linux servers and custom domains.</p>
           </div>
           <div>
-            <h3>Freelancer-Led</h3>
-            <p>Taught by a working, government-verified freelancer.</p>
+            <h3>Build Project Portfolios</h3>
+            <p>Showcase your work with project screenshots and videos.</p>
           </div>
           <div>
-            <h3>Credential Support</h3>
-            <p>Help verifying your skills to win client trust.</p>
+            <h3>Win Global Clients</h3>
+            <p>Promote your skills and attract high-value global clients.</p>
           </div>
         </div>
       </div>
@@ -920,12 +931,13 @@
             <div class="info">
               <h3><a href="/project-support/digitalocean-cloud-support">DigitalOcean Cloud Support</a></h3>
               <p>DigitalOcean cloud support for Linux servers, AI workloads, Kubernetes, VPS networking, and production automation.</p>
-              <ul class="feat">
+              <p class="intro">DigitalOcean support includes the following services:</p>
+            <ul class="feat">
                 <li>24/7 Emergency Response</li>
                 <li>Full Server Maintenance</li>
                 <li>Cost &amp; Resource Optimization</li>
                 <li>Automated Backup &amp; Monitoring</li>
-                <li>Production Ready App Deployment</li>
+                <li>Production-Ready App Deployment</li>
               </ul>
             </div>
             <div class="buy">
@@ -938,11 +950,12 @@
             <div class="info">
               <h3><a href="/project-support/hummingbot-installation-support">Hummingbot Setup Support</a></h3>
               <p>Can't get Hummingbot running? Get expert help fixing installation, dependency, API, and configuration bugs.</p>
-              <ul class="feat">
+              <p class="intro">Hummingbot support includes the following services:</p>
+            <ul class="feat">
                 <li>24/7 Emergency Response</li>
-                <li>Setup Hummingbot on Tailscale</li>
-                <li>Setup MCP, Gateway &amp; Telegram Bot</li>
-                <li>API Integration, Strategy &amp; Bug Fixing</li>
+                <li>Hummingbot Setup on Tailscale</li>
+                <li>MCP, Gateway &amp; Telegram Bot Setup</li>
+                <li>API Integration, Strategy &amp; Bug Fixes</li>
                 <li>Post-installation Hummingbot Support</li>
               </ul>
             </div>
@@ -970,11 +983,12 @@
             <div class="info">
               <h3><a href="/project-support/voice-ai-agent-setup">Voice AI Agent Setup Support</a></h3>
               <p>Total control over your voice agents. Build, deploy, and improve voice agents as fast as you ship.</p>
-              <ul class="feat">
+              <p class="intro">Voice AI agent support includes the following services:</p>
+            <ul class="feat">
                 <li>Custom STT, LLM &amp; TTS Integration</li>
                 <li>Real-Time Latency &amp; Audio Optimization</li>
                 <li>Multi-Language &amp; Dialect Support Setup</li>
-                <li>Advanced Function Calling Configurations</li>
+                <li>Advanced Function Calling Configuration</li>
                 <li>Detailed Analytics &amp; Call Analytics Setup</li>
               </ul>
             </div>
@@ -1018,7 +1032,7 @@
             <li><a href="/freelancing-training/openai-training">OpenAI Developer Training</a></li>
             <li><a href="/freelancing-training/claude-training">Claude Developer Training</a></li>
             <li><a href="/freelancing-training/twilio-sms-api-training">Twilio Developer Training</a></li>
-            <li><a href="/freelancing-training">View All Training</a></li>
+            <li><a href="/freelancing-training">All Training Programs</a></li>
           </ul>
         </nav>
         <nav aria-label="Footer: Project Support">
@@ -1030,7 +1044,7 @@
             <li><a href="/project-support/ubuntu-linux-support">Ubuntu Linux Support</a></li>
             <li><a href="/project-support/voice-ai-agent-setup">Voice AI Agent Setup</a></li>
             <li><a href="/project-support/goautodial-voip-setup">GOautodial VoIP Support</a></li>
-            <li><a href="/project-support">View All Support</a></li>
+            <li><a href="/project-support">All Support Services</a></li>
           </ul>
         </nav>
         <nav aria-label="Footer: Legal and Resources">
@@ -1114,4 +1128,3 @@
   </script>
 </body>
 </html>
-
