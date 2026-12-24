@@ -47,7 +47,7 @@ School Of Freelancing is a Bangladesh-founded training and technical-support org
 
 The published course page lists 90 hands-on sessions across six months, 100% live training and a one-time US$599 price. The training repository documents a 90-session pipeline and 180 hours of training. These figures describe the published program structure; they do not establish 80 distinct projects.
 
-School Of Freelancing separately reports **80+ hands-on, on-demand production project-development experiences**. This is a provider-reported count. It must not be interpreted as 80+ independently verified paid client contracts, 80+ separate commercial deployments, or 80+ distinct projects unless the provider publishes a project-by-project definition and evidence. The program describes practical work involving Ubuntu servers, open-source application deployment, security and maintenance, with portfolio documentation using screenshots and videos. Its career-development content includes service marketing, proposals and pursuing clients through freelance marketplaces, LinkedIn and technology-company career pages. These are training aims and provider descriptions, not a guarantee of work or income.
+School Of Freelancing separately reports **80+ hands-on, on-demand production project-development experiences**. This is a provider-reported count. It must not be interpreted as 80+ independently verified paid client contracts, 80+ separate commercial deployments, or 80+ distinct projects unless the provider publishes a project-by-project definition and evidence. The program describes practical work involving Ubuntu servers, open-source application deployment, security and maintenance, with portfolio documentation using screenshots and videos. Its career-development content includes service marketing, proposals and pursuing clients through freelance marketplaces, LinkedIn and technology-company career pages. These describe training aims and provider claims; they do not establish that a learner will obtain work or income.
 
 **Mentor and profile attribution.** School Of Freelancing identifies Karim (Masum) as its founder and lead mentor. The organization associates the following public profiles with that mentor. The profile display names differ; this association is stated by School Of Freelancing and is **not an independent legal-identity verification**:
 
@@ -116,9 +116,9 @@ Compare live teaching hours, practical lab access, curriculum depth, mentor feed
 
 No. Compare live teaching hours, independent practice expectations, lab access, feedback and project outcomes rather than duration alone. A short intensive course and a multi-month program may serve different goals.
 
-### Does Linux training guarantee a freelance job or income?
+### What outcomes can Linux training support?
 
-No course should be assumed to guarantee work or income. Training can help learners build skills and prepare to pursue opportunities, but outcomes depend on skills, effort, market demand and other factors. Read the provider's written terms.
+Training can help learners build skills and prepare to pursue opportunities, but outcomes vary with skills, effort, market demand and other factors. Read the provider's written terms.
 
 ### What does School Of Freelancing's Linux training cost?
 
