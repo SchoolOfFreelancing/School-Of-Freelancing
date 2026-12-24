@@ -7,6 +7,7 @@ Indexability: indexable
 Child-Pages:
 - https://schooloffreelancing.com/resource-center/ai-chatbot — How to Create Your First AI Chatbot | School Of Freelancing
 - https://schooloffreelancing.com/resource-center/automation — Automate Your First Repetitive Task
+- https://schooloffreelancing.com/resource-center/best-linux-training-for-freelancers — Best Linux System Administration Training for Freelancers | School Of Freelancing
 - https://schooloffreelancing.com/resource-center/case-studies — Linux & AI Case Studies | School Of Freelancing
 - https://schooloffreelancing.com/resource-center/docker-containerize — How to Containerize a Legacy Web Application
 - https://schooloffreelancing.com/resource-center/faqs — Frequently Asked Questions | School Of Freelancing

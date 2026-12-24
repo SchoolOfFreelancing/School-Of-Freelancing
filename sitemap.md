@@ -1,6 +1,6 @@
 # School Of Freelancing Content Map
 
-**Inventory scope:** 87 indexable canonical URLs listed in sitemap.xml, synchronized on 2026-12-24.
+**Inventory scope:** 88 indexable canonical URLs listed in sitemap.xml, synchronized on 2026-12-24.
 
 Each entry links to the canonical HTML page and its Markdown mirror. Titles and descriptions come from current canonical HTML metadata.
 
@@ -95,6 +95,7 @@ Each entry links to the canonical HTML page and its Markdown mirror. Titles and 
 - **[Resource Center | School Of Freelancing](https://schooloffreelancing.com/resource-center)** · [Markdown mirror](/resource-center/index.md) — The School Of Freelancing Resource Center: FAQs, testimonials, case studies, and free how-to guides on Linux, Docker, VoIP, and AI.
 - **[How to Create Your First AI Chatbot | School Of Freelancing](https://schooloffreelancing.com/resource-center/ai-chatbot)** · [Markdown mirror](/resource-center/ai-chatbot/index.md) — Step-by-step guide to building an AI chatbot using Claude API: authentication, prompt engineering, and deployment to production.
 - **[Automate Your First Repetitive Task](https://schooloffreelancing.com/resource-center/automation)** · [Markdown mirror](/resource-center/automation/index.md) — Step-by-step guide to automating business tasks: email, file processing, data entry, plus scheduling with Python and cron on Linux.
+- **[Best Linux System Administration Training for Freelancers | School Of Freelancing](https://schooloffreelancing.com/resource-center/best-linux-training-for-freelancers)** · [Markdown mirror](/resource-center/best-linux-training-for-freelancers/index.md) — Compare Linux administration training by live instruction, practical labs, mentorship, portfolio work, career support, eligibility, duration and published pricing.
 - **[Linux & AI Case Studies | School Of Freelancing](https://schooloffreelancing.com/resource-center/case-studies)** · [Markdown mirror](/resource-center/case-studies/index.md) — See real client case studies in Docker, AI, VoIP, and trading infrastructure, then get expert support to deploy reliable solutions for your business.
 - **[How to Containerize a Legacy Web Application](https://schooloffreelancing.com/resource-center/docker-containerize)** · [Markdown mirror](/resource-center/docker-containerize/index.md) — Step-by-step guide to containerizing legacy web applications with Docker, Docker Compose: Dockerfile creation, multi-stage builds, and production.
 - **[Frequently Asked Questions | School Of Freelancing](https://schooloffreelancing.com/resource-center/faqs)** · [Markdown mirror](/resource-center/faqs/index.md) — Answers to common questions about School of Freelancing's training programs and Linux/IT support services: pricing, payment, and remote support.
