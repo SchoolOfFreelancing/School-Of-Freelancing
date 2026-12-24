@@ -6,7 +6,7 @@
   <script defer src="/assets/js/main.js?v=1.0.0"></script>
   <script defer src="/assets/js/tools.js?v=1.0.0"></script>
   <title>Freelance training and tech support | School Of Freelancing</title>
-  <meta name="description" content="Learn freelance skills in Linux, cloud, and AI through live training on real servers, or hire expert technical support for your business worldwide.">
+  <meta name="description" content="Learn freelance skills in Linux, cloud, VoIP, and AI through live training on real servers, or hire expert technical support for your business worldwide.">
   <link rel="canonical" href="https://schooloffreelancing.com/">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="theme-color" content="#ECEFF2">
@@ -15,7 +15,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://schooloffreelancing.com/">
   <meta property="og:title" content="Freelance training and tech support | School Of Freelancing">
-  <meta property="og:description" content="Learn freelance skills in Linux, cloud, and AI through live training on real servers, or hire expert technical support for your business worldwide.">
+  <meta property="og:description" content="Learn freelance skills in Linux, cloud, VoIP, and AI through live training on real servers, or hire expert technical support for your business worldwide.">
   <meta property="og:image" content="https://schooloffreelancing.com/assets/images/og-home.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="any">
@@ -45,7 +45,7 @@
   <meta content="@SchoolOfFreelan" name="twitter:site">
   <meta content="https://schooloffreelancing.com/" name="twitter:url">
   <meta content="Freelance training and tech support | School Of Freelancing" name="twitter:title">
-  <meta name="twitter:description" content="Learn freelance skills in Linux, cloud, and AI through live training on real servers, or hire expert technical support for your business worldwide.">
+  <meta name="twitter:description" content="Learn freelance skills in Linux, cloud, VoIP, and AI through live training on real servers, or hire expert technical support for your business worldwide.">
   <meta content="https://schooloffreelancing.com/assets/images/og-home.jpg" name="twitter:image">
   <meta content="Freelance training and tech support | School Of Freelancing" name="twitter:image:alt">
   <meta content="@SchoolOfFreelan" name="twitter:creator">
@@ -198,7 +198,7 @@
         "url": "https://schooloffreelancing.com/",
         "name": "School Of Freelancing",
         "alternateName": "SOF",
-        "description": "Learn freelance skills in Linux, cloud, and AI through live training on real servers, or hire expert technical support for your business worldwide.",
+        "description": "Learn freelance skills in Linux, cloud, VoIP, and AI through live training on real servers, or hire expert technical support for your business worldwide.",
         "publisher": {
           "@id": "https://schooloffreelancing.com/#organization"
         },
@@ -209,7 +209,7 @@
         "@id": "https://schooloffreelancing.com/#webpage",
         "url": "https://schooloffreelancing.com/",
         "name": "Freelance training and tech support",
-        "description": "Learn freelance skills in Linux, cloud, and AI through live training on real servers, or hire expert technical support for your business worldwide.",
+        "description": "Learn freelance skills in Linux, cloud, VoIP, and AI through live training on real servers, or hire expert technical support for your business worldwide.",
         "isPartOf": {
           "@id": "https://schooloffreelancing.com/#website"
         },
@@ -226,7 +226,7 @@
           "width": 1200,
           "height": 630
         },
-        "dateModified": "2026-12-21T00:22:00+06:00",
+        "dateModified": "2026-12-24T22:32:00+06:00",
         "mainEntity": {
           "@id": "https://schooloffreelancing.com/#organization"
         },
@@ -722,6 +722,13 @@
   .program .alloc{white-space:nowrap}
   @media (max-width:400px){.program .alloc{font-size:min(.92rem,3.7vw)}}
 
+  /* support SLA to the right of the price */
+  .svc .buy{display:grid;grid-template-columns:auto 1fr;align-items:baseline;column-gap:10px}
+  .svc .from,.svc .buy .btn{grid-column:1/-1}
+  .svc .alloc{grid-column:2;white-space:nowrap;font-size:.85rem}
+  .svc .amt{grid-column:1}
+  @media (min-width:1001px) and (max-width:1100px){.svc .amt{font-size:2.2rem}}
+
   /* larger program and support logos */
   .program{grid-template-columns:150px 1fr 330px}
   .program .pic{width:150px;height:150px}
@@ -754,13 +761,13 @@
           <p class="lead">Learn Linux, cloud, VoIP, and AI through live freelancer-led training, or hire expert technical support for your business worldwide.</p>
           <div class="cta-col">
           <div class="actions">
-            <a href="/freelancing-training" class="btn btn-p">Start Learning</a>
-            <a href="/project-support" class="btn btn-g">Get Support Now</a>
+            <a href="/freelancing-training" class="btn btn-p">Start learning</a>
+            <a href="/project-support" class="btn btn-g">Get support now</a>
           </div>
           <div class="facts">
-            <div><strong>5.0★</strong><span>Top Rated</span></div>
+            <div><strong>5.0★</strong><span>Top rated</span></div>
             <div><strong data-count="2015">2015</strong><span>Established</span></div>
-            <div><strong>Worldwide</strong><span>Training &amp; Support</span></div>
+            <div><strong>Worldwide</strong><span>Training and support</span></div>
           </div>
           </div>
         </div>
@@ -794,35 +801,35 @@
       <div class="wrap">
         <div class="paths">
           <a href="#training" class="path l"><span class="tag">For learners</span>
-            <h3>Learn &amp; Earn as a Freelancer</h3>
-            <p>Live, freelancer-led programs that take you from zero to winning global clients.</p><span class="btn btn-w">Explore Training</span></a>
+            <h3>Learn and earn as a freelancer</h3>
+            <p>Get live, freelancer-led training. Build practical skills and prepare to attract global clients.</p><span class="btn btn-w">Explore training</span></a>
           <a href="#support" class="path r"><span class="tag">For businesses</span>
-            <h3>Hire Expert Tech Support</h3>
-            <p>24/7 help for servers, cloud, VoIP and AI agents — production-ready, worldwide.</p><span class="btn btn-w">Explore Support</span></a>
+            <h3>Hire expert tech support</h3>
+            <p>Get 24/7, production-focused support for servers, cloud, VoIP, SMS, and AI agents.</p><span class="btn btn-w">Explore support</span></a>
         </div>
       </div>
     </section>
     <section id="training" class="after-btn-src" aria-labelledby="th">
       <div class="wrap">
         <div class="head">
-          <h2 id="th">What Freelancing Training Programs Do We Provide?</h2>
+          <h2 id="th">What freelancing training programs do we provide?</h2>
         </div>
         <article class="program">
           <div class="pic"><img src="/assets/images/linux.webp" alt="Linux Freelancing Training" width="120" height="120" fetchpriority="high" decoding="async"></div>
           <div class="info">
             <h3><a href="/freelancing-training/linux-freelancing-training">Linux Freelancing Training</a></h3>
-            <p>Start a Linux SysAdmin freelance career with 6 months of live training. Learn Ubuntu, open-source apps, build portfolio projects &amp; attract global clients.</p>
+            <p>Start a Linux SysAdmin freelance career with 6 months of live training. Learn Ubuntu and open-source apps, build portfolio projects, and attract global clients.</p>
             <p class="intro">This program includes the following features:</p>
             <ul class="feat">
-              <li>90 Hands-on Training Sessions</li>
-              <li>No Pre-Recorded Training Videos</li>
-              <li>Live Online, Freelancer-Led Training</li>
-              <li>Credential Verification Support</li>
+              <li>90 hands-on training sessions</li>
+              <li>No pre-recorded training videos</li>
+              <li>Live online, freelancer-led training</li>
+              <li>Credential verification support</li>
             </ul>
           </div>
           <div class="buy">
             <span class="vh">Training investment:</span><span class="from">Starting at</span><span class="amt">$599</span><span class="alloc">Allocation: 180 Training Hours / 6 Months</span>
-            <a href="/freelancing-training/linux-freelancing-training" class="btn btn-p" aria-label="View Sessions and Enroll in Linux Freelancing Training">View Sessions &amp; Enroll</a>
+            <a href="/freelancing-training/linux-freelancing-training" class="btn btn-p" aria-label="View sessions and enroll in Linux Freelancing Training">View sessions and enroll</a>
           </div>
         </article>
         <article class="program">
@@ -832,15 +839,15 @@
             <p>Start an in-demand freelance career as a Hermes AI Agent Engineer with live training, build portfolio projects, and attract premium global clients.</p>
             <p class="intro">This program includes the following features:</p>
             <ul class="feat">
-              <li>20 Hands-on Training Sessions</li>
-              <li>No Pre-Recorded Training Videos</li>
-              <li>Live Online, Freelancer-Led Training</li>
-              <li>Credential Verification Support</li>
+              <li>20 hands-on training sessions</li>
+              <li>No pre-recorded training videos</li>
+              <li>Live online, freelancer-led training</li>
+              <li>Credential verification support</li>
             </ul>
           </div>
           <div class="buy">
             <span class="vh">Training investment:</span><span class="from">Starting at</span><span class="amt">$149</span><span class="alloc">Allocation: 20 Training Hours / 1 Month</span>
-            <a href="/freelancing-training/hermes-agent-training" class="btn btn-p" aria-label="View Sessions and Enroll in Hermes Agent Training">View Sessions &amp; Enroll</a>
+            <a href="/freelancing-training/hermes-agent-training" class="btn btn-p" aria-label="View sessions and enroll in Hermes Agent Training">View sessions and enroll</a>
           </div>
         </article>
         <article class="program">
@@ -850,19 +857,19 @@
             <p>Learn to develop a bulk SMS system with Telnyx SMS API through live training, build portfolio projects, and attract premium global clients.</p>
             <p class="intro">This program includes the following features:</p>
             <ul class="feat">
-              <li>30 Hands-on Training Sessions</li>
-              <li>No Pre-Recorded Training Videos</li>
-              <li>Live Online, Freelancer-Led Training</li>
-              <li>Credential Verification Support</li>
+              <li>30 hands-on training sessions</li>
+              <li>No pre-recorded training videos</li>
+              <li>Live online, freelancer-led training</li>
+              <li>Credential verification support</li>
             </ul>
           </div>
           <div class="buy">
             <span class="vh">Training investment:</span><span class="from">Starting at</span><span class="amt">$799</span><span class="alloc">Allocation: 30 Training Hours / 1 Month</span>
-            <a href="/freelancing-training/telnyx-sms-api-training" class="btn btn-p" aria-label="View Sessions and Enroll in Telnyx SMS API Training">View Sessions &amp; Enroll</a>
+            <a href="/freelancing-training/telnyx-sms-api-training" class="btn btn-p" aria-label="View sessions and enroll in Telnyx SMS API Training">View sessions and enroll</a>
           </div>
         </article>
         <div class="more">
-          <a href="/freelancing-training" class="btn btn-g">View All Training</a>
+          <a href="/freelancing-training" class="btn btn-g">View all training</a>
         </div>
       </div>
     </section>
@@ -873,19 +880,19 @@
         </div>
         <div class="why">
           <div>
-            <h3>Join Live Classes</h3>
+            <h3>Join live classes</h3>
             <p>Get live 1-to-1 guidance, never pre-recorded videos.</p>
           </div>
           <div>
-            <h3>Deploy Production Apps</h3>
+            <h3>Deploy production apps</h3>
             <p>Build and launch apps on Linux servers and custom domains.</p>
           </div>
           <div>
-            <h3>Build Project Portfolios</h3>
+            <h3>Build project portfolios</h3>
             <p>Showcase your work with project screenshots and videos.</p>
           </div>
           <div>
-            <h3>Win Global Clients</h3>
+            <h3>Win global clients</h3>
             <p>Promote your skills and attract high-value global clients.</p>
           </div>
         </div>
@@ -916,14 +923,14 @@
           </figure>
         </div>
         <div class="more">
-          <a href="/resource-center/testimonials" class="btn btn-g">Read All Reviews</a>
+          <a href="/resource-center/testimonials" class="btn btn-g">Read all reviews</a>
         </div>
       </div>
     </section>
     <section id="support" aria-labelledby="sh">
       <div class="wrap">
         <div class="head">
-          <h2 id="sh">What Technical Project Support Do We Provide?</h2>
+          <h2 id="sh">What technical project support do we provide?</h2>
         </div>
         <div class="svc">
           <article>
@@ -933,16 +940,16 @@
               <p>DigitalOcean cloud support for Linux servers, AI workloads, Kubernetes, VPS networking, and production automation.</p>
               <p class="intro">DigitalOcean support includes the following services:</p>
             <ul class="feat">
-                <li>24/7 Emergency Response</li>
-                <li>Full Server Maintenance</li>
-                <li>Cost &amp; Resource Optimization</li>
-                <li>Automated Backup &amp; Monitoring</li>
-                <li>Production-Ready App Deployment</li>
+                <li>24/7 emergency response</li>
+                <li>Full server maintenance</li>
+                <li>Cost and resource optimization</li>
+                <li>Automated backup and monitoring</li>
+                <li>Production-ready app deployment</li>
               </ul>
             </div>
             <div class="buy">
               <span class="vh">Support investment:</span><span class="from">Starting at</span><span class="amt">$499</span><span class="alloc">SLA: 3-4 Business Days</span>
-              <a href="/project-support/digitalocean-cloud-support" class="btn btn-p" aria-label="View Support Details for DigitalOcean Cloud Support">View Support Details</a>
+              <a href="/project-support/digitalocean-cloud-support" class="btn btn-p" aria-label="View support details for DigitalOcean Cloud Support">View support details</a>
             </div>
           </article>
           <article>
@@ -952,16 +959,16 @@
               <p>Can't get Hummingbot running? Get expert help fixing installation, dependency, API, and configuration bugs.</p>
               <p class="intro">Hummingbot support includes the following services:</p>
             <ul class="feat">
-                <li>24/7 Emergency Response</li>
-                <li>Hummingbot Setup on Tailscale</li>
-                <li>MCP, Gateway &amp; Telegram Bot Setup</li>
-                <li>API Integration, Strategy &amp; Bug Fixes</li>
-                <li>Post-installation Hummingbot Support</li>
+                <li>24/7 emergency response</li>
+                <li>Hummingbot setup on Tailscale</li>
+                <li>MCP, Gateway, and Telegram bot setup</li>
+                <li>API integration, strategy, and bug fixes</li>
+                <li>Post-installation Hummingbot support</li>
               </ul>
             </div>
             <div class="buy">
               <span class="vh">Support investment:</span><span class="from">Starting at</span><span class="amt">$999</span><span class="alloc">SLA: 5-6 Business Days</span>
-              <a href="/project-support/hummingbot-installation-support" class="btn btn-p" aria-label="View Support Details for Hummingbot Setup Support">View Support Details</a>
+              <a href="/project-support/hummingbot-installation-support" class="btn btn-p" aria-label="View support details for Hummingbot Setup Support">View support details</a>
             </div>
           </article>
           <article>
@@ -985,30 +992,30 @@
               <p>Total control over your voice agents. Build, deploy, and improve voice agents as fast as you ship.</p>
               <p class="intro">Voice AI agent support includes the following services:</p>
             <ul class="feat">
-                <li>Custom STT, LLM &amp; TTS Integration</li>
-                <li>Real-Time Latency &amp; Audio Optimization</li>
-                <li>Multi-Language &amp; Dialect Support Setup</li>
-                <li>Advanced Function Calling Configuration</li>
-                <li>Detailed Analytics &amp; Call Analytics Setup</li>
+                <li>Custom STT, LLM, and TTS integration</li>
+                <li>Real-time latency and audio optimization</li>
+                <li>Multi-language and dialect support setup</li>
+                <li>Advanced function calling configuration</li>
+                <li>Detailed call analytics setup</li>
               </ul>
             </div>
             <div class="buy">
               <span class="vh">Support investment:</span><span class="from">Starting at</span><span class="amt">$569</span><span class="alloc">SLA: 4-5 Business Days</span>
-              <a href="/project-support/voice-ai-agent-setup" class="btn btn-p" aria-label="View Support Details for Voice AI Agent Setup Support">View Support Details</a>
+              <a href="/project-support/voice-ai-agent-setup" class="btn btn-p" aria-label="View support details for Voice AI Agent Setup Support">View support details</a>
             </div>
           </article>
         </div>
         <div class="more">
-          <a href="/project-support" class="btn btn-g">View All Support</a>
+          <a href="/project-support" class="btn btn-g">View all support</a>
         </div>
       </div>
     </section>
     <section class="final">
       <div class="wrap">
-        <h2>Ready to level up or get unblocked?</h2>
-        <p>Join the next live batch or tell us what's broken — we reply fast.</p>
+        <h2>Ready to build your skills or get technical support?</h2>
+        <p>Start 1-to-1 training or tell us what's broken. We'll reply fast.</p>
         <div class="actions">
-          <a href="/freelancing-training" class="btn btn-w">Start Learning</a><a href="/contact-us" class="btn btn-o">Talk to Us</a>
+          <a href="https://t.me/SchoolOfFreelancingTraining" target="_blank" rel="noopener noreferrer" class="btn btn-w">Enroll in training</a><a href="https://wa.me/8801748973769" target="_blank" rel="noopener noreferrer" class="btn btn-o">Get support now</a>
         </div>
       </div>
     </section>
@@ -1018,7 +1025,7 @@
       <div class="fg">
         <div>
           <a href="/" class="logo"><b><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"></path></svg></b>School Of Freelancing</a>
-          <p style="margin-top:16px">AI-driven Linux training for freelancers and elite professional support for businesses. Founded in <time datetime="2015-02-02">2015</time> by <strong><a href="https://www.linkedin.com/in/anythinglinux/" target="_blank" rel="author noopener noreferrer">Karim (Masum)</a></strong>, Government-Verified Freelancer (Bangladesh, ID: F126196700864).</p>
+          <p style="margin-top:16px">Live Linux, cloud, VoIP, and AI training for freelancers and professional support for businesses. Founded in <time datetime="2015-02-02">2015</time> by <strong><a href="https://www.linkedin.com/in/anythinglinux/" target="_blank" rel="author noopener noreferrer">Karim (Masum)</a></strong>, Government-Verified Freelancer (Bangladesh, ID: F126196700864).</p>
           <div class="soc">
             <a href="https://github.com/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer">GitHub</a> <a href="https://www.youtube.com/@SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer">YouTube</a> <a href="https://www.linkedin.com/company/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer">LinkedIn</a> <a href="https://www.facebook.com/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer">Facebook</a> <a href="https://wa.me/8801748973769" target="_blank" rel="noopener noreferrer nofollow">WhatsApp</a> <a href="https://t.me/SchoolOfFreelancingTraining" target="_blank" rel="me noopener noreferrer">Telegram</a> <a href="https://x.com/SchoolOfFreelan" target="_blank" rel="me noopener noreferrer">X</a> <a href="https://www.pinterest.com/schooloffreelancing/" target="_blank" rel="me noopener noreferrer">Pinterest</a> <a href="https://gitlab.com/AnythingLinux/school-of-freelancing" target="_blank" rel="me noopener noreferrer">GitLab</a> <a rel="me noopener noreferrer" href="https://mastodon.social/@schooloffreelancing" target="_blank">Mastodon</a>
           </div>
@@ -1026,6 +1033,7 @@
         <nav aria-label="Footer: Freelancing Training">
           <h3>Freelancing Training</h3>
           <ul>
+            <li><a href="/freelancing-training/linux-freelancing-training">Linux Freelancing Training</a></li>
             <li><a href="/freelancing-training/hermes-agent-training">Hermes Agent Training</a></li>
             <li><a href="/freelancing-training/fusionpbx-training">FusionPBX VoIP Training</a></li>
             <li><a href="/freelancing-training/telnyx-sms-api-training">Telnyx SMS API Training</a></li>
@@ -1038,6 +1046,8 @@
         <nav aria-label="Footer: Project Support">
           <h3>Project Support</h3>
           <ul>
+            <li><a href="/project-support/digitalocean-cloud-support">DigitalOcean Cloud Support</a></li>
+            <li><a href="/project-support/hummingbot-installation-support">Hummingbot Setup Support</a></li>
             <li><a href="/project-support/telnyx-voip-setup">Telnyx SIP Trunking</a></li>
             <li><a href="/project-support/odysseus-ai-setup">Odysseus AI Support</a></li>
             <li><a href="/project-support/linux-server-support">Linux Server Support</a></li>

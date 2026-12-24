@@ -1,65 +1,54 @@
 ---
 title: "Freelance training and tech support | School Of Freelancing"
 author: "Karim (Masum), School Of Freelancing"
-description: "Learn freelance skills in Linux, cloud, and AI through live training on real servers, or hire expert technical support for your business worldwide."
+description: "Learn freelance skills in Linux, cloud, VoIP, and AI through live training on real servers, or hire expert technical support for your business worldwide."
 canonical_url: "https://schooloffreelancing.com/"
 ---
 
-# Linux, AI Training & Tech Support
+# Freelance training and tech support
 
 Learn Linux, cloud, VoIP, and AI through live freelancer-led training, or hire expert technical support for your business worldwide.
 
-[Start Learning](/freelancing-training)
+[Start learning](/freelancing-training)
 
-[Get Support Now](/project-support)
+[Get support now](/project-support)
 
-**5.0★**
-
-Top Rated
-
-**2015**
-
-Established
-
-**Worldwide**
-
-Training & Support
-
-![School Of Freelancing intro video](/assets/images/video-thumb.webp)
-
-- Linux
-- Ubuntu Server
-- Docker
-- DigitalOcean
-- Telnyx SMS API
-- FusionPBX
-- GOautodial
-- Hermes Agent
-- Voice AI
-- Hummingbot
-- Kubernetes
-- SIP Trunking
-
-Pause
+- 5.0★: Top rated
+- 2015: Established
+- Worldwide: Training and support
 
 ## Build a career, or fix your infrastructure
 
-[For learnersLearn & Earn as a FreelancerLive, freelancer-led programs that take you from zero to winning global clients.Explore Training](#training)
+For learners
 
-[For businessesHire Expert Tech Support24/7 help for servers, cloud, VoIP and AI agents — production-ready, worldwide.Explore Support](#support)
+### Learn and earn as a freelancer
 
-## What Freelancing Training Programs Do We Provide?
+Get live, freelancer-led training. Build practical skills and prepare to attract global clients.
+
+[Explore training](#training)
+
+For businesses
+
+### Hire expert tech support
+
+Get 24/7, production-focused support for servers, cloud, VoIP, SMS, and AI agents.
+
+[Explore support](#support)
+
+## What freelancing training programs do we provide?
 
 ![Linux Freelancing Training](/assets/images/linux.webp)
 
 ### [Linux Freelancing Training](/freelancing-training/linux-freelancing-training)
 
-Become an in-demand Linux System Administrator, build a freelance business, and win high-paying global clients.
+Start a Linux SysAdmin freelance career with 6 months of live training. Learn Ubuntu and open-source apps, build portfolio projects, and attract global clients.
 
-- 90 Hands-on Training Sessions
-- No Pre-Recorded Training Videos
-- Live Online, Freelancer-Led Training
-- Credential Verification Support
+This program includes the following features:
+
+- 90 hands-on training sessions
+- No pre-recorded training videos
+- Live online, freelancer-led training
+- Credential verification support
 
 Training investment:
 
@@ -69,18 +58,20 @@ $599
 
 Allocation: 180 Training Hours / 6 Months
 
-[View Sessions & Enroll](/freelancing-training/linux-freelancing-training)
+[View sessions and enroll](/freelancing-training/linux-freelancing-training)
 
 ![Hermes Agent Freelancing Training](/assets/images/hermesagent.webp)
 
 ### [Hermes Agent Training](/freelancing-training/hermes-agent-training)
 
-Build an in-demand freelance career as a Hermes AI Agent Engineer and attract premium global projects.
+Start an in-demand freelance career as a Hermes AI Agent Engineer with live training, build portfolio projects, and attract premium global clients.
 
-- 20 Hands-on Training Sessions
-- No Pre-Recorded Training Videos
-- Live Online, Freelancer-Led Training
-- Credential Verification Support
+This program includes the following features:
+
+- 20 hands-on training sessions
+- No pre-recorded training videos
+- Live online, freelancer-led training
+- Credential verification support
 
 Training investment:
 
@@ -90,18 +81,20 @@ $149
 
 Allocation: 20 Training Hours / 1 Month
 
-[View Sessions & Enroll](/freelancing-training/hermes-agent-training)
+[View sessions and enroll](/freelancing-training/hermes-agent-training)
 
 ![Telnyx SMS API Freelancing Training](/assets/images/telnyx.webp)
 
 ### [Telnyx SMS API Training](/freelancing-training/telnyx-sms-api-training)
 
-Learn how to develop a bulk SMS system using Telnyx SMS API and attract premium global clients now!
+Learn to develop a bulk SMS system with Telnyx SMS API through live training, build portfolio projects, and attract premium global clients.
 
-- 30 Hands-on Training Sessions
-- No Pre-Recorded Training Videos
-- Live Online, Freelancer-Led Training
-- Credential Verification Support
+This program includes the following features:
+
+- 30 hands-on training sessions
+- No pre-recorded training videos
+- Live online, freelancer-led training
+- Credential verification support
 
 Training investment:
 
@@ -111,51 +104,49 @@ $799
 
 Allocation: 30 Training Hours / 1 Month
 
-[View Sessions & Enroll](/freelancing-training/telnyx-sms-api-training)
+[View sessions and enroll](/freelancing-training/telnyx-sms-api-training)
 
-[View All Training](/freelancing-training)
+[View all training](/freelancing-training)
 
 ## Training that actually gets you hired
 
-### 100% Live
+### Join live classes
 
-No pre-recorded videos. Real instructors, real-time answers.
+Get live 1-to-1 guidance, never pre-recorded videos.
 
-### Real Servers
+### Deploy production apps
 
-Hands-on sessions on live infrastructure, not slides.
+Build and launch apps on Linux servers and custom domains.
 
-### Freelancer-Led
+### Build project portfolios
 
-Taught by a working, government-verified freelancer.
+Showcase your work with project screenshots and videos.
 
-### Credential Support
+### Win global clients
 
-Help verifying your skills to win client trust.
+Promote your skills and attract high-value global clients.
 
 ## Real results from real students
 
-★★★★★
-
-**5.0**
+**5.0** ★★★★★
 
 [36 Google Reviews](https://search.google.com/local/reviews?placeid=ChIJhz5k1Dt_VDcRBCCQGjDjw8I)
 
 > "I did join School Of Freelancing and completed successfully my training and complete more than 12 projects and $1000+ during training. Thanks"
 
-**MD RAKIBUL ISLAM RAKIB**★★★★★Google Review
+**MD RAKIBUL ISLAM RAKIB**, ★★★★★, Google Review
 
 > "I completed my training here. To be honest this is my best experience; joining training at School Of Freelancing was great."
 
-**Imran Hossain**★★★★★Google Review
+**Imran Hossain**, ★★★★★, Google Review
 
 > "On this day, when I check my profile on Freelancing platforms, I can see more than 15 projects, all are completed with 5 star ratings, which would never be possible without the training and guidance, that I have received from School Of Freelancing."
 
-**Alamin Sheikh**★★★★★Google Review
+**Alamin Sheikh**, ★★★★★, Google Review
 
-[Read All Reviews](/resource-center/testimonials)
+[Read all reviews](/resource-center/testimonials)
 
-## What Technical Project Support Do We Provide?
+## What technical project support do we provide?
 
 ![DigitalOcean 24/7 Tech Support](/assets/images/digitalocean.webp)
 
@@ -163,11 +154,13 @@ Help verifying your skills to win client trust.
 
 DigitalOcean cloud support for Linux servers, AI workloads, Kubernetes, VPS networking, and production automation.
 
-- 24/7 Emergency Response
-- Full Server Maintenance
-- Cost & Resource Optimization
-- Automated Backup & Monitoring
-- Production Ready App Deployment
+DigitalOcean support includes the following services:
+
+- 24/7 emergency response
+- Full server maintenance
+- Cost and resource optimization
+- Automated backup and monitoring
+- Production-ready app deployment
 
 Support investment:
 
@@ -177,7 +170,7 @@ $499
 
 SLA: 3-4 Business Days
 
-[View Support Details](/project-support/digitalocean-cloud-support)
+[View support details](/project-support/digitalocean-cloud-support)
 
 ![Hummingbot Setup Support](/assets/images/blackhummingbot.svg)
 
@@ -185,11 +178,13 @@ SLA: 3-4 Business Days
 
 Can't get Hummingbot running? Get expert help fixing installation, dependency, API, and configuration bugs.
 
-- 24/7 Emergency Response
-- Setup Production Hummingbot on Tailscale
-- Setup MCP, Gateway & Telegram Bot
-- API Integration, Strategy & Bug Fixing
-- Post-installation Hummingbot Support
+Hummingbot support includes the following services:
+
+- 24/7 emergency response
+- Hummingbot setup on Tailscale
+- MCP, Gateway, and Telegram bot setup
+- API integration, strategy, and bug fixes
+- Post-installation Hummingbot support
 
 Support investment:
 
@@ -199,17 +194,19 @@ $999
 
 SLA: 5-6 Business Days
 
-[View Support Details](/project-support/hummingbot-installation-support)
+[View support details](/project-support/hummingbot-installation-support)
 
 ### [Voice AI Agent Setup Support](/project-support/voice-ai-agent-setup)
 
 Total control over your voice agents. Build, deploy, and improve voice agents as fast as you ship.
 
-- Custom STT, LLM & TTS Integration
-- Real-Time Latency & Audio Optimization
-- Multi-Language & Dialect Support Setup
-- Advanced Function Calling Configurations
-- Detailed Analytics & Call Analytics Setup
+Voice AI agent support includes the following services:
+
+- Custom STT, LLM, and TTS integration
+- Real-time latency and audio optimization
+- Multi-language and dialect support setup
+- Advanced function calling configuration
+- Detailed call analytics setup
 
 Support investment:
 
@@ -219,14 +216,14 @@ $569
 
 SLA: 4-5 Business Days
 
-[View Support Details](/project-support/voice-ai-agent-setup)
+[View support details](/project-support/voice-ai-agent-setup)
 
-[View All Support](/project-support)
+[View all support](/project-support)
 
-## Ready to level up or get unblocked?
+## Ready to build your skills or get technical support?
 
-Join the next live batch or tell us what's broken — we reply fast.
+Start 1-to-1 training or tell us what's broken. We'll reply fast.
 
-[Start Learning](/freelancing-training)
+[Enroll in training](https://t.me/SchoolOfFreelancingTraining)
 
-[Talk to Us](/contact-us)
+[Get support now](https://wa.me/8801748973769)
