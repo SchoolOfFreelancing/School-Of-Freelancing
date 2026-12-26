@@ -151,168 +151,180 @@
   </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Zilla+Slab:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--blue:#003070;--navy:#001A45;--sky:#68ACE5;--mist:#F2F6FB;--line:#D5DFEC;--ink:#111C2E;--muted:#475569;
---f:'Libre Franklin',system-ui,-apple-system,'Segoe UI',sans-serif;--h:'Zilla Slab',Georgia,serif}
+:root{--blue:#1F3BFF;--deep:#003070;--black:#0C1118;--mist:#EEF1F7;--line:#D3D9E6;--muted:#475160;
+--f:'IBM Plex Sans',Arial,Helvetica,sans-serif}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:150px;scroll-padding-bottom:96px;text-size-adjust:100%}
-body{background:#fff;color:var(--ink);font-family:var(--f);font-size:1.0625rem;line-height:1.65;-webkit-font-smoothing:antialiased}
+body{background:#fff;color:var(--black);font-size:1.0625rem;line-height:1.65;-webkit-font-smoothing:antialiased}
+html body,html body *,html body *::before,html body *::after,#main,#main *,#site-nav,#site-nav *,#mbar,#mbar *,#site-footer,#site-footer *{font-family:var(--f)!important}
 a{color:inherit;text-decoration:none}ul,ol{list-style:none}img,svg{max-width:100%}
-h1,h2,h3{font-family:var(--h);font-weight:700;line-height:1.12;text-wrap:balance}
+h1,h2,h3{font-weight:700;line-height:1.1;letter-spacing:-.025em;text-wrap:balance}
 .wrap{width:min(1160px,100% - 48px);margin-inline:auto}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 28px;border-radius:6px;font:700 1rem/1.2 var(--f);border:2px solid transparent;text-align:center;transition:background .2s,color .2s}
-.btn-w{background:#fff;border-color:#fff}.btn-w:hover{background:#DCE8F8;border-color:#DCE8F8}
-.enroll .btn-w{background:var(--blue);border-color:var(--blue)}.enroll .btn-w:hover{background:var(--navy);border-color:var(--navy)}
-.btn-o{border-color:currentColor}.btn-o:hover{background:#fff}
-.btn-g{border-color:var(--blue)}.btn-g:hover{background:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:14px 28px;border-radius:999px;font-weight:700;font-size:1rem;line-height:1.2;border:2px solid transparent;text-align:center;transition:background .2s,color .2s}
+.btn-w{background:#fff;border-color:#fff}.btn-w:hover{background:#DCE3FF;border-color:#DCE3FF}
+.btn-o{border-color:#fff}.btn-o:hover{background:#fff}
+.btn-g{border-color:var(--black)}.btn-g:hover{background:var(--black)}
 
 .nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;height:76px}
-.logo{display:flex;align-items:center;gap:10px;font:700 1.25rem var(--h)}
-.logo b{width:36px;height:36px;border-radius:4px;background:var(--blue);display:grid;place-items:center;flex:none}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.1rem;letter-spacing:-.02em}
+.logo b{width:36px;height:36px;border-radius:5px;background:var(--blue);display:grid;place-items:center;flex:none}
 .logo svg{width:19px;height:19px;fill:#fff}
 .links{display:flex;gap:6px;align-items:center}
 .links a{display:block;padding:11px 16px;border-radius:999px;font-weight:700;font-size:.97rem}
-.links a:hover{background:var(--mist)}
-.links a[aria-current="page"]{background:#DEE3E8}
-.links a.cta{margin-left:8px;padding:12px 22px;background:var(--blue)}
-.links a.cta:hover{background:var(--navy)}
-.burger{display:none;background:none;border:2px solid var(--blue);border-radius:6px;width:46px;height:46px;color:var(--blue);font-size:1.2rem;cursor:pointer}
+.links a:hover{background:var(--mist)}.links a[aria-current="page"]{background:#DEE3E8}
+.links a.cta{margin-left:8px;padding:12px 22px;background:var(--blue)}.links a.cta:hover{background:#1730D6}
+.burger{display:none;background:none;border:2px solid var(--black);border-radius:999px;width:46px;height:46px;font-size:1.2rem;cursor:pointer}
 
-/* hero: navy band with enrollment card */
-.herob{background:#1F3BFF;padding:44px 0 108px}
-.hgrid{display:grid;grid-template-columns:minmax(0,1fr) 370px;gap:56px;align-items:start}
-.crumbs{font-size:.9rem;margin-bottom:36px}.crumbs ol{display:flex;flex-wrap:wrap;gap:4px 10px}
+/* hero: full-width headline, then the pitch beside the enrollment card */
+.herob{background:var(--blue);padding:28px 0 56px}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) 380px;column-gap:64px;align-items:start}
+.hero{grid-column:1/-1;border-bottom:1px solid rgba(255,255,255,.3);padding-bottom:32px;margin-bottom:36px}
+.crumbs{font-size:.9rem;margin-bottom:40px}.crumbs ol{display:flex;flex-wrap:wrap;gap:4px 10px}
 .crumbs li+li::before{content:"/" / "";margin-right:10px}
-.hero .tag{font-weight:600;margin-bottom:12px;border-left:4px solid #fff;padding-left:12px}
-.hero h1{font-size:clamp(2.5rem,5.4vw,4.1rem);margin-bottom:18px}
-.hero .tagline{font:600 clamp(1.25rem,2.2vw,1.6rem)/1.3 var(--h);margin-bottom:18px}
-.hero .lead{max-width:40em}
-.enroll{background:#fff;border-radius:10px;border-top:6px solid var(--blue);padding:28px;box-shadow:0 24px 50px rgba(0,10,35,.35)}
-.status{display:flex;align-items:center;gap:10px;font-weight:600;margin-bottom:16px}
+.tag{display:inline-block;border:1.5px solid rgba(255,255,255,.6);border-radius:999px;padding:4px 16px;font-size:.95rem;font-weight:700;margin-bottom:18px}
+.hero h1{font-size:clamp(2.6rem,7vw,5.2rem);letter-spacing:-.045em;line-height:1;margin-bottom:18px}
+.tagline{font-size:clamp(1.25rem,2.4vw,1.75rem);font-weight:700;line-height:1.3}
+.lead{font-size:1.2rem;line-height:1.6;max-width:32em;margin-bottom:18px}
+.goals li{position:relative;padding:13px 0 13px 34px;border-top:1px solid rgba(255,255,255,.22);font-size:1.08rem;line-height:1.45}
+.goals li::before,.feat li::before,.check li::before{content:"";position:absolute;width:7px;height:13px;border:solid var(--blue);border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+.goals li::before{left:8px;top:15px;border-color:#fff}
+.glance{margin-top:28px}
+.specs{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:20px;border-top:2px solid #fff;padding-top:18px}
+.specs>div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.specs dd{font-size:1.45rem;font-weight:700;letter-spacing:-.02em;line-height:1.25}.specs dt{font-size:.9rem}
+.enroll{background:#fff;border-radius:18px;padding:30px;box-shadow:0 30px 60px rgba(4,14,80,.35)}
+.status{display:flex;align-items:center;gap:10px;font-weight:700;margin-bottom:16px}
 .led{width:9px;height:9px;border-radius:50%;background:#16864A;flex:none}
-.price{display:flex;align-items:baseline;gap:10px;font:700 3.4rem/1 var(--h)}.price small{font:500 .95rem var(--f)}
-.enroll .feat{margin:18px 0 22px}
-.feat li{position:relative;padding:10px 0 10px 24px;border-bottom:1px solid var(--line);font-size:.95rem}
-.feat li::before{content:"";position:absolute;left:3px;top:calc(10px + .45em);width:6px;height:11px;border:solid var(--blue);border-width:0 2px 2px 0;transform:rotate(45deg)}
-.enroll .btn{display:flex;width:100%;gap:14px;min-height:56px;text-transform:uppercase;letter-spacing:.08em;font-size:.95rem;font-weight:600}
-.btn-dl{background:var(--blue);border-color:var(--blue)}.btn-dl:hover{background:#001F4D;border-color:#001F4D}
-.enroll .btn+.btn{margin-top:16px}
-.btn-cur{border:1px solid #1565D8}.btn-cur:hover{background:#EDF4FF}
-.enroll .note{margin-top:14px;font-size:.88rem;text-align:center}
+.price{display:flex;align-items:baseline;gap:10px;font-size:4rem;font-weight:700;letter-spacing:-.05em;line-height:1}
+.price small{font-size:.95rem;font-weight:400;letter-spacing:0}
+.enroll .intro{margin-top:20px;font-weight:700}
+.feat{margin:4px 0 22px}
+.feat li{position:relative;padding:10px 0 10px 26px;border-bottom:1px solid var(--line);font-size:.95rem}
+.feat li::before{left:4px;top:13px}
+.enroll .btn{display:flex;width:100%;min-height:54px}.enroll .btn+.btn{margin-top:12px}
+.btn-dl{background:var(--blue);border-color:var(--blue)}.btn-dl:hover{background:#1730D6;border-color:#1730D6}
+.btn-cur{border-color:var(--blue)}.btn-cur:hover{background:var(--mist)}
+.note{margin-top:14px;font-size:.88rem;text-align:center}
 
-/* key facts strip, overlapping the hero */
-.glance{margin-top:-56px;position:relative}
-.specs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#fff;border-radius:10px;box-shadow:0 14px 40px rgba(0,26,69,.16);padding:26px 0}
-.specs>div{display:flex;flex-direction:column-reverse;justify-content:flex-end;text-align:center;padding:0 14px}
-.specs>div+div{border-left:1px solid var(--line)}
-.specs dd{font:700 1.75rem/1.2 var(--h)}.specs dt{font-size:.9rem}
+.tabs{position:sticky;top:76px;z-index:30;background:#fff;border-bottom:1px solid var(--line)}
+.tabs ul{display:flex;gap:8px;overflow-x:auto;white-space:nowrap;padding:10px 0}
+.tabs a{display:block;padding:8px 16px;border-radius:999px;font-weight:700;font-size:.92rem}
+.tabs a:hover{background:var(--mist)}
 
-/* in-page tabs */
-.tabs{position:sticky;top:76px;z-index:30;background:#fff;border-bottom:1px solid var(--line);margin-top:28px}
-.tabs ul{display:flex;gap:30px;overflow-x:auto;white-space:nowrap}
-.tabs a{display:block;padding:16px 0 13px;font-weight:600;font-size:.95rem;border-bottom:3px solid transparent}
-.tabs a:hover{border-bottom-color:var(--blue)}
-.sec{padding:80px 0}.sec.alt{background:var(--mist)}
-.sec h2{font-size:clamp(1.9rem,3.6vw,2.6rem);margin-bottom:30px}
-.narrow{max-width:880px}
+.sec{padding:56px 0}
+.sec h2{font-size:clamp(2rem,3.6vw,2.8rem)}
+.sec:not(.split) h2{margin-bottom:26px}
+/* heading rail on the left, content on the right */
+.split>.wrap{display:grid;grid-template-columns:300px minmax(0,1fr);gap:8px 56px;align-items:start}
+.split>.wrap>h2{grid-column:1;grid-row:1/span 3}
+.split>.wrap>:not(h2){grid-column:2}
 
-.ov{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.ov>div{background:var(--mist);border-top:4px solid var(--blue);border-radius:0 0 8px 8px;padding:24px}
-.ov h3{font-size:1.4rem;margin-bottom:10px}
+.ov>div{display:grid;grid-template-columns:300px minmax(0,1fr);gap:8px 56px;padding:22px 0;border-top:1px solid var(--line)}
+.ov>div:first-child{border-top:2px solid var(--black)}
+.ov h3{font-size:1.5rem}.ov p{font-size:1.25rem;line-height:1.5;max-width:34em}
 
+/* curriculum: dark band, 90-session ruler, four phases on one spine */
+#curriculum{background:var(--black)}
+#curriculum>.wrap>p{margin:-10px 0 28px!important}
+.ruler{display:flex;gap:2px;height:28px;margin-bottom:32px}
+.ruler i{flex:1;background:var(--blue);border-radius:1px}
+.ruler i:nth-child(n+26){background:#5B70FF}.ruler i:nth-child(n+51){background:#97A5FF}.ruler i:nth-child(n+76){background:#D5DBFF}
+#phases{border-left:2px solid #2C3850;padding-left:28px}
 .acc>summary{display:flex;align-items:center;gap:16px;padding:20px 24px;cursor:pointer;list-style:none}
 .acc>summary::-webkit-details-marker{display:none}
-.acc>summary::after{content:"+" / "";flex:none;width:30px;height:30px;border-radius:50%;border:2px solid var(--blue);display:grid;place-items:center;font:700 1.2rem/1 var(--f)}
+.acc>summary::after{content:"+" / "";flex:none;width:32px;height:32px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:700;font-size:1.2rem}
 .acc[open]>summary::after{content:"\2212" / ""}
-.acc{background:#fff;border:1px solid var(--line);border-radius:8px;margin-bottom:12px}
-.ph-main{flex:1;min-width:0}.ph-t{display:block;font:700 1.35rem/1.25 var(--h)}
-.ph-s{display:block;font-size:.95rem}.ph-r{font-weight:600;font-size:.88rem;white-space:nowrap}
-.sessions{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px;padding:0 24px 24px}
-.sessions li{background:var(--mist);border-radius:6px;padding:9px 8px;text-align:center;font-size:.88rem}
-.sessions li a{display:block;margin:-9px -8px;padding:9px 8px;border-radius:6px}.sessions li a:hover{background:var(--blue)}
-.faq>summary{justify-content:space-between;font-weight:600}.faq>p{padding:0 24px 22px;max-width:48em}
+.phase{position:relative;background:#171E29;border-radius:14px;margin-bottom:12px}
+.phase::before{content:"";position:absolute;left:-36px;top:32px;width:14px;height:14px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px var(--black)}
+.ph-main{flex:1;min-width:0}.ph-t{display:block;font-weight:700;font-size:1.3rem;line-height:1.3}
+.ph-s{display:block;font-size:.95rem}.ph-r{font-weight:700;font-size:.88rem;white-space:nowrap}
+.sessions{display:grid;grid-template-columns:repeat(auto-fill,minmax(108px,1fr));gap:8px;padding:0 24px 24px}
+.sessions li{border:1px solid #334158;border-radius:8px;padding:8px;text-align:center;font-size:.86rem}
+.sessions li a{display:block;margin:-8px;padding:8px;border-radius:8px}.sessions li a:hover{background:var(--blue)}
 
-.check{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.check li{background:#fff;border:1px solid var(--line);border-left:4px solid var(--sky);border-radius:6px;padding:18px 20px}
+.intro{margin-bottom:12px}
+.check li{position:relative;padding:18px 0 18px 36px;border-bottom:1px solid var(--line);font-size:1.12rem}
+.check li:first-child{border-top:2px solid var(--black)}
+.check li::before{left:8px;top:23px}
 
-.inst{display:flex;gap:28px;align-items:center}
-.avatar{flex:none;width:180px;height:180px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 6px #fff,0 0 0 9px var(--blue);margin:9px}
-.inst h3{font-size:1.6rem;margin-bottom:6px}.verified{margin-top:10px;font-weight:700}
-.proof{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap;border:1px solid var(--line);border-radius:10px;padding:32px}
+#instructor{background:var(--mist)}
+.inst{display:flex;gap:40px;align-items:center}
+.avatar{flex:none;width:240px;height:240px;border-radius:50%;object-fit:cover;border:8px solid #fff;box-shadow:0 0 0 3px var(--blue)}
+.inst h3{font-size:2rem;margin-bottom:10px}.inst p{max-width:34em}.verified{margin-top:12px;font-weight:700}
+.proof{display:flex;gap:20px 40px;align-items:center;justify-content:space-between;flex-wrap:wrap;border-top:2px solid var(--black);padding-top:22px}
+.proof p{font-size:1.25rem;max-width:24em}
 
-.final{background:#1F3BFF;padding:96px 0}
+.faq{border-bottom:1px solid var(--line)}.faq:first-of-type{border-top:2px solid var(--black)}
+.faq>summary{justify-content:space-between;font-weight:700;padding:20px 0}
+.faq>p,.ans{padding:0 48px 22px 0;max-width:48em}
+.ans ul{list-style:disc;padding-left:22px;margin-top:8px}.ans li{margin-top:4px}
+
+.final{padding:24px 0 56px}
+.final .wrap{background:var(--blue);border-radius:18px;padding:52px 32px;text-align:center}
 .final h2{font-size:clamp(2.2rem,5vw,3.6rem);margin-bottom:12px}
-.final p{font-size:1.2rem;margin-bottom:30px}
-.actions{display:flex;gap:12px;flex-wrap:wrap}
+.final p{font-size:1.2rem;margin-bottom:24px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
 .mbar{display:none}
-footer{background:var(--navy);padding:64px 0 32px;border-top:1px solid #2F4A7A}
+footer{background:var(--black);padding:48px 0 24px;border-top:1px solid var(--blue)}
 .fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
-.fg p{font-size:.93rem;margin-bottom:14px}.fg h3{font-size:1.15rem;margin-bottom:14px}
+.fg p{font-size:.93rem;margin-bottom:14px}.fg h3{font-size:1.1rem;margin-bottom:14px}
 .fg li a{display:inline-block;padding:4px 0;font-size:.93rem}
 .soc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
-.soc a{padding:6px 12px;border-radius:4px;border:1px solid #2F4A7A;font-size:.84rem}
-.copy{margin-top:40px;padding-top:20px;border-top:1px solid #1D3563;font-size:.86rem}
-:focus-visible{outline:3px solid #1667C9;outline-offset:3px}
-.herob .crumbs :focus-visible,.final :focus-visible,footer :focus-visible,.mbar :focus-visible{outline-color:#fff}
-.skip{position:absolute;left:12px;top:-64px;z-index:100;padding:12px 18px;border-radius:4px;background:var(--navy);color:#fff}
+.soc a{padding:6px 12px;border-radius:999px;border:1px solid #3A4552;font-size:.84rem}
+.copy{margin-top:28px;padding-top:20px;border-top:1px solid #2A3440;font-size:.86rem}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.herob :focus-visible,.final :focus-visible,footer :focus-visible,.mbar :focus-visible,#curriculum :focus-visible,.links a.cta:focus-visible{outline-color:#fff}
+.enroll :focus-visible{outline-color:var(--blue)}
+.skip{position:absolute;left:12px;top:-64px;z-index:100;padding:12px 18px;border-radius:4px;background:var(--black);color:#fff}
 .skip:focus{top:12px}main:focus{outline:none}
 
 @media (max-width:1000px){
 .hgrid{grid-template-columns:minmax(0,1fr)}
+.enroll{margin-top:32px}
+.split>.wrap,.ov>div{grid-template-columns:minmax(0,1fr)}
+.split>.wrap>h2,.split>.wrap>:not(h2){grid-column:1;grid-row:auto}
+.split>.wrap>h2{margin-bottom:12px}
 .fg{grid-template-columns:1fr 1fr}
-.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;align-items:center;justify-content:space-between;gap:16px;padding:12px 24px;background:var(--navy)}
+.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;align-items:center;justify-content:space-between;gap:16px;padding:12px 24px;background:var(--black)}
 .mbar b{display:block;font-size:1.4rem;line-height:1.1}.mbar small{display:block;font-size:.85rem}
 body{padding-bottom:84px}
 }
 @media (max-width:860px){
-.links{display:none;position:absolute;top:76px;left:0;right:0;flex-direction:column;align-items:stretch;background:#fff;padding:10px 16px 16px;box-shadow:0 18px 30px rgba(0,26,69,.18)}
+.links{display:none;position:absolute;top:76px;left:0;right:0;flex-direction:column;align-items:stretch;background:#fff;padding:10px 16px 16px;box-shadow:0 18px 30px rgba(12,17,24,.18)}
 .links.open{display:flex}.burger{display:block}.links a.cta{margin:8px 0 0;text-align:center}
-.ov,.check{grid-template-columns:1fr}.ph-r{display:none}.sec{padding:56px 0}
+.ph-r{display:none}.sec{padding:40px 0}
 }
 @media (max-width:560px){
-.specs{grid-template-columns:1fr 1fr;gap:20px 0}.specs>div:nth-child(3){border-left:0}
+.specs{grid-template-columns:1fr 1fr}
 .fg{grid-template-columns:1fr}.inst{flex-direction:column;align-items:flex-start}.enroll{padding:24px 20px}
+.avatar{width:180px;height:180px}#phases{padding-left:18px}.phase::before{left:-26px}
+.acc.phase>summary{padding:18px 16px}.sessions{padding:0 16px 18px}
+.final .wrap{padding:36px 20px}.ruler{gap:1px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 /* ID selectors outrank the shared accessibility.css dark-theme colors */
 #main :where(h1,h2,h3,p,li,dt,dd,summary,strong,b,a[href]),#site-nav :where(a[href]){color:inherit!important;text-decoration:none!important}
-#main{color:var(--ink)}
-#main h1,#main h2,#main h3,#main .specs dd,#main .ph-t{color:var(--blue)!important}
-#main :is(.specs dt,.ov p,.ph-s,.inst p,.proof p,.faq>p){color:var(--muted)!important}
-#main .herob,#main .final{color:#fff!important}
-#main .herob .hero h1,#main .final h2{color:#fff!important}
-#main .enroll{color:var(--ink)!important}
-#main .btn-dl{color:#fff!important}
-#main .btn-cur{color:#1565D8!important}
-#main .enroll :is(.price,.price small){color:var(--blue)!important}
-#main :is(.check,.faq>p,.enroll .note) a[href]{color:var(--blue)!important;text-decoration:underline!important}
-#main .sessions li a[href]:hover,#main .btn-g:hover{color:#fff!important}
-#main .btn-w{color:var(--blue)!important}
-#main .enroll .btn-w{color:#fff!important}
-#main .btn-o:hover{color:var(--blue)!important}
-#site-nav .logo,#site-nav .links a[href]{color:#0C1118!important}
+#main{color:var(--black)}
+#main .herob,#main .final,#main #curriculum{color:#fff!important}
+#main .herob .hero h1,#main .final h2,#main #curriculum :is(h2,.ph-t){color:#fff!important}
+#main #curriculum :is(p,.ph-s){color:#B9C3D6!important}
+#main .enroll{color:var(--black)!important}
+#main :is(.ov p,.inst p,.proof p,.faq>p,.ans){color:var(--muted)!important}
+#main .btn-dl{color:#fff!important}#main .btn-cur,#main .btn-w{color:var(--blue)!important}
+#main .btn-o{color:#fff!important}#main .btn-o:hover{color:var(--blue)!important}
+#main .btn-g{color:var(--black)!important}#main .btn-g:hover{color:#fff!important}
+#main :is(.check,.faq>p,.note) a[href]{color:var(--blue)!important;text-decoration:underline!important;text-underline-offset:3px}
+#site-nav .logo,#site-nav .links a[href]{color:var(--black)!important}
 #site-nav .links a.cta[href]{color:#fff!important}
 #mbar,#mbar b,#mbar small{color:#fff!important}#mbar .btn-w{color:var(--blue)!important}
 #site-footer,#site-footer p,#site-footer a[href]{color:#C9D6EC!important;text-decoration:none!important}
 #site-footer h3,#site-footer .logo,#site-footer a:hover{color:#fff!important}
 #site-footer p a[href]{text-decoration:underline!important}
-.intro{margin-bottom:12px}
-.enroll .intro{margin:18px 0 0;font-weight:600}.enroll .feat{margin-top:4px}
-.ans{padding:0 24px 22px;max-width:52em}.ans ul{list-style:disc;padding-left:22px;margin-top:8px}.ans li{margin-top:4px}
-#main .ans{color:var(--muted)}
-/* tighter vertical spacing */
-.herob{padding:28px 0 80px}
-.crumbs{margin-bottom:20px}
-.tabs{margin-top:16px}
-.sec{padding:44px 0}
-.sec h2{margin-bottom:20px}
-.final{padding:52px 0}.final p{margin-bottom:22px}
-footer{padding:44px 0 24px}.copy{margin-top:28px}
-@media (max-width:860px){.sec{padding:32px 0}.final{padding:44px 0}}
 </style>
 <link rel="stylesheet" href="/assets/css/accessibility.css?v=1.0.0">
 
@@ -347,8 +359,24 @@ footer{padding:44px 0 24px}.copy{margin-top:28px}
         <p class="tag">100% live, freelancer-led</p>
         <h1>Linux Freelancing Training</h1>
         <p class="tagline">Learn Linux. Run Production Servers. Freelance Globally.</p>
-        <p class="lead">Build an international freelancing career in Linux System Administration with 100% live, freelancer-led training. Over six months, deploy open-source apps, secure and maintain production-ready Ubuntu servers, and create a project portfolio with screenshots and videos to showcase your skills. Learn to market your services, win international clients, and secure high-value projects via freelance marketplaces, LinkedIn, and tech company career pages.</p>
       </header>
+<div class="pitch"><p class="lead">Start a freelance career in Linux system administration. In six months of 100% live, freelancer-led training, you learn to:</p>
+        <ul class="goals" role="list">
+          <li>Deploy open-source apps on Ubuntu servers</li>
+          <li>Secure and maintain production-ready servers</li>
+          <li>Build a portfolio with screenshots and videos</li>
+          <li>Find international clients on freelance marketplaces, LinkedIn, and company career pages</li>
+        </ul>
+<section class="glance" aria-labelledby="gl">
+        <h2 class="vh" id="gl">Course at a glance</h2>
+        <dl class="specs">
+          <div><dt>Price</dt><dd>$599 USD</dd></div>
+          <div><dt>Duration</dt><dd>6 months</dd></div>
+          <div><dt>Sessions</dt><dd>90 live, 180 hrs</dd></div>
+          <div><dt>Level</dt><dd>Beginner</dd></div>
+        </dl>
+      </section>
+</div>
 <aside class="enroll" id="enroll" aria-labelledby="eh">
       <h2 class="vh" id="eh">Enroll in Linux Freelancing Training</h2>
       <p class="status"><span class="led" aria-hidden="true"></span>Enrollment open</p>
@@ -356,7 +384,7 @@ footer{padding:44px 0 24px}.copy{margin-top:28px}
       <p class="intro">This training includes the following:</p>
       <ul class="feat" role="list">
         <li><b>90 live sessions</b> (180 hours)</li>
-        <li><b>6 months</b>, 100% live, no pre-recorded videos</li>
+        <li><b>6 months</b>, No pre-recorded videos</li>
         <li>Hands-on <b>server projects</b></li>
         <li><b>Portfolio</b> with screenshots and videos</li>
         <li><b>Marketplace launch</b> and first proposals</li>
@@ -366,28 +394,21 @@ footer{padding:44px 0 24px}.copy{margin-top:28px}
       <p class="note"><a href="https://schooloffreelancing.com/legal/refund-policy">Refund policy</a> and check <a href="#requirements">requirements</a> first</p>
     </aside>
 </div></div>
-<div class="wrap"><section class="glance" aria-labelledby="gl">
-        <h2 class="vh" id="gl">Course at a glance</h2>
-        <dl class="specs">
-          <div><dt>Price</dt><dd>$599 USD</dd></div>
-          <div><dt>Duration</dt><dd>6 months</dd></div>
-          <div><dt>Sessions</dt><dd>90 live, 180 hrs</dd></div>
-          <div><dt>Level</dt><dd>Beginner</dd></div>
-        </dl>
-      </section></div>
+
 <nav class="tabs" aria-label="On this page"><ul class="wrap" role="list">
 <li><a href="#overview">Overview</a></li><li><a href="#curriculum">Training modules</a></li><li><a href="#requirements">Before you start</a></li><li><a href="#instructor">Your instructor</a></li><li><a href="#proof">Student results</a></li><li><a href="#faq">FAQ</a></li></ul></nav>
 <section class="sec" id="overview" aria-labelledby="ovh"><div class="wrap">
         <h2 class="vh" id="ovh">Overview</h2>
         <div class="ov">
-          <div><h3>Who it's for</h3><p>Beginners comfortable with any operating system who want hands-on Linux system administration skills and a freelance career.</p></div>
-          <div><h3>What you'll learn</h3><p>Ubuntu Server, security hardening, Nginx, Docker, DNS, mail, monitoring, and how to market your services.</p></div>
+          <div><h3>Who it's for</h3><p>Beginners comfortable with any OS seeking hands-on Linux system administration for a freelance career.</p></div>
+          <div><h3>Hands-on learning</h3><p>Learn through real-world projects and industry case studies using cutting-edge tools and technologies.</p></div>
           <div><h3>What you'll leave with</h3><p>Real production experience, a project portfolio, and your first proposals sent to international clients.</p></div>
         </div>
       </div></section>
 <section class="sec alt" id="curriculum" aria-labelledby="ch"><div class="wrap">
         <h2 id="ch">Training modules</h2>
         <p style="margin:-8px 0 20px">90 live sessions, 2 hours each, across 4 phases. Open a phase to see its session guides.</p>
+        <div class="ruler" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
         <div id="phases">
           <details class="phase acc">
             <summary><span class="ph-main"><span class="ph-t">Phase 1: Foundation</span><span class="ph-s">Ubuntu Server and command-line mastery</span></span><span class="ph-r">Sessions 1&ndash;25</span></summary>
@@ -429,7 +450,7 @@ footer{padding:44px 0 24px}.copy{margin-top:28px}
           </details>
         </div>
       </div></section>
-<section class="sec" id="requirements" aria-labelledby="rq"><div class="wrap">
+<section class="sec split" id="requirements" aria-labelledby="rq"><div class="wrap">
         <h2 id="rq">Before you start</h2>
         <p class="intro">Have the following ready before you start:</p>
         <ul class="check" role="list">
@@ -450,7 +471,7 @@ footer{padding:44px 0 24px}.copy{margin-top:28px}
           </div>
         </div>
       </div></section>
-<section class="sec" id="proof" aria-labelledby="ph"><div class="wrap">
+<section class="sec split" id="proof" aria-labelledby="ph"><div class="wrap">
         <h2 id="ph">Student results</h2>
         <!--
           Add 3-6 real student cards here (photo, name, country, result).
@@ -462,7 +483,7 @@ footer{padding:44px 0 24px}.copy{margin-top:28px}
           <a class="btn btn-g" href="https://schooloffreelancing.com/resource-center/testimonials">Read testimonials</a>
         </div>
       </div></section>
-<section class="sec alt" id="faq" aria-labelledby="fh"><div class="wrap">
+<section class="sec split" id="faq" aria-labelledby="fh"><div class="wrap">
         <h2 id="fh">Frequently asked questions</h2>
         <details class="faq acc" id="faq-main"><summary>What is this training, who is it for, and what does it cost?</summary><p>A 100% live, freelancer-led online course with no pre-recorded videos: 90 hands-on sessions over 6 months (180 hours) for $599 USD, one-time. Beginners learn to deploy, secure, and maintain production Ubuntu servers and win international clients. See the <a href="https://schooloffreelancing.com/legal/refund-policy">Refund Policy</a>.</p></details>
         <details class="faq acc"><summary>What do I need before starting?</summary><div class="ans"><p>You need the following:</p><ul>
