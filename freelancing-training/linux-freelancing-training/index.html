@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Linux Freelancing Training | School Of Freelancing</title>
 <meta name="description" content="Learn Linux system administration in 100% live, freelancer-led training. Build a portfolio and win high-value international clients.">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#003070">
 <meta name="color-scheme" content="light">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="author" content="School Of Freelancing">
@@ -53,7 +53,10 @@
       "description": "100% live, freelancer-led Linux system administration training: 90 sessions over 6 months.",
       "image": "https://schooloffreelancing.com/assets/images/og-home.jpg",
       "provider": {
-        "@id": "https://schooloffreelancing.com/#organization"
+        "@type": "Organization",
+        "@id": "https://schooloffreelancing.com/#organization",
+        "name": "School Of Freelancing",
+        "url": "https://schooloffreelancing.com/"
       },
       "offers": {
         "@type": "Offer",
@@ -148,215 +151,168 @@
   </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Zilla+Slab:wght@600;700&display=swap" rel="stylesheet">
 <style>
-:root{
---rack:#ECEFF2;--rack2:#DEE3E8;--ink:#0C1118;--ink2:#18202A;--cobalt:#1F3BFF;--signal:#2BD576;--amber:#FFB020;
---muted:#475160;--line:#C3CAD2;--onink:#C9D1DB;
---f:'Bricolage Grotesque',system-ui,-apple-system,'Segoe UI',sans-serif;--m:'IBM Plex Mono',ui-monospace,Menlo,monospace
-}
+:root{--blue:#003070;--navy:#001A45;--sky:#68ACE5;--mist:#F2F6FB;--line:#D5DFEC;--ink:#111C2E;--muted:#475569;
+--f:'Libre Franklin',system-ui,-apple-system,'Segoe UI',sans-serif;--h:'Zilla Slab',Georgia,serif}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:92px;scroll-padding-bottom:96px;text-size-adjust:100%}
-body{background:var(--rack);color:var(--ink);font-family:var(--f);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:150px;scroll-padding-bottom:96px;text-size-adjust:100%}
+body{background:#fff;color:var(--ink);font-family:var(--f);font-size:1.0625rem;line-height:1.65;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}ul,ol{list-style:none}img,svg{max-width:100%}
-h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1.08;text-wrap:balance}
+h1,h2,h3{font-family:var(--h);font-weight:700;line-height:1.12;text-wrap:balance}
 .wrap{width:min(1160px,100% - 48px);margin-inline:auto}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 28px;border-radius:6px;font:700 1rem/1.2 var(--f);border:2px solid transparent;text-align:center;transition:background .2s,color .2s}
+.btn-w{background:#fff;border-color:#fff}.btn-w:hover{background:#DCE8F8;border-color:#DCE8F8}
+.enroll .btn-w{background:var(--blue);border-color:var(--blue)}.enroll .btn-w:hover{background:var(--navy);border-color:var(--navy)}
+.btn-o{border-color:currentColor}.btn-o:hover{background:#fff}
+.btn-g{border-color:var(--blue)}.btn-g:hover{background:var(--blue)}
 
-/* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 26px;border-radius:4px;font:700 1rem/1.2 var(--f);border:2px solid var(--ink);cursor:pointer;text-align:center;transition:background .2s,color .2s,border-color .2s}
-.btn-g{background:transparent;color:var(--ink)}
-.btn-g:hover{background:var(--ink);color:#fff}
-.btn-w{background:#fff;border-color:#fff;color:var(--ink)}
-.btn-w:hover{background:var(--amber);border-color:var(--amber)}
-.btn-o{background:transparent;border-color:#fff;color:#fff}
-.btn-o:hover{background:#fff;color:var(--ink)}
-
-/* nav */
 .nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;justify-content:space-between;height:72px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.1rem;letter-spacing:-.02em}
-.logo b{width:34px;height:34px;border-radius:6px;background:var(--cobalt);display:grid;place-items:center;flex:none}
-.logo svg{width:18px;height:18px;fill:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{display:flex;align-items:center;gap:10px;font:700 1.25rem var(--h)}
+.logo b{width:36px;height:36px;border-radius:4px;background:var(--blue);display:grid;place-items:center;flex:none}
+.logo svg{width:19px;height:19px;fill:#fff}
 .links{display:flex;gap:6px;align-items:center}
-.links a{display:block;padding:10px 16px;border-radius:999px;font-weight:600;font-size:.97rem;transition:background .2s,color .2s}
-.links a:hover{background:var(--ink)}
-.links a[aria-current="page"]{background:var(--rack2)}
-.links a.cta{margin-left:8px;padding:11px 22px;background:var(--cobalt)}
-.links a.cta:hover{background:var(--ink)}
-.burger{display:none;background:none;border:2px solid var(--ink);border-radius:999px;width:46px;height:46px;color:var(--ink);cursor:pointer;font-size:1.2rem}
-.burger[aria-expanded="true"]{background:var(--ink)}
+.links a{display:block;padding:11px 16px;border-radius:999px;font-weight:700;font-size:.97rem}
+.links a:hover{background:var(--mist)}
+.links a[aria-current="page"]{background:#DEE3E8}
+.links a.cta{margin-left:8px;padding:12px 22px;background:var(--blue)}
+.links a.cta:hover{background:var(--navy)}
+.burger{display:none;background:none;border:2px solid var(--blue);border-radius:6px;width:46px;height:46px;color:var(--blue);font-size:1.2rem;cursor:pointer}
 
-/* layout: content column + sticky enrollment card */
-.layout{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:64px;align-items:start;padding-top:56px}
-.col>section,.col>.glance{margin-top:80px}
-.col h2{font-size:clamp(1.8rem,3.6vw,2.6rem);margin-bottom:22px}
+/* hero: navy band with enrollment card */
+.herob{background:#1F3BFF;padding:44px 0 108px}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) 370px;gap:56px;align-items:start}
+.crumbs{font-size:.9rem;margin-bottom:36px}.crumbs ol{display:flex;flex-wrap:wrap;gap:4px 10px}
+.crumbs li+li::before{content:"/" / "";margin-right:10px}
+.hero .tag{font-weight:600;margin-bottom:12px;border-left:4px solid #fff;padding-left:12px}
+.hero h1{font-size:clamp(2.5rem,5.4vw,4.1rem);margin-bottom:18px}
+.hero .tagline{font:600 clamp(1.25rem,2.2vw,1.6rem)/1.3 var(--h);margin-bottom:18px}
+.hero .lead{max-width:40em}
+.enroll{background:#fff;border-radius:10px;border-top:6px solid var(--blue);padding:28px;box-shadow:0 24px 50px rgba(0,10,35,.35)}
+.status{display:flex;align-items:center;gap:10px;font-weight:600;margin-bottom:16px}
+.led{width:9px;height:9px;border-radius:50%;background:#16864A;flex:none}
+.price{display:flex;align-items:baseline;gap:10px;font:700 3.4rem/1 var(--h)}.price small{font:500 .95rem var(--f)}
+.enroll .feat{margin:18px 0 22px}
+.feat li{position:relative;padding:10px 0 10px 24px;border-bottom:1px solid var(--line);font-size:.95rem}
+.feat li::before{content:"";position:absolute;left:3px;top:calc(10px + .45em);width:6px;height:11px;border:solid var(--blue);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.enroll .btn{display:flex;width:100%;gap:14px;min-height:56px;text-transform:uppercase;letter-spacing:.08em;font-size:.95rem;font-weight:600}
+.btn-dl{background:var(--blue);border-color:var(--blue)}.btn-dl:hover{background:#001F4D;border-color:#001F4D}
+.enroll .btn+.btn{margin-top:16px}
+.btn-cur{border:1px solid #1565D8}.btn-cur:hover{background:#EDF4FF}
+.enroll .note{margin-top:14px;font-size:.88rem;text-align:center}
 
-/* hero */
-.crumbs{font-size:.95rem;margin-bottom:34px}
-.crumbs ol{display:flex;flex-wrap:wrap;gap:4px 10px}
-.crumbs li+li::before{content:"/";content:"/" / "";margin-right:10px;color:var(--muted)}
-.hero .tag{font-weight:500;margin-bottom:14px}
-.hero h1{font-size:clamp(2.6rem,6vw,4.9rem);margin-bottom:20px}
-.hero .tagline{font-size:clamp(1.25rem,2.2vw,1.6rem);font-weight:700;letter-spacing:-.02em;line-height:1.25;margin-bottom:18px;max-width:24em}
-.hero .lead{font-size:1.12rem;max-width:38em}
+/* key facts strip, overlapping the hero */
+.glance{margin-top:-56px;position:relative}
+.specs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#fff;border-radius:10px;box-shadow:0 14px 40px rgba(0,26,69,.16);padding:26px 0}
+.specs>div{display:flex;flex-direction:column-reverse;justify-content:flex-end;text-align:center;padding:0 14px}
+.specs>div+div{border-left:1px solid var(--line)}
+.specs dd{font:700 1.75rem/1.2 var(--h)}.specs dt{font-size:.9rem}
 
-/* at a glance */
-.specs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink)}
-.specs>div{display:flex;flex-direction:column-reverse;justify-content:flex-end;padding:14px 16px 0 0}
-.specs>div+div{padding-left:20px;border-left:1px solid var(--line)}
-.specs dd{font-size:1.4rem;font-weight:800;letter-spacing:-.03em;line-height:1.2}
-.specs dt{font-size:.92rem}
+/* in-page tabs */
+.tabs{position:sticky;top:76px;z-index:30;background:#fff;border-bottom:1px solid var(--line);margin-top:28px}
+.tabs ul{display:flex;gap:30px;overflow-x:auto;white-space:nowrap}
+.tabs a{display:block;padding:16px 0 13px;font-weight:600;font-size:.95rem;border-bottom:3px solid transparent}
+.tabs a:hover{border-bottom-color:var(--blue)}
+.sec{padding:80px 0}.sec.alt{background:var(--mist)}
+.sec h2{font-size:clamp(1.9rem,3.6vw,2.6rem);margin-bottom:30px}
+.narrow{max-width:880px}
 
-/* overview */
-.ov{display:grid;grid-template-columns:repeat(3,1fr);gap:36px 32px}
-.ov>div{border-top:2px solid var(--ink);padding-top:22px}
-.ov h3{font-size:1.35rem;margin-bottom:10px}
+.ov{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.ov>div{background:var(--mist);border-top:4px solid var(--blue);border-radius:0 0 8px 8px;padding:24px}
+.ov h3{font-size:1.4rem;margin-bottom:10px}
 
-/* accordions: curriculum + faq */
-.acc>summary{display:flex;align-items:center;gap:16px;min-height:44px;padding:20px 0;cursor:pointer;list-style:none}
+.acc>summary{display:flex;align-items:center;gap:16px;padding:20px 24px;cursor:pointer;list-style:none}
 .acc>summary::-webkit-details-marker{display:none}
-.acc>summary::after{content:"+";content:"+" / "";flex:none;width:28px;text-align:center;font:800 1.6rem/1 var(--f)}
-.acc[open]>summary::after{content:"\2212";content:"\2212" / ""}
-.phase{border-top:2px solid var(--ink)}
-.phase:last-of-type{border-bottom:2px solid var(--ink)}
-.ph-main{flex:1;min-width:0}
-.ph-t{display:block;font-weight:800;font-size:1.25rem;letter-spacing:-.02em;line-height:1.25}
-.ph-s{display:block;font-size:.97rem;margin-top:2px}
-.ph-r{font:500 .85rem var(--m);white-space:nowrap}
-.sessions{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px;padding:0 0 26px}
-.sessions li{background:#fff;border:1px solid var(--line);border-radius:4px;padding:9px 8px;text-align:center;font:500 .85rem var(--m)}
-.sessions li a{display:block;margin:-9px -8px;padding:9px 8px;border-radius:4px}
-.sessions li a:hover{background:var(--cobalt)}
-.faq{border-top:1px solid var(--line)}
-.faq:first-of-type{border-top:2px solid var(--ink)}
-.faq:last-of-type{border-bottom:1px solid var(--line)}
-.faq>summary{font-weight:700;font-size:1.08rem;justify-content:space-between}
-.faq>p{padding:0 44px 22px 0;max-width:46em}
+.acc>summary::after{content:"+" / "";flex:none;width:30px;height:30px;border-radius:50%;border:2px solid var(--blue);display:grid;place-items:center;font:700 1.2rem/1 var(--f)}
+.acc[open]>summary::after{content:"\2212" / ""}
+.acc{background:#fff;border:1px solid var(--line);border-radius:8px;margin-bottom:12px}
+.ph-main{flex:1;min-width:0}.ph-t{display:block;font:700 1.35rem/1.25 var(--h)}
+.ph-s{display:block;font-size:.95rem}.ph-r{font-weight:600;font-size:.88rem;white-space:nowrap}
+.sessions{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px;padding:0 24px 24px}
+.sessions li{background:var(--mist);border-radius:6px;padding:9px 8px;text-align:center;font-size:.88rem}
+.sessions li a{display:block;margin:-9px -8px;padding:9px 8px;border-radius:6px}.sessions li a:hover{background:var(--blue)}
+.faq>summary{justify-content:space-between;font-weight:600}.faq>p{padding:0 24px 22px;max-width:48em}
 
-/* requirements */
-.check{border-top:2px solid var(--ink)}
-.check li{position:relative;padding:14px 0 14px 26px;border-bottom:1px solid var(--line)}
-.check li::before{content:"";position:absolute;left:0;top:calc(14px + .72em);width:11px;height:2px;background:var(--cobalt)}
+.check{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.check li{background:#fff;border:1px solid var(--line);border-left:4px solid var(--sky);border-radius:6px;padding:18px 20px}
 
-/* instructor */
-.inst{display:flex;gap:22px;align-items:flex-start;border-left:4px solid var(--cobalt);padding-left:26px}
-.avatar{flex:none;width:64px;height:64px;border-radius:6px;background:var(--cobalt);color:#fff;display:grid;place-items:center;font-size:1.8rem;font-weight:800}
-.inst h3{font-size:1.5rem;margin-bottom:8px}
-.verified{position:relative;margin-top:12px;padding-left:22px;font-weight:700}
-.verified::before{content:"";position:absolute;left:0;top:.72em;width:11px;height:2px;background:var(--cobalt)}
+.inst{display:flex;gap:28px;align-items:center}
+.avatar{flex:none;width:180px;height:180px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 6px #fff,0 0 0 9px var(--blue);margin:9px}
+.inst h3{font-size:1.6rem;margin-bottom:6px}.verified{margin-top:10px;font-weight:700}
+.proof{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap;border:1px solid var(--line);border-radius:10px;padding:32px}
 
-/* proof */
-.proof{background:var(--rack2);border-radius:4px;padding:32px}
-.proof p{margin-bottom:18px}
-
-/* enrollment card: the one bold moment */
-.enroll{position:sticky;top:96px;background:var(--ink);color:#fff;border-radius:10px;padding:30px 28px 28px;box-shadow:14px 14px 0 var(--cobalt)}
-.status{display:flex;align-items:center;gap:10px;font-weight:500;margin-bottom:18px}
-.led{width:9px;height:9px;border-radius:50%;background:var(--signal);box-shadow:0 0 8px var(--signal);flex:none}
-.price{display:flex;align-items:baseline;gap:10px;font-size:3.4rem;font-weight:800;letter-spacing:-.04em;line-height:1}
-.price small{font-size:.95rem;font-weight:500;letter-spacing:0}
-.enroll .feat{margin:22px 0 26px}
-.enroll .feat li{position:relative;padding:11px 0 11px 22px;border-bottom:1px solid #2A3440;font-size:.97rem}
-.enroll .feat li:last-child{border-bottom:0}
-.enroll .feat li::before{content:"";position:absolute;left:0;top:calc(11px + .72em);width:11px;height:2px;background:var(--signal)}
-.enroll .btn{display:flex;width:100%}
-.enroll .btn+.btn{margin-top:10px}
-.enroll .note{margin-top:18px;font-size:.9rem;text-align:center}
-
-/* final */
-.final{background:var(--cobalt);color:#fff;padding:96px 0;margin-top:96px}
-.final h2{font-size:clamp(2.3rem,5.6vw,4.4rem);max-width:12em;margin-bottom:16px}
-.final p{font-size:1.2rem;max-width:30em;margin-bottom:34px}
+.final{background:#1F3BFF;padding:96px 0}
+.final h2{font-size:clamp(2.2rem,5vw,3.6rem);margin-bottom:12px}
+.final p{font-size:1.2rem;margin-bottom:30px}
 .actions{display:flex;gap:12px;flex-wrap:wrap}
-
-/* mobile enroll bar */
 .mbar{display:none}
-
-/* footer */
-footer{background:var(--ink);color:var(--onink);padding:64px 0 32px}
-.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:44px}
-.fg p{font-size:.95rem;margin-bottom:14px}
-.fg h3{font-size:1.05rem;letter-spacing:-.01em;margin-bottom:16px;color:#fff}
-.fg li a{display:inline-block;padding:4px 0;font-size:.95rem}
-.fg li a:hover,.fg p a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
-.fg p a{text-decoration:underline;text-underline-offset:3px}
-footer .logo{color:#fff}
+footer{background:var(--navy);padding:64px 0 32px;border-top:1px solid #2F4A7A}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+.fg p{font-size:.93rem;margin-bottom:14px}.fg h3{font-size:1.15rem;margin-bottom:14px}
+.fg li a{display:inline-block;padding:4px 0;font-size:.93rem}
 .soc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
-.soc a{padding:7px 13px;border-radius:4px;border:1px solid #3A4552;font-size:.85rem}
-.soc a:hover{border-color:#fff;color:#fff}
-.copy{margin-top:44px;padding-top:22px;border-top:1px solid #2A3440;font-size:.88rem}
-
-/* accessibility */
-:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:4px}
-.enroll :focus-visible,.final :focus-visible,footer :focus-visible,.mbar :focus-visible,.links a.cta:focus-visible{outline-color:#fff}
-.links a.cta:focus-visible{outline-color:var(--ink)}
-.skip{position:absolute;left:12px;top:-64px;z-index:100;padding:12px 18px;border-radius:4px;background:var(--ink);color:#fff;font-weight:700;transition:top .2s}
-.skip:focus{top:12px}
-main:focus{outline:none}
-@media (forced-colors:active){.btn{border:2px solid ButtonText}.led{forced-color-adjust:none}}
+.soc a{padding:6px 12px;border-radius:4px;border:1px solid #2F4A7A;font-size:.84rem}
+.copy{margin-top:40px;padding-top:20px;border-top:1px solid #1D3563;font-size:.86rem}
+:focus-visible{outline:3px solid #1667C9;outline-offset:3px}
+.herob .crumbs :focus-visible,.final :focus-visible,footer :focus-visible,.mbar :focus-visible{outline-color:#fff}
+.skip{position:absolute;left:12px;top:-64px;z-index:100;padding:12px 18px;border-radius:4px;background:var(--navy);color:#fff}
+.skip:focus{top:12px}main:focus{outline:none}
 
 @media (max-width:1000px){
-.layout{grid-template-columns:minmax(0,1fr);gap:72px;padding-top:40px}
-.enroll{position:static;box-shadow:10px 10px 0 var(--cobalt)}
-.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;align-items:center;justify-content:space-between;gap:16px;padding:12px 24px;background:var(--ink);border-top:1px solid #2A3440}
-.mbar b{display:block;font-size:1.4rem;line-height:1.1}
-.mbar small{display:block;font-size:.85rem}
-body{padding-bottom:84px}
+.hgrid{grid-template-columns:minmax(0,1fr)}
 .fg{grid-template-columns:1fr 1fr}
+.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;align-items:center;justify-content:space-between;gap:16px;padding:12px 24px;background:var(--navy)}
+.mbar b{display:block;font-size:1.4rem;line-height:1.1}.mbar small{display:block;font-size:.85rem}
+body{padding-bottom:84px}
 }
-@media (max-width:760px){
-.links{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;background:#fff;padding:10px 16px 16px;border-radius:0 0 16px 16px;box-shadow:0 18px 30px rgba(12,17,24,.16)}
-.links.open{display:flex}.burger{display:block}
-.links a{padding:14px 12px;border-radius:10px}
-.links a.cta{margin:8px 0 0;text-align:center}
-.col>section,.col>.glance{margin-top:64px}
-.ov{grid-template-columns:1fr}
-.final{padding:72px 0;margin-top:72px}
-.fg{grid-template-columns:1fr}
-.ph-r{display:none}
+@media (max-width:860px){
+.links{display:none;position:absolute;top:76px;left:0;right:0;flex-direction:column;align-items:stretch;background:#fff;padding:10px 16px 16px;box-shadow:0 18px 30px rgba(0,26,69,.18)}
+.links.open{display:flex}.burger{display:block}.links a.cta{margin:8px 0 0;text-align:center}
+.ov,.check{grid-template-columns:1fr}.ph-r{display:none}.sec{padding:56px 0}
 }
 @media (max-width:560px){
-.specs{grid-template-columns:1fr 1fr}
-.specs>div{padding:14px 12px 0 0}
-.specs>div+div{padding-left:0;border-left:0}
-.specs>div:nth-child(even){padding-left:16px;border-left:1px solid var(--line)}
-.specs>div:nth-child(n+3){margin-top:6px}
-.inst{flex-direction:column;gap:16px}
-.enroll{padding:26px 20px 24px;box-shadow:8px 8px 0 var(--cobalt)}
-.faq>p{padding-right:0}
+.specs{grid-template-columns:1fr 1fr;gap:20px 0}.specs>div:nth-child(3){border-left:0}
+.fg{grid-template-columns:1fr}.inst{flex-direction:column;align-items:flex-start}.enroll{padding:24px 20px}
 }
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
-/* The shared accessibility.css forces white text and links for the old dark theme.
-   ID-based selectors outrank it, so the colors below always win. */
-#main :where(h1,h2,h3,li,dt,dd,summary,strong,b,p,a[href]),
-#site-nav :where(a[href]){color:inherit!important;text-decoration:none!important}
+/* ID selectors outrank the shared accessibility.css dark-theme colors */
+#main :where(h1,h2,h3,p,li,dt,dd,summary,strong,b,a[href]),#site-nav :where(a[href]){color:inherit!important;text-decoration:none!important}
 #main{color:var(--ink)}
-#main :is(.lead,.crumbs,.crumbs a,.specs dt,.ov p,.ph-s,.faq>p,.inst p,.proof p){color:var(--muted)!important}
-#main .crumbs [aria-current]{color:var(--ink)!important}
-#main :is(.check,.faq>p,.inst,.proof,.enroll .note) a[href]{text-decoration:underline!important;text-underline-offset:3px}
-#main :is(.check,.faq>p,.inst,.proof) a[href]:not(.btn){color:var(--cobalt)!important}
-#main .crumbs a:hover{text-decoration:underline!important;text-underline-offset:3px}
-#main .sessions li a[href]{color:var(--ink)!important}
-#main .sessions li a[href]:hover{color:#fff!important}
-#main .enroll,#main .final{color:#fff!important}
-#main .enroll .note,#main .enroll .price small{color:var(--onink)!important}
-#main .final p{color:rgba(255,255,255,.92)!important}
-#main .btn-w{color:var(--ink)!important}
-#main .btn-o{color:#fff!important}
-#main .btn-o:hover{color:var(--ink)!important}
-#main .btn-g{color:var(--ink)!important}
-#main .btn-g:hover{color:#fff!important}
-#site-nav .links a[href],#site-nav .logo{color:var(--ink)!important}
-#site-nav .links a[href]:hover,#site-nav .links a.cta[href]{color:#fff!important}
-#site-nav .burger[aria-expanded="true"]{color:#fff}
-#mbar,#mbar b{color:#fff!important}
-#mbar small{color:var(--onink)!important}
-#mbar .btn-w{color:var(--ink)!important;text-decoration:none!important}
-#site-footer,#site-footer p,#site-footer li,#site-footer a[href]{color:var(--onink)!important;text-decoration:none!important}
-#site-footer h3,#site-footer .logo,#site-footer strong,#site-footer a:hover{color:#fff!important}
-#site-footer p a[href]{text-decoration:underline!important;text-underline-offset:3px}
-#site-footer .soc a:hover{color:#fff!important}
+#main h1,#main h2,#main h3,#main .specs dd,#main .ph-t{color:var(--blue)!important}
+#main :is(.specs dt,.ov p,.ph-s,.inst p,.proof p,.faq>p){color:var(--muted)!important}
+#main .herob,#main .final{color:#fff!important}
+#main .herob .hero h1,#main .final h2{color:#fff!important}
+#main .enroll{color:var(--ink)!important}
+#main .btn-dl{color:#fff!important}
+#main .btn-cur{color:#1565D8!important}
+#main .enroll :is(.price,.price small){color:var(--blue)!important}
+#main :is(.check,.faq>p,.enroll .note) a[href]{color:var(--blue)!important;text-decoration:underline!important}
+#main .sessions li a[href]:hover,#main .btn-g:hover{color:#fff!important}
+#main .btn-w{color:var(--blue)!important}
+#main .enroll .btn-w{color:#fff!important}
+#main .btn-o:hover{color:var(--blue)!important}
+#site-nav .logo,#site-nav .links a[href]{color:#0C1118!important}
+#site-nav .links a.cta[href]{color:#fff!important}
+#mbar,#mbar b,#mbar small{color:#fff!important}#mbar .btn-w{color:var(--blue)!important}
+#site-footer,#site-footer p,#site-footer a[href]{color:#C9D6EC!important;text-decoration:none!important}
+#site-footer h3,#site-footer .logo,#site-footer a:hover{color:#fff!important}
+#site-footer p a[href]{text-decoration:underline!important}
+.intro{margin-bottom:12px}
+.enroll .intro{margin:18px 0 0;font-weight:600}.enroll .feat{margin-top:4px}
+.ans{padding:0 24px 22px;max-width:52em}.ans ul{list-style:disc;padding-left:22px;margin-top:8px}.ans li{margin-top:4px}
+#main .ans{color:var(--muted)}
+/* tighter vertical spacing */
+.herob{padding:28px 0 80px}
+.crumbs{margin-bottom:20px}
+.tabs{margin-top:16px}
+.sec{padding:44px 0}
+.sec h2{margin-bottom:20px}
+.final{padding:52px 0}.final p{margin-bottom:22px}
+footer{padding:44px 0 24px}.copy{margin-top:28px}
+@media (max-width:860px){.sec{padding:32px 0}.final{padding:44px 0}}
 </style>
 <link rel="stylesheet" href="/assets/css/accessibility.css?v=1.0.0">
 
@@ -379,9 +335,8 @@ body{padding-bottom:84px}
 </nav>
 
 <main id="main" tabindex="-1">
-  <div class="wrap layout">
-    <div class="col">
-      <header class="hero">
+  <div class="herob"><div class="wrap hgrid">
+<header class="hero">
         <nav class="crumbs" aria-label="Breadcrumb">
           <ol role="list">
             <li><a href="https://schooloffreelancing.com/">Home</a></li>
@@ -394,8 +349,24 @@ body{padding-bottom:84px}
         <p class="tagline">Learn Linux. Run Production Servers. Freelance Globally.</p>
         <p class="lead">Build an international freelancing career in Linux System Administration with 100% live, freelancer-led training. Over six months, deploy open-source apps, secure and maintain production-ready Ubuntu servers, and create a project portfolio with screenshots and videos to showcase your skills. Learn to market your services, win international clients, and secure high-value projects via freelance marketplaces, LinkedIn, and tech company career pages.</p>
       </header>
-
-      <section class="glance" aria-labelledby="gl">
+<aside class="enroll" id="enroll" aria-labelledby="eh">
+      <h2 class="vh" id="eh">Enroll in Linux Freelancing Training</h2>
+      <p class="status"><span class="led" aria-hidden="true"></span>Enrollment open</p>
+      <p class="price">$599<small>one-time</small></p>
+      <p class="intro">This training includes the following:</p>
+      <ul class="feat" role="list">
+        <li><b>90 live sessions</b> (180 hours)</li>
+        <li><b>6 months</b>, 100% live, no pre-recorded videos</li>
+        <li>Hands-on <b>server projects</b></li>
+        <li><b>Portfolio</b> with screenshots and videos</li>
+        <li><b>Marketplace launch</b> and first proposals</li>
+      </ul>
+      <a class="btn btn-dl" href="/assets/docs/linux-freelancing-training-brochure.pdf" download><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 3v11m-5-5 5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>Download Brochure</a>
+      <a class="btn btn-cur" href="#curriculum">Get Curriculum</a>
+      <p class="note"><a href="https://schooloffreelancing.com/legal/refund-policy">Refund policy</a> and check <a href="#requirements">requirements</a> first</p>
+    </aside>
+</div></div>
+<div class="wrap"><section class="glance" aria-labelledby="gl">
         <h2 class="vh" id="gl">Course at a glance</h2>
         <dl class="specs">
           <div><dt>Price</dt><dd>$599 USD</dd></div>
@@ -403,20 +374,20 @@ body{padding-bottom:84px}
           <div><dt>Sessions</dt><dd>90 live, 180 hrs</dd></div>
           <div><dt>Level</dt><dd>Beginner</dd></div>
         </dl>
-      </section>
-
-      <section id="overview" aria-labelledby="ovh">
+      </section></div>
+<nav class="tabs" aria-label="On this page"><ul class="wrap" role="list">
+<li><a href="#overview">Overview</a></li><li><a href="#curriculum">Training modules</a></li><li><a href="#requirements">Before you start</a></li><li><a href="#instructor">Your instructor</a></li><li><a href="#proof">Student results</a></li><li><a href="#faq">FAQ</a></li></ul></nav>
+<section class="sec" id="overview" aria-labelledby="ovh"><div class="wrap">
         <h2 class="vh" id="ovh">Overview</h2>
         <div class="ov">
           <div><h3>Who it's for</h3><p>Beginners comfortable with any operating system who want hands-on Linux system administration skills and a freelance career.</p></div>
           <div><h3>What you'll learn</h3><p>Ubuntu Server, security hardening, Nginx, Docker, DNS, mail, monitoring, and how to market your services.</p></div>
           <div><h3>What you'll leave with</h3><p>Real production experience, a project portfolio, and your first proposals sent to international clients.</p></div>
         </div>
-      </section>
-
-      <section id="curriculum" aria-labelledby="ch">
+      </div></section>
+<section class="sec alt" id="curriculum" aria-labelledby="ch"><div class="wrap">
         <h2 id="ch">Training modules</h2>
-        <p style="color:var(--muted);margin:-8px 0 22px">90 live sessions, 2 hours each, across 4 phases. Open a phase to see its session guides.</p>
+        <p style="margin:-8px 0 20px">90 live sessions, 2 hours each, across 4 phases. Open a phase to see its session guides.</p>
         <div id="phases">
           <details class="phase acc">
             <summary><span class="ph-main"><span class="ph-t">Phase 1: Foundation</span><span class="ph-s">Ubuntu Server and command-line mastery</span></span><span class="ph-r">Sessions 1&ndash;25</span></summary>
@@ -457,31 +428,29 @@ body{padding-bottom:84px}
             </ol>
           </details>
         </div>
-      </section>
-
-      <section id="requirements" aria-labelledby="rq">
+      </div></section>
+<section class="sec" id="requirements" aria-labelledby="rq"><div class="wrap">
         <h2 id="rq">Before you start</h2>
+        <p class="intro">Have the following ready before you start:</p>
         <ul class="check" role="list">
-          <li>PC running Ubuntu Desktop (24.04 or 26.04 LTS): 64-bit 4 GHz dual-core, 8 GB RAM (16 GB recommended), 200 GB free disk</li>
-          <li>Fiber-optic internet connection</li>
+          <li>A PC running Ubuntu Desktop (24.04 or 26.04 LTS): 64-bit 4 GHz dual-core, 8 GB RAM (16 GB recommended), 200 GB free disk</li>
+          <li>A fiber-optic internet connection</li>
           <li>A <a href="https://digitalocean.com" rel="noopener">DigitalOcean VPS</a> and a domain or subdomain</li>
           <li>Verified freelance marketplace, LinkedIn, and GitHub profiles</li>
         </ul>
-      </section>
-
-      <section id="instructor" aria-labelledby="ih">
+      </div></section>
+<section class="sec alt" id="instructor" aria-labelledby="ih"><div class="wrap">
         <h2 id="ih">Your instructor</h2>
         <div class="inst">
-          <div class="avatar" aria-hidden="true">K</div>
+          <img class="avatar" src="data:image/jpeg;base64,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" alt="Karim (Masum), Lead Instructor" width="180" height="180">
           <div>
             <h3>Karim (Masum)</h3>
             <p>Founder &amp; Lead Instructor of School Of Freelancing since 2015. Working Linux system administrator teaching from real client experience.</p>
             <p class="verified">Government-Verified Freelancer (Bangladesh)</p>
           </div>
         </div>
-      </section>
-
-      <section id="proof" aria-labelledby="ph">
+      </div></section>
+<section class="sec" id="proof" aria-labelledby="ph"><div class="wrap">
         <h2 id="ph">Student results</h2>
         <!--
           Add 3-6 real student cards here (photo, name, country, result).
@@ -492,33 +461,24 @@ body{padding-bottom:84px}
           <p>See what our students say and the portfolios they've built.</p>
           <a class="btn btn-g" href="https://schooloffreelancing.com/resource-center/testimonials">Read testimonials</a>
         </div>
-      </section>
-
-      <section id="faq" aria-labelledby="fh">
+      </div></section>
+<section class="sec alt" id="faq" aria-labelledby="fh"><div class="wrap">
         <h2 id="fh">Frequently asked questions</h2>
         <details class="faq acc" id="faq-main"><summary>What is this training, who is it for, and what does it cost?</summary><p>A 100% live, freelancer-led online course with no pre-recorded videos: 90 hands-on sessions over 6 months (180 hours) for $599 USD, one-time. Beginners learn to deploy, secure, and maintain production Ubuntu servers and win international clients. See the <a href="https://schooloffreelancing.com/legal/refund-policy">Refund Policy</a>.</p></details>
-        <details class="faq acc"><summary>What do I need before starting?</summary><p>An Ubuntu Desktop PC (24.04 or 26.04 LTS; 8 GB RAM minimum, 200 GB free disk), fiber internet, a DigitalOcean VPS, a domain or subdomain, and verified marketplace, LinkedIn, and GitHub profiles.</p></details>
-        <details class="faq acc"><summary>What will I learn?</summary><p>Sessions 1&ndash;25: Ubuntu Server and command line. 26&ndash;50: production security and hardening. 51&ndash;75: web hosting, containers, and infrastructure (Nginx, Docker, DNS, mail, monitoring). 76&ndash;90: freelance launch and client acquisition, including your first proposals.</p></details>
+        <details class="faq acc"><summary>What do I need before starting?</summary><div class="ans"><p>You need the following:</p><ul>
+<li>A PC running Ubuntu Desktop 24.04 or 26.04 LTS, with at least 8 GB RAM and 200 GB free disk</li>
+<li>A fiber-optic internet connection</li>
+<li>A DigitalOcean VPS and a domain or subdomain</li>
+<li>Verified freelance marketplace, LinkedIn, and GitHub profiles</li>
+</ul></div></details>
+        <details class="faq acc"><summary>What will I learn?</summary><div class="ans"><p>The training has four phases:</p><ul>
+<li>Sessions 1&ndash;25 cover Ubuntu Server and the command line.</li>
+<li>Sessions 26&ndash;50 cover production security and hardening.</li>
+<li>Sessions 51&ndash;75 cover web hosting, containers, and infrastructure, including Nginx, Docker, DNS, mail, and monitoring.</li>
+<li>Sessions 76&ndash;90 cover freelance launch and client acquisition, including your first proposals.</li>
+</ul></div></details>
         <details class="faq acc"><summary>How do I enroll or ask a question first?</summary><p>Join the <a href="https://t.me/SchoolOfFreelancingTraining">Telegram group</a> to enroll, or message a mentor on <a href="https://wa.me/8801748973769">WhatsApp</a>.</p></details>
-      </section>
-    </div>
-
-    <aside class="enroll" id="enroll" aria-labelledby="eh">
-      <h2 class="vh" id="eh">Enroll in Linux Freelancing Training</h2>
-      <p class="status"><span class="led" aria-hidden="true"></span>Enrollment open</p>
-      <p class="price">$599<small>one-time</small></p>
-      <ul class="feat" role="list">
-        <li><b>90 live sessions</b> (180 hours)</li>
-        <li><b>6 months</b>, 100% live, no pre-recorded videos</li>
-        <li>Hands-on <b>server projects</b></li>
-        <li><b>Portfolio</b> with screenshots and videos</li>
-        <li><b>Marketplace launch</b> and first proposals</li>
-      </ul>
-      <a class="btn btn-w" href="https://t.me/SchoolOfFreelancingTraining">Enroll Now</a>
-      <a class="btn btn-o" href="https://wa.me/8801748973769">Ask a Mentor</a>
-      <p class="note"><a href="https://schooloffreelancing.com/legal/refund-policy">Refund policy</a> and check <a href="#requirements">requirements</a> first</p>
-    </aside>
-  </div>
+      </div></section>
 
   <section class="final" aria-labelledby="fnh">
     <div class="wrap">
