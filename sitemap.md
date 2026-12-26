@@ -1,6 +1,6 @@
 # School Of Freelancing Content Map
 
-**Inventory scope:** 88 indexable canonical URLs listed in sitemap.xml, synchronized on 2026-12-24.
+**Inventory scope:** 88 indexable canonical URLs listed in sitemap.xml, synchronized on 2026-12-27.
 
 Each entry links to the canonical HTML page and its Markdown mirror. Titles and descriptions come from current canonical HTML metadata.
 
