@@ -117,7 +117,7 @@
           "name": "Can I secure international Linux freelancing clients after completing this training?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The training prepares you to pursue international clients, but getting clients is not guaranteed. It includes guidance on building freelance marketplace and LinkedIn profiles, writing your first proposals, outreach, and client acquisition. You can also use company career pages to explore opportunities. Your results will depend on your skills, portfolio, communication, consistency, and market demand."
+            "text": "The training prepares you to pursue international clients, but securing clients is not guaranteed. Your results will depend on your skills, hard work, daily job searching, portfolio quality, prompt communication with clients, consistency, and market demand. This training helps you strengthen your existing skills through hands-on experience completing multiple projects. It also provides guidance on building freelance marketplace and LinkedIn profiles, writing your first proposals, conducting outreach, and finding potential clients."
           }
         }
       ]
@@ -332,7 +332,7 @@ main:focus{outline:none}
 .feat li{padding:5px 0 5px 22px;font-size:.92rem}.feat li::before{top:calc(5px + .72em)}
 .enroll .btn{padding:10px 20px}.enroll .btn+.btn{margin-top:8px}.note{margin-top:10px}
 }
-@media (min-width:1001px) and (max-height:600px){.enroll{position:relative;top:0}}
+@media (min-width:1001px) and (max-height:660px){main aside.enroll{position:relative;top:0}}
 
 @media (max-width:1000px){
 main{display:block}
@@ -478,6 +478,35 @@ main aside.enroll .btn-cur:hover{background:#DEE3E8;border-color:#DEE3E8}
 main aside.enroll{padding-left:22px;padding-right:22px}
 main aside.enroll .feat li{font-size:.9rem;padding-left:22px}
 @media (min-width:380px){main aside.enroll .feat li{white-space:nowrap}}
+/* layout fixes */
+@media (max-width:960px){
+.links{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;background:#fff;padding:10px 16px 16px;border-radius:0 0 16px 16px;box-shadow:0 18px 30px rgba(12,17,24,.16)}
+.links.open{display:flex}.burger{display:block}
+.links a{padding:14px 12px;border-radius:10px}
+.links a.cta{margin:8px 0 0;text-align:center}
+}
+@media (max-width:760px){html{scroll-padding-top:88px}}
+@media (max-width:560px){.tagline{white-space:normal;font-size:1.25rem}}
+@media (max-width:360px){.logo{font-size:.95rem}}
+.logo{white-space:nowrap}
+/* keep the fixed mobile bar from leaving a pale strip under the footer */
+@media (max-width:1000px){body{padding-bottom:0}footer{padding-bottom:116px}}
+/* enrollment card actions: enroll first, brochure second, curriculum as a link */
+main aside.enroll .btn-go{background:var(--cobalt);border-color:var(--cobalt)}
+main aside.enroll .btn-go:hover{background:#1730D6;border-color:#1730D6}
+main aside.enroll .btn-dl{background:transparent;border-color:#fff}
+main aside.enroll .btn-dl:hover{background:#1A1A1A;border-color:#fff}
+#main aside.enroll :is(.btn-go,.btn-dl){color:#fff!important}
+main aside.enroll .btn-cur{background:none;border:0;padding:8px;text-decoration:underline!important;text-underline-offset:3px}
+main aside.enroll .btn-cur:hover{background:none}
+#main aside.enroll .btn-cur,#main aside.enroll .btn-cur:hover{color:#fff!important}
+#main aside.enroll a.btn-cur{text-decoration:underline!important}
+@media (min-width:761px) and (max-width:1200px){html{scroll-padding-top:180px}}
+@media (min-width:761px){.tabs ul.wrap{flex-wrap:wrap;overflow:visible}}
+main aside.enroll{position:relative;top:0}
+/* longer tagline wraps instead of running into the card */
+#main .tagline{white-space:normal;text-wrap:balance;font-size:1.05rem}
+@media (min-width:600px){#main .tagline{white-space:nowrap;font-size:min(1.2rem,3.1cqi)}}
 </style>
 <link rel="stylesheet" href="/assets/css/accessibility.css?v=1.0.0">
 
@@ -511,14 +540,14 @@ main aside.enroll .feat li{font-size:.9rem;padding-left:22px}
         </nav>
         <p class="tag">100% live, freelancer-led</p>
         <h1>Linux Freelancing Training</h1>
-        <p class="tagline">Learn Linux. Run Production Servers. Freelance Globally.</p>
+        <p class="tagline">Build a career in Linux system administration and freelance globally</p>
       </header>
-<div class="pitch"><p class="lead">Start a career in Linux system administration. In this training, you learn to:</p>
+<div class="pitch"><p class="lead">Learn practical skills to:</p>
         <ul class="goals" role="list">
-          <li>Deploy open-source apps on Ubuntu servers</li>
-          <li>Secure and maintain production-ready servers</li>
-          <li>Build a portfolio with screenshots and videos</li>
-          <li>Find international clients on freelance marketplaces, LinkedIn, and company career pages</li>
+          <li>Deploy and configure open-source applications on Linux servers</li>
+          <li>Secure, manage and maintain production-ready servers</li>
+          <li>Build professional project portfolios with screenshots and videos</li>
+          <li>Win international clients on freelance marketplaces, LinkedIn, and company career pages</li>
         </ul>
 </div>
 <aside class="enroll" id="enroll" aria-labelledby="eh">
@@ -533,6 +562,7 @@ main aside.enroll .feat li{font-size:.9rem;padding-left:22px}
         <li><b>Portfolio</b> with screenshots and videos</li>
         <li><b>Marketplace launch</b> and first proposals</li>
       </ul>
+      <a class="btn btn-go" href="https://t.me/SchoolOfFreelancingTraining">Enroll Now</a>
       <a class="btn btn-dl" href="/assets/docs/linux-freelancing-training-brochure.pdf" download><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 3v11m-5-5 5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>Download Brochure</a>
       <a class="btn btn-cur" href="#curriculum">Get Curriculum</a>
       <p class="note"><a href="https://schooloffreelancing.com/legal/refund-policy">Refund policy</a> and check <a href="#requirements">requirements</a> first</p>
@@ -596,10 +626,10 @@ main aside.enroll .feat li{font-size:.9rem;padding-left:22px}
 <section class="sec split" id="requirements" aria-labelledby="rq"><div class="wrap">
         <h2 id="rq">Before you start</h2>
         <ul class="check" role="list">
-          <li>A PC running Ubuntu Desktop (24.04 or 26.04 LTS): 64-bit 4 GHz dual-core, 8 GB RAM (16 GB recommended), 200 GB free disk</li>
+          <li>A PC running Ubuntu Desktop Linux</li>
           <li>A fiber-optic internet connection</li>
-          <li>A <a href="https://digitalocean.com" rel="noopener">DigitalOcean VPS</a> and a domain or subdomain</li>
-          <li>Verified freelance marketplace, LinkedIn, and GitHub profiles</li>
+          <li><a href="https://digitalocean.com" rel="noopener">DigitalOcean account</a>, Linux server and any domain or subdomain</li>
+          <li>Verified freelance marketplace, LinkedIn, YouTube channel and GitHub profiles</li>
         </ul>
       </div></section>
 <section class="sec alt" id="instructor" aria-labelledby="ih"><div class="wrap">
@@ -621,7 +651,6 @@ main aside.enroll .feat li{font-size:.9rem;padding-left:22px}
           <div class="panel"><p>"Quote..."</p><h3>Name, Country</h3></div>
         -->
         <div class="proof">
-          <p>See what our students say and the portfolios they've built.</p>
           <a class="btn btn-g" href="https://schooloffreelancing.com/resource-center/testimonials">Read testimonials</a>
         </div>
       </div></section>
@@ -629,7 +658,7 @@ main aside.enroll .feat li{font-size:.9rem;padding-left:22px}
         <h2 id="fh">Frequently asked questions</h2>
         <details class="faq acc"><summary>What Linux freelancing services can I offer clients after completing this training?</summary><p>You will gain hands-on Ubuntu server administration skills and learn key tools like Nginx, Docker, DNS, mail servers, and monitoring. In practice, this means you can offer services such as deploying and configuring web or app servers on Ubuntu (using Nginx), containerizing applications with Docker, setting up DNS and email services, hardening server security, and monitoring system performance. The training prepares you to manage Linux servers and pursue web hosting, server setup and maintenance, and related system administration projects.</p></details>
         <details class="faq acc"><summary>Will I build a portfolio of real Linux server projects during the training?</summary><p>Yes. The training includes 90 live sessions over six months, with hands-on server projects. You will build a portfolio using screenshots and videos to demonstrate your Linux system administration work to potential clients. The programme also covers freelance marketplace profile preparation and your first client proposals.</p></details>
-        <details class="faq acc"><summary>Can I secure international Linux freelancing clients after completing this training?</summary><p>The training prepares you to pursue international clients, but getting clients is not guaranteed. It includes guidance on building freelance marketplace and LinkedIn profiles, writing your first proposals, outreach, and client acquisition. You can also use company career pages to explore opportunities. Your results will depend on your skills, portfolio, communication, consistency, and market demand.</p></details>
+        <details class="faq acc"><summary>Can I secure international Linux freelancing clients after completing this training?</summary><p>The training prepares you to pursue international clients, but securing clients is not guaranteed. Your results will depend on your skills, hard work, daily job searching, portfolio quality, prompt communication with clients, consistency, and market demand. This training helps you strengthen your existing skills through hands-on experience completing multiple projects. It also provides guidance on building freelance marketplace and LinkedIn profiles, writing your first proposals, conducting outreach, and finding potential clients.</p></details>
       </div></section>
 
 </main>
