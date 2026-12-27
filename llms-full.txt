@@ -272,6 +272,16 @@ Join live 1-on-1 training, or get production-ready support for your infrastructu
 
 ---
 
+## AI Support | School Of Freelancing
+
+Source: https://schooloffreelancing.com/ai-chat
+
+Ask us about our live training and technical support.
+
+Hi! Choose a topic or ask us about our training and technical support.
+
+---
+
 ## Contact Us: School Of Freelancing
 
 Source: https://schooloffreelancing.com/contact-us
@@ -7894,7 +7904,7 @@ client = anthropic.Anthropic(api_key="your-api-key")
 
 def chat(user_message):
     response = client.messages.create(
-        model="claude-sonnet-5-6",
+        model="claude-sonnet-4-6",
         max_tokens=1024,
         system="You are a helpful customer support assistant for an e-commerce store.",
         messages=[
