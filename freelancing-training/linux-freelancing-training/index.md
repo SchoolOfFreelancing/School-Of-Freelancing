@@ -1,8 +1,8 @@
 ---
 title: "Linux Freelancing Training | School Of Freelancing"
 author: "School Of Freelancing"
-date: 2026-12-13
-description: "Learn Linux system administration in 100% live, freelancer-led training. Build a portfolio and win high-value international clients."
+date: 2026-12-27
+description: "Learn Linux system administration in 100% live, freelancer-led training. Build a portfolio and learn to pursue international clients."
 canonical_url: "https://schooloffreelancing.com/freelancing-training/linux-freelancing-training"
 ---
 

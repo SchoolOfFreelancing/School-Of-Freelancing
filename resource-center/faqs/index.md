@@ -1,6 +1,6 @@
 ---
 title: "Frequently Asked Questions | School Of Freelancing"
-description: "Answers to common questions about School of Freelancing's training programs and Linux/IT support services: pricing, payment, and remote support."
+description: "Answers to common questions about School of Freelancing"
 canonical_url: "https://schooloffreelancing.com/resource-center/faqs"
 ---
 

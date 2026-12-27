@@ -1,7 +1,7 @@
 ---
 title: "Get Project Support | School Of Freelancing"
 author: "School Of Freelancing"
-date: 2026-12-03
+date: 2026-12-23
 description: "Get flat-rate remote support for Linux, Docker, OpenAI, Telnyx, and FusionPBX from School Of Freelancing experts."
 canonical_url: "https://schooloffreelancing.com/project-support"
 ---
