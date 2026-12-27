@@ -3296,7 +3296,7 @@ Week 1: Learn Master Twilio SMS API foundations. Core setup, server configuratio
 - 3 Outbound Programmable SMS API Constructing HTTP POST requests to the Messages resource, setting body payloads, senders, and parsing API responses.
 - 4 Status Callbacks & Delivery Tracking Configuring message status callbacks (`sent`, `delivered`, `failed`, `undelivered`) and logging delivery status lifecycle.
 - 5 Inbound SMS & Webhook Fundamentals Building server HTTP endpoints (Node.js/Python), processing incoming SMS payloads, and mapping URL parameters.
-- 6 TwiML Messaging Responses Drafting valid TwiML XML schemas using <Response> and <Message> tags to return automated, dynamic replies.
+- 6 TwiML Messaging Responses Drafting valid TwiML XML schemas using `<Response>` and `<Message>` tags to return automated, dynamic replies.
 - 7 A2P 10DLC & Carrier Compliance Setup Registering Brands and Campaigns with TCR via Twilio Console/API, managing opt-in requirements, and avoiding carrier spam blocks.
 
 Week 2: Build Build production workflows. Hands-on labs, security hardening, and real-world Twilio SMS API configurations. Sessions 8-14
@@ -7943,43 +7943,7 @@ if __name__ == '__main__':
 
 Create index.html:
 
-```
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>AI Chatbot</title>
-    <style>
-        body { font-family: Arial; max-width: 600px; margin: 50px auto; }
-        .chat { border: 1px solid #ccc; padding: 20px; height: 400px; overflow-y: auto; }
-        .message { margin: 10px 0; padding: 10px; border-radius: 5px; }
-        .user { background: #e3f2fd; }
-        .bot { background: #f5f5f5; }
-    </style>
-</head>
-<body>
-    <h1>AI Customer Support</h1>
-    <div class="chat" id="chat"></div>
-    <input type="text" id="message" placeholder="Ask a question...">
-    <button onclick="sendMessage()">Send</button>
-    <script>
-        async function sendMessage() {
-            const msg = document.getElementById('message').value;
-            document.getElementById('chat').innerHTML += '<div class="message user">' + msg + '</div>';
-
-            const response = await fetch('/chat', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ message: msg })
-            });
-            const data = await response.json();
-            document.getElementById('chat').innerHTML += '<div class="message bot">' + data.response + '</div>';
-            document.getElementById('message').value = '';
-        }
-    </script>
-</body>
-</html>
-```
+See the complete `index.html` frontend template in the canonical guide: https://schooloffreelancing.com/resource-center/ai-chatbot
 
 #### Step 5: Deploy to Production
 
