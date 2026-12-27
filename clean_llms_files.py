@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+
+# SPDX-FileCopyrightText: 2026 School Of Freelancing
+#
+# SPDX-License-Identifier: MIT
+
 import re
 from pathlib import Path
 
