@@ -2,7 +2,7 @@
 
 # SPDX-FileCopyrightText: 2026 School Of Freelancing
 #
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: GPL-3.0-or-later
 
 import re
 from pathlib import Path
