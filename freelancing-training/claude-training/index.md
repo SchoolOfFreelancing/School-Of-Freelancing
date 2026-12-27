@@ -83,7 +83,7 @@ Handling parallel tool calls, custom error outputs back to Claude, loop control,
 
 Fixing tool-call loop bugs, handling 429 rate limits, context budget exhaustion, and strict schema validation errors
 
-Week 2: BuildBuild production workflows. Hands-on labs, security hardening, and real-world Claude AI configurations.Sessions 6–10
+Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world Claude AI configurations.Sessions 6–10
 
 6
 
@@ -115,7 +115,7 @@ Optimizing thinking token limits, resolving budget overflow errors, handling out
 
 Processing multi-page PDFs, complex UI mockups, chart interpretation, and visual dataset parsing using Claude Vision capabilities
 
-Week 3: PackagePackage your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
+Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
 
 11
 

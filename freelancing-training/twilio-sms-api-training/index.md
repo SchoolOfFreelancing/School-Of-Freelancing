@@ -95,7 +95,7 @@ Drafting valid TwiML XML schemas using`<Response>`and`<Message>`tags to return a
 
 Registering Brands and Campaigns with TCR via Twilio Console/API, managing opt-in requirements, and avoiding carrier spam blocks.
 
-Week 2: BuildBuild production workflows. Hands-on labs, security hardening, and real-world Twilio SMS API configurations.Sessions 8–14
+Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world Twilio SMS API configurations.Sessions 8–14
 
 8
 
@@ -139,7 +139,7 @@ Deploying lightweight API backends using Twilio Serverless Functions and Assets 
 
 Designing automated visual messaging flows, conditional logic branches, HTTP request widgets, and CRM sync.
 
-Week 3: PackagePackage your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 15–21
+Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 15–21
 
 15
 

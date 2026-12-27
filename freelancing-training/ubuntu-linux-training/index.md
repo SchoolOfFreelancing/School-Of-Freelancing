@@ -83,7 +83,7 @@ Configuring MySQL databases, downloading WordPress core, setting file permission
 
 Fixing White Screen of Death (WSOD), `Error Establishing a Database Connection`, plugin conflicts, and uploading limits
 
-Week 2: BuildBuild production workflows. Hands-on labs, security hardening, and real-world Ubuntu Linux configurations.Sessions 6–10
+Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world Ubuntu Linux configurations.Sessions 6–10
 
 6
 
@@ -115,7 +115,7 @@ Debugging 500 server errors, storage folder permission issues (`chmod`/`chown`),
 
 Analyzing `/var/log/apache2/`, `/var/log/syslog`, configuring Fail2ban, automating MySQL backups, and system health checks
 
-Week 3: PackagePackage your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
+Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
 
 11
 

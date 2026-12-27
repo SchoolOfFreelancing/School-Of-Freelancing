@@ -83,7 +83,7 @@ OpenClaw installation
 
 Initial configuration
 
-Week 2: BuildBuild production workflows. Hands-on labs, security hardening, and real-world OpenClaw configurations.Sessions 6–10
+Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world OpenClaw configurations.Sessions 6–10
 
 6
 
@@ -115,7 +115,7 @@ Common deployment issues
 
 Logs & diagnostics
 
-Week 3: PackagePackage your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
+Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
 
 11
 

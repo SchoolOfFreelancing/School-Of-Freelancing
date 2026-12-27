@@ -83,7 +83,7 @@ Let's Encrypt integration, HTTPS redirection, custom domain binding
 
 Initial root setup, SMTP email configuration, security policy defaults
 
-Week 2: BuildBuild production workflows. Hands-on labs, security hardening, and real-world GitHub configurations.Sessions 6–10
+Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world GitHub configurations.Sessions 6–10
 
 6
 
@@ -115,7 +115,7 @@ Automating daily backups to AWS S3/Object Storage, restore procedures
 
 Fail2ban integration, SSH hardening, monitoring system metrics & logs
 
-Week 3: PackagePackage your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
+Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
 
 11
 

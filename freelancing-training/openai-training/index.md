@@ -83,7 +83,7 @@ Connecting models to external REST APIs, databases, and custom functions through
 
 Handling rate-limit errors, exponential backoff, token optimization, and API error handling.
 
-Week 2: BuildBuild production workflows. Hands-on labs, security hardening, and real-world OpenAI configurations.Sessions 6–10
+Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world OpenAI configurations.Sessions 6–10
 
 6
 
@@ -115,7 +115,7 @@ Fixing chunking problems, retrieval quality issues, hallucination risks, similar
 
 Preparing JSONL datasets, running fine-tuning jobs, tuning parameters, and evaluating custom model performance.
 
-Week 3: PackagePackage your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
+Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
 
 11
 

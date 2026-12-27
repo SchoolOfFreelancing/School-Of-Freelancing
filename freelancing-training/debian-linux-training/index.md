@@ -83,7 +83,7 @@ Setting up Apache2, MariaDB, and PHP; managing virtual hosts, htaccess rules, an
 
 Debugging Apache 500 Internal Server Errors, MySQL access denied issues, memory limit exhaustion, and broken URL rewrites
 
-Week 2: BuildBuild production workflows. Hands-on labs, security hardening, and real-world Debian Linux configurations.Sessions 6–10
+Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world Debian Linux configurations.Sessions 6–10
 
 6
 
@@ -115,7 +115,7 @@ Fixing internal server 500 errors, database master password issues, longpolling/
 
 Deploying Attendize ticketing platform, Composer dependencies, `.env` file configuration, and database migrations
 
-Week 3: PackagePackage your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
+Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
 
 11
 

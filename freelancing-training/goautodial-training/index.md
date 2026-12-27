@@ -83,7 +83,7 @@ Integrating SIP trunks (Telnyx, Twilio, VoIP.ms), configuring dial rules, custom
 
 Creating admin, supervisor, and agent accounts, softphone/WebRTC configuration, and permission group settings
 
-Week 2: BuildBuild production workflows. Hands-on labs, security hardening, and real-world GOautodial configurations.Sessions 6–10
+Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world GOautodial configurations.Sessions 6–10
 
 6
 
@@ -115,7 +115,7 @@ Protecting GOautodial against SIP brute-force attacks, Fail2ban integration, UFW
 
 Automating MariaDB/MySQL database backups, VICIdial log archiving, audio recording storage, and disaster recovery
 
-Week 3: PackagePackage your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
+Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
 
 11
 

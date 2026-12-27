@@ -83,7 +83,7 @@ Connecting wholesale SIP carriers (Telnyx, Twilio, VoIP.ms), outbound dial rules
 
 Creating user roles, agent groups, supervisor monitoring permissions, real-time status dashboards, and softphone provisioning
 
-Week 2: BuildBuild production workflows. Hands-on labs, security hardening, and real-world Call Center Setup configurations.Sessions 6–10
+Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world Call Center Setup configurations.Sessions 6–10
 
 6
 
@@ -115,7 +115,7 @@ Securing SIP ports, Fail2ban brute-force protection, UFW firewall configuration,
 
 Automating daily database backups, audio recording compression/archiving to S3 storage, and quick server restoration
 
-Week 3: PackagePackage your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
+Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
 
 11
 

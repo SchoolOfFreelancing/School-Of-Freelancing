@@ -83,7 +83,7 @@ Configuring external SIP gateways/trunks (Telnyx, Twilio, VoIP.ms) and setting u
 
 Creating SIP extensions, configuring softphones (Linphone/Zoiper) & IP phones, NAT traversal, and TLS/SRTP encryption
 
-Week 2: BuildBuild production workflows. Hands-on labs, security hardening, and real-world FusionPBX configurations.Sessions 6–10
+Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world FusionPBX configurations.Sessions 6–10
 
 6
 
@@ -115,7 +115,7 @@ Hardening FreeSWITCH/FusionPBX against SIP attacks, configuring Fail2ban, UFW ru
 
 Automating PostgreSQL database backups, FreeSWITCH config backups, log rotation, and emergency recovery procedures
 
-Week 3: PackagePackage your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
+Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
 
 11
 
