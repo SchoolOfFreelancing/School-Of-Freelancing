@@ -280,6 +280,8 @@ Ask us about our live training and technical support.
 
 Hi! Choose a topic or ask us about our training and technical support.
 
+Freelancing Training Technical Support
+
 ---
 
 ## Contact Us: School Of Freelancing
@@ -7904,7 +7906,7 @@ client = anthropic.Anthropic(api_key="your-api-key")
 
 def chat(user_message):
     response = client.messages.create(
-        model="claude-sonnet-4-6",
+        model="claude-sonnet-5-6",
         max_tokens=1024,
         system="You are a helpful customer support assistant for an e-commerce store.",
         messages=[

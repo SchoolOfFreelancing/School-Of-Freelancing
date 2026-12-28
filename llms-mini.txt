@@ -1,0 +1,22 @@
+# School Of Freelancing
+
+> Live online freelancing training and remote technical support for Linux, cloud, VoIP, SMS and AI. Based in Cumilla, Bangladesh; founded in 2015.
+
+- 21 training programs and 24 project support services
+- Contact: support@schooloffreelancing.com, WhatsApp +8801748973769, Telegram @SchoolOfFreelancingTraining
+
+## Key pages
+
+- [Home](https://schooloffreelancing.com/): Overview of training and support.
+- [Freelancing training](https://schooloffreelancing.com/freelancing-training): All training programs.
+- [Project support](https://schooloffreelancing.com/project-support): All support services.
+- [About us](https://schooloffreelancing.com/about-us): Organization and founder.
+- [FAQs](https://schooloffreelancing.com/resource-center/faqs): Common questions.
+- [Reviews](https://schooloffreelancing.com/resource-center/testimonials): Student and client reviews.
+- [Credential verification](https://schooloffreelancing.com/legal/credential-verification): Verify certificates and credentials.
+- [Contact](https://schooloffreelancing.com/contact-us): Ways to reach the team.
+
+## Optional
+
+- [Page index](https://schooloffreelancing.com/llms.txt): All pages with descriptions.
+- [Full content](https://schooloffreelancing.com/llms-full.txt): Text of all pages.
