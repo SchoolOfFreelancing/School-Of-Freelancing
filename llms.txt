@@ -1,6 +1,6 @@
 # School Of Freelancing
 
-> Based in Cumilla, Bangladesh, School Of Freelancing offers live online freelancing training and remote technical support. See canonical pages for current scope, eligibility, scheduling, and pricing.
+> Established in 2015 in Bangladesh, School Of Freelancing is an online training and technical support organization. It provides live, freelancer-led training in Linux, cloud, DevOps, VoIP, SMS platforms, and AI systems, alongside remote technical implementation and infrastructure support for businesses worldwide. See canonical pages for current scope, eligibility, scheduling, and pricing.
 
 Base URL: https://schooloffreelancing.com/
 

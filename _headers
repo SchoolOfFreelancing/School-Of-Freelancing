@@ -149,6 +149,9 @@
 
 /*/
   Cache-Control: no-cache, max-age=0, must-revalidate
+  
+/*.md
+  X-Robots-Tag: noindex, nofollow
 
 /c0326e255f0b4d45a96a9c7205d53fca.txt
   Content-Type: text/plain; charset=utf-8
