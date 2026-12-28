@@ -2,6 +2,8 @@
 
 > Based in Cumilla, Bangladesh, School Of Freelancing offers live online freelancing training and remote technical support. See canonical pages for current scope, eligibility, scheduling, and pricing.
 
+Base URL: https://schooloffreelancing.com/
+
 Discovery resources:
 
 - [Compact index](https://schooloffreelancing.com/llms-small.txt): Shorter site index.
