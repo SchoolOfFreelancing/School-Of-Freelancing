@@ -10,7 +10,7 @@
   },
   "type": "module",
   "scripts": {
-    "clean:llms": "python3 /var/www/html/clean_llms_files.py",
+    "clean:llms": "python3 /root/script/scripts/clean_llms_files.py",
     "deploy": "npm run clean:llms && npx cf deploy"
   }
 }
