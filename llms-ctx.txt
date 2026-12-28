@@ -3615,7 +3615,7 @@ Week 1: Learn Master Twilio SMS API foundations. Core setup, server configuratio
 - 3 Outbound Programmable SMS API Constructing HTTP POST requests to the Messages resource, setting body payloads, senders, and parsing API responses.
 - 4 Status Callbacks & Delivery Tracking Configuring message status callbacks (`sent`, `delivered`, `failed`, `undelivered`) and logging delivery status lifecycle.
 - 5 Inbound SMS & Webhook Fundamentals Building server HTTP endpoints (Node.js/Python), processing incoming SMS payloads, and mapping URL parameters.
-- 6 TwiML Messaging Responses Drafting valid TwiML XML schemas using <Response> and <Message> tags to return automated, dynamic replies.
+- 6 TwiML Messaging Responses Drafting valid TwiML XML schemas using `<Response>` and `<Message>` tags to return automated, dynamic replies.
 - 7 A2P 10DLC & Carrier Compliance Setup Registering Brands and Campaigns with TCR via Twilio Console/API, managing opt-in requirements, and avoiding carrier spam blocks.
 
 Week 2: Build Build production workflows. Hands-on labs, security hardening, and real-world Twilio SMS API configurations. Sessions 8-14

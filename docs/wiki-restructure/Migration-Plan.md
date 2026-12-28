@@ -41,7 +41,7 @@ The Wiki information architecture should mirror the website's two main offerings
 - [Training Agreement and Student Policies](Training-Agreement-and-Policies.md)
 - [Linux Workstation Requirements](Linux-Workstation-Requirements.md)
 - Featured program guides for Linux, Hermes Agent and Telnyx SMS API
-- Governance documents: Policy Audit, Website–Wiki Consistency and Migration Plan
+- Governance documents: Policy Audit, Website-Wiki Consistency and Migration Plan
 
 ## Legacy page mapping
 

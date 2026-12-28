@@ -2,11 +2,11 @@
 
 Source: https://schooloffreelancing.com/legal
 
-Legal information governing School Of Freelancing's Training and Project Support — including our Privacy Policy, Terms and Conditions, Refund Policy, Training Rules, and Credential Verification Support.
+Legal information governing School Of Freelancing's Training and Project Support - including our Privacy Policy, Terms and Conditions, Refund Policy, Training Rules, and Credential Verification Support.
 
 ## Legal
 
-An overview of School Of Freelancing's Privacy Policy, Terms and Conditions, Refund Policy, Training Rules, and Credential Verification Support — the legal terms governing our Training and Project Support.
+An overview of School Of Freelancing's Privacy Policy, Terms and Conditions, Refund Policy, Training Rules, and Credential Verification Support - the legal terms governing our Training and Project Support.
 
 ## [Credential Verification](https://schooloffreelancing.com/legal/credential-verification)
 
@@ -22,7 +22,7 @@ This Refund Policy explains when a refund is and isn't available for School Of F
 
 ## [Terms and Conditions](https://schooloffreelancing.com/legal/terms-and-conditions)
 
-By accessing or using School Of Freelancing ("we," "us," "our," the "Platform") — including our website, Trainings, and Support — you ("you," "user," "client") agree to these Terms and Conditions. If you disagree, do not use the Platform.
+By accessing or using School Of Freelancing ("we," "us," "our," the "Platform") - including our website, Trainings, and Support - you ("you," "user," "client") agree to these Terms and Conditions. If you disagree, do not use the Platform.
 
 ## [Training Rules](https://schooloffreelancing.com/legal/training-rules)
 

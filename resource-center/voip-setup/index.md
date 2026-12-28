@@ -11,7 +11,7 @@ Deploy FusionPBX for professional business phone infrastructure without expensiv
 
 ## Overview
 
-This guide teaches you how to deploy FusionPBX, an open-source VoIP PBX system, on your Ubuntu server. You'll handle extensions, IVR menus, call routing, and SIP trunking — giving your business complete control over phone infrastructure and eliminating expensive carrier fees.
+This guide teaches you how to deploy FusionPBX, an open-source VoIP PBX system, on your Ubuntu server. You'll handle extensions, IVR menus, call routing, and SIP trunking - giving your business complete control over phone infrastructure and eliminating expensive carrier fees.
 
 ## Prerequisites
 
@@ -175,4 +175,4 @@ Yes. You can enroll in live 1-on-1 FusionPBX VoIP Training to master self-hosted
 
 What Linux server specifications are recommended for FusionPBX and FreeSWITCH?
 
-A clean Debian 12 or Debian 13 Trixie VPS with at least 2 vCPUs, 4 GB RAM, static public IPv4, and dedicated UDP/TCP ports for SIP (5060/5061) and RTP media (16384–32768) is recommended for reliable call quality.
+A clean Debian 12 or Debian 13 Trixie VPS with at least 2 vCPUs, 4 GB RAM, static public IPv4, and dedicated UDP/TCP ports for SIP (5060/5061) and RTP media (16384-32768) is recommended for reliable call quality.

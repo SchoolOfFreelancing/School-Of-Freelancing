@@ -1,4 +1,4 @@
-# Call Center Setup — Freelancing Training
+# Call Center Setup - Freelancing Training
 
 Source: https://schooloffreelancing.com/freelancing-training/call-center-setup-training
 
@@ -44,7 +44,7 @@ Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos.
 
 20 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-Week 1: Learn Master Call Center Setup foundations. Core setup, server configuration, and your first live Call Center Setup deployment. Sessions 1–5
+Week 1: Learn Master Call Center Setup foundations. Core setup, server configuration, and your first live Call Center Setup deployment. Sessions 1-5
 
 - 1 Cloud Telephony Infrastructure & Linux Deploying DigitalOcean droplets, OS hardening, DNS domain binding, SSH key authentication, and network pre-requisites
 - 2 Call Center Core Engine Installation Installing Asterisk engine, VICIdial/GOautodial cores, database schemas, and real-time telephony dependencies
@@ -52,7 +52,7 @@ Week 1: Learn Master Call Center Setup foundations. Core setup, server configura
 - 4 SIP Trunking & Carrier Integration Connecting wholesale SIP carriers (Telnyx, Twilio, VoIP.ms), outbound dial rules, caller ID spoofing defense, and route testing
 - 5 Agent & Supervisor Provisioning Creating user roles, agent groups, supervisor monitoring permissions, real-time status dashboards, and softphone provisioning
 
-Week 2: Build Build production workflows. Hands-on labs, security hardening, and real-world Call Center Setup configurations. Sessions 6–10
+Week 2: Build Build production workflows. Hands-on labs, security hardening, and real-world Call Center Setup configurations. Sessions 6-10
 
 - 6 Outbound Predictive Dialer Setup Configuring predictive, ratio, and power dialing campaigns, call pacing algorithms, and drop percentage management
 - 7 Lead List Management & CRM Sync Parsing and importing CSV lead sheets, custom lead fields, DNC (Do Not Call) list filtering, and CRM data webhooks
@@ -60,7 +60,7 @@ Week 2: Build Build production workflows. Hands-on labs, security hardening, and
 - 9 Security, Firewall & Anti-Fraud Securing SIP ports, Fail2ban brute-force protection, UFW firewall configuration, and call fraud prevention strategies
 - 10 Recording Storage & Disaster Recovery Automating daily database backups, audio recording compression/archiving to S3 storage, and quick server restoration
 
-Week 3: Package Package your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles. Sessions 11–15
+Week 3: Package Package your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles. Sessions 11-15
 
 - 11 Freelance Service Packaging Structuring high-value Call Center Setup & Maintenance service packages with clear technical deliverables
 - 12 Upwork Profile Optimization Building a specialized Upwork profile as a Call Center Architect & VoIP Specialist, and creating Project Catalog offerings
@@ -68,7 +68,7 @@ Week 3: Package Package your freelance service. GitHub portfolio repository, ser
 - 14 Guru.com Profile & Service Listing Setting up a professional Guru.com profile, defining service agreements, milestones, and technical consultation rates
 - 15 Cross-Platform Portfolio Showcase Integrating live agent portal demos, dialer architecture diagrams, and carrier setups across all freelance platforms
 
-Week 4: Earn Deliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal. Sessions 16–20
+Week 4: Earn Deliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal. Sessions 16-20
 
 - 16 Video Case Study & Demo Creation Recording professional screen demonstrations of live predictive dialing, IVR navigation, and real-time manager reporting
 - 17 YouTube Publishing & Telephony SEO Publishing YouTube video showcases optimized with target call center keywords, structured descriptions, and client booking links

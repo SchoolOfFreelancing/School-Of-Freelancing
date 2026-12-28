@@ -1,7 +1,7 @@
 ---
 title: "Debian Linux - Freelancing Training | School Of Freelancing"
 author: "School Of Freelancing"
-description: "Learn Debian Linux admin — set up LEMP stacks, deploy Vtiger CRM, Odoo ERP & Attendize, troubleshoot LEMP stack errors, build portfolios, land clients."
+description: "Learn Debian Linux admin - set up LEMP stacks, deploy Vtiger CRM, Odoo ERP & Attendize, troubleshoot LEMP stack errors, build portfolios, land clients."
 canonical_url: "https://schooloffreelancing.com/freelancing-training/debian-linux-training"
 ---
 
@@ -51,7 +51,7 @@ Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos.
 
 20 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-Week 1: LearnMaster Debian Linux foundations. Core setup, server configuration, and your first live Debian Linux deployment.Sessions 1–5
+Week 1: LearnMaster Debian Linux foundations. Core setup, server configuration, and your first live Debian Linux deployment.Sessions 1-5
 
 1
 
@@ -83,7 +83,7 @@ Setting up Apache2, MariaDB, and PHP; managing virtual hosts, htaccess rules, an
 
 Debugging Apache 500 Internal Server Errors, MySQL access denied issues, memory limit exhaustion, and broken URL rewrites
 
-Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world Debian Linux configurations.Sessions 6–10
+Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world Debian Linux configurations.Sessions 6-10
 
 6
 
@@ -115,7 +115,7 @@ Fixing internal server 500 errors, database master password issues, longpolling/
 
 Deploying Attendize ticketing platform, Composer dependencies, `.env` file configuration, and database migrations
 
-Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
+Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11-15
 
 11
 
@@ -147,7 +147,7 @@ Setting up a Guru.com profile, defining service scope agreements, diagnostic fee
 
 Consolidating active portfolio items across Upwork, Freelancer.com, and Guru.com with verified server screenshots and architecture workflows
 
-Week 4: EarnDeliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal.Sessions 16–20
+Week 4: EarnDeliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal.Sessions 16-20
 
 16
 

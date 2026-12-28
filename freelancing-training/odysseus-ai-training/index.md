@@ -27,7 +27,7 @@ Sessions
 
 Level
 
-**Intermediate–Advanced**
+**Intermediate-Advanced**
 
 🎯
 
@@ -45,13 +45,13 @@ Production deployment of a Self-Hosted AI Workspace; strategies to secure premiu
 
 ### Format
 
-100% Live, Freelancer-Led Training — No Pre-Recorded Videos.
+100% Live, Freelancer-Led Training - No Pre-Recorded Videos.
 
 ## Training modules
 
 20 live sessions. Open a group to see each session.
 
-Sessions 1–5VPS Provisioning & DNS to Core Dependency & DB Setup
+Sessions 1-5VPS Provisioning & DNS to Core Dependency & DB Setup
 
 1
 
@@ -83,7 +83,7 @@ Issue Certbot/Let's Encrypt SSL certificates, enforce HTTPS redirect, run live c
 
 Provision databases, configure local storage directories, set up environment paths
 
-Sessions 6–10Odysseus AI Production Install to Backups & System Monitoring
+Sessions 6-10Odysseus AI Production Install to Backups & System Monitoring
 
 6
 
@@ -115,7 +115,7 @@ Configure Fail2ban rules, protect API routes, implement rate limiting
 
 Set up automated database/file backups, configure log rotation and system monitoring
 
-Sessions 11–15Maintenance & Update Workflows to Profile Optimization
+Sessions 11-15Maintenance & Update Workflows to Profile Optimization
 
 11
 
@@ -147,7 +147,7 @@ Structure and publish custom deployment scripts to a public GitHub repository
 
 Build high-converting profiles on Upwork, Guru, and Freelancer with optimized bios
 
-Sessions 16–20Service Pricing Strategy to Onboarding, Invoicing & Capstone
+Sessions 16-20Service Pricing Strategy to Onboarding, Invoicing & Capstone
 
 16
 

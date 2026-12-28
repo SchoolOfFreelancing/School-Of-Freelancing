@@ -11,7 +11,7 @@ Transform any web application into a containerized, production-ready deployment.
 
 ## Overview
 
-This guide teaches containerizing existing web applications with Docker. You'll create a Dockerfile, build optimized images, and deploy with Docker Compose — enabling reliable, scalable deployments.
+This guide teaches containerizing existing web applications with Docker. You'll create a Dockerfile, build optimized images, and deploy with Docker Compose - enabling reliable, scalable deployments.
 
 ## Prerequisites
 

@@ -6,7 +6,7 @@ Complete step-by-step guide: from bare server to hardened production infrastruct
 
 ## Overview
 
-This guide walks you through deploying a production-ready Ubuntu Linux server from scratch. You'll learn server initialization, security hardening, networking configuration, package management, systemd service setup, backup strategies, and monitoring — everything needed to run reliable production infrastructure.
+This guide walks you through deploying a production-ready Ubuntu Linux server from scratch. You'll learn server initialization, security hardening, networking configuration, package management, systemd service setup, backup strategies, and monitoring - everything needed to run reliable production infrastructure.
 
 ## Prerequisites
 

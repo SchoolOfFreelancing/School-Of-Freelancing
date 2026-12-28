@@ -1,5 +1,5 @@
 ---
-title: "Odysseus — Self-hosted AI workspace setup | Hire Support"
+title: "Odysseus - Self-hosted AI workspace setup | Hire Support"
 author: "School Of Freelancing"
 date: 2026-12-14
 description: "Get Odysseus AI production setup to run private LLMs, autonomous agents, and secure AI productivity tools on your own server hardware ($185 flat rate)."
@@ -10,11 +10,11 @@ Live remote support, worldwide
 
 # Odysseus AI Setup
 
-Hire School Of Freelancing for done-for-you Odysseus AI setup, including private LLM deployment, autonomous agent configuration, and productivity tool setup—without the cost of a full-time AI engineer.
+Hire School Of Freelancing for done-for-you Odysseus AI setup, including private LLM deployment, autonomous agent configuration, and productivity tool setup-without the cost of a full-time AI engineer.
 
 ## Summary
 
-Hire School Of Freelancing for done-for-you Odysseus AI setup, including private LLM deployment, autonomous agent configuration, and productivity tool setup—without the cost of a full-time AI engineer.
+Hire School Of Freelancing for done-for-you Odysseus AI setup, including private LLM deployment, autonomous agent configuration, and productivity tool setup-without the cost of a full-time AI engineer.
 
 ## Key Takeaways
 

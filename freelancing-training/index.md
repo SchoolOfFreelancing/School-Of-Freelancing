@@ -348,7 +348,7 @@ Allocation: 20 Training Hours / 1 Month
 
 ### [CentOS Linux Freelancing Training](/freelancing-training/centos-linux-training)
 
-Learn CentOS Linux admin — set up LEMP stacks, deploy Django, Hadoop, MEAN, Next.js, troubleshoot, and land clients.
+Learn CentOS Linux admin - set up LEMP stacks, deploy Django, Hadoop, MEAN, Next.js, troubleshoot, and land clients.
 
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
@@ -390,7 +390,7 @@ Allocation: 20 Training Hours / 1 Month
 
 ### [Claude Freelancing Training](/freelancing-training/claude-training)
 
-Learn Claude API & AI agent engineering — prompt engineering, tool use, RAG, agent orchestration. Land freelance clients.
+Learn Claude API & AI agent engineering - prompt engineering, tool use, RAG, agent orchestration. Land freelance clients.
 
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
@@ -432,7 +432,7 @@ Allocation: 30 Training Hours / 1 Month
 
 ### [Jasmin SMS Gateway Freelancing Training](/freelancing-training/jasmin-sms-gateway-training)
 
-Learn Jasmin SMS Gateway — deploy bulk SMS on Ubuntu, integrate SMPP/HTTP APIs, troubleshoot, land freelance clients.
+Learn Jasmin SMS Gateway - deploy bulk SMS on Ubuntu, integrate SMPP/HTTP APIs, troubleshoot, land freelance clients.
 
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos
@@ -453,7 +453,7 @@ Allocation: 20 Training Hours / 2 Weeks
 
 ### [Bulk SMS Freelancing Training](/freelancing-training/bulk-sms-setup-training)
 
-Build bulk SMS systems with SMS APIs — automate CSV messaging, deploy production workflows, land freelance clients.
+Build bulk SMS systems with SMS APIs - automate CSV messaging, deploy production workflows, land freelance clients.
 
 - 20 Hands-on Training Sessions
 - No Pre-Recorded Training Videos

@@ -1,7 +1,7 @@
 ---
-title: "Jasmin SMS Gateway — Freelancing Training"
+title: "Jasmin SMS Gateway - Freelancing Training"
 author: "School Of Freelancing"
-description: "Learn Jasmin SMS Gateway — deploy bulk SMS on Ubuntu, integrate SMPP/HTTP APIs, troubleshoot delivery, land freelance clients."
+description: "Learn Jasmin SMS Gateway - deploy bulk SMS on Ubuntu, integrate SMPP/HTTP APIs, troubleshoot delivery, land freelance clients."
 canonical_url: "https://schooloffreelancing.com/freelancing-training/jasmin-sms-gateway-training"
 ---
 
@@ -51,7 +51,7 @@ Live Online, Freelancer-Led Hands-On Training based directly on Official Jasmin 
 
 20 live sessions. Open a week to see each session.
 
-Week 1Jasmin Gateway Architecture & Ecosystem to Inbound Mobile Originated (MO) Webhook SetupSessions 1–10
+Week 1Jasmin Gateway Architecture & Ecosystem to Inbound Mobile Originated (MO) Webhook SetupSessions 1-10
 
 1
 
@@ -113,7 +113,7 @@ Testing outbound MT message submission through HTTP API and SMPP, inspecting log
 
 Configuring HTTP connectors to forward incoming SMS (MO traffic) to external webhooks and client endpoints.
 
-Week 2MT Message Routing Engine (`mtrouter`) to Freelancing Strategy, Proposals & Client DeliverySessions 11–20
+Week 2MT Message Routing Engine (`mtrouter`) to Freelancing Strategy, Proposals & Client DeliverySessions 11-20
 
 11
 

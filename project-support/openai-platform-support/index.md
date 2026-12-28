@@ -1,5 +1,5 @@
 ---
-title: "OpenAI Platform — Support | Hire Support"
+title: "OpenAI Platform - Support | Hire Support"
 author: "School Of Freelancing"
 date: 2026-11-25
 description: "Hire OpenAI Platform Support for enterprise API integration, structured outputs, custom AI agents, troubleshooting, and deployment ($235 flat rate)."

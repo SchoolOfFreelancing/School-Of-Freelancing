@@ -1,7 +1,7 @@
 ---
 title: "Bulk SMS - Setup Training | School Of Freelancing"
 author: "School Of Freelancing"
-description: "Learn how to build bulk SMS systems with SMS APIs — automate CSV messaging, deploy production workflows, land freelance clients."
+description: "Learn how to build bulk SMS systems with SMS APIs - automate CSV messaging, deploy production workflows, land freelance clients."
 canonical_url: "https://schooloffreelancing.com/freelancing-training/bulk-sms-setup-training"
 ---
 
@@ -39,7 +39,7 @@ Backend Developers, Linux Administrators, Telecommunication Engineers, & Technic
 
 ### What you'll learn
 
-How to build bulk SMS systems with SMS APIs — automate CSV messaging, deploy production workflows, land freelance clients.
+How to build bulk SMS systems with SMS APIs - automate CSV messaging, deploy production workflows, land freelance clients.
 
 📡
 
@@ -51,7 +51,7 @@ Live Online, Freelancer-Led Interactive Training with Practical Production Labs.
 
 20 live sessions. Open a week to see each session.
 
-Week 1Bulk SMS Ecosystem & Protocols to Google Sheets & Webhook IntegrationSessions 1–10
+Week 1Bulk SMS Ecosystem & Protocols to Google Sheets & Webhook IntegrationSessions 1-10
 
 1
 
@@ -113,7 +113,7 @@ Designing intelligent retry engines for transient errors, carrier fallback routi
 
 Connecting bulk SMS engines with Google Sheets API and Zapier/Make for non-technical client campaign management.
 
-Week 2Jasmin SMS Gateway Overview & Deployment to Direct Client Outreach & Project HandoverSessions 11–20
+Week 2Jasmin SMS Gateway Overview & Deployment to Direct Client Outreach & Project HandoverSessions 11-20
 
 11
 

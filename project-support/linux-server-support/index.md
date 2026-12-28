@@ -10,11 +10,11 @@ Live remote support, worldwide
 
 # Linux Server Support
 
-Hire School Of Freelancing for done-for-you Linux server support, including setup, hardening, migration, deployment, and troubleshooting—without the cost of a full-time systems engineer.
+Hire School Of Freelancing for done-for-you Linux server support, including setup, hardening, migration, deployment, and troubleshooting-without the cost of a full-time systems engineer.
 
 ## Summary
 
-Hire School Of Freelancing for done-for-you Linux server support, including setup, hardening, migration, deployment, and troubleshooting—without the cost of a full-time systems engineer.
+Hire School Of Freelancing for done-for-you Linux server support, including setup, hardening, migration, deployment, and troubleshooting-without the cost of a full-time systems engineer.
 
 ## Key Takeaways
 

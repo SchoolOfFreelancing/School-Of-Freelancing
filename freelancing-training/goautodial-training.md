@@ -1,4 +1,4 @@
-# GOautodial — Freelancing Training
+# GOautodial - Freelancing Training
 
 Source: https://schooloffreelancing.com/freelancing-training/goautodial-training
 
@@ -44,7 +44,7 @@ Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos.
 
 20 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-Week 1: Learn Master GOautodial foundations. Core setup, server configuration, and your first live GOautodial deployment. Sessions 1–5
+Week 1: Learn Master GOautodial foundations. Core setup, server configuration, and your first live GOautodial deployment. Sessions 1-5
 
 - 1 Cloud Infrastructure & Linux Prerequisites Deploying DigitalOcean droplets, Linux server preparation, DNS domain mapping, SSH security, and initial system dependencies
 - 2 GOautodial Production Installation Installing GOautodial v4 core engine, Asterisk, VICIdial engine, Kamailio, and MariaDB database setup
@@ -52,7 +52,7 @@ Week 1: Learn Master GOautodial foundations. Core setup, server configuration, a
 - 4 SIP Carriers & Outbound Dial Plan Integrating SIP trunks (Telnyx, Twilio, VoIP.ms), configuring dial rules, custom caller ID setup, and route verification
 - 5 Agent & Admin User Provisioning Creating admin, supervisor, and agent accounts, softphone/WebRTC configuration, and permission group settings
 
-Week 2: Build Build production workflows. Hands-on labs, security hardening, and real-world GOautodial configurations. Sessions 6–10
+Week 2: Build Build production workflows. Hands-on labs, security hardening, and real-world GOautodial configurations. Sessions 6-10
 
 - 6 Outbound Campaigns & Predictive Dialing Configuring outbound campaigns, auto-dialer modes (Predictive, Ratio, Manual), drop percentage controls, and dial pacing
 - 7 Lead Management & List Uploading Building lead lists, CSV list parsing, field mapping, custom CRM data fields, DNC (Do Not Call) list management, and lead recycling
@@ -60,7 +60,7 @@ Week 2: Build Build production workflows. Hands-on labs, security hardening, and
 - 9 Security Hardening & SIP Defense Protecting GOautodial against SIP brute-force attacks, Fail2ban integration, UFW firewall rules, and IP whitelist setup
 - 10 Database Optimization & Recovery Automating MariaDB/MySQL database backups, VICIdial log archiving, audio recording storage, and disaster recovery
 
-Week 3: Package Package your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles. Sessions 11–15
+Week 3: Package Package your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles. Sessions 11-15
 
 - 11 Freelancer Service & Technical Portfolio Structuring a professional GOautodial contact center consultant portfolio with technical architecture documentation
 - 12 Upwork Profile & Service Creation Creating targeted Upwork profile, specialized Call Center/VoIP engineer profile, and Project Catalog for GOautodial setups
@@ -68,7 +68,7 @@ Week 3: Package Package your freelance service. GitHub portfolio repository, ser
 - 14 Guru.com Service & Profile Setup Establishing a complete Guru.com profile, service offerings, work agreement templates, and technical pricing tiers
 - 15 Cross-Platform Portfolio Integration Embedding live agent web portal demos, carrier configs, and setup documentation across Upwork, Freelancer.com, and Guru
 
-Week 4: Earn Deliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal. Sessions 16–20
+Week 4: Earn Deliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal. Sessions 16-20
 
 - 16 Service Video Content Creation Recording professional service video demonstrations of GOautodial campaign setup, agent dialing, and real-time reports
 - 17 YouTube Video Publishing & SEO Uploading demonstration videos to YouTube optimized with call center search tags, structured descriptions, and client CTA links

@@ -1,4 +1,4 @@
-# Austria — Freelance Training and IT Services
+# Austria - Freelance Training and IT Services
 
 Source: https://schooloffreelancing.com/locations/en-at
 

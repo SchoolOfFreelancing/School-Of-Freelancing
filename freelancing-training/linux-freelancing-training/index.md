@@ -50,7 +50,7 @@ Real production experience, a project portfolio, and your first proposals sent t
 
 90 live sessions, 2 hours each, across 4 phases. Open a phase to see its session guides.
 
-Phase 1: FoundationUbuntu Server and command-line masterySessions 1–25
+Phase 1: FoundationUbuntu Server and command-line masterySessions 1-25
 
 1. Session 01
 2. Session 02
@@ -78,7 +78,7 @@ Phase 1: FoundationUbuntu Server and command-line masterySessions 1–25
 24. Session 24
 25. Session 25
 
-Phase 2: SecurityProduction server security and hardeningSessions 26–50
+Phase 2: SecurityProduction server security and hardeningSessions 26-50
 
 1. Session 26
 2. Session 27
@@ -106,7 +106,7 @@ Phase 2: SecurityProduction server security and hardeningSessions 26–50
 24. Session 49
 25. Session 50
 
-Phase 3: Hosting & DevOpsWeb hosting, containers, Nginx, Docker, DNS, mail, monitoringSessions 51–75
+Phase 3: Hosting & DevOpsWeb hosting, containers, Nginx, Docker, DNS, mail, monitoringSessions 51-75
 
 1. Session 51
 2. Session 52
@@ -134,7 +134,7 @@ Phase 3: Hosting & DevOpsWeb hosting, containers, Nginx, Docker, DNS, mail, moni
 24. Session 74
 25. Session 75
 
-Phase 4: Marketplace LaunchProfiles, first proposals, outreach, client acquisitionSessions 76–90
+Phase 4: Marketplace LaunchProfiles, first proposals, outreach, client acquisitionSessions 76-90
 
 1. Session 76
 2. Session 77
@@ -187,7 +187,7 @@ An Ubuntu Desktop PC (24.04 or 26.04 LTS; 8 GB RAM minimum, 200 GB free disk), f
 
 What will I learn?
 
-Sessions 1–25: Ubuntu Server and command line. 26–50: production security and hardening. 51–75: web hosting, containers, and infrastructure (Nginx, Docker, DNS, mail, monitoring). 76–90: freelance launch and client acquisition, including your first proposals.
+Sessions 1-25: Ubuntu Server and command line. 26-50: production security and hardening. 51-75: web hosting, containers, and infrastructure (Nginx, Docker, DNS, mail, monitoring). 76-90: freelance launch and client acquisition, including your first proposals.
 
 How do I enroll or ask a question first?
 

@@ -51,7 +51,7 @@ Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos.
 
 20 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-Week 1: LearnMaster Docker foundations. Core setup, server configuration, and your first live Docker deployment.Sessions 1–5
+Week 1: LearnMaster Docker foundations. Core setup, server configuration, and your first live Docker deployment.Sessions 1-5
 
 1
 
@@ -83,7 +83,7 @@ Writing custom Dockerfiles, multi-stage builds, and connecting to a Redis/Postgr
 
 Health checks, container auto-restarts, network isolation, and environment configuration
 
-Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world Docker configurations.Sessions 6–10
+Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world Docker configurations.Sessions 6-10
 
 6
 
@@ -115,7 +115,7 @@ Pushing custom Docker images to Docker Hub & GitHub Container Registry with auto
 
 Live debugging, container log inspection, volume backups, and disaster recovery procedures
 
-Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
+Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11-15
 
 11
 
@@ -147,7 +147,7 @@ Building a high-converting Guru profile, service packages, and technical pricing
 
 Embedding live application demos and repository links into Upwork, Freelancer.com, and Guru portfolio sections
 
-Week 4: EarnDeliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal.Sessions 16–20
+Week 4: EarnDeliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal.Sessions 16-20
 
 16
 

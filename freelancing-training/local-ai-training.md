@@ -26,7 +26,7 @@ Sessions
 
 Level
 
-Beginner–Intermediate
+Beginner-Intermediate
 
 ### Who it's for
 
@@ -38,13 +38,13 @@ Deploying LocalAI into production to offer freelance services and land clients o
 
 ### Format
 
-100% Live, Freelancer-Led Online Training — No Pre-Recorded Videos.
+100% Live, Freelancer-Led Online Training - No Pre-Recorded Videos.
 
 ## Training modules
 
 20 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-Week 1: Learn Deploy your first LocalAI server. A working LocalAI instance on your own Linux server, answering OpenAI-compatible API requests. Sessions 1–5
+Week 1: Learn Deploy your first LocalAI server. A working LocalAI instance on your own Linux server, answering OpenAI-compatible API requests. Sessions 1-5
 
 - 1 LocalAI Fundamentals What LocalAI is and the OpenAI-compatible API
 - 2 Why No GPU Is Needed Why no GPU is needed
@@ -52,7 +52,7 @@ Week 1: Learn Deploy your first LocalAI server. A working LocalAI instance on yo
 - 4 CLI & Configuration CLI basics, config files, model gallery
 - 5 First API Call Lab: install and run your first prompt via the API
 
-Week 2: Build Run private AI models. A quantized LLM and text-to-image generation served through your own API. Sessions 6–10
+Week 2: Build Run private AI models. A quantized LLM and text-to-image generation served through your own API. Sessions 6-10
 
 - 6 LLM Backends Downloading and configuring LLM backends (llama.cpp-based, quantized GGUF)
 - 7 Prompt Templates Prompt templates and context size tuning
@@ -60,7 +60,7 @@ Week 2: Build Run private AI models. A quantized LLM and text-to-image generatio
 - 9 Quantized LLM Lab Lab: deploy a quantized LLM and query it via curl/Postman
 - 10 Image Generation Stable Diffusion-compatible backends for text-to-image generation
 
-Week 3: Package Make it multimodal and secure. Vision and speech services behind authentication, a reverse proxy and SSL. Sessions 11–15
+Week 3: Package Make it multimodal and secure. Vision and speech services behind authentication, a reverse proxy and SSL. Sessions 11-15
 
 - 11 Vision Models Image captioning and analysis
 - 12 Video Models Video generation basics
@@ -68,13 +68,13 @@ Week 3: Package Make it multimodal and secure. Vision and speech services behind
 - 14 Speech Models Speech-to-text and text-to-speech backends
 - 15 API Security Authentication, reverse proxy, SSL
 
-Week 4: Earn Deliver, launch and pitch. A client-ready portfolio project, optimized marketplace profiles, and live review of your first proposal and outreach message. Sessions 16–20
+Week 4: Earn Deliver, launch and pitch. A client-ready portfolio project, optimized marketplace profiles, and live review of your first proposal and outreach message. Sessions 16-20
 
 - 16 Client Integration Integrating LocalAI into a client-facing app
 - 17 STT/TTS Proxy Lab Lab: wire up STT/TTS behind an SSL reverse proxy
 - 18 End-to-End Deployment Full task: fresh VPS → LocalAI install → multi-modal models → domain → SSL
 - 19 Marketplace Launch Upwork/Freelancer/Guru profiles & portfolios, pricing
-- 20 Outreach & Final Assessment LinkedIn outreach — Final Assessment: submit 1 proposal + 1 outreach message (reviewed live)
+- 20 Outreach & Final Assessment LinkedIn outreach - Final Assessment: submit 1 proposal + 1 outreach message (reviewed live)
 
 ## Before you start
 

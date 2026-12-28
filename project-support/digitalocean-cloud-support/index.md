@@ -10,11 +10,11 @@ Live remote support, worldwide
 
 # DigitalOcean Cloud Support
 
-Hire School Of Freelancing for done-for-you DigitalOcean AI-native cloud support, including Linux, security, app deployment, troubleshooting, and optimization—without the cost of a full-time cloud engineer.
+Hire School Of Freelancing for done-for-you DigitalOcean AI-native cloud support, including Linux, security, app deployment, troubleshooting, and optimization-without the cost of a full-time cloud engineer.
 
 ## Summary
 
-Hire School Of Freelancing for done-for-you DigitalOcean AI-native cloud support, including Linux, security, app deployment, troubleshooting, and optimization—without the cost of a full-time cloud engineer.
+Hire School Of Freelancing for done-for-you DigitalOcean AI-native cloud support, including Linux, security, app deployment, troubleshooting, and optimization-without the cost of a full-time cloud engineer.
 
 ## Key Takeaways
 
@@ -24,7 +24,7 @@ $499 USD
 
 Turnaround
 
-3–4 business days
+3-4 business days
 
 Format
 
@@ -78,7 +78,7 @@ What is covered in DigitalOcean Cloud Support, and what production deliverables 
 
 We handle end-to-end Linux server and AI-native cloud engineering, application deployment, troubleshooting, performance optimization, firewall and security hardening, and automated backup verification. You receive a live, tested production environment, complete configuration handover documentation, and direct support from Karim (Masum).
 
-Hire DigitalOcean Cloud SupportAvailable now$499one-time**3–4 business days**turnaround**Live remote**support, worldwideLinux, security &**deployment****Tested in production**, fully documentedDirect support from**Karim (Masum)**[Get Started Now(opens in a new tab)](https://wa.me/8801748973769)[Support Docs(opens in a new tab)](https://github.com/SchoolOfFreelancing/DigitalOcean-Cloud-Support)[Refund policy](/legal/refund-policy)· Free 10-min consultation first
+Hire DigitalOcean Cloud SupportAvailable now$499one-time**3-4 business days**turnaround**Live remote**support, worldwideLinux, security &**deployment****Tested in production**, fully documentedDirect support from**Karim (Masum)**[Get Started Now(opens in a new tab)](https://wa.me/8801748973769)[Support Docs(opens in a new tab)](https://github.com/SchoolOfFreelancing/DigitalOcean-Cloud-Support)[Refund policy](/legal/refund-policy)· Free 10-min consultation first
 
 ## Hire your support now
 

@@ -1,4 +1,4 @@
-# Ubuntu Linux — Support | Hire Support
+# Ubuntu Linux - Support | Hire Support
 
 Source: https://schooloffreelancing.com/project-support/ubuntu-linux-support
 

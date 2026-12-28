@@ -10,7 +10,7 @@ Specially designed for all Claude setups, workflows, and support
 
 ## Summary
 
-Get end-to-end Claude Platform Support for Anthropic API setup, custom agents, MCP servers, team workflows, troubleshooting, and secure production deployment—all for a $241 flat rate.
+Get end-to-end Claude Platform Support for Anthropic API setup, custom agents, MCP servers, team workflows, troubleshooting, and secure production deployment-all for a $241 flat rate.
 
 ## Key Takeaways
 
@@ -36,11 +36,11 @@ Claude Platform Support is a $241 one-time fixed investment with zero hourly bil
 
 How fast is Claude Platform Support delivered, and what do I need to provide?
 
-Most Claude Platform Support engagements are completed, tested, and verified within 1–2 business days via secure live remote access. To get started, simply share access to your Anthropic Console/API keys, workspace, or server/VPS (if applicable), along with your project goals or existing code.
+Most Claude Platform Support engagements are completed, tested, and verified within 1-2 business days via secure live remote access. To get started, simply share access to your Anthropic Console/API keys, workspace, or server/VPS (if applicable), along with your project goals or existing code.
 
 What is covered in Claude Platform Support, and what production deliverables do I receive?
 
-We handle any kind of Claude Platform Support—including Anthropic API & SDK setup, MCP integrations, custom agents, Claude.ai/Claude Code workflows, troubleshooting, and production deployment. This includes security hardening, performance tuning, and end-to-end testing. You receive a live, verified setup, complete handover documentation, and direct support from Karim (Masum).
+We handle any kind of Claude Platform Support-including Anthropic API & SDK setup, MCP integrations, custom agents, Claude.ai/Claude Code workflows, troubleshooting, and production deployment. This includes security hardening, performance tuning, and end-to-end testing. You receive a live, verified setup, complete handover documentation, and direct support from Karim (Masum).
 
 ## Hire Claude Platform Support
 

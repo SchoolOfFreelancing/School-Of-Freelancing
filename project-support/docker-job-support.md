@@ -1,4 +1,4 @@
-# Docker — Job Support | Hire Support
+# Docker - Job Support | Hire Support
 
 Source: https://schooloffreelancing.com/project-support/docker-job-support
 
@@ -6,11 +6,11 @@ Live remote support, worldwide
 
 ## Docker Job Support
 
-Hire School Of Freelancing for done-for-you Docker support, including production deployment, Docker Compose, container networking, and CI/CD pipelines—without the cost of a full-time DevOps engineer.
+Hire School Of Freelancing for done-for-you Docker support, including production deployment, Docker Compose, container networking, and CI/CD pipelines-without the cost of a full-time DevOps engineer.
 
 ## Summary
 
-Hire School Of Freelancing for done-for-you Docker support, including production deployment, Docker Compose, container networking, and CI/CD pipelines—without the cost of a full-time DevOps engineer.
+Hire School Of Freelancing for done-for-you Docker support, including production deployment, Docker Compose, container networking, and CI/CD pipelines-without the cost of a full-time DevOps engineer.
 
 ## Key Takeaways
 

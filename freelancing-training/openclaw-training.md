@@ -26,7 +26,7 @@ Sessions
 
 Level
 
-Beginner–Intermediate
+Beginner-Intermediate
 
 ### Who it's for
 
@@ -44,7 +44,7 @@ Deploy OpenClaw into production to offer freelance services and land clients thr
 
 20 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-Week 1: Learn Master OpenClaw foundations. Core setup, server configuration, and your first live OpenClaw deployment. Sessions 1–5
+Week 1: Learn Master OpenClaw foundations. Core setup, server configuration, and your first live OpenClaw deployment. Sessions 1-5
 
 - 1 OpenClaw Fundamentals Core concepts and real-world use cases
 - 2 Agent Architecture & Components Agent architecture and its components
@@ -52,7 +52,7 @@ Week 1: Learn Master OpenClaw foundations. Core setup, server configuration, and
 - 4 OpenClaw Installation OpenClaw installation
 - 5 Initial Configuration Initial configuration
 
-Week 2: Build Build production workflows. Hands-on labs, security hardening, and real-world OpenClaw configurations. Sessions 6–10
+Week 2: Build Build production workflows. Hands-on labs, security hardening, and real-world OpenClaw configurations. Sessions 6-10
 
 - 6 Production Deployment Deploying for live workloads
 - 7 Integrations Connecting OpenClaw with integrations
@@ -60,7 +60,7 @@ Week 2: Build Build production workflows. Hands-on labs, security hardening, and
 - 9 Deployment Troubleshooting Common deployment issues
 - 10 Logs & Diagnostics Logs & diagnostics
 
-Week 3: Package Package your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles. Sessions 11–15
+Week 3: Package Package your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles. Sessions 11-15
 
 - 11 Updates Applying updates
 - 12 Ongoing Support Routine Ongoing support routine
@@ -68,7 +68,7 @@ Week 3: Package Package your freelance service. GitHub portfolio repository, ser
 - 14 Guru & Freelancer Profiles Guru and Freelancer profiles
 - 15 Service Videos 5 service videos
 
-Week 4: Earn Deliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal. Sessions 16–20
+Week 4: Earn Deliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal. Sessions 16-20
 
 - 16 LinkedIn Marketing LinkedIn marketing
 - 17 Job Search & Bidding Job search & bidding

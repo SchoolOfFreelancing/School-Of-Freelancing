@@ -51,7 +51,7 @@ Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos.
 
 20 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-Week 1: LearnMaster FusionPBX foundations. Core setup, server configuration, and your first live FusionPBX deployment.Sessions 1–5
+Week 1: LearnMaster FusionPBX foundations. Core setup, server configuration, and your first live FusionPBX deployment.Sessions 1-5
 
 1
 
@@ -83,7 +83,7 @@ Configuring external SIP gateways/trunks (Telnyx, Twilio, VoIP.ms) and setting u
 
 Creating SIP extensions, configuring softphones (Linphone/Zoiper) & IP phones, NAT traversal, and TLS/SRTP encryption
 
-Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world FusionPBX configurations.Sessions 6–10
+Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world FusionPBX configurations.Sessions 6-10
 
 6
 
@@ -115,7 +115,7 @@ Hardening FreeSWITCH/FusionPBX against SIP attacks, configuring Fail2ban, UFW ru
 
 Automating PostgreSQL database backups, FreeSWITCH config backups, log rotation, and emergency recovery procedures
 
-Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
+Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11-15
 
 11
 
@@ -147,7 +147,7 @@ Establishing a complete Guru.com profile, service offerings, work agreement temp
 
 Embedding live test call recordings, gateway configs, and setup documentation across Upwork, Freelancer.com, and Guru
 
-Week 4: EarnDeliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal.Sessions 16–20
+Week 4: EarnDeliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal.Sessions 16-20
 
 16
 

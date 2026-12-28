@@ -1,4 +1,4 @@
-# Odysseus — Self-hosted AI workspace setup | Hire Support
+# Odysseus - Self-hosted AI workspace setup | Hire Support
 
 Source: https://schooloffreelancing.com/project-support/odysseus-ai-setup
 
@@ -6,11 +6,11 @@ Live remote support, worldwide
 
 ## Odysseus AI Setup
 
-Hire School Of Freelancing for done-for-you Odysseus AI setup, including private LLM deployment, autonomous agent configuration, and productivity tool setup—without the cost of a full-time AI engineer.
+Hire School Of Freelancing for done-for-you Odysseus AI setup, including private LLM deployment, autonomous agent configuration, and productivity tool setup-without the cost of a full-time AI engineer.
 
 ## Summary
 
-Hire School Of Freelancing for done-for-you Odysseus AI setup, including private LLM deployment, autonomous agent configuration, and productivity tool setup—without the cost of a full-time AI engineer.
+Hire School Of Freelancing for done-for-you Odysseus AI setup, including private LLM deployment, autonomous agent configuration, and productivity tool setup-without the cost of a full-time AI engineer.
 
 ## Key Takeaways
 

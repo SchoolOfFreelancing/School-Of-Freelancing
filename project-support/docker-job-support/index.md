@@ -1,5 +1,5 @@
 ---
-title: "Docker — Job Support | Hire Support"
+title: "Docker - Job Support | Hire Support"
 author: "School Of Freelancing"
 date: 2026-12-14
 description: "Hire Docker Job Support for production deployment, troubleshooting, Docker Compose, container networking, security, and CI/CD pipelines ($329 flat rate)."
@@ -10,11 +10,11 @@ Live remote support, worldwide
 
 # Docker Job Support
 
-Hire School Of Freelancing for done-for-you Docker support, including production deployment, Docker Compose, container networking, and CI/CD pipelines—without the cost of a full-time DevOps engineer.
+Hire School Of Freelancing for done-for-you Docker support, including production deployment, Docker Compose, container networking, and CI/CD pipelines-without the cost of a full-time DevOps engineer.
 
 ## Summary
 
-Hire School Of Freelancing for done-for-you Docker support, including production deployment, Docker Compose, container networking, and CI/CD pipelines—without the cost of a full-time DevOps engineer.
+Hire School Of Freelancing for done-for-you Docker support, including production deployment, Docker Compose, container networking, and CI/CD pipelines-without the cost of a full-time DevOps engineer.
 
 ## Key Takeaways
 

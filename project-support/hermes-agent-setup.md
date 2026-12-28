@@ -6,11 +6,11 @@ Live remote support, worldwide
 
 ## Hermes Agent Setup Support
 
-Hire School Of Freelancing for done-for-you Hermes Agent setup, including task automation, chat workflows, code control, and remote messaging control—without the cost of a full-time automation engineer.
+Hire School Of Freelancing for done-for-you Hermes Agent setup, including task automation, chat workflows, code control, and remote messaging control-without the cost of a full-time automation engineer.
 
 ## Summary
 
-Hire School Of Freelancing for done-for-you Hermes Agent setup, including task automation, chat workflows, code control, and remote messaging control—without the cost of a full-time automation engineer.
+Hire School Of Freelancing for done-for-you Hermes Agent setup, including task automation, chat workflows, code control, and remote messaging control-without the cost of a full-time automation engineer.
 
 ## Key Takeaways
 

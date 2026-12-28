@@ -1,4 +1,4 @@
-# Hummingbot — Installation | Hire Support
+# Hummingbot - Installation | Hire Support
 
 Source: https://schooloffreelancing.com/project-support/hummingbot-installation-support
 

@@ -1,6 +1,6 @@
 
 
-# Phase 4 — SEO Remediation Planning and Owner Decision Register
+# Phase 4 - SEO Remediation Planning and Owner Decision Register
 
 **Status:** Complete; accepted as a read-only remediation plan.
 
@@ -8,13 +8,13 @@
 
 ## Remediation finding: service count and price range
 
-The About FAQ states that 24 fixed-price services cost $166–$599. The support catalog also displays 24 services and includes Custom Software Development at $1,599. Its detail page describes an agreed-scope custom software engagement covering architecture, bug fixing, integrations, CI/CD, deployment, testing, and handover. The evidence indicates a price-range inconsistency, not a demonstrated separate service scope: the About statement is broad and the $1,599 offer is in the same 24-item catalog.
+The About FAQ states that 24 fixed-price services cost $166-$599. The support catalog also displays 24 services and includes Custom Software Development at $1,599. Its detail page describes an agreed-scope custom software engagement covering architecture, bug fixing, integrations, CI/CD, deployment, testing, and handover. The evidence indicates a price-range inconsistency, not a demonstrated separate service scope: the About statement is broad and the $1,599 offer is in the same 24-item catalog.
 
 At Phase 4 review time, no replacement price statement had been approved. Subsequent owner approval resolved this: remove the About FAQ range and direct readers to the catalog. Repository recheck shows Resource Center already says 24 services; an earlier Phase 4 observation that it said 23 was erroneous. Five location page pairs say 24 packages starting at $166; that minimum-price wording does not claim a maximum. README records 24; the changelog records 23 in a directory-generation note treated as historical by the owner.
 
 ### Directly affected count/range copy (Phase 4 review snapshot)
 
-- At Phase 4 review time, `about-us/index.html:473` and `about-us/index.md:70` stated 24 offers, $166–$599. The approved current wording is recorded in [Phase 5 scope](Phase-5-Proposed-Scope.md).
+- At Phase 4 review time, `about-us/index.html:473` and `about-us/index.md:70` stated 24 offers, $166-$599. The approved current wording is recorded in [Phase 5 scope](Phase-5-Proposed-Scope.md).
 - `resource-center/index.html:405` and `resource-center/index.md:50`: 24 offers; no count correction is needed.
 - Location page pairs: `locations/en-au/index.html:370`, `locations/en-au/index.md:43`; `locations/en-bd/index.html:344`, `locations/en-bd/index.md:39`; `locations/en-be/index.html:348`, `locations/en-be/index.md:43`; `locations/en-ca/index.html:344`, `locations/en-ca/index.md:39`; `locations/en-ch/index.html:344`, `locations/en-ch/index.md:39`. These say 24 packages starting at $166.
 - `README.md:27`: 24 catalog services in current project structure documentation.
@@ -64,7 +64,7 @@ Request exports from Google Search Console and Bing Webmaster Tools covering the
 - Backlinks: source URL/domain, target URL, anchor text, first/last seen, link status/attributes if available.
 - Keywords/inbound links: keyword/page metrics where available; source domains and targets.
 
-Also provide verification state, submitted sitemap details, and a URL inventory classified by business purpose. Google Business Profile metrics, if needed, are a separate source. After receipt, produce baselines, brand/non-brand and geographic/device segments, high-impression low-CTR pages, position 5–20 opportunities, indexed pages without impressions, important non-indexed URLs, and prioritized crawl/link issues. None of these metrics are currently available.
+Also provide verification state, submitted sitemap details, and a URL inventory classified by business purpose. Google Business Profile metrics, if needed, are a separate source. After receipt, produce baselines, brand/non-brand and geographic/device segments, high-impression low-CTR pages, position 5-20 opportunities, indexed pages without impressions, important non-indexed URLs, and prioritized crawl/link issues. None of these metrics are currently available.
 
 ## AI Visibility Benchmark Specification
 

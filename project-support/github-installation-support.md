@@ -1,4 +1,4 @@
-# GitHub — Installation | Hire Support
+# GitHub - Installation | Hire Support
 
 Source: https://schooloffreelancing.com/project-support/github-installation-support
 
@@ -6,11 +6,11 @@ Live remote support, worldwide
 
 ## GitHub Installation Support
 
-Hire School Of Freelancing for done-for-you GitHub infrastructure setup, including Enterprise installation, self-hosted Actions runners, and SSO/SAML integration—without the cost of a full-time admin.
+Hire School Of Freelancing for done-for-you GitHub infrastructure setup, including Enterprise installation, self-hosted Actions runners, and SSO/SAML integration-without the cost of a full-time admin.
 
 ## Summary
 
-Hire School Of Freelancing for done-for-you GitHub infrastructure setup, including Enterprise installation, self-hosted Actions runners, and SSO/SAML integration—without the cost of a full-time admin.
+Hire School Of Freelancing for done-for-you GitHub infrastructure setup, including Enterprise installation, self-hosted Actions runners, and SSO/SAML integration-without the cost of a full-time admin.
 
 ## Key Takeaways
 

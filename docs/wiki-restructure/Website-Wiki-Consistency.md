@@ -1,6 +1,6 @@
 
 
-# Website–Wiki Consistency Register
+# Website-Wiki Consistency Register
 
 **Review date:** 7 December 2026  
 **Repository reviewed:** SchoolOfFreelancing/School-Of-Freelancing, `master`  

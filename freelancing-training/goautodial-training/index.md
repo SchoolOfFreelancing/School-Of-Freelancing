@@ -1,7 +1,7 @@
 ---
-title: "GOautodial — Freelancing Training"
+title: "GOautodial - Freelancing Training"
 author: "School Of Freelancing"
-description: "Learn GOautodial, Asterisk,, VICIdial call center setup, predictive dialers, SIP trunking, and CRM integration for freelancing."
+description: "Learn GOautodial, Asterisk, VICIdial call center setup, predictive dialers, SIP trunking, and CRM integration for freelancing."
 canonical_url: "https://schooloffreelancing.com/freelancing-training/goautodial-training"
 ---
 
@@ -51,7 +51,7 @@ Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos.
 
 20 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-Week 1: LearnMaster GOautodial foundations. Core setup, server configuration, and your first live GOautodial deployment.Sessions 1–5
+Week 1: LearnMaster GOautodial foundations. Core setup, server configuration, and your first live GOautodial deployment.Sessions 1-5
 
 1
 
@@ -83,7 +83,7 @@ Integrating SIP trunks (Telnyx, Twilio, VoIP.ms), configuring dial rules, custom
 
 Creating admin, supervisor, and agent accounts, softphone/WebRTC configuration, and permission group settings
 
-Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world GOautodial configurations.Sessions 6–10
+Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world GOautodial configurations.Sessions 6-10
 
 6
 
@@ -115,7 +115,7 @@ Protecting GOautodial against SIP brute-force attacks, Fail2ban integration, UFW
 
 Automating MariaDB/MySQL database backups, VICIdial log archiving, audio recording storage, and disaster recovery
 
-Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
+Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11-15
 
 11
 
@@ -147,7 +147,7 @@ Establishing a complete Guru.com profile, service offerings, work agreement temp
 
 Embedding live agent web portal demos, carrier configs, and setup documentation across Upwork, Freelancer.com, and Guru
 
-Week 4: EarnDeliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal.Sessions 16–20
+Week 4: EarnDeliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal.Sessions 16-20
 
 16
 

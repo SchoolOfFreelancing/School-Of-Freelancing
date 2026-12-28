@@ -1,5 +1,5 @@
 ---
-title: "GitLab — Installation | Hire Support"
+title: "GitLab - Installation | Hire Support"
 author: "School Of Freelancing"
 date: 2026-12-14
 description: "Hire GitLab Installation Support for self-managed server setup, repository migration, CI/CD runners, backups, and security hardening ($315 flat rate)."
@@ -10,11 +10,11 @@ Live remote support, worldwide
 
 # GitLab Installation Support
 
-Hire School Of Freelancing for done-for-you GitLab self-managed setup, including repository migration, CI/CD runners, backups, and security hardening—without the cost of a full-time admin.
+Hire School Of Freelancing for done-for-you GitLab self-managed setup, including repository migration, CI/CD runners, backups, and security hardening-without the cost of a full-time admin.
 
 ## Summary
 
-Hire School Of Freelancing for done-for-you GitLab self-managed setup, including repository migration, CI/CD runners, backups, and security hardening—without the cost of a full-time admin.
+Hire School Of Freelancing for done-for-you GitLab self-managed setup, including repository migration, CI/CD runners, backups, and security hardening-without the cost of a full-time admin.
 
 ## Key Takeaways
 

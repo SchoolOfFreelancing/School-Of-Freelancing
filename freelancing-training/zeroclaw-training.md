@@ -38,13 +38,13 @@ Deploy ZeroClaw into production to offer freelance services and land clients thr
 
 ### Format
 
-100% Live, Freelancer-Led Training — No Pre-Recorded Videos.
+100% Live, Freelancer-Led Training - No Pre-Recorded Videos.
 
 ## Training modules
 
 20 live sessions. Open a week to see each session.
 
-Week 1 VPS Provisioning & DNS to Automated Backups & Logs Sessions 1–10
+Week 1 VPS Provisioning & DNS to Automated Backups & Logs Sessions 1-10
 
 - 1 VPS Provisioning & DNS Deploy DigitalOcean droplet, set up A/AAAA DNS records, initial server access
 - 2 Linux Server Hardening Configure SSH keys, disable root password login, set up UFW firewall rules
@@ -57,7 +57,7 @@ Week 1 VPS Provisioning & DNS to Automated Backups & Logs Sessions 1–10
 - 9 Production Hardening Install Fail2ban intrusion protection, protect API endpoints, configure rate limits
 - 10 Automated Backups & Logs Create automated backup scripts, setup log rotation routines, system health monitoring
 
-Week 2 Maintenance & Updates to Onboarding & Capstone Sessions 11–20
+Week 2 Maintenance & Updates to Onboarding & Capstone Sessions 11-20
 
 - 11 Maintenance & Updates Execute safe ZeroClaw update workflows, system health check automation
 - 12 Project Support & Alerts Set up uptime monitoring services, build client-facing support routines

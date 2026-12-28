@@ -8,13 +8,13 @@ School Of Freelancing provides remote technical implementation, installation, co
 
 This page documents **all 24 project-support services** shown in the official catalogue at the time of review. The entries below summarize each service's published features, starting investment and estimated delivery window. Each service name links to its individual website detail page. Prices and delivery estimates are catalogue snapshots, not quotations or service-level commitments; confirm the current listing and obtain a written scope before ordering.
 
-## Service catalogue — all 24 services
+## Service catalogue - all 24 services
 
 ### Cloud, Linux and infrastructure
 
 #### 1. [DigitalOcean Cloud Support](https://schooloffreelancing.com/project-support/digitalocean-cloud-support)
 **Catalogue investment:** $499 flat rate  
-**Published delivery estimate:** 3–4 business days  
+**Published delivery estimate:** 3-4 business days  
 **Published features:**
 - 24/7 emergency response
 - Full server maintenance
@@ -64,7 +64,7 @@ This page documents **all 24 project-support services** shown in the official ca
 
 #### 5. [Hummingbot Installation Support](https://schooloffreelancing.com/project-support/hummingbot-installation-support)
 **Catalogue investment:** $999 flat rate  
-**Published delivery estimate:** 3–5 business days  
+**Published delivery estimate:** 3-5 business days  
 **Published features:**
 - 24/7 emergency response
 - Production Hummingbot setup on Tailscale
@@ -76,7 +76,7 @@ This page documents **all 24 project-support services** shown in the official ca
 
 #### 6. [Voice AI Agent Setup](https://schooloffreelancing.com/project-support/voice-ai-agent-setup)
 **Catalogue investment:** $569 flat rate  
-**Published delivery estimate:** 3–5 business days  
+**Published delivery estimate:** 3-5 business days  
 **Published features:**
 - Custom speech-to-text (STT), LLM and text-to-speech (TTS) integration
 - Real-time latency and audio optimization
@@ -148,7 +148,7 @@ This page documents **all 24 project-support services** shown in the official ca
 
 #### 12. [OpenAI Platform Support](https://schooloffreelancing.com/project-support/openai-platform-support)
 **Catalogue investment:** $235 flat rate  
-**Published delivery estimate:** 1–2 business days  
+**Published delivery estimate:** 1-2 business days  
 **Published features:**
 - Enterprise OpenAI API integration
 - Secure API-key infrastructure optimization
@@ -262,7 +262,7 @@ This page documents **all 24 project-support services** shown in the official ca
 
 #### 21. [Telnyx SMS Setup](https://schooloffreelancing.com/project-support/telnyx-sms-setup)
 **Catalogue investment:** $985 flat rate  
-**Published delivery estimate:** 1–2 weeks  
+**Published delivery estimate:** 1-2 weeks  
 **Published features:**
 - SMS messaging inbox delivery setup
 - A2P 10DLC brand registration management
@@ -274,7 +274,7 @@ This page documents **all 24 project-support services** shown in the official ca
 
 #### 22. [Twilio SMS Setup](https://schooloffreelancing.com/project-support/twilio-sms-setup)
 **Catalogue investment:** $990 flat rate  
-**Published delivery estimate:** 1–2 weeks  
+**Published delivery estimate:** 1-2 weeks  
 **Published features:**
 - Twilio Messaging Service environment setup
 - Automated bulk text-messaging optimization

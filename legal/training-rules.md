@@ -1,4 +1,4 @@
-# Training Rules — School Of Freelancing
+# Training Rules - School Of Freelancing
 
 Source: https://schooloffreelancing.com/legal/training-rules
 
@@ -37,7 +37,7 @@ These Training Rules ("Ground Rules") apply to everyone enrolled in School Of Fr
 
 - All training is conducted through one-to-one Telegram chat, WhatsApp voice calls, and AnyDesk for remote sessions.
 - Maintain prompt, professional communication with both your mentor and your clients/buyers throughout training and project work.
-- Communication must remain respectful and professional at all times — no offensive or abusive language toward your mentor, clients, or buyers.
+- Communication must remain respectful and professional at all times - no offensive or abusive language toward your mentor, clients, or buyers.
 
 ## 6. Scope of Mentor Support
 
@@ -49,7 +49,7 @@ These Training Rules ("Ground Rules") apply to everyone enrolled in School Of Fr
 ## 7. Proof of Work & Trello Usage
 
 - After each completed session, upload a Gist, YouTube link, and/or screenshot to the relevant Trello card as proof of work for mentor review.
-- Trello is to be used strictly for training-task submissions and review — not for unrelated purposes.
+- Trello is to be used strictly for training-task submissions and review - not for unrelated purposes.
 
 ## 8. Freelancing During Training
 

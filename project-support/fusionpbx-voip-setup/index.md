@@ -1,5 +1,5 @@
 ---
-title: "FusionPBX — VoIP Setup | Hire Support"
+title: "FusionPBX - VoIP Setup | Hire Support"
 author: "School Of Freelancing"
 date: 2026-12-14
 description: "Hire FusionPBX VoIP Setup support for SIP trunking, FreeSWITCH tuning, call routing, extensions, IVR, and global call center integration ($529 flat rate)."

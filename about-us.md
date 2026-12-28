@@ -30,9 +30,9 @@ Government-verified freelancer Bangladesh, ID: F126196700864 [Verify Official Cr
 
 [LinkedIn Profile](https://www.linkedin.com/in/anythinglinux/)
 
-### Karim (Masum) — Founder & Captain
+### Karim (Masum) - Founder & Captain
 
-Karim (Masum) founded School Of Freelancing in 2015 to turn Linux and cloud expertise into freelance income and dependable business infrastructure. He is a Government-Verified Freelancer (Bangladesh, ID: F126196700864) — [verify credential](https://schooloffreelancing.com/legal/credential-verification) — and has personally trained hundreds of students while supporting live production servers for businesses worldwide.
+Karim (Masum) founded School Of Freelancing in 2015 to turn Linux and cloud expertise into freelance income and dependable business infrastructure. He is a Government-Verified Freelancer (Bangladesh, ID: F126196700864) - [verify credential](https://schooloffreelancing.com/legal/credential-verification) - and has personally trained hundreds of students while supporting live production servers for businesses worldwide.
 
 #### Professional Credentials
 
@@ -43,9 +43,9 @@ Karim (Masum) founded School Of Freelancing in 2015 to turn Linux and cloud expe
 #### Technical Specialties
 
 - Linux server administration & cloud infrastructure (Ubuntu, DevOps pipelines)
-- VoIP systems — FusionPBX
-- SMS gateway APIs — Telnyx, Twilio
-- AI agent deployment — OpenAI & Claude developer integrations
+- VoIP systems - FusionPBX
+- SMS gateway APIs - Telnyx, Twilio
+- AI agent deployment - OpenAI & Claude developer integrations
 - Server migration & automation
 
 #### Instructor Background
@@ -58,7 +58,7 @@ Courses follow a learn-by-doing model: live sessions on real servers and APIs, p
 
 #### Project-Support Experience
 
-Beyond training, Karim and the School Of Freelancing team directly support businesses with Linux server management, cloud migration, VoIP/SMS infrastructure, and AI automation — see [Project Support](https://schooloffreelancing.com/project-support) for active service areas.
+Beyond training, Karim and the School Of Freelancing team directly support businesses with Linux server management, cloud migration, VoIP/SMS infrastructure, and AI automation - see [Project Support](https://schooloffreelancing.com/project-support) for active service areas.
 
 #### Organization History
 

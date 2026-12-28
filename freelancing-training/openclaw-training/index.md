@@ -27,7 +27,7 @@ Sessions
 
 Level
 
-**Beginner–Intermediate**
+**Beginner-Intermediate**
 
 🎯
 
@@ -51,7 +51,7 @@ Deploy OpenClaw into production to offer freelance services and land clients thr
 
 20 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-Week 1: LearnMaster OpenClaw foundations. Core setup, server configuration, and your first live OpenClaw deployment.Sessions 1–5
+Week 1: LearnMaster OpenClaw foundations. Core setup, server configuration, and your first live OpenClaw deployment.Sessions 1-5
 
 1
 
@@ -83,7 +83,7 @@ OpenClaw installation
 
 Initial configuration
 
-Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world OpenClaw configurations.Sessions 6–10
+Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world OpenClaw configurations.Sessions 6-10
 
 6
 
@@ -115,7 +115,7 @@ Common deployment issues
 
 Logs & diagnostics
 
-Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
+Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11-15
 
 11
 
@@ -147,7 +147,7 @@ Guru and Freelancer profiles
 
 5 service videos
 
-Week 4: EarnDeliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal.Sessions 16–20
+Week 4: EarnDeliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal.Sessions 16-20
 
 16
 

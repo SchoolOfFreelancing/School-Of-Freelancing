@@ -1,5 +1,5 @@
 ---
-title: "Hummingbot — Installation | Hire Support"
+title: "Hummingbot - Installation | Hire Support"
 author: "School Of Freelancing"
 date: 2026-12-14
 description: "Hire Hummingbot Installation Support for Linux server configuration, API exchange integrations, strategy deployment, troubleshooting, and optimization."

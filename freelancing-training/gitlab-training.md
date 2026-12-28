@@ -44,7 +44,7 @@ Set up a production GitLab server to offer freelance services and land clients t
 
 20 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-Week 1: Learn Master GitLab foundations. Core setup, server configuration, and your first live GitLab deployment. Sessions 1–5
+Week 1: Learn Master GitLab foundations. Core setup, server configuration, and your first live GitLab deployment. Sessions 1-5
 
 - 1 Server & DNS Foundations DigitalOcean droplet sizing for GitLab Omnibus, SSH keys, domain DNS setup
 - 2 Linux OS Hardening Ubuntu server security, UFW firewall configuration, swap space optimization
@@ -52,7 +52,7 @@ Week 1: Learn Master GitLab foundations. Core setup, server configuration, and y
 - 4 SSL & Domain Security Let's Encrypt integration, HTTPS redirection, custom domain binding
 - 5 GitLab Core Configuration Initial root setup, SMTP email configuration, security policy defaults
 
-Week 2: Build Build production workflows. Hands-on labs, security hardening, and real-world GitLab configurations. Sessions 6–10
+Week 2: Build Build production workflows. Hands-on labs, security hardening, and real-world GitLab configurations. Sessions 6-10
 
 - 6 GitLab Runner Architecture Installing & registering dedicated GitLab Runners on Linux droplets
 - 7 CI/CD Pipeline Fundamentals Writing custom.gitlab-ci.yml scripts, jobs, stages, & artifacts
@@ -60,7 +60,7 @@ Week 2: Build Build production workflows. Hands-on labs, security hardening, and
 - 9 Backups & Disaster Recovery Automating daily backups to AWS S3/Object Storage, restore procedures
 - 10 Server Security & Monitoring Fail2ban integration, SSH hardening, monitoring system metrics & logs
 
-Week 3: Package Package your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles. Sessions 11–15
+Week 3: Package Package your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles. Sessions 11-15
 
 - 11 GitHub to GitLab Migration Migrating repositories, issues, PRs, and permissions seamlessly
 - 12 Third-Party Integrations Slack/Discord webhooks, Jira integration, external auth (OAuth/LDAP)
@@ -68,7 +68,7 @@ Week 3: Package Package your freelance service. GitHub portfolio repository, ser
 - 14 Service Packaging & Pricing Defining GitLab setup, migration, and CI/CD maintenance service packages
 - 15 Upwork Profile Optimization Writing high-converting Upwork bios & setting up targeted portfolios
 
-Week 4: Earn Deliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal. Sessions 16–20
+Week 4: Earn Deliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal. Sessions 16-20
 
 - 16 Freelance Platform Profiles Optimizing profiles on Guru, Freelancer.com, and LinkedIn services
 - 17 Content Marketing Strategy Creating short video walkthroughs demonstrating GitLab technical expertise

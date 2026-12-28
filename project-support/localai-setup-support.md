@@ -1,4 +1,4 @@
-# LocalAI — Self-Hosted LLM Setup | Hire Support
+# LocalAI - Self-Hosted LLM Setup | Hire Support
 
 Source: https://schooloffreelancing.com/project-support/localai-setup-support
 
@@ -6,11 +6,11 @@ Live remote support, worldwide
 
 ## LocalAI Setup Support
 
-Hire School Of Freelancing for done-for-you LocalAI setup, including open-source LLM, vision, voice, and video engine deployment—without the cost of a full-time AI infrastructure engineer.
+Hire School Of Freelancing for done-for-you LocalAI setup, including open-source LLM, vision, voice, and video engine deployment-without the cost of a full-time AI infrastructure engineer.
 
 ## Summary
 
-Hire School Of Freelancing for done-for-you LocalAI setup, including open-source LLM, vision, voice, and video engine deployment—without the cost of a full-time AI infrastructure engineer.
+Hire School Of Freelancing for done-for-you LocalAI setup, including open-source LLM, vision, voice, and video engine deployment-without the cost of a full-time AI infrastructure engineer.
 
 ## Key Takeaways
 

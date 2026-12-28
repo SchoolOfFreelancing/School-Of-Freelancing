@@ -1,7 +1,7 @@
 ---
-title: "Refund Policy — School Of Freelancing"
+title: "Refund Policy - School Of Freelancing"
 date: 2026-11-25
-description: "Refund Policy for School Of Freelancing — when refunds are available for our Linux freelancing training and tech support services."
+description: "Refund Policy for School Of Freelancing - when refunds are available for our Linux freelancing training and tech support services."
 canonical_url: "https://schooloffreelancing.com/legal/refund-policy"
 ---
 
@@ -13,9 +13,9 @@ Effective date:December 7, 2026 School Of Freelancing (schooloffreelancing.com)
 
 This Refund Policy explains when a refund is and isn't available for School Of Freelancing's Linux Freelancing Training and technical support services. Please read this policy before making a payment. Training completion does not depend on earning freelancing income. By enrolling or purchasing a service, you acknowledge this policy and the applicable written service or enrollment terms.
 
-## 2. General Policy — All Sales Are Final
+## 2. General Policy - All Sales Are Final
 
-As our training is delivered as a digital, mentor-led service — including hands-on guidance from a mentor who pauses their own freelancing work to guide you — all sales are treated as final except in the limited circumstances described below. Making a purchase on our site means you accept this policy in full.
+As our training is delivered as a digital, mentor-led service - including hands-on guidance from a mentor who pauses their own freelancing work to guide you - all sales are treated as final except in the limited circumstances described below. Making a purchase on our site means you accept this policy in full.
 
 ## 3. When a Refund Is Available (Training)
 
@@ -37,7 +37,7 @@ For clients who engage us for Linux tech support services (e.g. server setup, Te
 - **Duplicate payment:** if you're accidentally charged twice for the same support engagement (for example, from a double-click during checkout or invoicing), the duplicate charge is refundable.
 - **Delayed start:** if we fail to begin your tech support engagement within 3 business days of your payment and scheduling confirmation, you may request a refund.
 
-Once a support engagement has started — meaning our technician has begun diagnosing, configuring, or working on your server, system, or account — the service is considered rendered and the engagement is non-refundable, regardless of the outcome, since the time and expertise have already been delivered. If you're unsatisfied with the work performed, please contact us first so we can address the issue directly; we're happy to review the engagement and make it right where reasonably possible, though this is handled as a service remedy rather than a refund.
+Once a support engagement has started - meaning our technician has begun diagnosing, configuring, or working on your server, system, or account - the service is considered rendered and the engagement is non-refundable, regardless of the outcome, since the time and expertise have already been delivered. If you're unsatisfied with the work performed, please contact us first so we can address the issue directly; we're happy to review the engagement and make it right where reasonably possible, though this is handled as a service remedy rather than a refund.
 
 As with training, approved tech support refunds are initiated after 90 days and are subject to a processing fee deducted from the refunded amount.
 
@@ -51,7 +51,7 @@ Refund eligibility remains governed by the specific conditions stated in this Re
 
 ## 8. How to Request a Refund
 
-To request a refund under one of the eligible conditions above — for either training or tech support — contact us via our[contact page](/contact-us)with your order or enrollment details and the reason for your request. We'll review each request individually against the conditions in this policy.
+To request a refund under one of the eligible conditions above - for either training or tech support - contact us via our[contact page](/contact-us)with your order or enrollment details and the reason for your request. We'll review each request individually against the conditions in this policy.
 
 ## 9. Changes to This Policy
 

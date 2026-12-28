@@ -44,7 +44,7 @@ Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos.
 
 20 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-Week 1: Learn Master FusionPBX foundations. Core setup, server configuration, and your first live FusionPBX deployment. Sessions 1–5
+Week 1: Learn Master FusionPBX foundations. Core setup, server configuration, and your first live FusionPBX deployment. Sessions 1-5
 
 - 1 Server & Cloud Infrastructure DigitalOcean droplet deployment, Linux server setup, domain DNS setup, SSH security, and firewall configuration
 - 2 FusionPBX Production Installation Installing FreeSWITCH and FusionPBX core on Debian/Ubuntu server infrastructure with PostgreSQL database setup
@@ -52,7 +52,7 @@ Week 1: Learn Master FusionPBX foundations. Core setup, server configuration, an
 - 4 SIP Trunking & Gateways Configuring external SIP gateways/trunks (Telnyx, Twilio, VoIP.ms) and setting up inbound/outbound call routing rules
 - 5 Extensions & Softphone Setup Creating SIP extensions, configuring softphones (Linphone/Zoiper) & IP phones, NAT traversal, and TLS/SRTP encryption
 
-Week 2: Build Build production workflows. Hands-on labs, security hardening, and real-world FusionPBX configurations. Sessions 6–10
+Week 2: Build Build production workflows. Hands-on labs, security hardening, and real-world FusionPBX configurations. Sessions 6-10
 
 - 6 Advanced Call Routing & IVR Designing Interactive Voice Response (IVR) menus, auto-attendants, ring groups, call queues, and voicemail-to-email
 - 7 Multi-Tenancy & Domain Setup Configuring multi-tenant FusionPBX architecture, tenant isolation, domain management, and custom branding
@@ -60,7 +60,7 @@ Week 2: Build Build production workflows. Hands-on labs, security hardening, and
 - 9 Security Hardening & Fail2ban Hardening FreeSWITCH/FusionPBX against SIP attacks, configuring Fail2ban, UFW rules, and SIP access control lists (ACL)
 - 10 Maintenance, Backups & Disaster Recovery Automating PostgreSQL database backups, FreeSWITCH config backups, log rotation, and emergency recovery procedures
 
-Week 3: Package Package your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles. Sessions 11–15
+Week 3: Package Package your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles. Sessions 11-15
 
 - 11 Freelancer Service & Portfolio Setup Structuring a professional FusionPBX VoIP engineer service portfolio with technical proof-of-work documentation
 - 12 Upwork Profile & Service Creation Creating targeted Upwork profile, specialized VoIP engineering profile, and Project Catalog for FusionPBX setup services
@@ -68,7 +68,7 @@ Week 3: Package Package your freelance service. GitHub portfolio repository, ser
 - 14 Guru.com Service & Profile Setup Establishing a complete Guru.com profile, service offerings, work agreement templates, and technical pricing tiers
 - 15 Cross-Platform Portfolio Integration Embedding live test call recordings, gateway configs, and setup documentation across Upwork, Freelancer.com, and Guru
 
-Week 4: Earn Deliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal. Sessions 16–20
+Week 4: Earn Deliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal. Sessions 16-20
 
 - 16 Service Video Content Creation Recording professional service video demonstrations of FusionPBX deployment, IVR menu configuration, and call testing
 - 17 YouTube Video Publishing & SEO Uploading demonstration videos to YouTube optimized with VoIP search tags, structured descriptions, and client CTA links

@@ -1,6 +1,6 @@
 
 
-# School Of Freelancing — Training Agreement and Student Policies
+# School Of Freelancing - Training Agreement and Student Policies
 
 **Status:** Draft for owner review; not yet effective  
 **Version:** 1.0 (proposed)  

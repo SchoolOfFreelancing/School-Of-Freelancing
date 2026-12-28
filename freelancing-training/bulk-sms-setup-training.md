@@ -34,7 +34,7 @@ Backend Developers, Linux Administrators, Telecommunication Engineers, & Technic
 
 ### What you'll learn
 
-How to build bulk SMS systems with SMS APIs — automate CSV messaging, deploy production workflows, land freelance clients.
+How to build bulk SMS systems with SMS APIs - automate CSV messaging, deploy production workflows, land freelance clients.
 
 ### Format
 
@@ -44,7 +44,7 @@ Live Online, Freelancer-Led Interactive Training with Practical Production Labs.
 
 20 live sessions. Open a week to see each session.
 
-Week 1 Bulk SMS Ecosystem & Protocols to Google Sheets & Webhook Integration Sessions 1–10
+Week 1 Bulk SMS Ecosystem & Protocols to Google Sheets & Webhook Integration Sessions 1-10
 
 - 1 Bulk SMS Ecosystem & Protocols Understanding SMPP vs HTTP/REST APIs, SMSC architectures, Sender IDs, and regulatory compliance (10DLC, Toll-Free verification).
 - 2 SMS API Provider Setup & Webhooks Provisioning Telnyx & Twilio accounts, acquiring long codes/shortcodes, configuring API tokens, and incoming webhooks.
@@ -57,7 +57,7 @@ Week 1 Bulk SMS Ecosystem & Protocols to Google Sheets & Webhook Integration Ses
 - 9 Automated Retry & Failover Logic Designing intelligent retry engines for transient errors, carrier fallback routing, and dead-letter queue (DLQ) processing.
 - 10 Google Sheets & Webhook Integration Connecting bulk SMS engines with Google Sheets API and Zapier/Make for non-technical client campaign management.
 
-Week 2 Jasmin SMS Gateway Overview & Deployment to Direct Client Outreach & Project Handover Sessions 11–20
+Week 2 Jasmin SMS Gateway Overview & Deployment to Direct Client Outreach & Project Handover Sessions 11-20
 
 - 11 Jasmin SMS Gateway Overview & Deployment Installing Jasmin SMS Gateway on Ubuntu, configuring RabbitMQ message broker, and managing jcli configuration.
 - 12 SMPP Client Connectors (smppcc) Connecting Jasmin to upstream wholesale SMS aggregators using SMPP v3.4 binds (Transmitter/Receiver/Transceiver).

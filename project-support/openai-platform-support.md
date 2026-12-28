@@ -1,4 +1,4 @@
-# OpenAI Platform — Support | Hire Support
+# OpenAI Platform - Support | Hire Support
 
 Source: https://schooloffreelancing.com/project-support/openai-platform-support
 

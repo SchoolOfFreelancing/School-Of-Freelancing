@@ -1,5 +1,5 @@
 ---
-title: "Call Center Setup — Freelancing Training"
+title: "Call Center Setup - Freelancing Training"
 author: "School Of Freelancing"
 description: "Learn call center deployment, predictive dialers, IVR, SIP trunking, and CRM integration, then build a profitable freelance business."
 canonical_url: "https://schooloffreelancing.com/freelancing-training/call-center-setup-training"
@@ -51,7 +51,7 @@ Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos.
 
 20 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-Week 1: LearnMaster Call Center Setup foundations. Core setup, server configuration, and your first live Call Center Setup deployment.Sessions 1–5
+Week 1: LearnMaster Call Center Setup foundations. Core setup, server configuration, and your first live Call Center Setup deployment.Sessions 1-5
 
 1
 
@@ -83,7 +83,7 @@ Connecting wholesale SIP carriers (Telnyx, Twilio, VoIP.ms), outbound dial rules
 
 Creating user roles, agent groups, supervisor monitoring permissions, real-time status dashboards, and softphone provisioning
 
-Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world Call Center Setup configurations.Sessions 6–10
+Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world Call Center Setup configurations.Sessions 6-10
 
 6
 
@@ -115,7 +115,7 @@ Securing SIP ports, Fail2ban brute-force protection, UFW firewall configuration,
 
 Automating daily database backups, audio recording compression/archiving to S3 storage, and quick server restoration
 
-Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
+Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11-15
 
 11
 
@@ -147,7 +147,7 @@ Setting up a professional Guru.com profile, defining service agreements, milesto
 
 Integrating live agent portal demos, dialer architecture diagrams, and carrier setups across all freelance platforms
 
-Week 4: EarnDeliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal.Sessions 16–20
+Week 4: EarnDeliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal.Sessions 16-20
 
 16
 

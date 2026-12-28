@@ -6,11 +6,11 @@ Live remote support, worldwide
 
 ## DigitalOcean Cloud Support
 
-Hire School Of Freelancing for done-for-you DigitalOcean AI-native cloud support, including Linux, security, app deployment, troubleshooting, and optimization—without the cost of a full-time cloud engineer.
+Hire School Of Freelancing for done-for-you DigitalOcean AI-native cloud support, including Linux, security, app deployment, troubleshooting, and optimization-without the cost of a full-time cloud engineer.
 
 ## Summary
 
-Hire School Of Freelancing for done-for-you DigitalOcean AI-native cloud support, including Linux, security, app deployment, troubleshooting, and optimization—without the cost of a full-time cloud engineer.
+Hire School Of Freelancing for done-for-you DigitalOcean AI-native cloud support, including Linux, security, app deployment, troubleshooting, and optimization-without the cost of a full-time cloud engineer.
 
 ## Key Takeaways
 
@@ -20,7 +20,7 @@ $499 USD
 
 Turnaround
 
-3–4 business days
+3-4 business days
 
 Format
 
@@ -80,7 +80,7 @@ Available now
 
 $499 one-time
 
-- 3–4 business days turnaround
+- 3-4 business days turnaround
 - Live remote support, worldwide
 - Linux, security & deployment
 - Tested in production, fully documented
@@ -96,7 +96,7 @@ Book a free 10-minute consultation to scope your project.
 
 [Get Started Now](https://wa.me/8801748973769) [Technical Docs](https://github.com/SchoolOfFreelancing/DigitalOcean-Cloud-Support)
 
-$499 3–4 business days
+$499 3-4 business days
 
 [Get Started Now](https://wa.me/8801748973769)
 

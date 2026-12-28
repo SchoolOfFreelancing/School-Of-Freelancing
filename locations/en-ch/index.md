@@ -38,7 +38,7 @@ Specialized IT infrastructure troubleshooting, server hardening, and maintenance
 
 Every live class, technical audit, and critical support window operates natively within your local business hours (CET and CEST).
 
-## Switzerland Freelance Training and IT Services 🇨🇭 — Remote Support & Live Mentoring FAQ
+## Switzerland Freelance Training and IT Services 🇨🇭 - Remote Support & Live Mentoring FAQ
 
 School Of Freelancing serves engineers, founders, and businesses in**Switzerland Freelance Training and IT Services 🇨🇭**with production-grade Linux server administration, DevOps automation, private AI agent deployment, FusionPBX/GOAutoDial VoIP systems, and Jasmin/Twilio/Telnyx SMS gateways alongside 21 live 1-on-1 freelancing courses.
 

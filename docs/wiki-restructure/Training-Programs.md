@@ -18,7 +18,7 @@ The public catalogue describes the programs as:
 
 Training is educational and develops practical technical and freelancing skills. Students who complete training and work hard can use these skills to pursue employment and freelance opportunities. Students are responsible for their own marketplace accounts, applications, bids/connects, client communication and business decisions. Any third-party hosting, domain, API, carrier, software or marketplace costs are separate unless the written enrollment offer expressly says otherwise.
 
-## Complete program catalogue — 21 programs
+## Complete program catalogue - 21 programs
 
 Starting prices and schedules below reflect the public catalogue when this page was reviewed. They can change. Confirm the live offer, eligibility, syllabus and payment terms before enrolling.
 

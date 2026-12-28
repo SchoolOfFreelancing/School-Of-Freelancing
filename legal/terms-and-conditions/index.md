@@ -1,5 +1,5 @@
 ---
-title: "Terms and Conditions — School Of Freelancing"
+title: "Terms and Conditions - School Of Freelancing"
 date: 2026-11-25
 description: "Official Terms, Conditions for School Of Freelancing covering live Linux & AI freelancing training programs and 24/7 professional tech support."
 canonical_url: "https://schooloffreelancing.com/legal/terms-and-conditions"
@@ -37,7 +37,7 @@ You are responsible for maintaining the confidentiality of any account credentia
 
 ## 6. Tech Support Services
 
-- Scope of work, deliverables, and pricing for tech support engagements are agreed upon in writing (via proposal, contract, or the freelancing platform used — e.g. Upwork, Contra) before work begins.
+- Scope of work, deliverables, and pricing for tech support engagements are agreed upon in writing (via proposal, contract, or the freelancing platform used - e.g. Upwork, Contra) before work begins.
 - Clients are responsible for providing accurate access credentials, environment details, and timely feedback needed to complete the engagement.
 - Any work involving production systems is performed at the client's direction; clients are strongly encouraged to maintain their own backups before support work begins.
 - Additional work outside the agreed scope may incur additional fees, to be agreed upon before proceeding.

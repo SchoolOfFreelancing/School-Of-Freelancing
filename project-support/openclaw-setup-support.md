@@ -6,11 +6,11 @@ Live remote support, worldwide
 
 ## OpenClaw Setup Support
 
-Hire School Of Freelancing for done-for-you OpenClaw self-hosted AI setup, including autonomous workflows and real computer tasks via chat apps—without the cost of a full-time automation engineer.
+Hire School Of Freelancing for done-for-you OpenClaw self-hosted AI setup, including autonomous workflows and real computer tasks via chat apps-without the cost of a full-time automation engineer.
 
 ## Summary
 
-Hire School Of Freelancing for done-for-you OpenClaw self-hosted AI setup, including autonomous workflows and real computer tasks via chat apps—without the cost of a full-time automation engineer.
+Hire School Of Freelancing for done-for-you OpenClaw self-hosted AI setup, including autonomous workflows and real computer tasks via chat apps-without the cost of a full-time automation engineer.
 
 ## Key Takeaways
 

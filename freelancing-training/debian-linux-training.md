@@ -44,7 +44,7 @@ Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos.
 
 20 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-Week 1: Learn Master Debian Linux foundations. Core setup, server configuration, and your first live Debian Linux deployment. Sessions 1–5
+Week 1: Learn Master Debian Linux foundations. Core setup, server configuration, and your first live Debian Linux deployment. Sessions 1-5
 
 - 1 Debian Server Setup & Domain Configuration Deploying DigitalOcean Debian droplets, user creation, SSH hardening, UFW firewall rules, and configuring DNS A-records/domain mapping
 - 2 LEMP Stack Setup using Domain Installing NGINX, MariaDB/MySQL, and PHP-FPM on Debian; setting up domain-specific server blocks and SSL encryption via Let's Encrypt
@@ -52,7 +52,7 @@ Week 1: Learn Master Debian Linux foundations. Core setup, server configuration,
 - 4 LAMP Stack Configuration on Debian Setting up Apache2, MariaDB, and PHP; managing virtual hosts, htaccess rules, and module management on Debian Linux
 - 5 Troubleshooting LAMP Stack Errors Debugging Apache 500 Internal Server Errors, MySQL access denied issues, memory limit exhaustion, and broken URL rewrites
 
-Week 2: Build Build production workflows. Hands-on labs, security hardening, and real-world Debian Linux configurations. Sessions 6–10
+Week 2: Build Build production workflows. Hands-on labs, security hardening, and real-world Debian Linux configurations. Sessions 6-10
 
 - 6 Vtiger CRM Setup on LAMP Stack Installing Vtiger CRM prerequisites, database setup, directory permissions, PHP setting tweaks (`max_execution_time`), and installation wizard
 - 7 Troubleshooting Vtiger CRM Errors Resolving blank screens, database connection drops, cron execution failures, mail server integration errors, and session timeouts
@@ -60,7 +60,7 @@ Week 2: Build Build production workflows. Hands-on labs, security hardening, and
 - 9 Troubleshooting Odoo ERP Errors Fixing internal server 500 errors, database master password issues, longpolling/worker timeouts, and CSS/JS asset rendering failures
 - 10 Attendize Setup on LAMP Stack Deploying Attendize ticketing platform, Composer dependencies, `.env` file configuration, and database migrations
 
-Week 3: Package Package your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles. Sessions 11–15
+Week 3: Package Package your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles. Sessions 11-15
 
 - 11 Troubleshooting Attendize Errors Resolving Laravel-based Attendize 500 errors, storage folder permissions (`chmod`/`chown`), payment gateway integration bugs, and email notification fails
 - 12 Upwork Service Portfolio Setup Creating specialized Upwork profiles for Vtiger CRM, Odoo ERP, and Attendize setup/troubleshooting services; structuring project catalog items
@@ -68,7 +68,7 @@ Week 3: Package Package your freelance service. GitHub portfolio repository, ser
 - 14 Guru.com Portfolio & Milestone Setup Setting up a Guru.com profile, defining service scope agreements, diagnostic fees, and structured milestones for application setup
 - 15 Cross-Platform Portfolio Synchronization Consolidating active portfolio items across Upwork, Freelancer.com, and Guru.com with verified server screenshots and architecture workflows
 
-Week 4: Earn Deliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal. Sessions 16–20
+Week 4: Earn Deliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal. Sessions 16-20
 
 - 16 YouTube Proof of Work (PoW) Video Production Recording hands-on video demonstrations of LEMP stack setups, Vtiger CRM installations, and Odoo/Attendize troubleshooting as Proof of Work
 - 17 YouTube SEO & Lead Generation Optimizing YouTube videos for high-intent client search queries (e.g., "Fix Odoo 500 Internal Error Debian"), embedding booking links and portfolio CTAs

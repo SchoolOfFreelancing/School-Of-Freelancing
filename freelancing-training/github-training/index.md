@@ -51,7 +51,7 @@ Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos.
 
 20 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-Week 1: LearnMaster GitHub foundations. Core setup, server configuration, and your first live GitHub deployment.Sessions 1–5
+Week 1: LearnMaster GitHub foundations. Core setup, server configuration, and your first live GitHub deployment.Sessions 1-5
 
 1
 
@@ -83,7 +83,7 @@ Let's Encrypt integration, HTTPS redirection, custom domain binding
 
 Initial root setup, SMTP email configuration, security policy defaults
 
-Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world GitHub configurations.Sessions 6–10
+Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world GitHub configurations.Sessions 6-10
 
 6
 
@@ -115,7 +115,7 @@ Automating daily backups to AWS S3/Object Storage, restore procedures
 
 Fail2ban integration, SSH hardening, monitoring system metrics & logs
 
-Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
+Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11-15
 
 11
 
@@ -147,7 +147,7 @@ Defining GitHub setup, migration, and CI/CD maintenance service packages
 
 Writing high-converting Upwork bios & setting up targeted portfolios
 
-Week 4: EarnDeliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal.Sessions 16–20
+Week 4: EarnDeliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal.Sessions 16-20
 
 16
 

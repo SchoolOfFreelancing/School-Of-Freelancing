@@ -50,11 +50,11 @@ Message us on Telegram or WhatsApp to pick a training program or support service
 
 Can training and project support be scheduled around time zones in Denmark?
 
-Yes. Denmark runs on CET/CEST (UTC+1/+2), 4–5 hours behind Bangladesh Standard Time. We schedule live sessions and support windows to overlap with your Copenhagen business hours.
+Yes. Denmark runs on CET/CEST (UTC+1/+2), 4-5 hours behind Bangladesh Standard Time. We schedule live sessions and support windows to overlap with your Copenhagen business hours.
 
 To join training or get support, do we need to visit a local office in Denmark?
 
-No — everything is remote. No need to visit a local office in Denmark to join training or get support.
+No - everything is remote. No need to visit a local office in Denmark to join training or get support.
 
 How do Danish freelancers register and invoice?
 

@@ -70,43 +70,7 @@ if __name__ == '__main__':
 
 Create index.html:
 
-```
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>AI Chatbot</title>
-    <style>
-        body { font-family: Arial; max-width: 600px; margin: 50px auto; }
-        .chat { border: 1px solid #ccc; padding: 20px; height: 400px; overflow-y: auto; }
-        .message { margin: 10px 0; padding: 10px; border-radius: 5px; }
-        .user { background: #e3f2fd; }
-        .bot { background: #f5f5f5; }
-    </style>
-</head>
-<body>
-    <h1>AI Customer Support</h1>
-    <div class="chat" id="chat"></div>
-    <input type="text" id="message" placeholder="Ask a question...">
-    <button onclick="sendMessage()">Send</button>
-    <script>
-        async function sendMessage() {
-            const msg = document.getElementById('message').value;
-            document.getElementById('chat').innerHTML += '<div class="message user">' + msg + '</div>';
-
-            const response = await fetch('/chat', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ message: msg })
-            });
-            const data = await response.json();
-            document.getElementById('chat').innerHTML += '<div class="message bot">' + data.response + '</div>';
-            document.getElementById('message').value = '';
-        }
-    </script>
-</body>
-</html>
-```
+See the complete `index.html` frontend template in the canonical guide: https://schooloffreelancing.com/resource-center/ai-chatbot
 
 ## Step 5: Deploy to Production
 

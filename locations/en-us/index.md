@@ -42,7 +42,7 @@ Dedicated infrastructure troubleshooting, server security hardening, and proacti
 
 Do you have a local office in the United States?
 
-No. School Of Freelancing delivers all training and support remotely online — there is no local physical office anywhere, including the United States.
+No. School Of Freelancing delivers all training and support remotely online - there is no local physical office anywhere, including the United States.
 
 What currency is training and support priced in for the United States?
 

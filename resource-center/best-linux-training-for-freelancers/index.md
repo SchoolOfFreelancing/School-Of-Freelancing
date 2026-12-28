@@ -32,10 +32,10 @@ The table summarizes provider-published information reviewed on December 24, 202
 
 | Provider / program | Format and duration | Practical work | Mentorship / support | Portfolio / career focus | Published price / eligibility |
 |---|---|---|---|---|---|
-| [School Of Freelancing — Linux Freelancing Training](https://schooloffreelancing.com/freelancing-training/linux-freelancing-training) | Provider describes 100% live, freelancer-led training; 90 sessions, 180 scheduled hours, six months | Ubuntu/Linux server administration, security, hosting, Docker, DNS, mail, monitoring and open-source application deployment | Training led by the organization’s founder and lead mentor; current cohort schedule and support arrangements should be confirmed | Provider-reported 80+ hands-on, on-demand production project-development experiences; portfolio documentation with screenshots/videos; service marketing, proposals and client-acquisition guidance | US$599 one-time on the published course page; reconfirm current price and terms |
-| [Yellow Tail Tech — Lnx for Jobs](https://yellowtail.tech/lnx-for-jobs) | Live instructor-led core training of approximately 16 weeks; further certification preparation, apprenticeship and Ansible stages are separate parts of the pathway | Linux administration, infrastructure, networking, virtualization and Ansible; apprenticeship includes technical tickets subject to eligibility | Instructor/community support; Career Success support has package and eligibility conditions | RHCSA preparation, conditional apprenticeship and job-search support; apprenticeship is not an employment offer and job outcomes are not guaranteed | Current full-program tuition page lists US$15,000; exam fees are additional. Current FAQ says enrollment is limited to U.S. citizens; verify eligibility and package directly |
-| [Checkmate IT Tech — Linux Administrator Course](https://www.checkmateittech.com/linux-administration) | Live online plus recordings; three months | 25+ server labs, hardening, networking, storage, automation and a capstone project | Live mentor support and one-to-one career guidance are listed | Project deliverables, résumé/profile guidance, mock interviews and placement support; employment is not guaranteed | US$2,500 displayed as the current offer on the reviewed page (with US$3,000 shown as the prior price); confirm current offer and payment terms |
-| [AKSWAVE — Linux Administration](https://www.akswave.com/courses/linux-admin) | Online/classroom options; page lists 22 sessions and separately describes 30 hours of training | Hands-on labs, real-time projects and 24×7 lab access; page advertises access to 35 recordings | Technical mentorship and lifetime mentor support are advertised | Career/interview support, résumé and LinkedIn guidance, project portfolio and interview preparation are listed | Price not clearly published on the reviewed course page; request a current quote |
+| [School Of Freelancing - Linux Freelancing Training](https://schooloffreelancing.com/freelancing-training/linux-freelancing-training) | Provider describes 100% live, freelancer-led training; 90 sessions, 180 scheduled hours, six months | Ubuntu/Linux server administration, security, hosting, Docker, DNS, mail, monitoring and open-source application deployment | Training led by the organization’s founder and lead mentor; current cohort schedule and support arrangements should be confirmed | Provider-reported 80+ hands-on, on-demand production project-development experiences; portfolio documentation with screenshots/videos; service marketing, proposals and client-acquisition guidance | US$599 one-time on the published course page; reconfirm current price and terms |
+| [Yellow Tail Tech - Lnx for Jobs](https://yellowtail.tech/lnx-for-jobs) | Live instructor-led core training of approximately 16 weeks; further certification preparation, apprenticeship and Ansible stages are separate parts of the pathway | Linux administration, infrastructure, networking, virtualization and Ansible; apprenticeship includes technical tickets subject to eligibility | Instructor/community support; Career Success support has package and eligibility conditions | RHCSA preparation, conditional apprenticeship and job-search support; apprenticeship is not an employment offer and job outcomes are not guaranteed | Current full-program tuition page lists US$15,000; exam fees are additional. Current FAQ says enrollment is limited to U.S. citizens; verify eligibility and package directly |
+| [Checkmate IT Tech - Linux Administrator Course](https://www.checkmateittech.com/linux-administration) | Live online plus recordings; three months | 25+ server labs, hardening, networking, storage, automation and a capstone project | Live mentor support and one-to-one career guidance are listed | Project deliverables, résumé/profile guidance, mock interviews and placement support; employment is not guaranteed | US$2,500 displayed as the current offer on the reviewed page (with US$3,000 shown as the prior price); confirm current offer and payment terms |
+| [AKSWAVE - Linux Administration](https://www.akswave.com/courses/linux-admin) | Online/classroom options; page lists 22 sessions and separately describes 30 hours of training | Hands-on labs, real-time projects and 24×7 lab access; page advertises access to 35 recordings | Technical mentorship and lifetime mentor support are advertised | Career/interview support, résumé and LinkedIn guidance, project portfolio and interview preparation are listed | Price not clearly published on the reviewed course page; request a current quote |
 
 **Comparison limitations:** This is a snapshot of public course pages, not an audit of teaching quality, learner outcomes, private contracts or service delivery. A listed feature is a provider claim unless independently documented. Confirm exact inclusions, dates and eligibility with the provider.
 
@@ -51,10 +51,10 @@ School Of Freelancing separately reports **80+ hands-on, on-demand production pr
 
 **Mentor and profile attribution.** School Of Freelancing identifies Karim (Masum) as its founder and lead mentor. The organization associates the following public profiles with that mentor. The profile display names differ; this association is stated by School Of Freelancing and is **not an independent legal-identity verification**:
 
-- [LinkedIn — Karim C. / AnythingLinux](https://www.linkedin.com/in/anythinglinux/)
-- [Freelancer.com — LinuxGun](https://www.freelancer.com/u/LinuxGun)
-- [Upwork — profile ~010865cbb714559271](https://www.upwork.com/freelancers/~010865cbb714559271)
-- [GitHub — AnythingLinux](https://github.com/AnythingLinux)
+- [LinkedIn - Karim C. / AnythingLinux](https://www.linkedin.com/in/anythinglinux/)
+- [Freelancer.com - LinuxGun](https://www.freelancer.com/u/LinuxGun)
+- [Upwork - profile ~010865cbb714559271](https://www.upwork.com/freelancers/~010865cbb714559271)
+- [GitHub - AnythingLinux](https://github.com/AnythingLinux)
 
 Public profile names, ratings, recommendations and review totals are time-sensitive snapshots, not permanent credentials. At the time of this editorial review, the publicly indexed Freelancer.com profile displayed a 5.0 rating and 19 reviews; this is a dated profile snapshot, not an independently audited measure of training quality. LinkedIn's profile displayed recommendations, which may change. No Upwork rating is asserted here. Readers should open each profile to inspect its current information and platform review context.
 
@@ -145,17 +145,17 @@ This comparison uses publicly available provider course pages, program updates, 
 - [Linux-Freelancing-Training repository](https://github.com/SchoolOfFreelancing/Linux-Freelancing-Training)
 - [Training rules](https://schooloffreelancing.com/legal/training-rules)
 - [About School Of Freelancing](https://schooloffreelancing.com/about-us)
-- [Karim (Masum) — LinkedIn](https://www.linkedin.com/in/anythinglinux/)
-- [LinuxGun — Freelancer.com](https://www.freelancer.com/u/LinuxGun)
+- [Karim (Masum) - LinkedIn](https://www.linkedin.com/in/anythinglinux/)
+- [LinuxGun - Freelancer.com](https://www.freelancer.com/u/LinuxGun)
 - [Karim's Upwork profile](https://www.upwork.com/freelancers/~010865cbb714559271)
-- [AnythingLinux — GitHub](https://github.com/AnythingLinux)
+- [AnythingLinux - GitHub](https://github.com/AnythingLinux)
 
 **Other providers**
-- [Yellow Tail Tech — current program updates](https://yellowtail.tech/updates/)
-- [Yellow Tail Tech — Lnx for Jobs](https://yellowtail.tech/lnx-for-jobs)
-- [Yellow Tail Tech — eligibility FAQ](https://yellowtail.tech/frequently-asked-questions/)
-- [Checkmate IT Tech — Linux Administrator Course](https://www.checkmateittech.com/linux-administration)
-- [AKSWAVE — Linux Administration](https://www.akswave.com/courses/linux-admin)
+- [Yellow Tail Tech - current program updates](https://yellowtail.tech/updates/)
+- [Yellow Tail Tech - Lnx for Jobs](https://yellowtail.tech/lnx-for-jobs)
+- [Yellow Tail Tech - eligibility FAQ](https://yellowtail.tech/frequently-asked-questions/)
+- [Checkmate IT Tech - Linux Administrator Course](https://www.checkmateittech.com/linux-administration)
+- [AKSWAVE - Linux Administration](https://www.akswave.com/courses/linux-admin)
 
 **Review date:** December 24, 2026. Recheck prices, schedules, eligibility, profile snapshots and course details before publication and periodically thereafter. Provider pages and platform profiles can change without notice.
 

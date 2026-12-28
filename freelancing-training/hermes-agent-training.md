@@ -26,7 +26,7 @@ Sessions
 
 Level
 
-Intermediate–Advanced
+Intermediate-Advanced
 
 ## Overview
 
@@ -46,7 +46,7 @@ A live Hermes Agent on your own secured VPS, a public GitHub portfolio and marke
 
 20 live sessions in 4 weeks: Learn, Build, Package, Earn. Open a week to see each session.
 
-Week 1: Learn Set up and secure an Ubuntu VPS with DNS, Nginx, and SSL, then install Hermes Agent. Sessions 1–5
+Week 1: Learn Set up and secure an Ubuntu VPS with DNS, Nginx, and SSL, then install Hermes Agent. Sessions 1-5
 
 - 1
 
@@ -68,7 +68,7 @@ Domain SSL Security Certbot / Let's Encrypt SSL setup, HTTPS enforcement, and li
 
 Hermes Agent Installation Source or Docker installation, environment configuration, and API key setup
 
-Week 2: Build Connect Ollama and cloud LLMs, configure core features, and run Hermes Agent in production with Telegram and Discord bots. Sessions 6–10
+Week 2: Build Connect Ollama and cloud LLMs, configure core features, and run Hermes Agent in production with Telegram and Discord bots. Sessions 6-10
 
 - 6
 
@@ -90,7 +90,7 @@ Production Hardening Fail2ban installation, automated backup scripts, and log ma
 
 Bot Integrations Telegram and Discord bot connections, webhook configuration, and cron jobs
 
-Week 3: Package Build advanced automations, assemble a GitHub portfolio, and package your services with marketplace profiles. Sessions 11–15
+Week 3: Package Build advanced automations, assemble a GitHub portfolio, and package your services with marketplace profiles. Sessions 11-15
 
 - 11
 
@@ -112,7 +112,7 @@ Upwork Profile Setup Writing an effective Upwork profile, bio, and portfolio lin
 
 Freelancer Marketplace Profiles Setting up Guru, Freelancer.com, and alternative platform profiles
 
-Week 4: Earn Create marketing content, practice bidding and outreach, and complete client onboarding, delivery, and a capstone review. Sessions 16–20
+Week 4: Earn Create marketing content, practice bidding and outreach, and complete client onboarding, delivery, and a capstone review. Sessions 16-20
 
 - 16
 

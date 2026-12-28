@@ -20,7 +20,7 @@ Enterprise-grade remote IT support for Belgian businesses. Fast, secure Linux, c
 
 ### Belgium's Freelance & IT Market
 
-Belgium's ICT sector contributes over 4% of GDP, and self-employment covers roughly 15.6% of the workforce (18.1% in Brussels). Independent IT consultants typically bill €50–90/hour, reflecting steady demand for multilingual technical talent in Brussels, Antwerp, and beyond.
+Belgium's ICT sector contributes over 4% of GDP, and self-employment covers roughly 15.6% of the workforce (18.1% in Brussels). Independent IT consultants typically bill €50-90/hour, reflecting steady demand for multilingual technical talent in Brussels, Antwerp, and beyond.
 
 ## Why Professionals & Businesses in Belgium Choose Us
 
@@ -36,7 +36,7 @@ Specialized IT infrastructure troubleshooting, server hardening, and maintenance
 
 Every live class, technical audit, and critical support window operates natively within your local business hours (CET and CEST).
 
-## Belgium Freelance Training and IT Services 🇧🇪 — Remote Support & Live Mentoring FAQ
+## Belgium Freelance Training and IT Services 🇧🇪 - Remote Support & Live Mentoring FAQ
 
 School Of Freelancing serves engineers, founders, and businesses in Belgium Freelance Training and IT Services 🇧🇪 with production-grade Linux server administration, DevOps automation, private AI agent deployment, FusionPBX/GOAutoDial VoIP systems, and Jasmin/Twilio/Telnyx SMS gateways alongside 21 live 1-on-1 freelancing courses.
 

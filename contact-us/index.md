@@ -2,7 +2,7 @@
 title: "Contact Us: School Of Freelancing"
 author: "School Of Freelancing"
 date: 2026-11-27
-description: "Contact School Of Freelancing via Telegram, WhatsApp, Facebook Messenger, phone, or email. Support is available 24/7; typical response time is 15–60 minutes."
+description: "Contact School Of Freelancing via Telegram, WhatsApp, Facebook Messenger, phone, or email. Support is available 24/7; typical response time is 15-60 minutes."
 canonical_url: "https://schooloffreelancing.com/contact-us"
 ---
 
@@ -10,8 +10,8 @@ canonical_url: "https://schooloffreelancing.com/contact-us"
 
 Looking for training and support information? Message us now.
 
-- **24/7** Support desk, Monday–Sunday
-- **15–60 min** Typical reply time
+- **24/7** Support desk, Monday-Sunday
+- **15-60 min** Typical reply time
 
 ## Get in Touch
 
@@ -47,7 +47,7 @@ Minimum 20 characters.
 
 Send Message
 
-This opens WhatsApp with your message pre-filled — just hit send there to reach us. The chat opens in a new tab.
+This opens WhatsApp with your message pre-filled - just hit send there to reach us. The chat opens in a new tab.
 
 ## Find us on the map
 
@@ -59,7 +59,7 @@ This opens WhatsApp with your message pre-filled — just hit send there to reac
 
 How quickly does School Of Freelancing respond to new inquiries?
 
-Our support desk is available 24/7 (Monday–Sunday) and typically responds within 15 to 60 minutes. Contact us via WhatsApp (+8801748973769), Telegram (@SchoolOfFreelancingTraining), Facebook Messenger, phone (+8801748973769), or email (support@schooloffreelancing.com).
+Our support desk is available 24/7 (Monday-Sunday) and typically responds within 15 to 60 minutes. Contact us via WhatsApp (+8801748973769), Telegram (@SchoolOfFreelancingTraining), Facebook Messenger, phone (+8801748973769), or email (support@schooloffreelancing.com).
 
 Can I book a free consultation before enrolling in a course or support package?
 

@@ -1,5 +1,5 @@
 ---
-title: "Jasmin SMS Gateway — Setup | Hire Support"
+title: "Jasmin SMS Gateway - Setup | Hire Support"
 author: "School Of Freelancing"
 date: 2026-11-25
 description: "Hire Jasmin SMS Gateway Setup support for SMPP routing, REST APIs, high-volume delivery, and enterprise bulk SMS integration ($599 flat rate)."

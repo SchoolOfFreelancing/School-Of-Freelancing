@@ -47,7 +47,7 @@ Real-world projects and industry case studies using current tools.
 
 Four phases. Open one to see its sessions.
 
-Phase 1: Foundation Ubuntu Server and command-line mastery Sessions 1–25
+Phase 1: Foundation Ubuntu Server and command-line mastery Sessions 1-25
 
 - Session 01
 - Session 02
@@ -75,7 +75,7 @@ Phase 1: Foundation Ubuntu Server and command-line mastery Sessions 1–25
 - Session 24
 - Session 25
 
-Phase 2: Security Hardening production servers Sessions 26–50
+Phase 2: Security Hardening production servers Sessions 26-50
 
 - Session 26
 - Session 27
@@ -103,7 +103,7 @@ Phase 2: Security Hardening production servers Sessions 26–50
 - Session 49
 - Session 50
 
-Phase 3: Hosting & DevOps Nginx, Docker, DNS, mail, monitoring Sessions 51–75
+Phase 3: Hosting & DevOps Nginx, Docker, DNS, mail, monitoring Sessions 51-75
 
 - Session 51
 - Session 52
@@ -131,7 +131,7 @@ Phase 3: Hosting & DevOps Nginx, Docker, DNS, mail, monitoring Sessions 51–75
 - Session 74
 - Session 75
 
-Phase 4: Marketplace Launch Profiles, first proposals, outreach, client acquisition Sessions 76–90
+Phase 4: Marketplace Launch Profiles, first proposals, outreach, client acquisition Sessions 76-90
 
 - Session 76
 - Session 77

@@ -1,4 +1,4 @@
-# Twilio SMS — Freelancing Training
+# Twilio SMS - Freelancing Training
 
 Source: https://schooloffreelancing.com/freelancing-training/twilio-sms-api-training
 
@@ -44,17 +44,17 @@ Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos.
 
 30 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-Week 1: Learn Master Twilio SMS API foundations. Core setup, server configuration, and your first live Twilio SMS API deployment. Sessions 1–7
+Week 1: Learn Master Twilio SMS API foundations. Core setup, server configuration, and your first live Twilio SMS API deployment. Sessions 1-7
 
 - 1 Twilio Architecture & Account Setup Console navigation, Account SID/Auth Token security, API key management, and SDK installation based on Twilio official docs.
 - 2 Phone Number Provisioning & Capabilities Purchasing 10DLC local, Toll-Free, and Alphanumeric Sender IDs while evaluating capability flags via REST API.
 - 3 Outbound Programmable SMS API Constructing HTTP POST requests to the Messages resource, setting body payloads, senders, and parsing API responses.
 - 4 Status Callbacks & Delivery Tracking Configuring message status callbacks (`sent`, `delivered`, `failed`, `undelivered`) and logging delivery status lifecycle.
 - 5 Inbound SMS & Webhook Fundamentals Building server HTTP endpoints (Node.js/Python), processing incoming SMS payloads, and mapping URL parameters.
-- 6 TwiML Messaging Responses Drafting valid TwiML XML schemas using <Response> and <Message> tags to return automated, dynamic replies.
+- 6 TwiML Messaging Responses Drafting valid TwiML XML schemas using `<Response>` and `<Message>` tags to return automated, dynamic replies.
 - 7 A2P 10DLC & Carrier Compliance Setup Registering Brands and Campaigns with TCR via Twilio Console/API, managing opt-in requirements, and avoiding carrier spam blocks.
 
-Week 2: Build Build production workflows. Hands-on labs, security hardening, and real-world Twilio SMS API configurations. Sessions 8–14
+Week 2: Build Build production workflows. Hands-on labs, security hardening, and real-world Twilio SMS API configurations. Sessions 8-14
 
 - 8 Twilio Messaging Services & Copilot Creating Messaging Services, sender pool aggregation, sticky sender configuration, and geomatching logic.
 - 9 Two-Way SMS Auto-Responders Architecting stateful two-way conversational bots using backend databases and keyword parsing algorithms.
@@ -64,7 +64,7 @@ Week 2: Build Build production workflows. Hands-on labs, security hardening, and
 - 13 Webhooks via Serverless & Functions Deploying lightweight API backends using Twilio Serverless Functions and Assets directly from the Twilio CLI.
 - 14 Twilio Studio Visual SMS Workflows Designing automated visual messaging flows, conditional logic branches, HTTP request widgets, and CRM sync.
 
-Week 3: Package Package your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles. Sessions 15–21
+Week 3: Package Package your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles. Sessions 15-21
 
 - 15 Webhook Security & Signature Validation Securing endpoints by verifying `X-Twilio-Signature` HTTP headers against auth tokens to prevent request spoofing.
 - 16 Debugging API Errors & Debugger Logs Diagnosing common Twilio error codes (e.g., 21211, 21614, 30007), using the Twilio Alerting API and Debugger logs.
@@ -74,7 +74,7 @@ Week 3: Package Package your freelance service. GitHub portfolio repository, ser
 - 20 Hands-On Project 1: Appointment Reminder System Building a complete scheduled SMS reminder integration with webhooks, status callbacks, and Google/Outlook Calendar sync.
 - 21 Hands-On Project 2: Interactive SMS Survey Bot Building a multi-question, state-managed SMS survey bot with real-time response database logging and analytics.
 
-Week 4: Earn Deliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal. Sessions 22–30
+Week 4: Earn Deliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal. Sessions 22-30
 
 - 22 Upwork Profile Optimization for Twilio Devs Crafting high-converting profile titles, specialized profiles, and skills tags tailored specifically to Twilio SMS integration.
 - 23 Packaging Upwork Project Catalogs Structuring fixed-price offer packages (e.g., "Twilio 10DLC Registration", "Twilio SMS Verification Setup") on Upwork.

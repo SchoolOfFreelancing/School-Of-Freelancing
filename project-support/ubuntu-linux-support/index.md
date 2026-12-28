@@ -1,5 +1,5 @@
 ---
-title: "Ubuntu Linux — Support | Hire Support"
+title: "Ubuntu Linux - Support | Hire Support"
 author: "School Of Freelancing"
 date: 2026-11-25
 description: "Hire Ubuntu Linux Support for production server setup, troubleshooting, security hardening, performance tuning, and system administration ($311 flat rate)."

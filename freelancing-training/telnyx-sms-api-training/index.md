@@ -47,7 +47,7 @@ Setting up a compliant two-way bulk SMS system with the Telnyx Messaging API, RE
 
 30 live sessions in 1 month. Open a week to see each session.
 
-Week 1: Server and ComplianceSecure an Ubuntu server, set up DNS and SSL, and complete carrier compliance and Telnyx 10DLC registration steps.Sessions 1–7
+Week 1: Server and ComplianceSecure an Ubuntu server, set up DNS and SSL, and complete carrier compliance and Telnyx 10DLC registration steps.Sessions 1-7
 
 - 1 **Infrastructure Setup**Provisioning Ubuntu Linux servers on DigitalOcean & SSH key configuration
 - 2 **Linux Server Hardening**Configuring UFW firewall, SSH hardening, and system security rules
@@ -57,7 +57,7 @@ Week 1: Server and ComplianceSecure an Ubuntu server, set up DNS and SSL, and co
 - 6 **10DLC Campaign Vetting**Submitting 10DLC Use-Cases, vetting requirements, & compliance checks
 - 7 **Hosted SMS Enablement**Enabling Hosted SMS on existing landlines & LOA document management
 
-Week 2: Gateway and ConnectorsDeploy playSMS and the Jasmin SMS Gateway, bind to Telnyx over SMPP, and expose HTTP and REST access.Sessions 8–15
+Week 2: Gateway and ConnectorsDeploy playSMS and the Jasmin SMS Gateway, bind to Telnyx over SMPP, and expose HTTP and REST access.Sessions 8-15
 
 - 8 **Sender ID Provisioning**Purchasing 10DLC, Toll-Free, & Alphanumeric Sender IDs via Telnyx API
 - 9 **playSMS Deployment**Installing playSMS front-end environment, database creation, & basic setup
@@ -68,7 +68,7 @@ Week 2: Gateway and ConnectorsDeploy playSMS and the Jasmin SMS Gateway, bind to
 - 14 **REST API Direct Modules**Constructing & testing REST Path modules for direct HTTP API payloads
 - 15 **Gateway Architecture Review**End-to-end outbound messaging test from playSMS/Jasmin to Telnyx API
 
-Week 3: Two-Way Messaging and PortfolioHandle inbound webhooks and two-way messaging, optimize message encoding and cost, and build your portfolio and service packages.Sessions 16–23
+Week 3: Two-Way Messaging and PortfolioHandle inbound webhooks and two-way messaging, optimize message encoding and cost, and build your portfolio and service packages.Sessions 16-23
 
 - 16 **Inbound Webhook Profiles**Configuring Telnyx Messaging Profiles & Webhook endpoints for MO traffic
 - 17 **Real-Time Inbound Delivery**Capturing inbound HTTP webhooks & parsing JSON payloads on backend
@@ -79,7 +79,7 @@ Week 3: Two-Way Messaging and PortfolioHandle inbound webhooks and two-way messa
 - 22 **Portfolio Repository Build**Structuring a public GitHub repository to showcase production work.
 - 23 **Service Packaging**Defining freelance packages, scope, and pricing models.
 
-Week 4: Marketplace Launch and DeliverySet up marketplace profiles, create proof-of-work content, practice outreach and proposals, and prepare client delivery and handoff.Sessions 24–30
+Week 4: Marketplace Launch and DeliverySet up marketplace profiles, create proof-of-work content, practice outreach and proposals, and prepare client delivery and handoff.Sessions 24-30
 
 - 24 **Upwork Profile Setup**Writing an effective Upwork profile, bio, and portfolio links.
 - 25 **Freelancer Marketplace Profiles**Setting up Guru, Freelancer.com, and alternative platform profiles.

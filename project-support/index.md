@@ -30,7 +30,7 @@ Showing 24 services
 
 ### [DigitalOcean Cloud Support](/project-support/digitalocean-cloud-support)
 
-Hire DigitalOcean cloud experts for Linux, security, deployment, troubleshooting, and optimization—on demand.
+Hire DigitalOcean cloud experts for Linux, security, deployment, troubleshooting, and optimization-on demand.
 
 - 24/7 Emergency Response
 - Full Server Maintenance

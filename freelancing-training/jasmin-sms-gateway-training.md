@@ -1,4 +1,4 @@
-# Jasmin SMS Gateway — Freelancing Training
+# Jasmin SMS Gateway - Freelancing Training
 
 Source: https://schooloffreelancing.com/freelancing-training/jasmin-sms-gateway-training
 
@@ -44,7 +44,7 @@ Live Online, Freelancer-Led Hands-On Training based directly on Official Jasmin 
 
 20 live sessions. Open a week to see each session.
 
-Week 1 Jasmin Gateway Architecture & Ecosystem to Inbound Mobile Originated (MO) Webhook Setup Sessions 1–10
+Week 1 Jasmin Gateway Architecture & Ecosystem to Inbound Mobile Originated (MO) Webhook Setup Sessions 1-10
 
 - 1 Jasmin Gateway Architecture & Ecosystem Understanding Jasmin architecture, Twisted framework, RabbitMQ AMQP messaging, and Redis database roles.
 - 2 Server Provisioning & Dependencies Setting up Ubuntu Server, installing Python dependencies, Redis Server, RabbitMQ broker, and system logs.
@@ -57,7 +57,7 @@ Week 1 Jasmin Gateway Architecture & Ecosystem to Inbound Mobile Originated (MO)
 - 9 Outbound Mobile Terminated (MT) Message Flow Testing outbound MT message submission through HTTP API and SMPP, inspecting log outputs and delivery status.
 - 10 Inbound Mobile Originated (MO) Webhook Setup Configuring HTTP connectors to forward incoming SMS (MO traffic) to external webhooks and client endpoints.
 
-Week 2 MT Message Routing Engine (`mtrouter`) to Freelancing Strategy, Proposals & Client Delivery Sessions 11–20
+Week 2 MT Message Routing Engine (`mtrouter`) to Freelancing Strategy, Proposals & Client Delivery Sessions 11-20
 
 - 11 MT Message Routing Engine (`mtrouter`) Configuring Mobile Terminated routers, Static/Default routes, Round-Robin, Failover, and Priority-based routing.
 - 12 MO Message Routing Engine (`morouter`) Building Mobile Originated routing rules based on Sender ID, Shortcodes, Destination Regex, and User ID filters.

@@ -1,4 +1,4 @@
-# GitLab — Installation | Hire Support
+# GitLab - Installation | Hire Support
 
 Source: https://schooloffreelancing.com/project-support/gitlab-installation-support
 
@@ -6,11 +6,11 @@ Live remote support, worldwide
 
 ## GitLab Installation Support
 
-Hire School Of Freelancing for done-for-you GitLab self-managed setup, including repository migration, CI/CD runners, backups, and security hardening—without the cost of a full-time admin.
+Hire School Of Freelancing for done-for-you GitLab self-managed setup, including repository migration, CI/CD runners, backups, and security hardening-without the cost of a full-time admin.
 
 ## Summary
 
-Hire School Of Freelancing for done-for-you GitLab self-managed setup, including repository migration, CI/CD runners, backups, and security hardening—without the cost of a full-time admin.
+Hire School Of Freelancing for done-for-you GitLab self-managed setup, including repository migration, CI/CD runners, backups, and security hardening-without the cost of a full-time admin.
 
 ## Key Takeaways
 

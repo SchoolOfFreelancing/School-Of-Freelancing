@@ -1,4 +1,4 @@
-# FusionPBX — VoIP Setup | Hire Support
+# FusionPBX - VoIP Setup | Hire Support
 
 Source: https://schooloffreelancing.com/project-support/fusionpbx-voip-setup
 

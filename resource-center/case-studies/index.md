@@ -11,7 +11,7 @@ How School Of Freelancing's training and services delivered measurable results f
 
 The case studies below represent real transformations from School Of Freelancing clients and graduates. Each shows the specific challenge, the solution implemented, and the quantified business outcomes.
 
-## Case Study 1: E-Commerce Startup – Docker Deployment & Infrastructure Optimization
+## Case Study 1: E-Commerce Startup - Docker Deployment & Infrastructure Optimization
 
 ### The Challenge
 
@@ -23,12 +23,12 @@ School Of Freelancing's Docker Engineer Services containerized their entire appl
 
 ### The Results
 
-- **Uptime improved from 92% to 99.7%** — automatic container restart and health monitoring eliminated manual intervention
-- **Deployment time reduced from 45 minutes to 3 minutes** — automated Docker Compose updates replaced error-prone manual deployments
-- **Production issues diagnosed 10x faster** — centralized container logs with proper rotation made troubleshooting straightforward
-- **Infrastructure costs reduced by 18%** — containerization enabled scaling down from 3 servers to 1, with better resource utilization
+- **Uptime improved from 92% to 99.7%** - automatic container restart and health monitoring eliminated manual intervention
+- **Deployment time reduced from 45 minutes to 3 minutes** - automated Docker Compose updates replaced error-prone manual deployments
+- **Production issues diagnosed 10x faster** - centralized container logs with proper rotation made troubleshooting straightforward
+- **Infrastructure costs reduced by 18%** - containerization enabled scaling down from 3 servers to 1, with better resource utilization
 
-## Case Study 2: Enterprise SaaS Platform – GitHub Enterprise Server Deployment
+## Case Study 2: Enterprise SaaS Platform - GitHub Enterprise Server Deployment
 
 ### The Challenge
 
@@ -40,12 +40,12 @@ School Of Freelancing deployed GitHub Enterprise Server (GHES) on the customer's
 
 ### The Results
 
-- **Zero downtime migration** — all 200+ repositories migrated in parallel, development teams unaffected
-- **Compliance requirements met** — on-premise Git hosting satisfied security audit requirements for customer contracts
-- **CI/CD automation completed** — 18 GitHub Actions workflows reduced manual testing and deployment from hours per day to 15 minutes
-- **Developer productivity increased** — self-service CI/CD visibility enabled teams to detect issues minutes after commit, not hours later
+- **Zero downtime migration** - all 200+ repositories migrated in parallel, development teams unaffected
+- **Compliance requirements met** - on-premise Git hosting satisfied security audit requirements for customer contracts
+- **CI/CD automation completed** - 18 GitHub Actions workflows reduced manual testing and deployment from hours per day to 15 minutes
+- **Developer productivity increased** - self-service CI/CD visibility enabled teams to detect issues minutes after commit, not hours later
 
-## Case Study 3: Outbound Call Center – FusionPBX VoIP Deployment
+## Case Study 3: Outbound Call Center - FusionPBX VoIP Deployment
 
 ### The Challenge
 
@@ -57,12 +57,12 @@ School Of Freelancing deployed FusionPBX on dedicated Ubuntu servers providing a
 
 ### The Results
 
-- **Monthly PBX costs reduced from $2,250 to $400** — eliminated per-agent licensing and moved to VOIP trunk costs only
-- **Flexible call routing implemented** — client-specific IVR menus and custom routing increased customer satisfaction
-- **Self-service system management** — internal team now manages extensions and features without vendor support tickets
-- **Call quality improved** — direct control over codec and network settings optimized audio quality for mission-critical outbound calling
+- **Monthly PBX costs reduced from $2,250 to $400** - eliminated per-agent licensing and moved to VOIP trunk costs only
+- **Flexible call routing implemented** - client-specific IVR menus and custom routing increased customer satisfaction
+- **Self-service system management** - internal team now manages extensions and features without vendor support tickets
+- **Call quality improved** - direct control over codec and network settings optimized audio quality for mission-critical outbound calling
 
-## Case Study 4: AI Chatbot Startup – LocalAI Deployment for Cost Reduction
+## Case Study 4: AI Chatbot Startup - LocalAI Deployment for Cost Reduction
 
 ### The Challenge
 
@@ -74,12 +74,12 @@ School Of Freelancing deployed LocalAI on their infrastructure, running open-sou
 
 ### The Results
 
-- **Inference costs reduced by 92%** — from $8,000/month to ~$600/month for GPU infrastructure
-- **Model quality maintained** — quantized open-source models performed within 3% accuracy of expensive APIs for their use cases
-- **Response latency improved** — local inference eliminated cloud API round-trip latency, improving user experience
-- **Vendor independence achieved** — no longer dependent on OpenAI pricing changes or API rate limits
+- **Inference costs reduced by 92%** - from $8,000/month to ~$600/month for GPU infrastructure
+- **Model quality maintained** - quantized open-source models performed within 3% accuracy of expensive APIs for their use cases
+- **Response latency improved** - local inference eliminated cloud API round-trip latency, improving user experience
+- **Vendor independence achieved** - no longer dependent on OpenAI pricing changes or API rate limits
 
-## Case Study 5: B2B SaaS Backend – AI Integration with Claude API
+## Case Study 5: B2B SaaS Backend - AI Integration with Claude API
 
 ### The Challenge
 
@@ -91,10 +91,10 @@ School Of Freelancing designed and implemented Claude API integration into their
 
 ### The Results
 
-- **AI feature launched in 2 weeks** — expert implementation accelerated time-to-market vs. internal team development
-- **Document analysis accuracy at 96%** — specialized prompts optimized for their domain achieved production-grade accuracy
-- **API costs predictable and controlled** — batching and prompt optimization kept Claude costs at ~$200/month despite high volume
-- **Customers report 40% time savings** — automated document analysis replaced manual review processes
+- **AI feature launched in 2 weeks** - expert implementation accelerated time-to-market vs. internal team development
+- **Document analysis accuracy at 96%** - specialized prompts optimized for their domain achieved production-grade accuracy
+- **API costs predictable and controlled** - batching and prompt optimization kept Claude costs at ~$200/month despite high volume
+- **Customers report 40% time savings** - automated document analysis replaced manual review processes
 
 ## Frequently Asked Questions
 
@@ -108,7 +108,7 @@ Yes. Every deployment reflects real production architecture built or mentored by
 
 How can I request a similar deployment or 1-on-1 training for my team?
 
-You can explore our fixed-price Project Support packages for done-for-you implementation in 2–4 business days, or book live 1-on-1 Freelancing Training tailored to your exact stack.
+You can explore our fixed-price Project Support packages for done-for-you implementation in 2-4 business days, or book live 1-on-1 Freelancing Training tailored to your exact stack.
 
 ## Ready for Your Own Transformation?
 

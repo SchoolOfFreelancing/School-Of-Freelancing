@@ -1,7 +1,7 @@
 ---
 title: "Claude AI - Freelancing Training | School Of Freelancing"
 author: "School Of Freelancing"
-description: "Learn Claude AI development — build AI agents, automate workflows, integrate Claude API. Build a portfolio to land direct and marketplace freelance."
+description: "Learn Claude AI development - build AI agents, automate workflows, integrate Claude API. Build a portfolio to land direct and marketplace freelance."
 canonical_url: "https://schooloffreelancing.com/freelancing-training/claude-training"
 ---
 
@@ -51,7 +51,7 @@ Live Online, Freelancer-Led Interactive Training with Zero Pre-Recorded Videos.
 
 20 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-Week 1: LearnMaster Claude AI foundations. Core setup, server configuration, and your first live Claude AI deployment.Sessions 1–5
+Week 1: LearnMaster Claude AI foundations. Core setup, server configuration, and your first live Claude AI deployment.Sessions 1-5
 
 1
 
@@ -83,7 +83,7 @@ Handling parallel tool calls, custom error outputs back to Claude, loop control,
 
 Fixing tool-call loop bugs, handling 429 rate limits, context budget exhaustion, and strict schema validation errors
 
-Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world Claude AI configurations.Sessions 6–10
+Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world Claude AI configurations.Sessions 6-10
 
 6
 
@@ -115,7 +115,7 @@ Optimizing thinking token limits, resolving budget overflow errors, handling out
 
 Processing multi-page PDFs, complex UI mockups, chart interpretation, and visual dataset parsing using Claude Vision capabilities
 
-Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
+Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11-15
 
 11
 
@@ -147,7 +147,7 @@ Building specialized profiles for Claude API Engineers, defining fixed-price sco
 
 Structuring Claude tool use and automation service packages, creating architecture blueprints, and standardizing pricing tiers
 
-Week 4: EarnDeliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal.Sessions 16–20
+Week 4: EarnDeliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal.Sessions 16-20
 
 16
 
@@ -177,7 +177,7 @@ Drafting winning technical proposals on Upwork, Freelancer, and Guru embedding P
 
 **Direct Outbound Client Outreach & Monthly Retainers**
 
-Executing direct outreach (LinkedIn/Email) to founders and closing ongoing $1,000–$3,000/month Claude AI development retainers
+Executing direct outreach (LinkedIn/Email) to founders and closing ongoing $1,000-$3,000/month Claude AI development retainers
 
 ## Before you start
 

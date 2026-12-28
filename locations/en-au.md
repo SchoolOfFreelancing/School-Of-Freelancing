@@ -46,7 +46,7 @@ Are training and tech support hours flexible for Australia?
 
 Yes. We operating natively within local time zones. All sessions and tech support are scheduled flexibly across AEST, ACST, and AWST business hours and evenings to fit your routine.
 
-## AU Freelance Training and IT Services 🇦🇺 — Remote Support & Live Mentoring FAQ
+## AU Freelance Training and IT Services 🇦🇺 - Remote Support & Live Mentoring FAQ
 
 School Of Freelancing serves engineers, founders, and businesses in AU Freelance Training and IT Services 🇦🇺 with production-grade Linux server administration, DevOps automation, private AI agent deployment, FusionPBX/GOAutoDial VoIP systems, and Jasmin/Twilio/Telnyx SMS gateways alongside 21 live 1-on-1 freelancing courses.
 

@@ -26,7 +26,7 @@ Sessions
 
 Level
 
-Intermediate–Advanced
+Intermediate-Advanced
 
 ### Who it's for
 
@@ -38,13 +38,13 @@ Production deployment of a Self-Hosted AI Workspace; strategies to secure premiu
 
 ### Format
 
-100% Live, Freelancer-Led Training — No Pre-Recorded Videos.
+100% Live, Freelancer-Led Training - No Pre-Recorded Videos.
 
 ## Training modules
 
 20 live sessions. Open a group to see each session.
 
-Sessions 1–5 VPS Provisioning & DNS to Core Dependency & DB Setup
+Sessions 1-5 VPS Provisioning & DNS to Core Dependency & DB Setup
 
 - 1 VPS Provisioning & DNS Deploy DigitalOcean droplet, set up A/AAAA DNS records, initial server login
 - 2 Linux Server Hardening Configure SSH keys, disable root password login, set up UFW firewall
@@ -52,7 +52,7 @@ Sessions 1–5 VPS Provisioning & DNS to Core Dependency & DB Setup
 - 4 SSL & Domain Live-Check Issue Certbot/Let's Encrypt SSL certificates, enforce HTTPS redirect, run live check
 - 5 Core Dependency & DB Setup Provision databases, configure local storage directories, set up environment paths
 
-Sessions 6–10 Odysseus AI Production Install to Backups & System Monitoring
+Sessions 6-10 Odysseus AI Production Install to Backups & System Monitoring
 
 - 6 Odysseus AI Production Install Deploy Odysseus AI Workspace, build initial environment configs, create admin account
 - 7 Access Control & Permissions Setup user roles, configure workspace isolation, test multi-tenant access levels
@@ -60,7 +60,7 @@ Sessions 6–10 Odysseus AI Production Install to Backups & System Monitoring
 - 9 System Intrusion Prevention Configure Fail2ban rules, protect API routes, implement rate limiting
 - 10 Backups & System Monitoring Set up automated database/file backups, configure log rotation and system monitoring
 
-Sessions 11–15 Maintenance & Update Workflows to Profile Optimization
+Sessions 11-15 Maintenance & Update Workflows to Profile Optimization
 
 - 11 Maintenance & Update Workflows Execute safe application update routines, health check scripts, and rollbacks
 - 12 Project Support & Monitoring Setup uptime monitoring alerts, build routine maintenance checklists for clients
@@ -68,7 +68,7 @@ Sessions 11–15 Maintenance & Update Workflows to Profile Optimization
 - 14 Code Repository & Proof of Work Structure and publish custom deployment scripts to a public GitHub repository
 - 15 Profile Optimization Build high-converting profiles on Upwork, Guru, and Freelancer with optimized bios
 
-Sessions 16–20 Service Pricing Strategy to Onboarding, Invoicing & Capstone
+Sessions 16-20 Service Pricing Strategy to Onboarding, Invoicing & Capstone
 
 - 16 Service Pricing Strategy Map out fixed-rate setup vs. recurring monthly maintenance service tiers
 - 17 Content & Demo Video Creation Record and produce 5 targeted Odysseus AI Workspace service feature demo videos

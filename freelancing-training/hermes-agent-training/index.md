@@ -30,7 +30,7 @@ Sessions
 
 Level
 
-Intermediate–Advanced
+Intermediate-Advanced
 
 ## Overview
 
@@ -50,7 +50,7 @@ A live Hermes Agent on your own secured VPS, a public GitHub portfolio and marke
 
 20 live sessions in 4 weeks: Learn, Build, Package, Earn. Open a week to see each session.
 
-Week 1: LearnSet up and secure an Ubuntu VPS with DNS, Nginx, and SSL, then install Hermes Agent.Sessions 1–5
+Week 1: LearnSet up and secure an Ubuntu VPS with DNS, Nginx, and SSL, then install Hermes Agent.Sessions 1-5
 
 1. 1 **Server & DNS Foundations**
 
@@ -68,7 +68,7 @@ Certbot / Let's Encrypt SSL setup, HTTPS enforcement, and live testing
 
 Source or Docker installation, environment configuration, and API key setup
 
-Week 2: BuildConnect Ollama and cloud LLMs, configure core features, and run Hermes Agent in production with Telegram and Discord bots.Sessions 6–10
+Week 2: BuildConnect Ollama and cloud LLMs, configure core features, and run Hermes Agent in production with Telegram and Discord bots.Sessions 6-10
 
 1. 6 **AI Engine Integration**
 
@@ -86,7 +86,7 @@ Fail2ban installation, automated backup scripts, and log management
 
 Telegram and Discord bot connections, webhook configuration, and cron jobs
 
-Week 3: PackageBuild advanced automations, assemble a GitHub portfolio, and package your services with marketplace profiles.Sessions 11–15
+Week 3: PackageBuild advanced automations, assemble a GitHub portfolio, and package your services with marketplace profiles.Sessions 11-15
 
 1. 11 **Advanced Automations**
 
@@ -104,7 +104,7 @@ Writing an effective Upwork profile, bio, and portfolio links
 
 Setting up Guru, Freelancer.com, and alternative platform profiles
 
-Week 4: EarnCreate marketing content, practice bidding and outreach, and complete client onboarding, delivery, and a capstone review.Sessions 16–20
+Week 4: EarnCreate marketing content, practice bidding and outreach, and complete client onboarding, delivery, and a capstone review.Sessions 16-20
 
 1. 16 **Content Strategy**
 

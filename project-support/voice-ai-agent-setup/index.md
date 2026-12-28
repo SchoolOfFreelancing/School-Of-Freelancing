@@ -1,5 +1,5 @@
 ---
-title: "Voice AI Agent — Setup | Hire Support"
+title: "Voice AI Agent - Setup | Hire Support"
 author: "School Of Freelancing"
 date: 2026-12-14
 description: "Hire Voice AI Agent experts for Vapi, STT, LLM, TTS, SIP telephony, custom function calling, and production call center deployment ($569 flat rate)."
@@ -10,11 +10,11 @@ Live remote support, worldwide
 
 # Voice AI Agent Setup
 
-Hire School Of Freelancing for done-for-you Voice AI Agent setup, including Vapi, STT, LLM, TTS, SIP telephony, and custom function calling—without the cost of a full-time voice AI engineer.
+Hire School Of Freelancing for done-for-you Voice AI Agent setup, including Vapi, STT, LLM, TTS, SIP telephony, and custom function calling-without the cost of a full-time voice AI engineer.
 
 ## Summary
 
-Hire School Of Freelancing for done-for-you Voice AI Agent setup, including Vapi, STT, LLM, TTS, SIP telephony, and custom function calling—without the cost of a full-time voice AI engineer.
+Hire School Of Freelancing for done-for-you Voice AI Agent setup, including Vapi, STT, LLM, TTS, SIP telephony, and custom function calling-without the cost of a full-time voice AI engineer.
 
 ## Key Takeaways
 
@@ -24,7 +24,7 @@ $569 USD
 
 Turnaround
 
-4–5 business days
+4-5 business days
 
 Format
 
@@ -78,7 +78,7 @@ What is covered in Voice AI Agent Setup, and what production deliverables do I r
 
 We handle comprehensive Vapi AI voice agent setup, webhook routing, custom function calling, telephony/SIP integrations, and system troubleshooting, including security hardening, performance tuning, and end-to-end production testing. You receive a live, verified production setup, complete configuration handover documentation, and direct support from Karim (Masum).
 
-Hire Voice AI Agent SetupAvailable now$569one-time**4–5 business days**turnaround**Live remote**support, worldwideVapi, STT, LLM &**TTS setup****Tested in production**, fully documentedDirect support from**Karim (Masum)**[Get Started Now(opens in a new tab)](https://wa.me/8801748973769)[Technical Docs(opens in a new tab)](https://github.com/SchoolOfFreelancing/voice-ai-agent-setup)Free 10-min consultation first.[Refund policy](/legal/refund-policy)
+Hire Voice AI Agent SetupAvailable now$569one-time**4-5 business days**turnaround**Live remote**support, worldwideVapi, STT, LLM &**TTS setup****Tested in production**, fully documentedDirect support from**Karim (Masum)**[Get Started Now(opens in a new tab)](https://wa.me/8801748973769)[Technical Docs(opens in a new tab)](https://github.com/SchoolOfFreelancing/voice-ai-agent-setup)Free 10-min consultation first.[Refund policy](/legal/refund-policy)
 
 ## Hire your support now
 

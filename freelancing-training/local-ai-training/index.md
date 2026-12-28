@@ -28,7 +28,7 @@ Sessions
 
 Level
 
-**Beginner–Intermediate**
+**Beginner-Intermediate**
 
 🎯
 
@@ -46,13 +46,13 @@ Deploying LocalAI into production to offer freelance services and land clients o
 
 ### Format
 
-100% Live, Freelancer-Led Online Training — No Pre-Recorded Videos.
+100% Live, Freelancer-Led Online Training - No Pre-Recorded Videos.
 
 ## Training modules
 
 20 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-Week 1: LearnDeploy your first LocalAI server. A working LocalAI instance on your own Linux server, answering OpenAI-compatible API requests.Sessions 1–5
+Week 1: LearnDeploy your first LocalAI server. A working LocalAI instance on your own Linux server, answering OpenAI-compatible API requests.Sessions 1-5
 
 1
 
@@ -84,7 +84,7 @@ CLI basics, config files, model gallery
 
 Lab: install and run your first prompt via the API
 
-Week 2: BuildRun private AI models. A quantized LLM and text-to-image generation served through your own API.Sessions 6–10
+Week 2: BuildRun private AI models. A quantized LLM and text-to-image generation served through your own API.Sessions 6-10
 
 6
 
@@ -116,7 +116,7 @@ Lab: deploy a quantized LLM and query it via curl/Postman
 
 Stable Diffusion-compatible backends for text-to-image generation
 
-Week 3: PackageMake it multimodal and secure. Vision and speech services behind authentication, a reverse proxy and SSL.Sessions 11–15
+Week 3: PackageMake it multimodal and secure. Vision and speech services behind authentication, a reverse proxy and SSL.Sessions 11-15
 
 11
 
@@ -148,7 +148,7 @@ Speech-to-text and text-to-speech backends
 
 Authentication, reverse proxy, SSL
 
-Week 4: EarnDeliver, launch and pitch. A client-ready portfolio project, optimized marketplace profiles, and live review of your first proposal and outreach message.Sessions 16–20
+Week 4: EarnDeliver, launch and pitch. A client-ready portfolio project, optimized marketplace profiles, and live review of your first proposal and outreach message.Sessions 16-20
 
 16
 
@@ -178,7 +178,7 @@ Upwork/Freelancer/Guru profiles & portfolios, pricing
 
 **Outreach & Final Assessment**
 
-LinkedIn outreach — Final Assessment: submit 1 proposal + 1 outreach message (reviewed live)
+LinkedIn outreach - Final Assessment: submit 1 proposal + 1 outreach message (reviewed live)
 
 Note: This training prepares you to offer LocalAI services as a freelancer. See[Training Rules](/legal/training-rules).
 

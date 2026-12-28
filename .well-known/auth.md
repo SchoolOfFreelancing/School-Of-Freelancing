@@ -1,6 +1,6 @@
 
 
-# auth.md — Agent Registration for School Of Freelancing
+# auth.md - Agent Registration for School Of Freelancing
 
 ## Agent Authentication Metadata
 
@@ -29,8 +29,8 @@ This is a browser-side WebMCP tool that fills in the payment-confirmation form o
 
 ### Supported Tools
 
-- `confirm_registration_payment` — fills the registration form with `fullName`, `email`, `trainingOrService`, `paymentMethod`, and `transactionId`, then opens WhatsApp with the details pre-filled for human review.
-- `get_registration_form_options` — returns the valid training/service names and payment method names accepted by `confirm_registration_payment`.
+- `confirm_registration_payment` - fills the registration form with `fullName`, `email`, `trainingOrService`, `paymentMethod`, and `transactionId`, then opens WhatsApp with the details pre-filled for human review.
+- `get_registration_form_options` - returns the valid training/service names and payment method names accepted by `confirm_registration_payment`.
 
 No credentials, tokens, or API keys are involved in this method.
 

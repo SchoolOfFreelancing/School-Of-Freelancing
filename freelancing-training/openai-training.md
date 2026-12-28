@@ -44,7 +44,7 @@ Live online, freelancer-led interactive training with zero pre-recorded videos.
 
 20 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-Week 1: Learn Master OpenAI foundations. Core setup, server configuration, and your first live OpenAI deployment. Sessions 1–5
+Week 1: Learn Master OpenAI foundations. Core setup, server configuration, and your first live OpenAI deployment. Sessions 1-5
 
 - 1 OpenAI Developer Ecosystem & API Setup Setting up API keys, workspace billing, rate limits, model parameters, and Python/Node SDK initialization.
 - 2 Prompt Engineering & System Instructions Zero-shot/few-shot prompting, context-window management, system roles, and prompt evaluation workflows.
@@ -52,7 +52,7 @@ Week 1: Learn Master OpenAI foundations. Core setup, server configuration, and y
 - 4 OpenAI Function Calling & Tool Use Connecting models to external REST APIs, databases, and custom functions through structured tool definitions.
 - 5 Troubleshooting API Rates, Tokens & Errors Handling rate-limit errors, exponential backoff, token optimization, and API error handling.
 
-Week 2: Build Build production workflows. Hands-on labs, security hardening, and real-world OpenAI configurations. Sessions 6–10
+Week 2: Build Build production workflows. Hands-on labs, security hardening, and real-world OpenAI configurations. Sessions 6-10
 
 - 6 OpenAI Assistants API Architecture Building stateful assistant workflows using threads, runs, code execution, and file-search concepts.
 - 7 Troubleshooting Assistant Workflows & Run States Debugging run-state problems, tool outputs, failures, and persistent conversation storage.
@@ -60,7 +60,7 @@ Week 2: Build Build production workflows. Hands-on labs, security hardening, and
 - 9 Troubleshooting RAG & Context Retrieval Errors Fixing chunking problems, retrieval quality issues, hallucination risks, similarity thresholds, and context overflow.
 - 10 Custom Model Fine-Tuning Pipeline Preparing JSONL datasets, running fine-tuning jobs, tuning parameters, and evaluating custom model performance.
 
-Week 3: Package Package your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles. Sessions 11–15
+Week 3: Package Package your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles. Sessions 11-15
 
 - 11 Troubleshooting Fine-Tuning & Data Quality Errors Debugging dataset validation errors, format mismatches, overfitting risks, and model deployment issues.
 - 12 OpenAI Realtime API & Speech WebSockets Building low-latency voice-agent workflows using realtime APIs, WebSockets, and speech technologies.
@@ -68,7 +68,7 @@ Week 3: Package Package your freelance service. GitHub portfolio repository, ser
 - 14 Upwork AI Service Portfolio Publishing Setting up specialized Upwork profiles and service offerings for custom AI development, RAG, and API integration.
 - 15 Freelancer.com AI Service Package Setup Structuring service offerings, attaching architecture diagrams, and setting diagnostic/project pricing.
 
-Week 4: Earn Deliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal. Sessions 16–20
+Week 4: Earn Deliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal. Sessions 16-20
 
 - 16 Guru.com AI Service Setup & Milestones Publishing specialized AI services, establishing fixed milestone deliverables, and structuring contracts.
 - 17 YouTube Proof of Work (PoW) Recording Recording step-by-step demonstrations of live OpenAI API integrations, RAG pipelines, and agent builds as proof of work.

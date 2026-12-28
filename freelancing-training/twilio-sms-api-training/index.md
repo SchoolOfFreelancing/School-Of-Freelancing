@@ -1,5 +1,5 @@
 ---
-title: "Twilio SMS — Freelancing Training"
+title: "Twilio SMS - Freelancing Training"
 author: "School Of Freelancing"
 description: "Learn Twilio SMS API setup, integration, automation, troubleshooting, and real-world freelancing skills through hands-on project-based training."
 canonical_url: "https://schooloffreelancing.com/freelancing-training/twilio-sms-api-training"
@@ -51,7 +51,7 @@ Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos.
 
 30 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-Week 1: LearnMaster Twilio SMS API foundations. Core setup, server configuration, and your first live Twilio SMS API deployment.Sessions 1–7
+Week 1: LearnMaster Twilio SMS API foundations. Core setup, server configuration, and your first live Twilio SMS API deployment.Sessions 1-7
 
 1
 
@@ -95,7 +95,7 @@ Drafting valid TwiML XML schemas using`<Response>`and`<Message>`tags to return a
 
 Registering Brands and Campaigns with TCR via Twilio Console/API, managing opt-in requirements, and avoiding carrier spam blocks.
 
-Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world Twilio SMS API configurations.Sessions 8–14
+Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world Twilio SMS API configurations.Sessions 8-14
 
 8
 
@@ -139,7 +139,7 @@ Deploying lightweight API backends using Twilio Serverless Functions and Assets 
 
 Designing automated visual messaging flows, conditional logic branches, HTTP request widgets, and CRM sync.
 
-Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 15–21
+Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 15-21
 
 15
 
@@ -183,7 +183,7 @@ Building a complete scheduled SMS reminder integration with webhooks, status cal
 
 Building a multi-question, state-managed SMS survey bot with real-time response database logging and analytics.
 
-Week 4: EarnDeliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal.Sessions 22–30
+Week 4: EarnDeliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal.Sessions 22-30
 
 22
 

@@ -44,7 +44,7 @@ Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos.
 
 20 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-Week 1: Learn Master CentOS Linux foundations. Core setup, server configuration, and your first live CentOS Linux deployment. Sessions 1–5
+Week 1: Learn Master CentOS Linux foundations. Core setup, server configuration, and your first live CentOS Linux deployment. Sessions 1-5
 
 - 1 CentOS Linux Server Hardening & Security Deploying DigitalOcean CentOS droplets, user creation, SSH key setup, firewalld rules, SELinux policies, and YUM/DNF package management
 - 2 LEMP Stack Setup using Domain on CentOS Installing NGINX, MariaDB, and PHP-FPM on CentOS; configuring domain server blocks and issuing Certbot SSL certificates
@@ -52,7 +52,7 @@ Week 1: Learn Master CentOS Linux foundations. Core setup, server configuration,
 - 4 LAMP Stack Configuration on CentOS Installing Apache (httpd), MariaDB, and PHP; setting up VirtualHosts, htaccess directives, and firewall port bindings
 - 5 Troubleshooting LAMP Stack on CentOS Fixing Apache 500 Internal Server Errors, MariaDB access denied issues, PHP memory limit errors, and httpd vhost conflicts
 
-Week 2: Build Build production workflows. Hands-on labs, security hardening, and real-world CentOS Linux configurations. Sessions 6–10
+Week 2: Build Build production workflows. Hands-on labs, security hardening, and real-world CentOS Linux configurations. Sessions 6-10
 
 - 6 Python Django Setup on LAMP/LEMP with SSL Installing Python venv, Gunicorn, WSGI connectors, setting up Django apps under domain SSL, and configuring NGINX/Apache reverse proxy
 - 7 Troubleshooting Django Deployment Errors Resolving Gunicorn socket errors, `DisallowedHost` security exceptions, static file rendering failures (`collectstatic`), and migration bugs
@@ -60,7 +60,7 @@ Week 2: Build Build production workflows. Hands-on labs, security hardening, and
 - 9 Troubleshooting Apache Hadoop Errors Resolving HDFS SafeMode lockup, NameNode format bugs, DataNode connection timeouts, YARN resource manager leaks, and memory allocation errors
 - 10 MEAN Stack Setup on CentOS Installing MongoDB, Express.js, Angular CLI, and Node.js; configuring systemd services, PM2 process management, and MongoDB security
 
-Week 3: Package Package your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles. Sessions 11–15
+Week 3: Package Package your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles. Sessions 11-15
 
 - 11 Troubleshooting MEAN Stack Errors Debugging MongoDB connection string failures, CORS origin blocks, Angular build errors, PM2 crash loops, and Node.js memory leaks
 - 12 Next.js Framework Setup on CentOS Configuring Node.js runtime, building production Next.js SSR/SSG apps, PM2 daemon setup, and NGINX reverse proxy with domain SSL
@@ -68,7 +68,7 @@ Week 3: Package Package your freelance service. GitHub portfolio repository, ser
 - 14 Upwork Service Portfolio Setup Creating specialized Upwork profiles and Project Catalogs showcasing Django, Hadoop, MEAN, and Next.js setups with proof visuals
 - 15 Freelancer.com Service Portfolio Setup Structuring Freelancer.com profile services, cataloging CentOS stack troubleshooting offerings, and embedding setup diagrams/screenshots
 
-Week 4: Earn Deliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal. Sessions 16–20
+Week 4: Earn Deliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal. Sessions 16-20
 
 - 16 Guru.com Service Portfolio & Milestone Setup Configuring Guru.com services, setting diagnostic rates, and building milestone packages for Hadoop, Django, and Node/Next deployments
 - 17 YouTube Proof of Work (PoW) Video Production Recording step-by-step video tutorials demonstrating live Django setups, Hadoop cluster fixes, and Next.js CentOS deployments as Proof of Work

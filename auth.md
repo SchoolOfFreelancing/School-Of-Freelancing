@@ -1,4 +1,4 @@
-# Auth.md — School Of Freelancing
+# Auth.md - School Of Freelancing
 
 Registration and authentication instructions for AI agents acting on behalf of a user
 against `https://schooloffreelancing.com`.
@@ -51,7 +51,7 @@ Read these fields from the response:
 | `code_challenge_methods_supported` | Confirm `S256` is present. |
 | `token_endpoint_auth_methods_supported` | Choose your client auth method from this list. |
 
-If `registration_endpoint` is absent, dynamic registration is not offered — stop and use
+If `registration_endpoint` is absent, dynamic registration is not offered - stop and use
 the human fallback in section 9.
 
 ---
@@ -73,8 +73,8 @@ Register once per agent instance, then persist the returned `client_id`.
       "scope": "<subset of scopes_supported from step 1>"
     }
 
-A successful registration returns `201 Created` with `client_id`, and — depending on the
-`token_endpoint_auth_method` you requested — a `client_secret`, plus
+A successful registration returns `201 Created` with `client_id`, and - depending on the
+`token_endpoint_auth_method` you requested - a `client_secret`, plus
 `registration_access_token` and `registration_client_uri`.
 
 Notes:
@@ -132,7 +132,7 @@ verify their email at `https://schooloffreelancing.com` and retry.
     &code_verifier=<your code_verifier>
 
 The response contains `access_token`, `token_type`, `expires_in`, and usually
-`refresh_token` and `scope`. Read `expires_in` from the response — do not assume a value.
+`refresh_token` and `scope`. Read `expires_in` from the response - do not assume a value.
 
 Authorization codes are single-use and short-lived. Exchange immediately after receipt.
 
@@ -160,7 +160,7 @@ The response advertises the following relations:
 | `service-doc` | Human-readable API documentation |
 | `describedby` | General description document |
 
-Fetch the `api-catalog` target first — it lists the endpoints you may call. Use
+Fetch the `api-catalog` target first - it lists the endpoints you may call. Use
 `service-desc` for schemas and `service-doc` for prose documentation.
 
 An unauthenticated or expired request returns:
@@ -183,7 +183,7 @@ same request with the same token.
     &client_id=<client_id from step 2>
 
 Refresh before `expires_in` elapses rather than waiting for a `401`. If the refresh token
-is rejected with `invalid_grant`, the grant has been revoked — restart at step 3.
+is rejected with `invalid_grant`, the grant has been revoked - restart at step 3.
 
 ---
 

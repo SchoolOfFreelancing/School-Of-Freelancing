@@ -1,4 +1,4 @@
-# Privacy Policy — School Of Freelancing
+# Privacy Policy - School Of Freelancing
 
 Source: https://schooloffreelancing.com/legal/privacy-policy
 

@@ -1,4 +1,4 @@
-# Jasmin SMS Gateway — Setup | Hire Support
+# Jasmin SMS Gateway - Setup | Hire Support
 
 Source: https://schooloffreelancing.com/project-support/jasmin-sms-gateway-setup
 

@@ -8,7 +8,7 @@ School Of Freelancing (schooloffreelancing.com)
 
 ## Quick Answer
 
-Credential Verification Support lets an employer, client or partner platform confirm that a named student completed training with School Of Freelancing. It is free ($0) if training was completed within the past year and $20 USD (non-refundable) per completed verification after that. We confirm only what the student has authorized, and standard requests are completed within 2–3 business days. To request it, use the request form, our [contact page](https://schooloffreelancing.com/contact-us), or email [support@schooloffreelancing.com](mailto:support@schooloffreelancing.com).
+Credential Verification Support lets an employer, client or partner platform confirm that a named student completed training with School Of Freelancing. It is free ($0) if training was completed within the past year and $20 USD (non-refundable) per completed verification after that. We confirm only what the student has authorized, and standard requests are completed within 2-3 business days. To request it, use the request form, our [contact page](https://schooloffreelancing.com/contact-us), or email [support@schooloffreelancing.com](mailto:support@schooloffreelancing.com).
 
 ## 1. What Credential Verification Support Is
 
@@ -65,7 +65,7 @@ The $20 verification fee is non-refundable once a Credential Verification Suppor
 
 ## 8. Turnaround Time
 
-Standard verification requests are completed within 2–3 business days once required student authorization and any applicable $20 USD fee are received. Older or archived records may take up to 5 business days.
+Standard verification requests are completed within 2-3 business days once required student authorization and any applicable $20 USD fee are received. Older or archived records may take up to 5 business days.
 
 ## 9. Changes to This Policy
 
@@ -103,7 +103,7 @@ No. Once a request has been submitted and processed, the $20 fee is non-refundab
 
 ### How long does verification take?
 
-Standard verification requests are completed within 2–3 business days once required student authorization and any applicable $20 USD fee are received. Older or archived records may take up to 5 business days.
+Standard verification requests are completed within 2-3 business days once required student authorization and any applicable $20 USD fee are received. Older or archived records may take up to 5 business days.
 
 ### What should a student do before an organization contacts you?
 

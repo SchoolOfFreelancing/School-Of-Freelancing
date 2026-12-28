@@ -44,7 +44,7 @@ Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos.
 
 20 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-### Week 1: Learn Master Docker foundations. Core setup, server configuration, and your first live Docker deployment. Sessions 1–5
+### Week 1: Learn Master Docker foundations. Core setup, server configuration, and your first live Docker deployment. Sessions 1-5
 
 - 1 Server & Container Fundamentals DigitalOcean droplet setup, SSH security, domain DNS setup, Docker & Docker Compose installation
 - 2 Application 1 Setup (WordPress Stack) Dockerizing WordPress with MySQL database, volume persistence, and environment variables
@@ -52,7 +52,7 @@ Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos.
 - 4 Application 2 Setup (Node.js/Python App) Writing custom Dockerfiles, multi-stage builds, and connecting to a Redis/PostgreSQL container stack
 - 5 Application 2 Production Hardening Health checks, container auto-restarts, network isolation, and environment configuration
 
-### Week 2: Build Build production workflows. Hands-on labs, security hardening, and real-world Docker configurations. Sessions 6–10
+### Week 2: Build Build production workflows. Hands-on labs, security hardening, and real-world Docker configurations. Sessions 6-10
 
 - 6 Application 3 Setup (Full MERN Stack) Multi-container Docker Compose configuration featuring React frontend, Node backend, and MongoDB database
 - 7 Application 3 Production Hardening Securing full-stack deployments with SSL certificates, NGINX proxy, UFW firewall, and Fail2ban integration
@@ -60,7 +60,7 @@ Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos.
 - 9 GitHub & Docker Registry Pushing custom Docker images to Docker Hub & GitHub Container Registry with automated GitHub Actions
 - 10 Container Maintenance & Troubleshooting Live debugging, container log inspection, volume backups, and disaster recovery procedures
 
-### Week 3: Package Package your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles. Sessions 11–15
+### Week 3: Package Package your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles. Sessions 11-15
 
 - 11 Portfolio Repository Setup Structuring a public GitHub portfolio showcasing all 3 production Docker application deployment repositories
 - 12 Upwork Profile & Catalog Setup Creating optimized Upwork profiles and Project Catalog offerings for Docker Compose & container deployment services
@@ -68,7 +68,7 @@ Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos.
 - 14 Guru.com Profile & Service Building a high-converting Guru profile, service packages, and technical pricing tiers for Docker tasks
 - 15 Marketplace Portfolio Integration Embedding live application demos and repository links into Upwork, Freelancer.com, and Guru portfolio sections
 
-### Week 4: Earn Deliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal. Sessions 16–20
+### Week 4: Earn Deliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal. Sessions 16-20
 
 - 16 Video Content Creation Recording step-by-step walkthrough videos demonstrating live deployment of the 3 production Docker applications
 - 17 YouTube Optimization & Marketing Uploading service demonstration videos to YouTube with SEO title tags, descriptions, and direct booking CTA links

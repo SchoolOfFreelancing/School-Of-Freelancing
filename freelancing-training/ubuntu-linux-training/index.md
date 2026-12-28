@@ -51,7 +51,7 @@ Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos.
 
 20 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-Week 1: LearnMaster Ubuntu Linux foundations. Core setup, server configuration, and your first live Ubuntu Linux deployment.Sessions 1–5
+Week 1: LearnMaster Ubuntu Linux foundations. Core setup, server configuration, and your first live Ubuntu Linux deployment.Sessions 1-5
 
 1
 
@@ -83,7 +83,7 @@ Configuring MySQL databases, downloading WordPress core, setting file permission
 
 Fixing White Screen of Death (WSOD), `Error Establishing a Database Connection`, plugin conflicts, and uploading limits
 
-Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world Ubuntu Linux configurations.Sessions 6–10
+Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world Ubuntu Linux configurations.Sessions 6-10
 
 6
 
@@ -115,7 +115,7 @@ Debugging 500 server errors, storage folder permission issues (`chmod`/`chown`),
 
 Analyzing `/var/log/apache2/`, `/var/log/syslog`, configuring Fail2ban, automating MySQL backups, and system health checks
 
-Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
+Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11-15
 
 11
 
@@ -147,7 +147,7 @@ Setting up a professional Guru.com profile, defining service scope agreements, d
 
 Integrating verified architecture diagrams, before/after server logs, and live application links across all marketplace profiles
 
-Week 4: EarnDeliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal.Sessions 16–20
+Week 4: EarnDeliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal.Sessions 16-20
 
 16
 

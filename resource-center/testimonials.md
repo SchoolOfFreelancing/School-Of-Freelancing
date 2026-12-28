@@ -24,7 +24,7 @@ Fahimul Islam via Google Reviews
 
 Google review ★★★★★
 
-“As per my experience, one of the best institutes for freelancers ever in Bangladesh — even in the world. They have talented, skilled, sincere, dignified, respectable trainers. The instructor was very knowledgeable and helpful, and the training was excellent. Mr. Masum had the ability to convey complicated ideas in a way that was simple to comprehend, with beneficial examples. It's really proud to be a part of such a great School Of Freelancing!”
+“As per my experience, one of the best institutes for freelancers ever in Bangladesh - even in the world. They have talented, skilled, sincere, dignified, respectable trainers. The instructor was very knowledgeable and helpful, and the training was excellent. Mr. Masum had the ability to convey complicated ideas in a way that was simple to comprehend, with beneficial examples. It's really proud to be a part of such a great School Of Freelancing!”
 
 Nasrul Hasan via Google Reviews
 
@@ -32,7 +32,7 @@ Nasrul Hasan via Google Reviews
 
 Google review ★★★★★
 
-“Last year, I was desperately looking for the right platform with proper guidance to start my Linux freelancing career, and then I met Karim (Masum) and started my Linux freelancing journey with him. Today, when I check my profile on freelancing platforms, I can see more than 15 projects, all completed with 5-star ratings — which would never have been possible without the training and guidance I received from School Of Freelancing. I will definitely recommend this platform to others.”
+“Last year, I was desperately looking for the right platform with proper guidance to start my Linux freelancing career, and then I met Karim (Masum) and started my Linux freelancing journey with him. Today, when I check my profile on freelancing platforms, I can see more than 15 projects, all completed with 5-star ratings - which would never have been possible without the training and guidance I received from School Of Freelancing. I will definitely recommend this platform to others.”
 
 Alamin Sheikh via Google Reviews
 

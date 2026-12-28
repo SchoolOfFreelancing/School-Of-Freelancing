@@ -51,7 +51,7 @@ Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos.
 
 20 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-Week 1: LearnMaster CentOS Linux foundations. Core setup, server configuration, and your first live CentOS Linux deployment.Sessions 1–5
+Week 1: LearnMaster CentOS Linux foundations. Core setup, server configuration, and your first live CentOS Linux deployment.Sessions 1-5
 
 1
 
@@ -83,7 +83,7 @@ Installing Apache (httpd), MariaDB, and PHP; setting up VirtualHosts, htaccess d
 
 Fixing Apache 500 Internal Server Errors, MariaDB access denied issues, PHP memory limit errors, and httpd vhost conflicts
 
-Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world CentOS Linux configurations.Sessions 6–10
+Week 2: Build  production workflows. Hands-on labs, security hardening, and real-world CentOS Linux configurations.Sessions 6-10
 
 6
 
@@ -115,7 +115,7 @@ Resolving HDFS SafeMode lockup, NameNode format bugs, DataNode connection timeou
 
 Installing MongoDB, Express.js, Angular CLI, and Node.js; configuring systemd services, PM2 process management, and MongoDB security
 
-Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11–15
+Week 3: Package  your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles.Sessions 11-15
 
 11
 
@@ -147,7 +147,7 @@ Creating specialized Upwork profiles and Project Catalogs showcasing Django, Had
 
 Structuring Freelancer.com profile services, cataloging CentOS stack troubleshooting offerings, and embedding setup diagrams/screenshots
 
-Week 4: EarnDeliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal.Sessions 16–20
+Week 4: EarnDeliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal.Sessions 16-20
 
 16
 

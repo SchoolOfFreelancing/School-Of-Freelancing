@@ -1,5 +1,5 @@
 ---
-title: "GitHub — Installation | Hire Support"
+title: "GitHub - Installation | Hire Support"
 author: "School Of Freelancing"
 date: 2026-12-14
 description: "Hire GitHub Installation Support for secure on-premise setup, repository migration, Actions CI/CD workflows, and diagnostics ($319 flat rate)."
@@ -10,11 +10,11 @@ Live remote support, worldwide
 
 # GitHub Installation Support
 
-Hire School Of Freelancing for done-for-you GitHub infrastructure setup, including Enterprise installation, self-hosted Actions runners, and SSO/SAML integration—without the cost of a full-time admin.
+Hire School Of Freelancing for done-for-you GitHub infrastructure setup, including Enterprise installation, self-hosted Actions runners, and SSO/SAML integration-without the cost of a full-time admin.
 
 ## Summary
 
-Hire School Of Freelancing for done-for-you GitHub infrastructure setup, including Enterprise installation, self-hosted Actions runners, and SSO/SAML integration—without the cost of a full-time admin.
+Hire School Of Freelancing for done-for-you GitHub infrastructure setup, including Enterprise installation, self-hosted Actions runners, and SSO/SAML integration-without the cost of a full-time admin.
 
 ## Key Takeaways
 

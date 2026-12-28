@@ -44,7 +44,7 @@ Live Online, Freelancer-Led Interactive Training with Zero Pre-Recorded Videos.
 
 20 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-Week 1: Learn Master Claude AI foundations. Core setup, server configuration, and your first live Claude AI deployment. Sessions 1–5
+Week 1: Learn Master Claude AI foundations. Core setup, server configuration, and your first live Claude AI deployment. Sessions 1-5
 
 - 1 Anthropic Platform & Messages API Setup Setting up Anthropic Console, managing API keys, rate limits, model selection (Claude 3.5 Sonnet, Haiku), and SDK initialization
 - 2 Anthropic Prompt Engineering & XML Structuring Mastering XML tag formatting (`<instructions>`, `<context>`), system prompts, role definition, and Anthropic prompt evaluation techniques
@@ -52,7 +52,7 @@ Week 1: Learn Master Claude AI foundations. Core setup, server configuration, an
 - 4 Advanced Multi-Tool Execution Workflows Handling parallel tool calls, custom error outputs back to Claude, loop control, and token-efficient tool response formatting
 - 5 Troubleshooting Tool Execution & Rate Limit Errors Fixing tool-call loop bugs, handling 429 rate limits, context budget exhaustion, and strict schema validation errors
 
-Week 2: Build Build production workflows. Hands-on labs, security hardening, and real-world Claude AI configurations. Sessions 6–10
+Week 2: Build Build production workflows. Hands-on labs, security hardening, and real-world Claude AI configurations. Sessions 6-10
 
 - 6 Claude Computer Use API Architecture Configuring desktop environment containers, screen coordinate capture, mouse/keyboard primitives, and Computer Use tool integration
 - 7 Troubleshooting Computer Use Automation Errors Debugging GUI coordinate mismatches, action execution timeouts, visual state verification, and display resolution scaling issues
@@ -60,7 +60,7 @@ Week 2: Build Build production workflows. Hands-on labs, security hardening, and
 - 9 Troubleshooting Extended Thinking Bottlenecks Optimizing thinking token limits, resolving budget overflow errors, handling output timeouts, and formatting final responses
 - 10 Claude Vision API & Document Processing Processing multi-page PDFs, complex UI mockups, chart interpretation, and visual dataset parsing using Claude Vision capabilities
 
-Week 3: Package Package your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles. Sessions 11–15
+Week 3: Package Package your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles. Sessions 11-15
 
 - 11 RAG Knowledge Bases with Claude API Integrating vector storage engines, semantic search retrieval, document chunking, and strict ground-truth verification using Claude
 - 12 Troubleshooting RAG & Context Hallucinations Fixing vector search inaccuracies, context window degradation, grounding prompts, and hallucination suppression techniques
@@ -68,13 +68,13 @@ Week 3: Package Package your freelance service. GitHub portfolio repository, ser
 - 14 Upwork Specialized Profile & AI Project Catalogs Building specialized profiles for Claude API Engineers, defining fixed-price scope deliverables, and publishing custom AI agent catalogs
 - 15 Freelancer.com AI Service Setup Structuring Claude tool use and automation service packages, creating architecture blueprints, and standardizing pricing tiers
 
-Week 4: Earn Deliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal. Sessions 16–20
+Week 4: Earn Deliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal. Sessions 16-20
 
 - 16 Guru.com Service Publishing & Contracts Creating specialized AI integration gigs on Guru.com, defining contract milestone structures, and crafting service agreements
 - 17 YouTube Proof of Work (PoW) Video Production Recording step-by-step video demonstrations of live Claude Computer Use setups, tool integrations, and agent workflows as PoW
 - 18 YouTube SEO & Client Lead Generation Optimizing PoW videos for high-converting client keywords (e.g., "Automate Desktop Workflows with Claude Computer Use"), with CTA links
 - 19 Marketplace Proposal Bidding & Client Copywriting Drafting winning technical proposals on Upwork, Freelancer, and Guru embedding PoW video proof to win diagnostic and setup jobs
-- 20 Direct Outbound Client Outreach & Monthly Retainers Executing direct outreach (LinkedIn/Email) to founders and closing ongoing $1,000–$3,000/month Claude AI development retainers
+- 20 Direct Outbound Client Outreach & Monthly Retainers Executing direct outreach (LinkedIn/Email) to founders and closing ongoing $1,000-$3,000/month Claude AI development retainers
 
 ## Before you start
 

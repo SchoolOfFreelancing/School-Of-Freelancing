@@ -44,7 +44,7 @@ Live Online, Freelancer-Led Hands-On Training with Zero Pre-Recorded Videos.
 
 20 live sessions. Each week ends with a live deliverable, so by Week 4 you are pitching real clients.
 
-Week 1: Learn Master Ubuntu Linux foundations. Core setup, server configuration, and your first live Ubuntu Linux deployment. Sessions 1–5
+Week 1: Learn Master Ubuntu Linux foundations. Core setup, server configuration, and your first live Ubuntu Linux deployment. Sessions 1-5
 
 - 1 Ubuntu Linux Server Hardening & SSH Deploying DigitalOcean Ubuntu droplets, user creation, SSH key setup, UFW firewall rules, and basic terminal management
 - 2 LAMP Stack Installation on Ubuntu Installing Apache web server, MySQL database server, and PHP extensions; configuring virtual hosts and SSL certificates
@@ -52,7 +52,7 @@ Week 1: Learn Master Ubuntu Linux foundations. Core setup, server configuration,
 - 4 WordPress CMS Setup on LAMP Configuring MySQL databases, downloading WordPress core, setting file permissions (`www-data`), and Apache `.htaccess` rules
 - 5 WordPress Troubleshooting & Recovery Fixing White Screen of Death (WSOD), `Error Establishing a Database Connection`, plugin conflicts, and uploading limits
 
-Week 2: Build Build production workflows. Hands-on labs, security hardening, and real-world Ubuntu Linux configurations. Sessions 6–10
+Week 2: Build Build production workflows. Hands-on labs, security hardening, and real-world Ubuntu Linux configurations. Sessions 6-10
 
 - 6 Drupal CMS Setup on LAMP Stack Installing Drupal core dependencies, configuring Apache `mod_rewrite`, setting up trusted host patterns, and database connections
 - 7 Drupal Error Diagnosis & Optimization Resolving Drupal WSOD, Clean URLs issues, module dependency deadlocks, memory limit exhaustion, and OPCache tuning
@@ -60,7 +60,7 @@ Week 2: Build Build production workflows. Hands-on labs, security hardening, and
 - 9 Laravel Application Troubleshooting Debugging 500 server errors, storage folder permission issues (`chmod`/`chown`), migration failures, and route caching bugs
 - 10 Server Monitoring, Log Analysis & Security Analyzing `/var/log/apache2/`, `/var/log/syslog`, configuring Fail2ban, automating MySQL backups, and system health checks
 
-Week 3: Package Package your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles. Sessions 11–15
+Week 3: Package Package your freelance service. GitHub portfolio repository, service pricing, and Upwork/Freelancer/Guru profiles. Sessions 11-15
 
 - 11 Hardening Ubuntu Harden your Ubuntu systems according to Internet Security (CIS) standards automatically using Canonical's native Ubuntu Security Guide (USG)
 - 12 Upwork Service Portfolio & Catalog Building a specialized Upwork SysAdmin profile, publishing Project Catalogs for WordPress, Drupal, & Laravel server setups
@@ -68,7 +68,7 @@ Week 3: Package Package your freelance service. GitHub portfolio repository, ser
 - 14 Guru.com Profile & Milestone Setup Setting up a professional Guru.com profile, defining service scope agreements, diagnostic fees, and maintenance rates
 - 15 Cross-Platform Portfolio Synchronization Integrating verified architecture diagrams, before/after server logs, and live application links across all marketplace profiles
 
-Week 4: Earn Deliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal. Sessions 16–20
+Week 4: Earn Deliver, launch and pitch. Live marketplace launch, LinkedIn outreach, and your first client proposal. Sessions 16-20
 
 - 16 YouTube Demonstration Video Production Recording step-by-step video tutorials demonstrating LAMP installation, WordPress recovery, and Laravel deployment tricks
 - 17 YouTube SEO & Lead Generation Publishing YouTube videos optimized for high-intent search terms (e.g., "Fix WordPress Database Error Ubuntu"), with CTA links

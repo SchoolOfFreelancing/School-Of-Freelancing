@@ -1,5 +1,5 @@
 ---
-title: "Austria — Freelance Training and IT Services"
+title: "Austria - Freelance Training and IT Services"
 author: "School Of Freelancing"
 date: 2026-11-25
 description: "Live online freelancing training and remote Linux, cloud, VoIP, and AI support for Austria. Scheduled by agreement, billed in USD."

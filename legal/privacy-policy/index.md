@@ -1,7 +1,7 @@
 ---
-title: "Privacy Policy — School Of Freelancing"
+title: "Privacy Policy - School Of Freelancing"
 date: 2026-11-25
-description: "Privacy Policy for School Of Freelancing — how we collect, use, and protect your data across our training and tech support services."
+description: "Privacy Policy for School Of Freelancing - how we collect, use, and protect your data across our training and tech support services."
 canonical_url: "https://schooloffreelancing.com/legal/privacy-policy"
 ---
 
