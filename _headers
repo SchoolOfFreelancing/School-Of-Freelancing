@@ -2,7 +2,7 @@
 
 /*
 
-  Link: </ai.txt>; rel="ai.txt", </.well-known/api-catalog>; rel="api-catalog", </openapi.json>; rel="service-desc", </llms.txt>; rel="service-doc", </.well-known/ai-catalog.json>; rel="describedby", </llms.txt>; rel="llms-txt", </llms-small.txt>; rel="llms-small", </llms-full.txt>; rel="llms-full", </.well-known/ai.txt>; rel="ai.txt", </.well-known/agent-card.json>; rel="agent-card", </.well-known/mcp.json>; rel="mcp", </.well-known/ard.json>; rel="ard", </.well-known/agent-skills.json>; rel="agent-skills", </.well-known/skills.json>; rel="skills", </.well-known/webmcp.json>; rel="webmcp", </.well-known/agents.json>; rel="agents", </.well-known/acp.json>; rel="acp", </.well-known/ucp>; rel="ucp", </.well-known/poppy.json>; rel="poppy", </.well-known/security.txt>; rel="security"
+  Link: </ai.txt>; rel="ai.txt", </.well-known/api-catalog>; rel="api-catalog", </openapi.json>; rel="service-desc", </llms.txt>; rel="service-doc", </.well-known/ai-catalog.json>; rel="describedby", </llms.txt>; rel="llms-txt", </llms-small.txt>; rel="llms-small", </llms-mini.txt>; rel="llms-mini", </llms-ctx.txt>; rel="llms-ctx", </llms-full.txt>; rel="llms-full", </llms-ctx-full.txt>; rel="llms-ctx-full", </.well-known/ai.txt>; rel="ai.txt", </.well-known/agent-card.json>; rel="agent-card", </.well-known/mcp.json>; rel="mcp", </.well-known/ard.json>; rel="ard", </.well-known/agent-skills.json>; rel="agent-skills", </.well-known/skills.json>; rel="skills", </.well-known/webmcp.json>; rel="webmcp", </.well-known/agents.json>; rel="agents", </.well-known/acp.json>; rel="acp", </.well-known/ucp>; rel="ucp", </.well-known/poppy.json>; rel="poppy", </.well-known/security.txt>; rel="security"
   Content-Signal: search=yes, ai-input=yes, ai-train=yes
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   X-Robots-Tag: index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1
@@ -18,6 +18,18 @@
   Access-Control-Allow-Origin: *
 
 /llms-small.txt
+  Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/llms-mini.txt
+  Content-Type: text/markdown; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/llms-ctx.txt
+  Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/llms-ctx-full.txt
   Content-Type: text/plain; charset=utf-8
   Access-Control-Allow-Origin: *
 

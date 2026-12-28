@@ -1,5 +1,5 @@
 # ai.txt for schooloffreelancing.com
-# Last-Updated: 2026-12-23
+# Last-Updated: 2026-12-29
 
 # Permissions
 User-Agent: *
@@ -32,7 +32,10 @@ Locations: https://schooloffreelancing.com/locations
 # Discovery resources
 Llms-Txt: https://schooloffreelancing.com/llms.txt
 Llms-Small: https://schooloffreelancing.com/llms-small.txt
+Llms-Mini: https://schooloffreelancing.com/llms-mini.txt
+Llms-Ctx: https://schooloffreelancing.com/llms-ctx.txt
 Llms-Full: https://schooloffreelancing.com/llms-full.txt
+Llms-Ctx-Full: https://schooloffreelancing.com/llms-ctx-full.txt
 Markdown-Homepage: https://schooloffreelancing.com/index.md
 Markdown-Sitemap: https://schooloffreelancing.com/sitemap.md
 Sitemap: https://schooloffreelancing.com/sitemap.xml
