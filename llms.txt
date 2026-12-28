@@ -118,7 +118,4 @@ Discovery resources:
 - [Sweden - Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-se.md): Live training and remote IT support for Sweden; billed in USD.
 - [Singapore - Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-sg.md): Live training and remote IT support for Singapore; billed in USD.
 - [United States - Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-us.md): Live training and remote IT support for the United States; billed in USD.
-
-## Optional
 - [Sitemap](https://schooloffreelancing.com/sitemap.xml): XML list of all public pages
-
