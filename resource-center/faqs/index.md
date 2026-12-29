@@ -1,20 +1,20 @@
 ---
 title: "Frequently Asked Questions | School Of Freelancing"
-description: "Answers to common questions about School of Freelancing"
+description: "Answers to common questions about School Of Freelancing's freelancing training and Linux/IT project support: pricing, payment, and remote support."
 canonical_url: "https://schooloffreelancing.com/resource-center/faqs"
 ---
 
 # Frequently Asked Questions
 
-Answers to common questions about our training programs and Linux/IT support services.
+Answers to common questions about our freelancing training and Linux/IT project support.
 
-Last updated:December 10, 2026
+Last updated:December 30, 2026
 
 ## Browse by Topic
 
-## Training
+## Freelancing Training
 
-### What is Online Instructor-Led Training (ILT) at School of Freelancing?
+### What is Online Freelancer-Led Training at School Of Freelancing?
 
 It's a live virtual classroom, not pre-recorded video, with real-time interaction from expert freelancers and hands-on practice, using Telegram for chat and voice calls during sessions.
 
@@ -26,7 +26,7 @@ A practical training phase where trainees build professional portfolios and opti
 
 ### What is Credential Verification Support?
 
-It is a service where School of Freelancing directly confirms a trainee's technical skills and training credentials to any inquiring organization or client.
+It is a service where School Of Freelancing directly confirms a trainee's technical skills and training credentials to any inquiring organization or client.
 
 Learn more:[Credential Verification](/legal/credential-verification)
 
@@ -34,7 +34,7 @@ Learn more:[Credential Verification](/legal/credential-verification)
 
 Training prices and durations are structured logically based on the complexity of the technical skill, the depth of the curriculum, and the nature of the training framework.
 
-See current programs:[View All Trainings](/freelancing-training)
+See current programs:[View All Training](/freelancing-training)
 
 ### Can I pay in installments to join a training program?
 
@@ -42,25 +42,23 @@ No. All training programs require full upfront payment before enrollment to secu
 
 Related:[Refund Policy](/legal/refund-policy)
 
-## Training Projects
-
 ### What kind of projects are used in the training pipeline?
 
-We exclusively use Free and Open-Source Software (FOSS) projects, so students build transparent, publicly verifiable repositories on GitHub with zero licensing overhead.
+We exclusively use Free and Open-Source Software (FOSS) projects, so trainees build transparent, publicly verifiable repositories on GitHub with zero licensing overhead.
 
 ### When is a project eligible to be included in the training pipeline?
 
-A project is eligible only when it becomes a functional, secure, production-ready, and high-demand solution that matches active real-world client demands.
+A project is eligible only when it becomes a functional, secure, production-ready, and high-demand solution that matches active real-world client needs.
 
-## Technical Support
+## Project Support
 
-### What technical support do you provide?
+### What project support do you provide?
 
-We offer Linux server administration, cloud deployment, VoIP, DevOps, security, troubleshooting, and ongoing technical support for businesses worldwide.
+We offer Linux server administration, cloud deployment, VoIP, DevOps, security, troubleshooting, and ongoing project support for businesses worldwide.
 
 Learn more:[Project Support](/project-support)
 
-### Can you start technical support immediately?
+### Can you start project support immediately?
 
 Yes, in most cases we can begin as soon as the project requirements are confirmed by both parties.
 
@@ -78,9 +76,9 @@ Yes. We provide one-time fixes as well as monthly maintenance and support plans 
 
 ## Payment
 
-### What is the mode of payment and how?
+### What payment methods do you accept, and how do I pay?
 
-For training, you pay in full before joining. For tech support, you pay on a milestone basis using Bank transfer, Remitly, Wise, or Crypto.
+We require full payment upfront before starting any freelancing training program or project support service. This allows us to dedicate focused time and resources to your goals from day one. We accept international and local payments via bank transfer, Remitly, Wise, or cryptocurrency. Simply reach out with your preferred payment option, and we will share the details to get you started.
 
 Related:[Refund Policy](/legal/refund-policy)[Terms & Conditions](/legal/terms-and-conditions)
 
@@ -88,6 +86,6 @@ Related:[Refund Policy](/legal/refund-policy)[Terms & Conditions](/legal/terms-a
 
 Send us your question and we'll get back to you.
 
-[Talk to Us](/contact-us)
+[Contact Us](/contact-us)
 
-[View Training](/freelancing-training)
+[View Freelancing Training](/freelancing-training)
