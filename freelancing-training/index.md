@@ -476,4 +476,4 @@ Tell us your goals and we'll schedule a live 1-on-1 session around your time zon
 
 [Talk to Us](/contact-us)
 
-[Read FAQs](/resource-center/faqs)
+[Read QAPage](/resource-center/qapage)

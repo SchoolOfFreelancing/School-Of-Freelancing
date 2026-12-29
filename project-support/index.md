@@ -558,4 +558,4 @@ Tell us what's wrong and get a flat-rate quote from a working engineer, delivere
 
 [Talk to Us](/contact-us)
 
-[Read FAQs](/resource-center/faqs)
+[Read QAPage](/resource-center/qapage)

@@ -1,7 +1,7 @@
 ---
 title: "Resource Center | School Of Freelancing"
 date: 2026-12-24
-description: "The School Of Freelancing Resource Center: FAQs, testimonials, case studies, and free how-to guides on Linux, Docker, VoIP, and AI."
+description: "The School Of Freelancing Resource Center: QAPage, testimonials, case studies, and free how-to guides on Linux, Docker, VoIP, and AI."
 canonical_url: "https://schooloffreelancing.com/resource-center"
 ---
 
@@ -9,7 +9,7 @@ canonical_url: "https://schooloffreelancing.com/resource-center"
 
 School Of Freelancing maintains comprehensive resources to support both training participants and professional service clients. Whether you're preparing to enroll in hands-on Linux freelancing training, considering our professional Linux infrastructure and AI services, or exploring your freelancing career options, our resources provide transparent information about program structure, expectations, and real student and client outcomes.
 
-## [FAQs](/resource-center/faqs)
+## [QAPage](/resource-center/qapage)
 
 Quick answers about our training programs, payment, technical support, and how registration works.
 

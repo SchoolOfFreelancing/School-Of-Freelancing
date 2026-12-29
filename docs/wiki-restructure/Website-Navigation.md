@@ -112,7 +112,7 @@ See [Project Support Services](Project-Support-Services.md) for the Wiki's servi
 
 The homepage footer links to:
 
-1. [FAQs](https://schooloffreelancing.com/resource-center/faqs)
+1. [QAPage](https://schooloffreelancing.com/resource-center/qapage)
 2. [Locations](https://schooloffreelancing.com/locations)
 3. [Refund Policy](https://schooloffreelancing.com/legal/refund-policy)
 4. [Privacy Policy](https://schooloffreelancing.com/legal/privacy-policy)
@@ -124,7 +124,7 @@ The homepage footer links to:
 
 The Resource Center index links to these child pages:
 
-- [FAQs](https://schooloffreelancing.com/resource-center/faqs)
+- [QAPage](https://schooloffreelancing.com/resource-center/qapage)
 - [Testimonials](https://schooloffreelancing.com/resource-center/testimonials)
 - Intro video plays from the homepage hero.
 - [Case Studies](https://schooloffreelancing.com/resource-center/case-studies)

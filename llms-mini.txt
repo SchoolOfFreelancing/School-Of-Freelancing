@@ -11,7 +11,7 @@
 - [Freelancing training](https://schooloffreelancing.com/freelancing-training): All training programs.
 - [Project support](https://schooloffreelancing.com/project-support): All support services.
 - [About us](https://schooloffreelancing.com/about-us): Organization and founder.
-- [FAQs](https://schooloffreelancing.com/resource-center/faqs): Common questions.
+- [QAPage](https://schooloffreelancing.com/resource-center/qapage): Common questions.
 - [Reviews](https://schooloffreelancing.com/resource-center/testimonials): Student and client reviews.
 - [Credential verification](https://schooloffreelancing.com/legal/credential-verification): Verify certificates and credentials.
 - [Contact](https://schooloffreelancing.com/contact-us): Ways to reach the team.

@@ -1,0 +1,2 @@
+/resource-center/faqs /resource-center/qapage 301
+/resource-center/faqs/* /resource-center/qapage/:splat 301

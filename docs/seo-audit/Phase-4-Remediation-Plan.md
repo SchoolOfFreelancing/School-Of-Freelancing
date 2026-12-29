@@ -102,7 +102,7 @@ Evidence work should add only approved, verifiable dated examples, deliverables,
 | Priority / area | Proposed action | Evidence | Expected result | Risks | Regression checks |
 |---|---|---|---|---|---|
 | P0 Content/entity consistency | At planning time, resolve count and price wording across About, Resource Center, locations, README, and machine-readable summaries. | About range conflicted with catalog offer; Resource Center source was already consistent at 24 (the original observation of 23 was an error). | Consistent human- and machine-facing facts. | Incorrect owner assumption; historical changelog rewritten as current. | Repository scan; HTML/Markdown parity; catalog count and offer verification. |
-| P0 Structured data/AEO | Verify visible FAQs, offer data, and any FAQ structured data match approved copy. | Support catalog/detail page includes a $1,599 offer. | Structured data agrees with visible offer. | Misleading structured data if scope or price is oversimplified. | JSON-LD/microdata parse; compare to visible page; rich-result eligibility checks. |
+| P0 Structured data/AEO | Verify visible QAPage, offer data, and any FAQ structured data match approved copy. | Support catalog/detail page includes a $1,599 offer. | Structured data agrees with visible offer. | Misleading structured data if scope or price is oversimplified. | JSON-LD/microdata parse; compare to visible page; rich-result eligibility checks. |
 | P1 Search intelligence | Establish recurring GSC/Bing baseline and URL-intent mapping. | Account data unavailable. | Prioritize by measured search opportunity. | Incomplete/sampled exports or mismatched filters. | Reconcile to platform reports; retain filters and date scope. |
 | P1 Technical SEO | Audit sitemap, canonicals, indexability, redirects, crawl errors after account exports arrive. | Repository has sitemap and crawler directives; account status unknown. | Resolve evidence-backed discovery/index issues. | Unintended indexing or blocking changes. | URL crawl; status/canonical/robots/sitemap checks. |
 | P1 Content quality/trust | Add approved project evidence, outcomes, methodology, and credential links to priority pages. | Existing About, credential, case study and testimonial content; depth varies by page. | More verifiable expertise and decision support. | Unsupported claims or client confidentiality disclosure. | Claim/source/consent review; link/date/author checks. |
@@ -116,7 +116,7 @@ Evidence work should add only approved, verifiable dated examples, deliverables,
 1. Search the repository for obsolete count and range claims; document intentional historical instances.
 2. Compare changed canonical HTML and Markdown mirrors for count, prices, links, and FAQ text.
 3. Verify all 24 catalog cards and detail-page links/prices after owner decision.
-4. Parse JSON-LD and microdata; compare offers/FAQs to visible content.
+4. Parse JSON-LD and microdata; compare offers/QAPage to visible content.
 5. Check titles, descriptions, canonicals, robots directives, and social metadata on changed pages.
 6. Check internal links among About, catalogs, and service detail pages.
 7. Compare AI discovery files and sitemap references against approved canonical facts.

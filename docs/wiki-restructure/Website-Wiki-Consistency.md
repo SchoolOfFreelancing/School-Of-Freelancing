@@ -35,7 +35,7 @@ The homepage footer contains three groups:
 
 - **Freelancing Training:** Hermes Agent Training, FusionPBX VoIP Training, Telnyx SMS API Training, OpenAI Developer Training, Claude Developer Training, Twilio Developer Training and View All Training.
 - **Project Support:** Telnyx SIP Trunking, Odysseus AI Support, Linux Server Support, Ubuntu Linux Support, Voice AI Agent Setup, GOautodial VoIP Support and View All Support.
-- **Legal & Resources:** FAQs, Locations, Refund Policy, Privacy Policy, Resource Center, Terms & Conditions and Credential Verification.
+- **Legal & Resources:** QAPage, Locations, Refund Policy, Privacy Policy, Resource Center, Terms & Conditions and Credential Verification.
 
 ## Catalogue coverage validation
 
@@ -48,9 +48,9 @@ The homepage itself features only a subset of each catalogue. Do not mistake fea
 
 ## Other website navigation surfaces
 
-The Resource Center contains FAQs, Testimonials, Case Studies and five guides (Linux Deployment, Docker Containerization, VoIP Setup, AI Chatbot and Automation).
+The Resource Center contains QAPage, Testimonials, Case Studies and five guides (Linux Deployment, Docker Containerization, VoIP Setup, AI Chatbot and Automation).
 
-The footer Legal & Resources group links to FAQs, Locations, Refund Policy, Privacy Policy, Resource Center, Terms & Conditions and Credential Verification. The sitemap also includes a Legal index and Training Rules page.
+The footer Legal & Resources group links to QAPage, Locations, Refund Policy, Privacy Policy, Resource Center, Terms & Conditions and Credential Verification. The sitemap also includes a Legal index and Training Rules page.
 
 The Locations directory is linked from the footer. The sitemap contains regional landing pages for AT, AU, BD, BE, CA, CH, DE, DK, FI, GB, IE, IL, IS, LI, LU, NL, NO, SE, SG and US. These regional pages are not separate primary-menu items.
 

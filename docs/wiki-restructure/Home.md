@@ -44,7 +44,7 @@ The website's primary navigation links to Freelancing Training, Project Support,
 
 ## Website help and legal links
 
-- [Frequently Asked Questions](https://schooloffreelancing.com/resource-center/faqs)
+- [Frequently Asked Questions](https://schooloffreelancing.com/resource-center/qapage)
 - [Refund Policy](https://schooloffreelancing.com/legal/refund-policy)
 - [Privacy Policy](https://schooloffreelancing.com/legal/privacy-policy)
 - [Terms and Conditions](https://schooloffreelancing.com/legal/terms-and-conditions)

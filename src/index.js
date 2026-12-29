@@ -646,6 +646,14 @@ async function fetchAssetWithTimeout(
 
 async function fetchPageWithFallback(request, ctx, env) {
   const url = new URL(request.url);
+    if (url.pathname === '/resource-center/faqs' || url.pathname === '/resource-center/faqs/' || url.pathname.startsWith('/resource-center/faqs/')) {
+      const target = new URL('/resource-center/qapage' + url.search, url.origin);
+      return Response.redirect(target.toString(), 301);
+    }
+    if (url.pathname === '/resource-center/faqs.md') {
+      const target = new URL('/resource-center/qapage.md' + url.search, url.origin);
+      return Response.redirect(target.toString(), 301);
+    }
   let assetResponse;
 
   try {

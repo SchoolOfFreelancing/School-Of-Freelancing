@@ -29,7 +29,7 @@ The inspected primary navigation contains no dropdown submenu markup. Do not inv
 The footer has three link groups:
 - Freelancing Training: six featured program links plus View All Training.
 - Project Support: six featured service links plus View All Support.
-- Legal & Resources: FAQs, Locations, Refund Policy, Privacy Policy, Resource Center, Terms & Conditions and Credential Verification.
+- Legal & Resources: QAPage, Locations, Refund Policy, Privacy Policy, Resource Center, Terms & Conditions and Credential Verification.
 
 The complete link-by-link map, including all 21 training detail pages, all 24 project-support detail pages, Resource Center children, legal pages and location directory, is maintained in [Website Navigation and Page Directory](Website-Navigation.md).
 
@@ -50,7 +50,7 @@ The Wiki information architecture should mirror the website's two main offerings
 | Home | Home | Replace after approval |
 | Communication | Communication and Support | Rewrite and link to central policy |
 | Conditions AnyDesk | Remote Access and Security | Replace |
-| FAQs | FAQ | Review and rewrite |
+| QAPage | FAQ | Review and rewrite |
 | Freelancer ID Bangladesh | Bangladesh Freelancer ID resources | Verify official current process and links |
 | Six-month completion failure | Program Duration and Completion | Consolidate; remove income condition |
 | Interrupt | Attendance and Leave | Consolidate |

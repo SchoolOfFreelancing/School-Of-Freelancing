@@ -4,7 +4,7 @@ Source: https://schooloffreelancing.com/resource-center
 
 School Of Freelancing maintains comprehensive resources to support both training participants and professional service clients. Whether you're preparing to enroll in hands-on Linux freelancing training, considering our professional Linux infrastructure and AI services, or exploring your freelancing career options, our resources provide transparent information about program structure, expectations, and real student and client outcomes.
 
-## [FAQs](https://schooloffreelancing.com/resource-center/faqs)
+## [QAPage](https://schooloffreelancing.com/resource-center/qapage)
 
 Quick answers about our training programs, payment, technical support, and how registration works.
 
