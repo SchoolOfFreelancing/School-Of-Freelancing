@@ -49,7 +49,7 @@ Week 1 Bulk SMS Ecosystem & Protocols to Google Sheets & Webhook Integration Ses
 - 1 Bulk SMS Ecosystem & Protocols Understanding SMPP vs HTTP/REST APIs, SMSC architectures, Sender IDs, and regulatory compliance (10DLC, Toll-Free verification).
 - 2 SMS API Provider Setup & Webhooks Provisioning Telnyx & Twilio accounts, acquiring long codes/shortcodes, configuring API tokens, and incoming webhooks.
 - 3 Linux Environment & Worker Setup Configuring Ubuntu Server, installing Node.js/Python runtimes, Redis server, and setting up environment variables securely.
-- 4 REST API Message Dispatching Building programatic single and batch SMS dispatch scripts using official SDKs and standard HTTP clients.
+- 4 REST API Message Dispatching Building programmatic single and batch SMS dispatch scripts using official SDKs and standard HTTP clients.
 - 5 Handling Delivery Receipts (DLR) Designing incoming webhook listeners to track real-time message delivery statuses (queued, delivered, failed, undelivered).
 - 6 CSV Data Parsing & Sanitization Ingesting dynamic CSV/Excel files, cleaning E.164 phone numbers, validating carrier data, and handling variable substitution.
 - 7 High-Throughput Queue Management Implementing RabbitMQ/Redis (BullMQ) queues to handle large-scale CSV bulk broadcasts without hitting provider rate limits.

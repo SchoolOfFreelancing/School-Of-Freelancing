@@ -75,7 +75,7 @@ Configuring Ubuntu Server, installing Node.js/Python runtimes, Redis server, and
 
 **REST API Message Dispatching**
 
-Building programatic single and batch SMS dispatch scripts using official SDKs and standard HTTP clients.
+Building programmatic single and batch SMS dispatch scripts using official SDKs and standard HTTP clients.
 
 5
 
