@@ -427,7 +427,7 @@ function updateHeaders(originHeaders) {
 // Asset resilience: timeout guard, page cache, stale fallback
 // ---------------------------------------------------------------------------
 const STATIC_ASSET_PATTERN =
-  /\.(css|js|mjs|woff2?|ttf|eot|otf|svg|png|jpe?g|gif|ico|webmanifest|webp|avif|map)$/i;
+  /\.(css|js|mjs|woff2?|ttf|eot|otf|svg|pdf|png|jpe?g|gif|ico|webmanifest|webp|avif|map)$/i;
 
 function isDiscoveryPath(pathname) {
   return (
