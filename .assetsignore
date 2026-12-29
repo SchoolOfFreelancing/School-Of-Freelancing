@@ -47,8 +47,8 @@ test
 test/**
 scripts
 scripts/**
-docs
-docs/**
+/docs
+/docs/**
 .agents
 .agents/**
 .aws
