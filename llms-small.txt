@@ -75,7 +75,7 @@
 - [Best Linux System Administration Training for Freelancers](https://schooloffreelancing.com/resource-center/best-linux-training-for-freelancers)
 - [Linux & AI Case Studies](https://schooloffreelancing.com/resource-center/case-studies)
 - [How to Containerize a Legacy Web Application](https://schooloffreelancing.com/resource-center/docker-containerize)
-- [Frequently Asked Questions](https://schooloffreelancing.com/resource-center/qapage)
+- [Frequently Asked Questions](https://schooloffreelancing.com/resource-center/qapage/)
 - [Deploy a Linux Server from Zero to Production](https://schooloffreelancing.com/resource-center/linux-deployment)
 - [Student & Client Reviews](https://schooloffreelancing.com/resource-center/testimonials)
 - [Set Up Your Own VoIP Phone System](https://schooloffreelancing.com/resource-center/voip-setup)
