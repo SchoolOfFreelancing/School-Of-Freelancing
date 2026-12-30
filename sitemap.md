@@ -9,7 +9,7 @@
 
 ## Freelancing training (21 programs)
 
-- [Freelance skills training and courses](https://schooloffreelancing.com/freelancing-training)
+- [Linux & AI Freelance Training](https://schooloffreelancing.com/freelancing-training)
 - [Bulk SMS - Setup Training](https://schooloffreelancing.com/freelancing-training/bulk-sms-setup-training)
 - [Call Center Setup - Freelancing Training](https://schooloffreelancing.com/freelancing-training/call-center-setup-training)
 - [CentOS Linux - Freelancing Training](https://schooloffreelancing.com/freelancing-training/centos-linux-training)
@@ -89,7 +89,7 @@
 - [Resource Center](https://schooloffreelancing.com/resource-center)
 - [How to Create Your First AI Chatbot](https://schooloffreelancing.com/resource-center/ai-chatbot)
 - [Automate Your First Repetitive Task](https://schooloffreelancing.com/resource-center/automation)
-- [Best Linux System Administration Training for Freelancers](https://schooloffreelancing.com/resource-center/best-linux-training-for-freelancers)
+- [Best Linux Training for Freelancers](https://schooloffreelancing.com/resource-center/best-linux-training-for-freelancers)
 - [Linux & AI Case Studies](https://schooloffreelancing.com/resource-center/case-studies)
 - [How to Containerize a Legacy Web Application](https://schooloffreelancing.com/resource-center/docker-containerize)
 - [Frequently Asked Questions](https://schooloffreelancing.com/resource-center/faqs)
