@@ -3,6 +3,7 @@ Canonical-URL: https://schooloffreelancing.com/about-us
 Markdown-Version: https://schooloffreelancing.com/about-us/index.md
 Description: School Of Freelancing offers live Linux, AI training with global technical support for freelancers, startups, businesses worldwide.
 Indexability: indexable
+Catalog-Scope: 21 training programs | 24 project support services
 
 Organization: https://schooloffreelancing.com/#organization
 Sitemap: https://schooloffreelancing.com/sitemap.xml

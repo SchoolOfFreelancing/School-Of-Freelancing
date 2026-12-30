@@ -1,7 +1,7 @@
 ---
 title: "About Us: Expert Linux Training | School Of Freelancing"
 author: "Karim (Masum), School Of Freelancing"
-date: 2026-11-25
+date: 2026-12-30
 description: "School Of Freelancing offers live Linux, AI training with global technical support for freelancers, startups, businesses worldwide."
 canonical_url: "https://schooloffreelancing.com/about-us"
 ---
@@ -9,6 +9,9 @@ canonical_url: "https://schooloffreelancing.com/about-us"
 # About Us: Expert Linux Training & Global Support
 
 Turning beginners into freelancers, solving business challenges.
+
+- [21 Freelancing training programs](/freelancing-training)
+- [24 Project support services](/project-support)
 
 ## Why we're obsessed with Linux
 
@@ -68,7 +71,7 @@ School Of Freelancing (SOF) was founded on Feb 2, 2015, and is led by Karim (Mas
 
 How many courses and project support services does School Of Freelancing offer?
 
-School Of Freelancing offers 21 live 1-on-1 freelancing training courses and 24 fixed-price technical implementation services serving clients across 20+ countries. See the[Project Support catalog](/project-support)for current services, scope, and pricing.
+School Of Freelancing offers 21 live 1-on-1 freelancing training programs and 24 project support services serving clients across 20+ countries. See the[Project Support catalog](/project-support)for current services, scope, and pricing.
 
 What makes School Of Freelancing different from pre-recorded video platforms?
 

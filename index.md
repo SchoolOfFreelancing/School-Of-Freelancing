@@ -1,45 +1,43 @@
 ---
 title: "Freelance training and tech support | School Of Freelancing"
 author: "Karim (Masum), School Of Freelancing"
-description: "Learn freelance skills in Linux, cloud, VoIP, and AI through live training on real servers, or hire expert technical support for your business worldwide."
+description: "Master the freelance economy with professional training and dedicated technology project support. We help individuals launch careers and businesses execute technical roadmaps globally."
 canonical_url: "https://schooloffreelancing.com/"
 ---
 
-# Freelance training and tech support
+# Build your career and scale your technology projects
 
-Learn Linux, cloud, VoIP, and AI through live freelancer-led training, or hire expert technical support for your business worldwide.
+Learn Linux, cloud, VoIP, and AI in live, freelancer-led classes. Or get expert support for your business, wherever you are.
 
-[Start learning](/freelancing-training)
+[View freelancing courses](/freelancing-training)
 
-[Get support now](/project-support)
+[Request technology support](/project-support)
 
 - 5.0★: Top rated
 - 2015: Established
 - Worldwide: Training and support
 
-## Build a career, or fix your infrastructure
-
 For learners
 
-### Learn and earn as a freelancer
+**Learn and earn as a freelancer**
 
 Get live, freelancer-led training. Build practical skills and prepare to attract global clients.
 
-[Explore training](#training)
+[Explore freelancing training](#training)
 
 For businesses
 
-### Hire expert tech support
+**Hire expert tech support**
 
 Get 24/7, production-focused support for servers, cloud, VoIP, SMS, and AI agents.
 
-[Explore support](#support)
+[Explore technology support](#support)
 
-## What freelancing training programs do we provide?
+## Freelancing training for international professionals
 
-![Linux Freelancing Training](/assets/images/linux.webp)
+### Master high-demand freelance skills
 
-### [Linux Freelancing Training](/freelancing-training/linux-freelancing-training)
+#### [Linux freelancing training](/freelancing-training/linux-freelancing-training)
 
 Start a Linux SysAdmin freelance career with 6 months of live training. Learn Ubuntu and open-source apps, build portfolio projects, and attract global clients.
 
@@ -50,19 +48,11 @@ This program includes the following features:
 - Live online, freelancer-led training
 - Credential verification support
 
-Training investment:
-
-Starting at
-
-$599
-
-Allocation: 180 Training Hours / 6 Months
+Training investment: Starting at $599 Allocation: 180 Training Hours / 6 Months
 
 [View sessions and enroll](/freelancing-training/linux-freelancing-training)
 
-![Hermes Agent Freelancing Training](/assets/images/hermesagent.webp)
-
-### [Hermes Agent Training](/freelancing-training/hermes-agent-training)
+#### [Hermes Agent training](/freelancing-training/hermes-agent-training)
 
 Start an in-demand freelance career as a Hermes AI Agent Engineer with live training, build portfolio projects, and attract premium global clients.
 
@@ -73,19 +63,11 @@ This program includes the following features:
 - Live online, freelancer-led training
 - Credential verification support
 
-Training investment:
-
-Starting at
-
-$149
-
-Allocation: 20 Training Hours / 1 Month
+Training investment: Starting at $149 Allocation: 20 Training Hours / 1 Month
 
 [View sessions and enroll](/freelancing-training/hermes-agent-training)
 
-![Telnyx SMS API Freelancing Training](/assets/images/telnyx.webp)
-
-### [Telnyx SMS API Training](/freelancing-training/telnyx-sms-api-training)
+#### [Telnyx SMS API training](/freelancing-training/telnyx-sms-api-training)
 
 Learn to develop a bulk SMS system with Telnyx SMS API through live training, build portfolio projects, and attract premium global clients.
 
@@ -96,41 +78,59 @@ This program includes the following features:
 - Live online, freelancer-led training
 - Credential verification support
 
-Training investment:
-
-Starting at
-
-$799
-
-Allocation: 30 Training Hours / 1 Month
+Training investment: Starting at $799 Allocation: 30 Training Hours / 1 Month
 
 [View sessions and enroll](/freelancing-training/telnyx-sms-api-training)
 
-[View all training](/freelancing-training)
+[View all freelancing courses](/freelancing-training)
 
-## Training that actually gets you hired
+All 21 training programs
 
-### Join live classes
+- [Linux freelancing training](/freelancing-training/linux-freelancing-training)
+- [Hermes Agent training](/freelancing-training/hermes-agent-training)
+- [Telnyx SMS API training](/freelancing-training/telnyx-sms-api-training)
+- [FusionPBX VoIP training](/freelancing-training/fusionpbx-training)
+- [OpenAI developer training](/freelancing-training/openai-training)
+- [Claude developer training](/freelancing-training/claude-training)
+- [Twilio SMS API training](/freelancing-training/twilio-sms-api-training)
+- [Bulk SMS training](/freelancing-training/bulk-sms-setup-training)
+- [Call center training](/freelancing-training/call-center-setup-training)
+- [CentOS Linux training](/freelancing-training/centos-linux-training)
+- [Debian Linux training](/freelancing-training/debian-linux-training)
+- [Docker training](/freelancing-training/docker-training)
+- [GitHub training](/freelancing-training/github-training)
+- [GitLab training](/freelancing-training/gitlab-training)
+- [GOautodial training](/freelancing-training/goautodial-training)
+- [Jasmin SMS gateway training](/freelancing-training/jasmin-sms-gateway-training)
+- [LocalAI training](/freelancing-training/local-ai-training)
+- [Odysseus AI training](/freelancing-training/odysseus-ai-training)
+- [OpenClaw training](/freelancing-training/openclaw-training)
+- [Ubuntu Linux training](/freelancing-training/ubuntu-linux-training)
+- [ZeroClaw training](/freelancing-training/zeroclaw-training)
+
+### Access business templates and mentorship
+
+Get live 1-to-1 guidance as you build a portfolio and promote your skills to global clients.
+
+#### Join live classes
 
 Get live 1-to-1 guidance, never pre-recorded videos.
 
-### Deploy production apps
+#### Deploy production apps
 
 Build and launch apps on Linux servers and custom domains.
 
-### Build project portfolios
+#### Build project portfolios
 
 Showcase your work with project screenshots and videos.
 
-### Win global clients
+#### Win global clients
 
 Promote your skills and attract high-value global clients.
 
 ## Real results from real students
 
-**5.0** ★★★★★
-
-[36 Google Reviews](https://search.google.com/local/reviews?placeid=ChIJhz5k1Dt_VDcRBCCQGjDjw8I)
+**5.0** ★★★★★ [36 Google Reviews](https://search.google.com/local/reviews?placeid=ChIJhz5k1Dt_VDcRBCCQGjDjw8I)
 
 > "I did join School Of Freelancing and completed successfully my training and complete more than 12 projects and $1000+ during training. Thanks"
 
@@ -144,13 +144,13 @@ Promote your skills and attract high-value global clients.
 
 **Alamin Sheikh**, ★★★★★, Google Review
 
-[Read all reviews](/resource-center/testimonials)
+[Read all student reviews](/resource-center/testimonials)
 
-## What technical project support do we provide?
+## Technology project support for growing businesses
 
-![DigitalOcean 24/7 Tech Support](/assets/images/digitalocean.webp)
+### Execute your technical roadmap
 
-### [DigitalOcean Cloud Support](/project-support/digitalocean-cloud-support)
+#### [DigitalOcean cloud support](/project-support/digitalocean-cloud-support)
 
 DigitalOcean cloud support for Linux servers, AI workloads, Kubernetes, VPS networking, and production automation.
 
@@ -162,19 +162,11 @@ DigitalOcean support includes the following services:
 - Automated backup and monitoring
 - Production-ready app deployment
 
-Support investment:
-
-Starting at
-
-$499
-
-SLA: 3-4 Business Days
+Support investment: Starting at $499 SLA: 3-4 Business Days
 
 [View support details](/project-support/digitalocean-cloud-support)
 
-![Hummingbot Setup Support](/assets/images/blackhummingbot.svg)
-
-### [Hummingbot Setup Support](/project-support/hummingbot-installation-support)
+#### [Hummingbot setup support](/project-support/hummingbot-installation-support)
 
 Can't get Hummingbot running? Get expert help fixing installation, dependency, API, and configuration bugs.
 
@@ -186,17 +178,11 @@ Hummingbot support includes the following services:
 - API integration, strategy, and bug fixes
 - Post-installation Hummingbot support
 
-Support investment:
-
-Starting at
-
-$999
-
-SLA: 5-6 Business Days
+Support investment: Starting at $999 SLA: 5-6 Business Days
 
 [View support details](/project-support/hummingbot-installation-support)
 
-### [Voice AI Agent Setup Support](/project-support/voice-ai-agent-setup)
+#### [Voice AI agent setup support](/project-support/voice-ai-agent-setup)
 
 Total control over your voice agents. Build, deploy, and improve voice agents as fast as you ship.
 
@@ -208,22 +194,49 @@ Voice AI agent support includes the following services:
 - Advanced function calling configuration
 - Detailed call analytics setup
 
-Support investment:
-
-Starting at
-
-$569
-
-SLA: 4-5 Business Days
+Support investment: Starting at $569 SLA: 4-5 Business Days
 
 [View support details](/project-support/voice-ai-agent-setup)
 
-[View all support](/project-support)
+[View all technology support](/project-support)
+
+All 24 support services
+
+- [DigitalOcean cloud support](/project-support/digitalocean-cloud-support)
+- [Hummingbot setup support](/project-support/hummingbot-installation-support)
+- [Voice AI agent setup support](/project-support/voice-ai-agent-setup)
+- [Telnyx VoIP setup](/project-support/telnyx-voip-setup)
+- [Odysseus AI setup](/project-support/odysseus-ai-setup)
+- [Linux server support](/project-support/linux-server-support)
+- [Ubuntu Linux support](/project-support/ubuntu-linux-support)
+- [GOautodial VoIP setup](/project-support/goautodial-voip-setup)
+- [CentOS Linux support](/project-support/centos-linux-support)
+- [Claude platform support](/project-support/claude-platform-support)
+- [Docker job support](/project-support/docker-job-support)
+- [FusionPBX VoIP setup](/project-support/fusionpbx-voip-setup)
+- [GitHub installation support](/project-support/github-installation-support)
+- [GitLab installation support](/project-support/gitlab-installation-support)
+- [Hermes Agent setup](/project-support/hermes-agent-setup)
+- [Jasmin SMS gateway setup](/project-support/jasmin-sms-gateway-setup)
+- [LocalAI setup support](/project-support/localai-setup-support)
+- [OpenAI platform support](/project-support/openai-platform-support)
+- [OpenClaw setup support](/project-support/openclaw-setup-support)
+- [Software development](/project-support/software-development)
+- [Telnyx SMS setup](/project-support/telnyx-sms-setup)
+- [Twilio SMS setup](/project-support/twilio-sms-setup)
+- [Twilio VoIP setup](/project-support/twilio-voip-setup)
+- [ZeroClaw setup support](/project-support/zeroclaw-setup-support)
+
+### Get expert consulting for software development
+
+Tell us about your application, API integration, or deployment. We'll discuss how we can help.
+
+[Request a software consultation](/contact-us)
 
 ## Ready to build your skills or get technical support?
 
 Start 1-to-1 training or tell us what's broken. We'll reply fast.
 
-[Enroll in training](https://t.me/SchoolOfFreelancingTraining)
+[Enroll in training on Telegram](https://t.me/SchoolOfFreelancingTraining)
 
-[Get support now](https://wa.me/8801748973769)
+[Request support on WhatsApp](https://wa.me/8801748973769)

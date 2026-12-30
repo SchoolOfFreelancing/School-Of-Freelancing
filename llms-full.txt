@@ -8,15 +8,17 @@
 
 Source: https://schooloffreelancing.com/
 
-Learn Linux, cloud, VoIP, and AI through live freelancer-led training, or hire expert technical support for your business worldwide.
+### Build your career and scale your technology projects
 
-[Start learning](https://schooloffreelancing.com/freelancing-training) [Get support now](https://schooloffreelancing.com/project-support)
+Learn Linux, cloud, VoIP, and AI in live, freelancer-led classes. Or get expert support for your business, wherever you are.
 
-5.0★ Top rated
+[View freelancing courses](https://schooloffreelancing.com/freelancing-training)
 
-2015 Established
+[Request technology support](https://schooloffreelancing.com/project-support)
 
-Worldwide Training and support
+- 5.0★: Top rated
+- 2015: Established
+- Worldwide: Training and support
 
 We teach and support the following technologies:
 
@@ -33,27 +35,27 @@ We teach and support the following technologies:
 - Kubernetes
 - SIP Trunking
 
-Pause
-
-#### Build a career, or fix your infrastructure
-
 For learners
 
-##### Learn and earn as a freelancer
+**Learn and earn as a freelancer**
 
 Get live, freelancer-led training. Build practical skills and prepare to attract global clients.
 
-Explore training For businesses
+Explore freelancing training
 
-##### Hire expert tech support
+For businesses
+
+**Hire expert tech support**
 
 Get 24/7, production-focused support for servers, cloud, VoIP, SMS, and AI agents.
 
-Explore support
+Explore technology support
 
-#### What freelancing training programs do we provide?
+#### Freelancing training for international professionals
 
-##### [Linux Freelancing Training](https://schooloffreelancing.com/freelancing-training/linux-freelancing-training)
+##### Master high-demand freelance skills
+
+###### [Linux freelancing training](https://schooloffreelancing.com/freelancing-training/linux-freelancing-training)
 
 Start a Linux SysAdmin freelance career with 6 months of live training. Learn Ubuntu and open-source apps, build portfolio projects, and attract global clients.
 
@@ -64,9 +66,11 @@ This program includes the following features:
 - Live online, freelancer-led training
 - Credential verification support
 
-Training investment: Starting at $599 Allocation: 180 Training Hours / 6 Months [View sessions and enroll](https://schooloffreelancing.com/freelancing-training/linux-freelancing-training)
+Training investment: Starting at $599 Allocation: 180 Training Hours / 6 Months
 
-##### [Hermes Agent Training](https://schooloffreelancing.com/freelancing-training/hermes-agent-training)
+[View sessions and enroll](https://schooloffreelancing.com/freelancing-training/linux-freelancing-training)
+
+###### [Hermes Agent training](https://schooloffreelancing.com/freelancing-training/hermes-agent-training)
 
 Start an in-demand freelance career as a Hermes AI Agent Engineer with live training, build portfolio projects, and attract premium global clients.
 
@@ -77,9 +81,11 @@ This program includes the following features:
 - Live online, freelancer-led training
 - Credential verification support
 
-Training investment: Starting at $149 Allocation: 20 Training Hours / 1 Month [View sessions and enroll](https://schooloffreelancing.com/freelancing-training/hermes-agent-training)
+Training investment: Starting at $149 Allocation: 20 Training Hours / 1 Month
 
-##### [Telnyx SMS API Training](https://schooloffreelancing.com/freelancing-training/telnyx-sms-api-training)
+[View sessions and enroll](https://schooloffreelancing.com/freelancing-training/hermes-agent-training)
+
+###### [Telnyx SMS API training](https://schooloffreelancing.com/freelancing-training/telnyx-sms-api-training)
 
 Learn to develop a bulk SMS system with Telnyx SMS API through live training, build portfolio projects, and attract premium global clients.
 
@@ -90,49 +96,79 @@ This program includes the following features:
 - Live online, freelancer-led training
 - Credential verification support
 
-Training investment: Starting at $799 Allocation: 30 Training Hours / 1 Month [View sessions and enroll](https://schooloffreelancing.com/freelancing-training/telnyx-sms-api-training)
+Training investment: Starting at $799 Allocation: 30 Training Hours / 1 Month
 
-[View all training](https://schooloffreelancing.com/freelancing-training)
+[View sessions and enroll](https://schooloffreelancing.com/freelancing-training/telnyx-sms-api-training)
 
-#### Training that actually gets you hired
+[View all freelancing courses](https://schooloffreelancing.com/freelancing-training)
 
-##### Join live classes
+All 21 training programs
+
+- [Linux freelancing training](https://schooloffreelancing.com/freelancing-training/linux-freelancing-training)
+- [Hermes Agent training](https://schooloffreelancing.com/freelancing-training/hermes-agent-training)
+- [Telnyx SMS API training](https://schooloffreelancing.com/freelancing-training/telnyx-sms-api-training)
+- [FusionPBX VoIP training](https://schooloffreelancing.com/freelancing-training/fusionpbx-training)
+- [OpenAI developer training](https://schooloffreelancing.com/freelancing-training/openai-training)
+- [Claude developer training](https://schooloffreelancing.com/freelancing-training/claude-training)
+- [Twilio SMS API training](https://schooloffreelancing.com/freelancing-training/twilio-sms-api-training)
+- [Bulk SMS training](https://schooloffreelancing.com/freelancing-training/bulk-sms-setup-training)
+- [Call center training](https://schooloffreelancing.com/freelancing-training/call-center-setup-training)
+- [CentOS Linux training](https://schooloffreelancing.com/freelancing-training/centos-linux-training)
+- [Debian Linux training](https://schooloffreelancing.com/freelancing-training/debian-linux-training)
+- [Docker training](https://schooloffreelancing.com/freelancing-training/docker-training)
+- [GitHub training](https://schooloffreelancing.com/freelancing-training/github-training)
+- [GitLab training](https://schooloffreelancing.com/freelancing-training/gitlab-training)
+- [GOautodial training](https://schooloffreelancing.com/freelancing-training/goautodial-training)
+- [Jasmin SMS gateway training](https://schooloffreelancing.com/freelancing-training/jasmin-sms-gateway-training)
+- [LocalAI training](https://schooloffreelancing.com/freelancing-training/local-ai-training)
+- [Odysseus AI training](https://schooloffreelancing.com/freelancing-training/odysseus-ai-training)
+- [OpenClaw training](https://schooloffreelancing.com/freelancing-training/openclaw-training)
+- [Ubuntu Linux training](https://schooloffreelancing.com/freelancing-training/ubuntu-linux-training)
+- [ZeroClaw training](https://schooloffreelancing.com/freelancing-training/zeroclaw-training)
+
+##### Access business templates and mentorship
+
+Get live 1-to-1 guidance as you build a portfolio and promote your skills to global clients.
+
+###### Join live classes
 
 Get live 1-to-1 guidance, never pre-recorded videos.
 
-##### Deploy production apps
+###### Deploy production apps
 
 Build and launch apps on Linux servers and custom domains.
 
-##### Build project portfolios
+###### Build project portfolios
 
 Showcase your work with project screenshots and videos.
 
-##### Win global clients
+###### Win global clients
 
 Promote your skills and attract high-value global clients.
 
 #### Real results from real students
 
-★★★★★ 5.0 [36 Google Reviews](https://search.google.com/local/reviews?placeid=ChIJhz5k1Dt_VDcRBCCQGjDjw8I)
+**5.0** ★★★★★ [36 Google Reviews](https://search.google.com/local/reviews?placeid=ChIJhz5k1Dt_VDcRBCCQGjDjw8I)
 
-"I did join School Of Freelancing and completed successfully my training and complete more than 12 projects and $1000+ during training. Thanks"
+> "I did join School Of Freelancing and completed successfully my training and complete more than 12 projects and $1000+ during training. Thanks"
 
-MD RAKIBUL ISLAM RAKIB ★★★★★ Google Review
+**MD RAKIBUL ISLAM RAKIB**, ★★★★★, Google Review
 
-"I completed my training here. To be honest this is my best experience; joining training at School Of Freelancing was great."
+> "I completed my training here. To be honest this is my best experience; joining training at School Of Freelancing was great."
 
-Imran Hossain ★★★★★ Google Review
+**Imran Hossain**, ★★★★★, Google Review
 
-"On this day, when I check my profile on Freelancing platforms, I can see more than 15 projects, all are completed with 5 star ratings, which would never be possible without the training and guidance, that I have received from School Of Freelancing."
+> "On this day, when I check my profile on Freelancing platforms, I can see more than 15 projects, all are completed with 5 star ratings, which would never be possible without the training and guidance, that I have received from School Of Freelancing."
 
-Alamin Sheikh ★★★★★ Google Review
+**Alamin Sheikh**, ★★★★★, Google Review
 
-[Read all reviews](https://schooloffreelancing.com/resource-center/testimonials)
+[Read all student reviews](https://schooloffreelancing.com/resource-center/testimonials)
 
-#### What technical project support do we provide?
+#### Technology project support for growing businesses
 
-##### [DigitalOcean Cloud Support](https://schooloffreelancing.com/project-support/digitalocean-cloud-support)
+##### Execute your technical roadmap
+
+###### [DigitalOcean cloud support](https://schooloffreelancing.com/project-support/digitalocean-cloud-support)
 
 DigitalOcean cloud support for Linux servers, AI workloads, Kubernetes, VPS networking, and production automation.
 
@@ -144,9 +180,11 @@ DigitalOcean support includes the following services:
 - Automated backup and monitoring
 - Production-ready app deployment
 
-Support investment: Starting at $499 SLA: 3-4 Business Days [View support details](https://schooloffreelancing.com/project-support/digitalocean-cloud-support)
+Support investment: Starting at $499 SLA: 3-4 Business Days
 
-##### [Hummingbot Setup Support](https://schooloffreelancing.com/project-support/hummingbot-installation-support)
+[View support details](https://schooloffreelancing.com/project-support/digitalocean-cloud-support)
+
+###### [Hummingbot setup support](https://schooloffreelancing.com/project-support/hummingbot-installation-support)
 
 Can't get Hummingbot running? Get expert help fixing installation, dependency, API, and configuration bugs.
 
@@ -158,9 +196,11 @@ Hummingbot support includes the following services:
 - API integration, strategy, and bug fixes
 - Post-installation Hummingbot support
 
-Support investment: Starting at $999 SLA: 5-6 Business Days [View support details](https://schooloffreelancing.com/project-support/hummingbot-installation-support)
+Support investment: Starting at $999 SLA: 5-6 Business Days
 
-##### [Voice AI Agent Setup Support](https://schooloffreelancing.com/project-support/voice-ai-agent-setup)
+[View support details](https://schooloffreelancing.com/project-support/hummingbot-installation-support)
+
+###### [Voice AI agent setup support](https://schooloffreelancing.com/project-support/voice-ai-agent-setup)
 
 Total control over your voice agents. Build, deploy, and improve voice agents as fast as you ship.
 
@@ -172,15 +212,52 @@ Voice AI agent support includes the following services:
 - Advanced function calling configuration
 - Detailed call analytics setup
 
-Support investment: Starting at $569 SLA: 4-5 Business Days [View support details](https://schooloffreelancing.com/project-support/voice-ai-agent-setup)
+Support investment: Starting at $569 SLA: 4-5 Business Days
 
-[View all support](https://schooloffreelancing.com/project-support)
+[View support details](https://schooloffreelancing.com/project-support/voice-ai-agent-setup)
+
+[View all technology support](https://schooloffreelancing.com/project-support)
+
+All 24 support services
+
+- [DigitalOcean cloud support](https://schooloffreelancing.com/project-support/digitalocean-cloud-support)
+- [Hummingbot setup support](https://schooloffreelancing.com/project-support/hummingbot-installation-support)
+- [Voice AI agent setup support](https://schooloffreelancing.com/project-support/voice-ai-agent-setup)
+- [Telnyx VoIP setup](https://schooloffreelancing.com/project-support/telnyx-voip-setup)
+- [Odysseus AI setup](https://schooloffreelancing.com/project-support/odysseus-ai-setup)
+- [Linux server support](https://schooloffreelancing.com/project-support/linux-server-support)
+- [Ubuntu Linux support](https://schooloffreelancing.com/project-support/ubuntu-linux-support)
+- [GOautodial VoIP setup](https://schooloffreelancing.com/project-support/goautodial-voip-setup)
+- [CentOS Linux support](https://schooloffreelancing.com/project-support/centos-linux-support)
+- [Claude platform support](https://schooloffreelancing.com/project-support/claude-platform-support)
+- [Docker job support](https://schooloffreelancing.com/project-support/docker-job-support)
+- [FusionPBX VoIP setup](https://schooloffreelancing.com/project-support/fusionpbx-voip-setup)
+- [GitHub installation support](https://schooloffreelancing.com/project-support/github-installation-support)
+- [GitLab installation support](https://schooloffreelancing.com/project-support/gitlab-installation-support)
+- [Hermes Agent setup](https://schooloffreelancing.com/project-support/hermes-agent-setup)
+- [Jasmin SMS gateway setup](https://schooloffreelancing.com/project-support/jasmin-sms-gateway-setup)
+- [LocalAI setup support](https://schooloffreelancing.com/project-support/localai-setup-support)
+- [OpenAI platform support](https://schooloffreelancing.com/project-support/openai-platform-support)
+- [OpenClaw setup support](https://schooloffreelancing.com/project-support/openclaw-setup-support)
+- [Software development](https://schooloffreelancing.com/project-support/software-development)
+- [Telnyx SMS setup](https://schooloffreelancing.com/project-support/telnyx-sms-setup)
+- [Twilio SMS setup](https://schooloffreelancing.com/project-support/twilio-sms-setup)
+- [Twilio VoIP setup](https://schooloffreelancing.com/project-support/twilio-voip-setup)
+- [ZeroClaw setup support](https://schooloffreelancing.com/project-support/zeroclaw-setup-support)
+
+##### Get expert consulting for software development
+
+Tell us about your application, API integration, or deployment. We'll discuss how we can help.
+
+[Request a software consultation](https://schooloffreelancing.com/contact-us)
 
 #### Ready to build your skills or get technical support?
 
 Start 1-to-1 training or tell us what's broken. We'll reply fast.
 
-[Enroll in training](https://t.me/SchoolOfFreelancingTraining) [Get support now](https://wa.me/8801748973769)
+[Enroll in training on Telegram](https://t.me/SchoolOfFreelancingTraining)
+
+[Request support on WhatsApp](https://wa.me/8801748973769)
 
 ---
 
@@ -189,6 +266,9 @@ Start 1-to-1 training or tell us what's broken. We'll reply fast.
 Source: https://schooloffreelancing.com/about-us
 
 Turning beginners into freelancers, solving business challenges.
+
+- [21 Freelancing training programs](https://schooloffreelancing.com/freelancing-training)
+- [24 Project support services](https://schooloffreelancing.com/project-support)
 
 #### Why we're obsessed with Linux
 
@@ -258,7 +338,7 @@ School Of Freelancing (SOF) was founded on Feb 2, 2015, and is led by Karim (Mas
 
 How many courses and project support services does School Of Freelancing offer?
 
-School Of Freelancing offers 21 live 1-on-1 freelancing training courses and 24 fixed-price technical implementation services serving clients across 20+ countries. See the [Project Support catalog](https://schooloffreelancing.com/project-support) for current services, scope, and pricing.
+School Of Freelancing offers 21 live 1-on-1 freelancing training programs and 24 project support services serving clients across 20+ countries. See the [Project Support catalog](https://schooloffreelancing.com/project-support) for current services, scope, and pricing.
 
 What makes School Of Freelancing different from pre-recorded video platforms?
 

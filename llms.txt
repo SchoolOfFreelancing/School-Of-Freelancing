@@ -1,121 +1,111 @@
 # School Of Freelancing
 
-> Established in 2015 in Bangladesh, School Of Freelancing is an online training and technical support organization. It provides live, freelancer-led training in Linux, cloud, DevOps, VoIP, SMS platforms, and AI systems, alongside remote technical implementation and infrastructure support for businesses worldwide. See canonical pages for current scope, eligibility, scheduling, and pricing.
+> Freelancing training and technical project support: Linux, cloud, VoIP, SMS and AI.
 
-Base URL: https://schooloffreelancing.com/
+School Of Freelancing (founded in 2015 by Government-Verified Freelancer Karim (Masum)) offers 100% live, freelancer-led 1-on-1 training programs and fixed-price remote technical project support worldwide.
 
-Discovery resources:
+## Core Pages
 
-- [Compact index](https://schooloffreelancing.com/llms-small.txt): Shorter site index.
-- [Full corpus](https://schooloffreelancing.com/llms-full.txt): All page content in one Markdown file.
-- [Markdown sitemap](https://schooloffreelancing.com/sitemap.md): URL list in Markdown.
-- [XML sitemap](https://schooloffreelancing.com/sitemap.xml): Search engine sitemap.
-- [AI manifest](https://schooloffreelancing.com/ai.txt): AI manifest.
-- [Robots policy](https://schooloffreelancing.com/robots.txt): Crawler access rules.
+- [Home](https://schooloffreelancing.com/): Overview of live freelancing training programs, fixed-price technical project support, and student reviews.
+- [Freelancing Training](https://schooloffreelancing.com/freelancing-training): Catalog of live 1-on-1 technical freelancing courses across Linux, DevOps, AI, VoIP, and SMS.
+- [Project Support](https://schooloffreelancing.com/project-support): Catalog of fixed-price, remote technical project support and server setup services for businesses.
+- [About Us](https://schooloffreelancing.com/about-us): Organization background, mission, vision, and credentials of founder Karim (Masum).
+- [Contact Us](https://schooloffreelancing.com/contact-us): 24/7 support desk channels including WhatsApp, Telegram, Messenger, phone, and email.
+- [AI Support Chat](https://schooloffreelancing.com/ai-chat): Interactive AI assistant for quick answers about live training programs and technical project support.
+- [Locations We Serve](https://schooloffreelancing.com/locations): Worldwide remote training and IT support coverage across 20+ countries and time zones.
+- [Legal Documents & Policies](https://schooloffreelancing.com/legal): Hub for credential verification, privacy policy, refund policy, terms and conditions, and training rules.
+- [Resource Center](https://schooloffreelancing.com/resource-center): Technical guides, case studies, FAQs, course comparisons, and verified student testimonials.
 
-## Core pages
+## Freelancing Training Programs
 
-- [Freelance training and tech support](https://schooloffreelancing.com/): Learn freelance skills in Linux, cloud, and AI through live training on real servers, or hire expert technical support for your business worldwide.
-- [Freelance skills training and courses](https://schooloffreelancing.com/freelancing-training.md): Learn Linux, cloud, and AI through live, hands-on courses on real servers to build your freelance career and technical expertise.
-- [Get Project Support](https://schooloffreelancing.com/project-support.md): Get flat-rate remote support for Linux, Docker, OpenAI, Telnyx, and FusionPBX from School Of Freelancing experts.
-- [Locations We Serve](https://schooloffreelancing.com/locations.md): Explore School Of Freelancing global locations across 20 countries for live Linux & AI freelancing training and 24/7 remote enterprise tech support.
-- [Contact Us](https://schooloffreelancing.com/contact-us.md): Contact School Of Freelancing via Telegram, WhatsApp, Facebook Messenger, phone, or email. Support is available 24/7; typical response time is 15-60 minutes.
-- [AI Support](https://schooloffreelancing.com/ai-chat.md): Chat assistant for questions about live training and technical support.
+- [Linux Freelancing Training](https://schooloffreelancing.com/freelancing-training/linux-freelancing-training): 6-month (90 live sessions) Linux system administration and global freelancing career program.
+- [Hermes Agent Training](https://schooloffreelancing.com/freelancing-training/hermes-agent-training): 20 live sessions on deploying Hermes AI agents on Ubuntu with Nginx, SSL, Ollama, and bots.
+- [Telnyx SMS API Training](https://schooloffreelancing.com/freelancing-training/telnyx-sms-api-training): 30 live sessions on building 10DLC-compliant two-way bulk SMS systems with Telnyx and Jasmin.
+- [FusionPBX VoIP Training](https://schooloffreelancing.com/freelancing-training/fusionpbx-training): 20 live sessions on deploying and configuring multi-tenant FusionPBX and FreeSWITCH VoIP servers.
+- [OpenAI Developer Training](https://schooloffreelancing.com/freelancing-training/openai-training): 20 live sessions on OpenAI APIs, structured outputs, RAG, fine-tuning, and Realtime voice agents.
+- [Claude Developer Training](https://schooloffreelancing.com/freelancing-training/claude-training): 20 live sessions on Anthropic Claude API, tool use, Computer Use, RAG, and multi-agent systems.
+- [Twilio SMS API Training](https://schooloffreelancing.com/freelancing-training/twilio-sms-api-training): 30 live sessions on Twilio Programmable SMS, TwiML, webhooks, OTP verification, and 10DLC compliance.
+- [Bulk SMS Setup Training](https://schooloffreelancing.com/freelancing-training/bulk-sms-setup-training): 20 live sessions on building high-throughput bulk SMS systems with REST APIs, Redis queues, and Jasmin.
+- [Call Center Setup Training](https://schooloffreelancing.com/freelancing-training/call-center-setup-training): 20 live sessions on deploying enterprise call centers with predictive dialers, WebRTC, and SIP trunking.
+- [CentOS Linux Training](https://schooloffreelancing.com/freelancing-training/centos-linux-training): 20 live sessions on CentOS administration, LEMP/LAMP stacks, Django, Hadoop, MEAN, and Next.js.
+- [Debian Linux Training](https://schooloffreelancing.com/freelancing-training/debian-linux-training): 20 live sessions on Debian server administration, LEMP/LAMP stacks, Vtiger CRM, Odoo ERP, and Attendize.
+- [Docker Freelancing Training](https://schooloffreelancing.com/freelancing-training/docker-training): 20 live sessions on containerizing production apps with Docker, Docker Compose, Nginx SSL, and CI/CD.
+- [GitHub Freelancing Training](https://schooloffreelancing.com/freelancing-training/github-training): 20 live sessions on self-hosted GitHub Enterprise setup, self-hosted runners, CI/CD, and migrations.
+- [GitLab Freelancing Training](https://schooloffreelancing.com/freelancing-training/gitlab-training): 20 live sessions on self-hosted GitLab Omnibus setup, GitLab Runners, CI/CD pipelines, and backups.
+- [GOautodial Freelancing Training](https://schooloffreelancing.com/freelancing-training/goautodial-training): 20 live sessions on GOautodial call center deployment, predictive dialing, WebRTC, and SIP carriers.
+- [Jasmin SMS Gateway Training](https://schooloffreelancing.com/freelancing-training/jasmin-sms-gateway-training): 20 live sessions on Jasmin SMS Gateway deployment, SMPP connectors, routing, and Python interceptors.
+- [LocalAI Training](https://schooloffreelancing.com/freelancing-training/local-ai-training): 20 live sessions on deploying self-hosted LocalAI with quantized LLMs, vision, speech, and SSL.
+- [Odysseus AI Training](https://schooloffreelancing.com/freelancing-training/odysseus-ai-training): 20 live sessions on deploying and securing self-hosted Odysseus AI workspaces on Linux VPS.
+- [OpenClaw Training](https://schooloffreelancing.com/freelancing-training/openclaw-training): 20 live sessions on deploying OpenClaw AI automation agents on Linux servers for client workflows.
+- [Ubuntu Linux Training](https://schooloffreelancing.com/freelancing-training/ubuntu-linux-training): 20 live sessions on Ubuntu server administration, LAMP stack, WordPress, Drupal, Laravel, and CIS hardening.
+- [ZeroClaw Freelancing Training](https://schooloffreelancing.com/freelancing-training/zeroclaw-training): 20 live sessions on deploying ZeroClaw autonomous AI runtimes on hardened Linux servers.
 
-## Organization and verification
+## Project Support Services
 
-- [About Us: Expert Linux Training](https://schooloffreelancing.com/about-us.md): School Of Freelancing offers live Linux, AI training with global technical support for freelancers, startups, businesses worldwide.
-- [Credential Verification Support](https://schooloffreelancing.com/legal/credential-verification.md): Employers, clients can verify official student certificates, graduation credentials, and founder verification records from School Of Freelancing.
+- [Linux Server Support](https://schooloffreelancing.com/project-support/linux-server-support): Fixed-rate Linux server setup, migration, security hardening, DevOps deployment, and troubleshooting.
+- [Ubuntu Linux Support](https://schooloffreelancing.com/project-support/ubuntu-linux-support): Fixed-rate Ubuntu server setup, kernel tuning, security hardening, and production administration.
+- [CentOS Linux Support](https://schooloffreelancing.com/project-support/centos-linux-support): Fixed-rate CentOS server setup, security hardening, optimization, and modern migration support.
+- [DigitalOcean Cloud Support](https://schooloffreelancing.com/project-support/digitalocean-cloud-support): Fixed-rate DigitalOcean droplet engineering, app deployment, security hardening, and backups.
+- [Docker Job Support](https://schooloffreelancing.com/project-support/docker-job-support): Fixed-rate Docker and Docker Compose production deployment, networking, and CI/CD setup.
+- [GitHub Installation Support](https://schooloffreelancing.com/project-support/github-installation-support): Fixed-rate GitHub Enterprise setup, self-hosted Actions runners, repository migration, and SSO/SAML.
+- [GitLab Installation Support](https://schooloffreelancing.com/project-support/gitlab-installation-support): Fixed-rate self-managed GitLab installation, repository migration, CI/CD runners, and backups.
+- [Hermes Agent Setup](https://schooloffreelancing.com/project-support/hermes-agent-setup): Fixed-rate production Hermes Agent setup for task automation, LLM integration, and chat workflows.
+- [Odysseus AI Setup](https://schooloffreelancing.com/project-support/odysseus-ai-setup): Fixed-rate self-hosted Odysseus AI workspace deployment with private LLMs and security hardening.
+- [OpenClaw Setup Support](https://schooloffreelancing.com/project-support/openclaw-setup-support): Fixed-rate self-hosted OpenClaw deployment for autonomous workflows and chat app integrations.
+- [LocalAI Setup Support](https://schooloffreelancing.com/project-support/localai-setup-support): Fixed-rate self-hosted LocalAI deployment for open-source LLMs, vision, voice, and video engines.
+- [ZeroClaw Setup Support](https://schooloffreelancing.com/project-support/zeroclaw-setup-support): Fixed-rate ZeroClaw AI runtime installation with multi-LLM API routing and low-latency tuning.
+- [OpenAI Platform Support](https://schooloffreelancing.com/project-support/openai-platform-support): Fixed-rate OpenAI API integration, structured outputs, custom agents, and production deployment.
+- [Claude Platform Support](https://schooloffreelancing.com/project-support/claude-platform-support): Fixed-rate Anthropic Claude API setup, MCP server integrations, tool calling, and middleware.
+- [Voice AI Agent Setup](https://schooloffreelancing.com/project-support/voice-ai-agent-setup): Fixed-rate Vapi voice AI agent setup with STT, LLM, TTS, SIP telephony, and custom webhooks.
+- [Telnyx VoIP Setup](https://schooloffreelancing.com/project-support/telnyx-voip-setup): Fixed-rate Telnyx SIP trunking, private IP routing, and global call center VoIP integration.
+- [Twilio VoIP Setup](https://schooloffreelancing.com/project-support/twilio-voip-setup): Fixed-rate Twilio Elastic SIP trunking, programmable call routing, and voice diagnostics.
+- [FusionPBX VoIP Setup](https://schooloffreelancing.com/project-support/fusionpbx-voip-setup): Fixed-rate FusionPBX and FreeSWITCH VoIP deployment, extensions, IVR menus, and SIP trunking.
+- [GOAutoDial VoIP Setup](https://schooloffreelancing.com/project-support/goautodial-voip-setup): Fixed-rate GOautodial call center installation, predictive dialer setup, IVR, and SIP routing.
+- [Telnyx SMS Setup](https://schooloffreelancing.com/project-support/telnyx-sms-setup): Fixed-rate Telnyx SMS API setup, A2P 10DLC brand registration, webhooks, and bulk messaging.
+- [Twilio SMS Setup](https://schooloffreelancing.com/project-support/twilio-sms-setup): Fixed-rate Twilio SMS API integration, webhooks, bulk SMS automation, and A2P 10DLC compliance.
+- [Jasmin SMS Gateway Setup](https://schooloffreelancing.com/project-support/jasmin-sms-gateway-setup): Fixed-rate Jasmin SMS Gateway deployment with SMPP, HTTP, and REST APIs and delivery tracking.
+- [Hummingbot Installation Support](https://schooloffreelancing.com/project-support/hummingbot-installation-support): Fixed-rate Hummingbot setup on Linux with Tailscale, exchange APIs, Telegram alerts, and strategies.
+- [Custom Software Development](https://schooloffreelancing.com/project-support/software-development): Fixed-rate custom software architecture, API integration, bug fixing, database work, and CI/CD.
 
-## Training programs
+## Resource Center & Guides
 
-- [Bulk SMS - Setup Training](https://schooloffreelancing.com/freelancing-training/bulk-sms-setup-training.md): Learn how to build bulk SMS systems with SMS APIs - automate CSV messaging, deploy production workflows, land freelance clients.
-- [Call Center Setup - Freelancing Training](https://schooloffreelancing.com/freelancing-training/call-center-setup-training.md): Learn call center deployment, predictive dialers, IVR, SIP trunking, and CRM integration, then build a profitable freelance business.
-- [CentOS Linux - Freelancing Training](https://schooloffreelancing.com/freelancing-training/centos-linux-training.md): Learn CentOS Linux administration, deploy LEMP, Django, Hadoop, MEAN, Next.js, troubleshoot issues, and build a client-ready portfolio.
-- [Claude AI - Freelancing Training](https://schooloffreelancing.com/freelancing-training/claude-training.md): Learn Claude AI development - build AI agents, automate workflows, integrate Claude API. Build a portfolio to land direct and marketplace freelance work.
-- [Debian Linux - Freelancing Training](https://schooloffreelancing.com/freelancing-training/debian-linux-training.md): Learn Debian Linux admin - set up LEMP stacks, deploy Vtiger CRM, Odoo ERP & Attendize, troubleshoot LEMP stack errors, build portfolios, land clients.
-- [Docker Freelancing Training](https://schooloffreelancing.com/freelancing-training/docker-training.md): Comprehensive Docker Freelancing Training designed to take you from a container practitioner to a high-earning DevOps freelancer with live projects.
-- [FusionPBX: Freelancing Training](https://schooloffreelancing.com/freelancing-training/fusionpbx-training.md): Learn FusionPBX VoIP deployment, FreeSWITCH tuning, SIP trunking, and call routing to build a profitable global freelance telecom service.
-- [GitHub Freelancing Training: Setup, CI/CD & Jobs](https://schooloffreelancing.com/freelancing-training/github-training.md): Learn GitHub production setup, repository migration, version control, Actions CI/CD, and workflow management to win high-paying freelance jobs.
-- [GitLab Training for Freelancers: Hands-on Course](https://schooloffreelancing.com/freelancing-training/gitlab-training.md): GitLab training for freelancers. Gain practical skills with self-hosted setup, code hosting, migration, CI/CD, plus DevSecOps for client work.
-- [GOautodial - Freelancing Training](https://schooloffreelancing.com/freelancing-training/goautodial-training.md): Learn GOautodial, Asterisk, VICIdial call center setup, predictive dialers, SIP trunking, and CRM integration for freelancing.
-- [Hermes Agent Training](https://schooloffreelancing.com/freelancing-training/hermes-agent-training.md): Hands-on Hermes Agent training: deploy on Ubuntu VPS, configure Nginx/SSL, Ollama and cloud LLMs, bots, and freelance client delivery.
-- [Jasmin SMS Gateway - Freelancing Training](https://schooloffreelancing.com/freelancing-training/jasmin-sms-gateway-training.md): Learn Jasmin SMS Gateway - deploy bulk SMS on Ubuntu, integrate SMPP/HTTP APIs, troubleshoot delivery, land freelance clients.
-- [Linux Freelancing Training](https://schooloffreelancing.com/freelancing-training/linux-freelancing-training.md): Learn Linux system administration in 100% live, freelancer-led training. Build a portfolio and win high-value international clients.
-- [LocalAI Training](https://schooloffreelancing.com/freelancing-training/local-ai-training.md): Learn LocalAI deployment on Ubuntu Linux VPS, configure GGUF models, secure AI APIs and build practical self-hosted AI projects for freelance clients.
-- [Odysseus AI Training](https://schooloffreelancing.com/freelancing-training/odysseus-ai-training.md): Learn Odysseus AI deployment, workspace configuration, and practical workflows for offering AI services as a freelancer.
-- [OpenAI: Freelancing Training](https://schooloffreelancing.com/freelancing-training/openai-training.md): Learn OpenAI APIs, GPT apps, AI automation, RAG pipelines, autonomous agents with live mentorship to build your portfolio and win clients.
-- [OpenClaw Training](https://schooloffreelancing.com/freelancing-training/openclaw-training.md): Learn to deploy self-hosted OpenClaw Linux servers for autonomous AI agents, build your engineering portfolio, and get hired on freelance platforms.
-- [Telnyx SMS API Training](https://schooloffreelancing.com/freelancing-training/telnyx-sms-api-training.md): Learn to build enterprise bulk SMS systems and A2P 10DLC workflows with the Telnyx SMS API to attract high-value global freelance clients.
-- [Twilio SMS - Freelancing Training](https://schooloffreelancing.com/freelancing-training/twilio-sms-api-training.md): Learn Twilio SMS API setup, integration, automation, troubleshooting, and real-world freelancing skills through hands-on project-based training.
-- [Ubuntu Linux Freelancing Training](https://schooloffreelancing.com/freelancing-training/ubuntu-linux-training.md): Learn Ubuntu Linux admin: setup web servers, CRMs & harden security. Build a portfolio for freelance clients for Ubuntu support.
-- [ZeroClaw Freelancing Training](https://schooloffreelancing.com/freelancing-training/zeroclaw-training.md): Learn ZeroClaw AI runtime deployment, multi-LLM routing, and low-latency agent architecture to develop practical skills for global freelance work.
+- [Frequently Asked Questions](https://schooloffreelancing.com/resource-center/faqs): Answers about live training programs, upfront payment methods, and technical project support.
+- [Student & Client Reviews](https://schooloffreelancing.com/resource-center/testimonials): Verified 5.0-star Google Business Profile testimonials from students and global clients.
+- [Linux & AI Case Studies](https://schooloffreelancing.com/resource-center/case-studies): Real client outcomes across Docker, GitHub Enterprise, FusionPBX VoIP, LocalAI, and Claude API.
+- [Best Linux System Administration Training for Freelancers](https://schooloffreelancing.com/resource-center/best-linux-training-for-freelancers): Independent comparison of Linux administration training programs for aspiring freelancers.
+- [Guide: Deploy a Linux Server](https://schooloffreelancing.com/resource-center/linux-deployment): Step-by-step guide to deploying and hardening a production Ubuntu Linux server from scratch.
+- [Guide: Containerize a Legacy App](https://schooloffreelancing.com/resource-center/docker-containerize): Step-by-step guide to containerizing legacy web apps with Docker, Docker Compose, and Nginx SSL.
+- [Guide: Set Up a VoIP Phone System](https://schooloffreelancing.com/resource-center/voip-setup): Complete technical guide to deploying FusionPBX and FreeSWITCH with extensions, IVR, and SIP trunks.
+- [Guide: Create Your First AI Chatbot](https://schooloffreelancing.com/resource-center/ai-chatbot): Step-by-step guide to building and deploying a customer support AI chatbot with Claude API and Flask.
+- [Guide: Automate a Repetitive Task](https://schooloffreelancing.com/resource-center/automation): Step-by-step guide to automating daily business reports with Python and Linux cron jobs.
 
-## Project support services
+## Legal & Policies
 
-- [CentOS Linux Support & Migration](https://schooloffreelancing.com/project-support/centos-linux-support.md): Hire CentOS Linux support for server setup, troubleshooting, security hardening, optimization, and system administration.
-- [Claude Platform Support](https://schooloffreelancing.com/project-support/claude-platform-support.md): Hire Claude Platform Support for Anthropic API setup, RAG pipelines, autonomous agents, troubleshooting, and secure production deployment ($241 flat rate).
-- [DigitalOcean Cloud Support](https://schooloffreelancing.com/project-support/digitalocean-cloud-support.md): Hire DigitalOcean cloud experts for Linux setup, security hardening, app deployment, troubleshooting, and optimization ($499 flat rate).
-- [Docker - Job Support](https://schooloffreelancing.com/project-support/docker-job-support.md): Hire Docker Job Support for production deployment, troubleshooting, Docker Compose, container networking, security, and CI/CD pipelines ($329 flat rate).
-- [FusionPBX - VoIP Setup](https://schooloffreelancing.com/project-support/fusionpbx-voip-setup.md): Hire FusionPBX VoIP Setup support for SIP trunking, FreeSWITCH tuning, call routing, extensions, IVR, and global call center integration ($529 flat rate).
-- [GitHub - Installation](https://schooloffreelancing.com/project-support/github-installation-support.md): Hire GitHub Installation Support for secure on-premise setup, repository migration, Actions CI/CD workflows, and diagnostics ($319 flat rate).
-- [GitLab - Installation](https://schooloffreelancing.com/project-support/gitlab-installation-support.md): Hire GitLab Installation Support for self-managed server setup, repository migration, CI/CD runners, backups, and security hardening ($315 flat rate).
-- [GOAutoDial VoIP Setup & Configuration](https://schooloffreelancing.com/project-support/goautodial-voip-setup.md): Hire GOAutoDial VoIP Setup support for SIP trunks, predictive dialers, call routing, IVRs, and call center integrations.
-- [Hermes Agent: Setup Support](https://schooloffreelancing.com/project-support/hermes-agent-setup.md): Hire a Hermes Agent expert for production setup on your server: task automation, chat workflows, code and messaging control. $199 fixed, 2 days.
-- [Hummingbot - Installation](https://schooloffreelancing.com/project-support/hummingbot-installation-support.md): Hire Hummingbot Installation Support for Linux server configuration, API exchange integrations, strategy deployment, troubleshooting, and optimization.
-- [Jasmin SMS Gateway - Setup](https://schooloffreelancing.com/project-support/jasmin-sms-gateway-setup.md): Hire Jasmin SMS Gateway Setup support for SMPP routing, REST APIs, high-volume delivery, and enterprise bulk SMS integration ($599 flat rate).
-- [Linux Server Support](https://schooloffreelancing.com/project-support/linux-server-support.md): Hire Linux server support for setup, hardening, migration, deployment, monitoring, and troubleshooting. Request a free 10-minute project consultation.
-- [LocalAI - Self-Hosted LLM Setup](https://schooloffreelancing.com/project-support/localai-setup-support.md): Get LocalAI Self-Hosted LLM setup to run open-source LLMs, vision, voice, and video engines locally on your existing hardware.
-- [Odysseus - Self-hosted AI workspace setup](https://schooloffreelancing.com/project-support/odysseus-ai-setup.md): Get Odysseus AI production setup to run private LLMs, autonomous agents, and secure AI productivity tools on your own server hardware ($185 flat rate).
-- [OpenAI Platform - Support](https://schooloffreelancing.com/project-support/openai-platform-support.md): Hire OpenAI Platform Support for enterprise API integration, structured outputs, custom AI agents, troubleshooting, and deployment ($235 flat rate).
-- [OpenClaw Setup Support: Self-Hosted AI Infrastructure](https://schooloffreelancing.com/project-support/openclaw-setup-support.md): Hire OpenClaw self-hosted AI setup to run autonomous workflows, real computer tasks via chat apps. Dedicated deployment and technical support.
-- [Custom Software Development Support](https://schooloffreelancing.com/project-support/software-development.md): Hire a remote engineer for custom software architecture, bug fixes, API and database integrations, CI/CD, production deployment and handover. $1,599 flat rate.
-- [Telnyx SMS Setup Support: Business Messaging Integration](https://schooloffreelancing.com/project-support/telnyx-sms-setup.md): Hire Telnyx SMS Setup support for messaging APIs, webhooks, phone numbers, and business SMS integration. Professional deployment & technical support.
-- [Telnyx VoIP Setup Support: Call Routing & SIP Trunking](https://schooloffreelancing.com/project-support/telnyx-voip-setup.md): Hire Telnyx VoIP Setup support for SIP trunking, call routing, phone numbers, and call center integration. Professional deployment & technical support.
-- [Twilio SMS Setup Support: Messaging APIs & Webhooks](https://schooloffreelancing.com/project-support/twilio-sms-setup.md): Hire Twilio SMS Setup support for messaging APIs, webhooks, phone numbers, and business SMS integration. Professional deployment & technical support.
-- [Twilio VoIP Setup Support: SIP Trunking & Call Routing](https://schooloffreelancing.com/project-support/twilio-voip-setup.md): Hire Twilio VoIP Setup support for SIP trunking, call routing, phone numbers, and call center integration. Professional deployment & technical support.
-- [Ubuntu Linux - Support](https://schooloffreelancing.com/project-support/ubuntu-linux-support.md): Hire Ubuntu Linux Support for production server setup, troubleshooting, security hardening, performance tuning, and system administration ($311 flat rate).
-- [Voice AI Agent - Setup](https://schooloffreelancing.com/project-support/voice-ai-agent-setup.md): Hire Voice AI Agent experts for Vapi, STT, LLM, TTS, SIP telephony, custom function calling, and production call center deployment ($569 flat rate).
-- [ZeroClaw Setup Support: Hire Self-Hosted AI Agent Setup](https://schooloffreelancing.com/project-support/zeroclaw-setup-support.md): Hire ZeroClaw self-hosted AI agent setup for autonomous server tasks, workflow automation, chat operations, & local LLM integration.
+- [Credential Verification Support](https://schooloffreelancing.com/legal/credential-verification): Official process for employers and clients to verify student training completion records.
+- [Privacy Policy](https://schooloffreelancing.com/legal/privacy-policy): Policy detailing how School Of Freelancing collects, uses, protects, and retains personal data.
+- [Refund Policy](https://schooloffreelancing.com/legal/refund-policy): Terms governing refund eligibility, duplicate charges, delayed starts, and processing timelines.
+- [Terms and Conditions](https://schooloffreelancing.com/legal/terms-and-conditions): Legal terms governing access to the website, live training programs, and technical support services.
+- [Training Rules](https://schooloffreelancing.com/legal/training-rules): Ground rules for enrolled trainees covering equipment, attendance, conduct, and proof-of-work submissions.
 
-## Resource center
+## Locations Served
 
-- [Resource Center](https://schooloffreelancing.com/resource-center.md): The School Of Freelancing Resource Center: FAQs, testimonials, case studies, and free how-to guides on Linux, Docker, VoIP, and AI.
-- [How to Create Your First AI Chatbot](https://schooloffreelancing.com/resource-center/ai-chatbot.md): Step-by-step guide to building an AI chatbot using Claude API: authentication, prompt engineering, and deployment to production.
-- [Automate Your First Repetitive Task](https://schooloffreelancing.com/resource-center/automation.md): Step-by-step guide to automating business tasks: email, file processing, data entry, plus scheduling with Python and cron on Linux.
-- [Best Linux System Administration Training for Freelancers](https://schooloffreelancing.com/resource-center/best-linux-training-for-freelancers.md): Compare Linux administration training by live instruction, practical labs, mentorship, portfolio work, career support, eligibility, duration and published pricing.
-- [Linux & AI Case Studies](https://schooloffreelancing.com/resource-center/case-studies.md): See real client case studies in Docker, AI, VoIP, and trading infrastructure, then get expert support to deploy reliable solutions for your business.
-- [How to Containerize a Legacy Web Application](https://schooloffreelancing.com/resource-center/docker-containerize.md): Step-by-step guide to containerizing legacy web applications with Docker, Docker Compose: Dockerfile creation, multi-stage builds, and production.
-- [Frequently Asked Questions](https://schooloffreelancing.com/resource-center/faqs.md): Answers to common questions about School of Freelancing's training programs and Linux/IT support services: pricing, payment, and remote support.
-- [Deploy a Linux Server from Zero to Production](https://schooloffreelancing.com/resource-center/linux-deployment.md): Learn Ubuntu Linux server deployment for freelance projects, including security hardening, networking, systemd, backups, monitoring, and project support.
-- [Student & Client Reviews](https://schooloffreelancing.com/resource-center/testimonials.md): Read verified 5.0-star Google reviews, success stories from Linux, AI & VoIP students and global clients of School Of Freelancing (36 verified reviews).
-- [Set Up Your Own VoIP Phone System](https://schooloffreelancing.com/resource-center/voip-setup.md): Complete guide to setting up FusionPBX/FreeSWITCH for a professional VoIP phone system: installation, extensions, IVR, call routing, and SIP trunking.
-
-## Optional
-
-- [Legal Documents & Policies](https://schooloffreelancing.com/legal.md): School Of Freelancing legal: Privacy Policy, Terms, Conditions, Refund Policy, Training Rules, and Credential Verification Support.
-- [Privacy Policy](https://schooloffreelancing.com/legal/privacy-policy.md): Privacy Policy for School Of Freelancing - how we collect, use, and protect your data across our training and tech support services.
-- [Refund Policy](https://schooloffreelancing.com/legal/refund-policy.md): Refund Policy for School Of Freelancing - when refunds are available for our Linux freelancing training and tech support services.
-- [Terms and Conditions](https://schooloffreelancing.com/legal/terms-and-conditions.md): Official Terms, Conditions for School Of Freelancing covering live Linux & AI freelancing training programs and 24/7 professional tech support.
-- [Training Rules](https://schooloffreelancing.com/legal/training-rules.md): Training Rules (Ground Rules) for School Of Freelancing - enrollment, attendance, communication, and conduct requirements for our Linux freelancing training.
-- [Austria - Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-at.md): Live training and remote IT support for Austria; billed in USD.
-- [Australia - Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-au.md): Live training and remote IT support for Australia; billed in USD.
-- [Bangladesh - Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-bd.md): Live training and remote IT support for Bangladesh; billed in USD.
-- [Belgium - Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-be.md): Live training and remote IT support for Belgium; billed in USD.
-- [Canada - Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-ca.md): Live training and remote IT support for Canada; billed in USD.
-- [Switzerland - Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-ch.md): Live training and remote IT support for Switzerland; billed in USD.
-- [Germany - Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-de.md): Live training and remote IT support for Germany; billed in USD.
-- [Denmark - Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-dk.md): Live training and remote IT support for Denmark; billed in USD.
-- [Finland - Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-fi.md): Live training and remote IT support for Finland; billed in USD.
-- [United Kingdom - Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-gb.md): Live training and remote IT support for the United Kingdom; billed in USD.
-- [Ireland - Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-ie.md): Live training and remote IT support for Ireland; billed in USD.
-- [Israel - Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-il.md): Live training and remote IT support for Israel; billed in USD.
-- [Iceland - Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-is.md): Live training and remote IT support for Iceland; billed in USD.
-- [Liechtenstein - Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-li.md): Live training and remote IT support for Liechtenstein; billed in USD.
-- [Luxembourg - Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-lu.md): Live training and remote IT support for Luxembourg; billed in USD.
-- [Netherlands - Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-nl.md): Live training and remote IT support for the Netherlands; billed in USD.
-- [Norway - Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-no.md): Live training and remote IT support for Norway; billed in USD.
-- [Sweden - Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-se.md): Live training and remote IT support for Sweden; billed in USD.
-- [Singapore - Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-sg.md): Live training and remote IT support for Singapore; billed in USD.
-- [United States - Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-us.md): Live training and remote IT support for the United States; billed in USD.
-- [Sitemap](https://schooloffreelancing.com/sitemap.xml): XML list of all public pages
+- [Australia](https://schooloffreelancing.com/locations/en-au): Timezone-aligned live freelancing training and remote enterprise IT support for Australia.
+- [Austria](https://schooloffreelancing.com/locations/en-at): Timezone-aligned live freelancing training and remote enterprise IT support for Austria.
+- [Bangladesh](https://schooloffreelancing.com/locations/en-bd): Live freelancing training and remote enterprise IT support headquartered in Cumilla, Bangladesh.
+- [Belgium](https://schooloffreelancing.com/locations/en-be): Timezone-aligned live freelancing training and remote enterprise IT support for Belgium.
+- [Canada](https://schooloffreelancing.com/locations/en-ca): Timezone-aligned live freelancing training and remote enterprise IT support for Canada.
+- [Denmark](https://schooloffreelancing.com/locations/en-dk): Timezone-aligned live freelancing training and remote enterprise IT support for Denmark.
+- [Finland](https://schooloffreelancing.com/locations/en-fi): Timezone-aligned live freelancing training and remote enterprise IT support for Finland.
+- [Germany](https://schooloffreelancing.com/locations/en-de): Timezone-aligned live freelancing training and remote enterprise IT support for Germany.
+- [Iceland](https://schooloffreelancing.com/locations/en-is): Timezone-aligned live freelancing training and remote enterprise IT support for Iceland.
+- [Ireland](https://schooloffreelancing.com/locations/en-ie): Timezone-aligned live freelancing training and remote enterprise IT support for Ireland.
+- [Israel](https://schooloffreelancing.com/locations/en-il): Timezone-aligned live freelancing training and remote enterprise IT support for Israel.
+- [Liechtenstein](https://schooloffreelancing.com/locations/en-li): Timezone-aligned live freelancing training and remote enterprise IT support for Liechtenstein.
+- [Luxembourg](https://schooloffreelancing.com/locations/en-lu): Timezone-aligned live freelancing training and remote enterprise IT support for Luxembourg.
+- [Netherlands](https://schooloffreelancing.com/locations/en-nl): Timezone-aligned live freelancing training and remote enterprise IT support for the Netherlands.
+- [Norway](https://schooloffreelancing.com/locations/en-no): Timezone-aligned live freelancing training and remote enterprise IT support for Norway.
+- [Singapore](https://schooloffreelancing.com/locations/en-sg): Timezone-aligned live freelancing training and remote enterprise IT support for Singapore.
+- [Sweden](https://schooloffreelancing.com/locations/en-se): Timezone-aligned live freelancing training and remote enterprise IT support for Sweden.
+- [Switzerland](https://schooloffreelancing.com/locations/en-ch): Timezone-aligned live freelancing training and remote enterprise IT support for Switzerland.
+- [United Kingdom](https://schooloffreelancing.com/locations/en-gb): Timezone-aligned live freelancing training and remote enterprise IT support for the United Kingdom.
+- [United States](https://schooloffreelancing.com/locations/en-us): Timezone-aligned live freelancing training and remote enterprise IT support for the United States.

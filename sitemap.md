@@ -7,7 +7,7 @@
 - [AI Support](https://schooloffreelancing.com/ai-chat)
 - [Contact Us](https://schooloffreelancing.com/contact-us)
 
-## Freelancing training
+## Freelancing training (21 programs)
 
 - [Freelance skills training and courses](https://schooloffreelancing.com/freelancing-training)
 - [Bulk SMS - Setup Training](https://schooloffreelancing.com/freelancing-training/bulk-sms-setup-training)
@@ -32,7 +32,7 @@
 - [Ubuntu Linux Freelancing Training](https://schooloffreelancing.com/freelancing-training/ubuntu-linux-training)
 - [ZeroClaw Freelancing Training](https://schooloffreelancing.com/freelancing-training/zeroclaw-training)
 
-## Project support
+## Project support (24 services)
 
 - [Get Project Support](https://schooloffreelancing.com/project-support)
 - [CentOS Linux Support & Migration](https://schooloffreelancing.com/project-support/centos-linux-support)
