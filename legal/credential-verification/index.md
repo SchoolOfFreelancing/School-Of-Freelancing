@@ -18,7 +18,7 @@ Effective date:September 5, 2026 Last updated:November 13, 2026 School Of Freela
 
 Credential Verification Support is the service through which School Of Freelancing confirms directly to a requesting organization that a named student completed one of our[freelancing training programs](/freelancing-training). Prospective employers, clients and partner platforms use it to check a candidate's training record with the school itself.
 
-School Of Freelancing was founded in 2015 by Karim (Masum), a Government-Verified Freelancer (Bangladesh, ID: F126196700864). Learn more[about us](/about-us), or read what graduates say on our[testimonials](/resource-center/testimonials)page.
+School Of Freelancing was founded in 2015 by Karim (Masum), a Government-Verified Freelancer (Bangladesh). Learn more[about us](/about-us), or read what graduates say on our[testimonials](/resource-center/testimonials)page.
 
 ## 2. What We Confirm and What We Don't
 
