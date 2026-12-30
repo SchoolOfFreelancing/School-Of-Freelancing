@@ -6,93 +6,20 @@ description: "Get flat-rate remote support for Linux, Docker, OpenAI, Telnyx, an
 canonical_url: "https://schooloffreelancing.com/project-support"
 ---
 
-# Linux and Cloud Project Support
+
+# Get Project Support | School Of Freelancing
+
+Source: https://schooloffreelancing.com/project-support
 
 Top-Rated Remote Tech Support for Your Business
 
-All24
+All 21 Linux 4 DevOps 3 AI 7 VoIP 4 SMS 3
 
-Linux5
-
-DevOps4
-
-AI9
-
-VoIP4
-
-SMS3
-
-Showing 24 services
+Showing 21 services
 
 ## All Support Services
 
-![DigitalOcean Project Support](/assets/images/digitalocean.svg)
-
-### [DigitalOcean Cloud Support](/project-support/digitalocean-cloud-support)
-
-Hire DigitalOcean cloud experts for Linux, security, deployment, troubleshooting, and optimization-on demand.
-
-- 24/7 Emergency Response
-- Full Server Maintenance
-- Cost & Resource Optimization
-- Automated Backup & Monitoring
-- Production Ready App Deployment
-
-Support investment:
-
-Flat rate
-
-**$499**
-
-Delivery:3-4 Business Days (Fully Tested)
-
-[View Support Details](/project-support/digitalocean-cloud-support)
-
-![Hummingbot Setup Support](/assets/images/blackhummingbot.svg)
-
-### [Hummingbot Installation Support](/project-support/hummingbot-installation-support)
-
-Hire Hummingbot experts support to fix installation, dependencies, API, configuration, and deployment issues fast.
-
-- 24/7 Emergency Response
-- Setup Production Hummingbot on Tailscale
-- Setup MCP, Gateway & Telegram Bot
-- API Integration, Strategy & Bug Fixing
-- Post-installation Hummingbot Support
-
-Support investment:
-
-Flat rate
-
-**$999**
-
-Delivery:5-6 Business Days (Fully Tested)
-
-[View Support Details](/project-support/hummingbot-installation-support)
-
-### [Voice AI Agent Setup](/project-support/voice-ai-agent-setup)
-
-Hire Voice AI Agent experts for Vapi, STT, LLM, TTS, telephony, API integration, and deployment.
-
-- Custom STT, LLM & TTS Integration
-- Real-Time Latency & Audio Optimization
-- Multi-Language & Dialect Support Setup
-- Advanced Function Calling Configurations
-- Detailed Analytics & Call Analytics Setup
-
-Support investment:
-
-Flat rate
-
-**$569**
-
-Delivery:4-5 Business Days (Fully Tested)
-
-[View Support Details](/project-support/voice-ai-agent-setup)
-
-![Linux Server Support](/assets/images/linux.svg)
-
-### [Linux Server Support](/project-support/linux-server-support)
+### [Linux Server Support](https://schooloffreelancing.com/project-support/linux-server-support)
 
 Get elite Linux server support for seamless setup, airtight security, and high-performance deployment.
 
@@ -102,21 +29,11 @@ Get elite Linux server support for seamless setup, airtight security, and high-p
 - Post-Installation Optimization
 - Comprehensive Security Auditing
 
-Support investment:
+Support investment: Flat rate $399 Delivery: 3 Business Days (Fully Tested) [View Support Details](https://schooloffreelancing.com/project-support/linux-server-support)
 
-Flat rate
+### [Hermes Agent Setup](https://schooloffreelancing.com/project-support/hermes-agent-setup)
 
-**$399**
-
-Delivery:3 Business Days (Fully Tested)
-
-[View Support Details](/project-support/linux-server-support)
-
-![Hermes Agent Setup](/assets/images/hermesagent.svg)
-
-### [Hermes Agent Setup](/project-support/hermes-agent-setup)
-
-Production-ready Hermes Agent for seamless task automation, chat workflows, custom coding, and remote messaging control.
+Deploy production-ready Hermes Agent for task automation, chat workflows, coding & remote control. Get started.
 
 - Full Hermes Agent Setup
 - Custom Workflow Automation
@@ -124,21 +41,11 @@ Production-ready Hermes Agent for seamless task automation, chat workflows, cust
 - Dynamic Multi-Profile System
 - Secure Sandboxed Environment
 
-Support investment:
+Support investment: Flat rate $199 Delivery: 2 Business Days (Fully Tested) [View Support Details](https://schooloffreelancing.com/project-support/hermes-agent-setup)
 
-Flat rate
+### [Odysseus AI Setup](https://schooloffreelancing.com/project-support/odysseus-ai-setup)
 
-**$199**
-
-Delivery:2 Business Days (Fully Tested)
-
-[View Support Details](/project-support/hermes-agent-setup)
-
-![Odysseus AI Setup](/assets/images/odysseus.svg)
-
-### [Odysseus AI Setup](/project-support/odysseus-ai-setup)
-
-Hire Odysseus AI production setup to run private AI chats, autonomous agents, and productivity tools on your own hardware.
+Hire Odysseus AI setup to run private AI chats, autonomous agents, and productivity tools on your own hardware.
 
 - Production-Grade AI Deployment
 - Enterprise LLM Integration
@@ -146,21 +53,11 @@ Hire Odysseus AI production setup to run private AI chats, autonomous agents, an
 - Collaborative Web UI Access
 - Privacy & Security Hardening
 
-Support investment:
+Support investment: Flat rate $185 Delivery: 2 Business Days (Fully Tested) [View Support Details](https://schooloffreelancing.com/project-support/odysseus-ai-setup)
 
-Flat rate
+### [OpenClaw Setup Support](https://schooloffreelancing.com/project-support/openclaw-setup-support)
 
-**$185**
-
-Delivery:2 Business Days (Fully Tested)
-
-[View Support Details](/project-support/odysseus-ai-setup)
-
-![OpenClaw Setup Support](/assets/images/openclaw.svg)
-
-### [OpenClaw Setup Support](/project-support/openclaw-setup-support)
-
-Get a production-grade, self-hosted OpenClaw setup to run autonomous workflows and real-world computer tasks via chat.
+Get a self-hosted OpenClaw setup for autonomous workflows & computer tasks via chat. Get started.
 
 - Self-Hosted Infrastructure Deployment
 - Tool-Calling API Integration
@@ -168,21 +65,11 @@ Get a production-grade, self-hosted OpenClaw setup to run autonomous workflows a
 - Chat Platform Connectivity
 - Autonomous Agent Configuration
 
-Support investment:
+Support investment: Flat rate $189 Delivery: 2 Business Days (Fully Tested) [View Support Details](https://schooloffreelancing.com/project-support/openclaw-setup-support)
 
-Flat rate
+### [LocalAI Setup Support](https://schooloffreelancing.com/project-support/localai-setup-support)
 
-**$189**
-
-Delivery:2 Business Days (Fully Tested)
-
-[View Support Details](/project-support/openclaw-setup-support)
-
-![LocalAI Setup Support](/assets/images/localai.svg)
-
-### [LocalAI Setup Support](/project-support/localai-setup-support)
-
-Get LocalAI Self-Hosted LLM setup to run open-source LLMs, vision, voice, and video engines locally on your existing hardware.
+Get LocalAI setup to run open-source LLMs, vision, voice & video on your existing hardware. Book now.
 
 - Production-Grade LocalAI Installation
 - Model Gallery & YAML Configuration
@@ -190,21 +77,11 @@ Get LocalAI Self-Hosted LLM setup to run open-source LLMs, vision, voice, and vi
 - OpenAI-Compatible API Endpoint
 - Multimodal Engine Configuration
 
-Support investment:
+Support investment: Flat rate $169 Delivery: 2 Business Days (Fully Tested) [View Support Details](https://schooloffreelancing.com/project-support/localai-setup-support)
 
-Flat rate
+### [ZeroClaw Setup Support](https://schooloffreelancing.com/project-support/zeroclaw-setup-support)
 
-**$169**
-
-Delivery:2 Business Days (Fully Tested)
-
-[View Support Details](/project-support/localai-setup-support)
-
-![ZeroClaw Setup Support](/assets/images/zeroc.svg)
-
-### [ZeroClaw Setup Support](/project-support/zeroclaw-setup-support)
-
-Deploy ZeroClaw for your personal AI runtime, secure multi-LLM API routing, and low-latency language models.
+Deploy ZeroClaw for personal AI runtime, multi-LLM API routing & low-latency models. Get started.
 
 - Production-Grade ZeroClaw Installation
 - Multi-LLM Provider Endpoint Setup
@@ -212,19 +89,9 @@ Deploy ZeroClaw for your personal AI runtime, secure multi-LLM API routing, and 
 - Low-Latency Architecture Optimization
 - Post-Installation Infrastructure Support
 
-Support investment:
+Support investment: Flat rate $166 Delivery: 2 Business Days (Fully Tested) [View Support Details](https://schooloffreelancing.com/project-support/zeroclaw-setup-support)
 
-Flat rate
-
-**$166**
-
-Delivery:2 Business Days (Fully Tested)
-
-[View Support Details](/project-support/zeroclaw-setup-support)
-
-![GitLab Setup Support](/assets/images/gitlab.svg)
-
-### [GitLab Installation Support](/project-support/gitlab-installation-support)
+### [GitLab Installation Support](https://schooloffreelancing.com/project-support/gitlab-installation-support)
 
 GitLab Self-Managed setup support for teams to plan, code, secure, test, deploy & monitor apps from one UI.
 
@@ -234,19 +101,9 @@ GitLab Self-Managed setup support for teams to plan, code, secure, test, deploy 
 - Optimized CI/CD Runners Configuration
 - User Access Control & Security Hardening
 
-Support investment:
+Support investment: Flat rate $315 Delivery: 2 Business Days (Fully Tested) [View Support Details](https://schooloffreelancing.com/project-support/gitlab-installation-support)
 
-Flat rate
-
-**$315**
-
-Delivery:2 Business Days (Fully Tested)
-
-[View Support Details](/project-support/gitlab-installation-support)
-
-![GitHub Installation Support](/assets/images/github.svg)
-
-### [GitHub Installation Support](/project-support/github-installation-support)
+### [GitHub Installation Support](https://schooloffreelancing.com/project-support/github-installation-support)
 
 Hire GitHub Installation Support for secure setup, configuration, troubleshooting, and repo management.
 
@@ -256,19 +113,9 @@ Hire GitHub Installation Support for secure setup, configuration, troubleshootin
 - Optimized Actions Pipelines Configuration
 - Advanced Monitoring & Diagnostics
 
-Support investment:
+Support investment: Flat rate $319 Delivery: 2 Business Days (Fully Tested) [View Support Details](https://schooloffreelancing.com/project-support/github-installation-support)
 
-Flat rate
-
-**$319**
-
-Delivery:2 Business Days (Fully Tested)
-
-[View Support Details](/project-support/github-installation-support)
-
-![Docker Engineer Support](/assets/images/docker.svg)
-
-### [Docker Job Support](/project-support/docker-job-support)
+### [Docker Job Support](https://schooloffreelancing.com/project-support/docker-job-support)
 
 Hire Docker Job Support for deployment, troubleshooting, Docker Compose, containers, networking, and CI/CD.
 
@@ -278,19 +125,9 @@ Hire Docker Job Support for deployment, troubleshooting, Docker Compose, contain
 - Secure Secrets Management Deployment
 - Container Networking & Volume Setup
 
-Support investment:
+Support investment: Flat rate $329 Delivery: 2 Business Days (Fully Tested) [View Support Details](https://schooloffreelancing.com/project-support/docker-job-support)
 
-Flat rate
-
-**$329**
-
-Delivery:2 Business Days (Fully Tested)
-
-[View Support Details](/project-support/docker-job-support)
-
-![Telnyx VoIP Setup Support](/assets/images/telnyx.svg)
-
-### [Telnyx VoIP Setup](/project-support/telnyx-voip-setup)
+### [Telnyx VoIP Setup](https://schooloffreelancing.com/project-support/telnyx-voip-setup)
 
 Telnyx VoIP installation support for SIP trunking, private IP routing, and global call center integrations.
 
@@ -300,19 +137,9 @@ Telnyx VoIP installation support for SIP trunking, private IP routing, and globa
 - High-Availability SIP Trunking Integration
 - Advanced Quality of Service Optimization
 
-Support investment:
+Support investment: Flat rate $519 Delivery: 3 Business Days (Fully Tested) [View Support Details](https://schooloffreelancing.com/project-support/telnyx-voip-setup)
 
-Flat rate
-
-**$519**
-
-Delivery:3 Business Days (Fully Tested)
-
-[View Support Details](/project-support/telnyx-voip-setup)
-
-![Twilio VoIP Setup Support](/assets/images/twilio.svg)
-
-### [Twilio VoIP Setup](/project-support/twilio-voip-setup)
+### [Twilio VoIP Setup](https://schooloffreelancing.com/project-support/twilio-voip-setup)
 
 Hire Twilio VoIP Setup support for SIP trunking, call routing, phone numbers, and call center integration.
 
@@ -322,19 +149,9 @@ Hire Twilio VoIP Setup support for SIP trunking, call routing, phone numbers, an
 - Phone Numbers Provisioning Management
 - Real-Time Voice Insights & Diagnostics
 
-Support investment:
+Support investment: Flat rate $539 Delivery: 3 Business Days (Fully Tested) [View Support Details](https://schooloffreelancing.com/project-support/twilio-voip-setup)
 
-Flat rate
-
-**$539**
-
-Delivery:3 Business Days (Fully Tested)
-
-[View Support Details](/project-support/twilio-voip-setup)
-
-![FusionPBX VoIP Setup](/assets/images/fusionpbx.svg)
-
-### [FusionPBX VoIP Setup](/project-support/fusionpbx-voip-setup)
+### [FusionPBX VoIP Setup](https://schooloffreelancing.com/project-support/fusionpbx-voip-setup)
 
 Hire FusionPBX VoIP Setup support for SIP, call routing, extensions, IVR, and call center integration.
 
@@ -344,19 +161,9 @@ Hire FusionPBX VoIP Setup support for SIP, call routing, extensions, IVR, and ca
 - High-availability FreeSWITCH tuning.
 - Custom IVR & Multi-Level Auto-Attendant
 
-Support investment:
+Support investment: Flat rate $529 Delivery: 3 Business Days (Fully Tested) [View Support Details](https://schooloffreelancing.com/project-support/fusionpbx-voip-setup)
 
-Flat rate
-
-**$529**
-
-Delivery:3 Business Days (Fully Tested)
-
-[View Support Details](/project-support/fusionpbx-voip-setup)
-
-![GOAutoDial VoIP Setup](/assets/images/goautodial.svg)
-
-### [GOAutoDial VoIP Setup](/project-support/goautodial-voip-setup)
+### [GOAutoDial VoIP Setup](https://schooloffreelancing.com/project-support/goautodial-voip-setup)
 
 Hire GOAutoDial VoIP Setup support for SIP, dialers, call routing, IVR, and call center integration.
 
@@ -366,19 +173,9 @@ Hire GOAutoDial VoIP Setup support for SIP, dialers, call routing, IVR, and call
 - High-performance Kamailio engine tuning.
 - Interactive Voice & Campaign Setup
 
-Support investment:
+Support investment: Flat rate $525 Delivery: 3 Business Days (Fully Tested) [View Support Details](https://schooloffreelancing.com/project-support/goautodial-voip-setup)
 
-Flat rate
-
-**$525**
-
-Delivery:3 Business Days (Fully Tested)
-
-[View Support Details](/project-support/goautodial-voip-setup)
-
-![Ubuntu Linux Support](/assets/images/ubuntu.svg)
-
-### [Ubuntu Linux Support](/project-support/ubuntu-linux-support)
+### [Ubuntu Linux Support](https://schooloffreelancing.com/project-support/ubuntu-linux-support)
 
 Hire Ubuntu Linux Support for server setup, troubleshooting, security, optimization, and system administration.
 
@@ -388,19 +185,9 @@ Hire Ubuntu Linux Support for server setup, troubleshooting, security, optimizat
 - Automated DevOps Node Troubleshooting
 - System Monitoring & Log Management
 
-Support investment:
+Support investment: Flat rate $311 Delivery: 3 Business Days (Fully Tested) [View Support Details](https://schooloffreelancing.com/project-support/ubuntu-linux-support)
 
-Flat rate
-
-**$311**
-
-Delivery:3 Business Days (Fully Tested)
-
-[View Support Details](/project-support/ubuntu-linux-support)
-
-![CentOS Linux Support](/assets/images/centos.svg)
-
-### [CentOS Linux Support](/project-support/centos-linux-support)
+### [CentOS Linux Support](https://schooloffreelancing.com/project-support/centos-linux-support)
 
 Hire CentOS Linux Support for server setup, troubleshooting, security, optimization, and system administration.
 
@@ -410,87 +197,47 @@ Hire CentOS Linux Support for server setup, troubleshooting, security, optimizat
 - Modern Enterprise Migration Strategies
 - 24-Hour Post-Installation Support
 
-Support investment:
+Support investment: Flat rate $321 Delivery: 3 Business Days (Fully Tested) [View Support Details](https://schooloffreelancing.com/project-support/centos-linux-support)
 
-Flat rate
-
-**$321**
-
-Delivery:3 Business Days (Fully Tested)
-
-[View Support Details](/project-support/centos-linux-support)
-
-![OpenAI Platform Support](/assets/images/openai.svg)
-
-### [OpenAI Platform Support](/project-support/openai-platform-support)
+### [OpenAI Platform Support](https://schooloffreelancing.com/project-support/openai-platform-support)
 
 Hire OpenAI Support for API setup, integrations, agents, troubleshooting, and production deployment.
 
 - Enterprise OpenAI API Integration
-- Secure API Key Infrastructure Optimization
+- Secure API Key Infrastructure
 - Structured Data Formatting Setup
 - Custom Autonomous Agent Architecture
-- 24-Hour Post-Installation Support
+- Post-Installation Support
 
-Support investment:
+Support investment: Flat rate $235 Delivery: 1-2 Business Days (Fully Tested) [View Support Details](https://schooloffreelancing.com/project-support/openai-platform-support)
 
-Flat rate
-
-**$235**
-
-Delivery:1-2 Business Days (Fully Tested)
-
-[View Support Details](/project-support/openai-platform-support)
-
-![Claude Platform Support](/assets/images/claudelogo.svg)
-
-### [Claude Platform Support](/project-support/claude-platform-support)
+### [Claude Platform Support](https://schooloffreelancing.com/project-support/claude-platform-support)
 
 Deploy Claude apps: optimize Anthropic pipelines, track large contexts, implement tool-calling, and secure middleware.
 
 - Anthropic Claude API Integration
-- Context Window Optimization Management
-- Structured Tool-Calling Architecture
-- Secure Enterprise Middleware Deployment
-- 24-Hour Post-Installation Support
+- Context Window Optimization
+- Structured Tool-Calling Setup
+- Secure Enterprise Middleware
+- Post-Installation Support
 
-Support investment:
+Support investment: Flat rate $241 Delivery: 2 Business Days (Fully Tested) [View Support Details](https://schooloffreelancing.com/project-support/claude-platform-support)
 
-Flat rate
-
-**$241**
-
-Delivery:2 Business Days (Fully Tested)
-
-[View Support Details](/project-support/claude-platform-support)
-
-![Telnyx SMS Setup](/assets/images/telnyx.svg)
-
-### [Telnyx SMS Setup](/project-support/telnyx-sms-setup)
+### [Telnyx SMS Setup](https://schooloffreelancing.com/project-support/telnyx-sms-setup)
 
 Hire Telnyx SMS Setup support for messaging APIs, webhooks, phone numbers, and business SMS integration.
 
 - SMS Messaging Inbox Delivery Setup
-- A2P 10DLC Brand Registration Management
+- A2P 10DLC Brand Registration
 - Bulk Campaign Setup Optimization
-- Inbound/Outbound Webhook Testing Support
+- Inbound/Outbound Webhook Testing
 - Alphanumeric Sender ID Configuration
 
-Support investment:
+Support investment: Flat rate $985 Delivery: 1-2 Weeks (Fully Tested) [View Support Details](https://schooloffreelancing.com/project-support/telnyx-sms-setup)
 
-Flat rate
+### [Twilio SMS Setup & Support](https://schooloffreelancing.com/project-support/twilio-sms-setup)
 
-**$985**
-
-Delivery:1-2 Weeks (Fully Tested)
-
-[View Support Details](/project-support/telnyx-sms-setup)
-
-![Twilio SMS Setup](/assets/images/twilio.svg)
-
-### [Twilio SMS Setup & Support](/project-support/twilio-sms-setup)
-
-Professional Twilio SMS setup, API integration, and messaging automation.
+Professional Twilio SMS setup, API integration & messaging automation support. Get started.
 
 - Twilio Account & Messaging Setup
 - SMS API & Webhook Integration
@@ -498,19 +245,9 @@ Professional Twilio SMS setup, API integration, and messaging automation.
 - A2P 10DLC Compliance Setup
 - Alphanumeric Sender ID Setup
 
-Support investment:
+Support investment: Flat rate $990 Delivery: 1-2 Weeks (Fully Tested) [View Support Details](https://schooloffreelancing.com/project-support/twilio-sms-setup)
 
-Flat rate
-
-**$990**
-
-Delivery:1-2 Weeks (Fully Tested)
-
-[View Support Details](/project-support/twilio-sms-setup)
-
-![Jasmin SMS Gateway Support](/assets/images/jasmin.svg)
-
-### [Jasmin SMS Gateway Setup](/project-support/jasmin-sms-gateway-setup)
+### [Jasmin SMS Gateway Setup](https://schooloffreelancing.com/project-support/jasmin-sms-gateway-setup)
 
 Jasmin SMS Gateway setup with RESTful API, HTTP API, and SMPP server integration.
 
@@ -520,21 +257,11 @@ Jasmin SMS Gateway setup with RESTful API, HTTP API, and SMPP server integration
 - 2-Way Bulk SMS Inbox Testing
 - Billing & Traffic Monitoring Setup
 
-Support investment:
+Support investment: Flat rate $599 Delivery: 3 Business Days (Fully Tested) [View Support Details](https://schooloffreelancing.com/project-support/jasmin-sms-gateway-setup)
 
-Flat rate
+### [Custom Software Development](https://schooloffreelancing.com/project-support/software-development)
 
-**$599**
-
-Delivery:3 Business Days (Fully Tested)
-
-[View Support Details](/project-support/jasmin-sms-gateway-setup)
-
-![Custom Software Development Support](/assets/images/software.svg?v=20261204a)
-
-### [Custom Software Development](/project-support/software-development)
-
-Software development support tailored to your business needs and tech stack.
+Hire software development support tailored to your business needs & tech stack. Book now.
 
 - Custom Software Development
 - API & Third-Party Integration
@@ -542,20 +269,22 @@ Software development support tailored to your business needs and tech stack.
 - Database Design & Management
 - CI/CD & Production Deployment
 
-Support investment:
-
-Flat rate
-
-**$1,599**
-
-Delivery:10 Business Days (Fully Tested)
-
-[View Support Details](/project-support/software-development)
+Support investment: Flat rate $1,599 Delivery: 10 Business Days (Fully Tested) [View Support Details](https://schooloffreelancing.com/project-support/software-development)
 
 ## Something broken? We fix it fast.
 
 Tell us what's wrong and get a flat-rate quote from a working engineer, delivered fully tested.
 
-[Talk to Us](/contact-us)
+[Talk to Us](https://schooloffreelancing.com/contact-us) [Read FAQs](https://schooloffreelancing.com/resource-center/faqs)
 
-[Read FAQs](/resource-center/faqs)
+<!-- generated by make_llms_full.py -->
+
+## More support pages
+
+- [Telnyx SIP Trunking](https://schooloffreelancing.com/project-support/telnyx-voip-setup)
+- [Odysseus AI Support](https://schooloffreelancing.com/project-support/odysseus-ai-setup)
+- [Linux Server Support](https://schooloffreelancing.com/project-support/linux-server-support)
+- [Ubuntu Linux Support](https://schooloffreelancing.com/project-support/ubuntu-linux-support)
+- [Voice AI Agent Setup](https://schooloffreelancing.com/project-support/voice-ai-agent-setup)
+- [GOautodial VoIP Support](https://schooloffreelancing.com/project-support/goautodial-voip-setup)
+- [All project support services](https://schooloffreelancing.com/project-support)

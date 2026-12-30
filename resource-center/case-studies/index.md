@@ -100,11 +100,11 @@ School Of Freelancing designed and implemented Claude API integration into their
 
 What kinds of projects are covered in School Of Freelancing case studies?
 
-Our case studies document real-world production deployments across Linux server hardening, self-hosted AI agents (LocalAI, OpenClaw, Hermes Agent), Docker containerization, and enterprise VoIP/SMS infrastructure for clients worldwide.
+The case studies page covers Linux server hardening, self-hosted AI agents (LocalAI, OpenClaw, Hermes Agent), Docker containerization, and enterprise VoIP/SMS infrastructure.
 
 Are these case studies based on verified client and student work?
 
-Yes. Every deployment reflects real production architecture built or mentored by founder Karim (Masum) since 2015, backed by a 5.0 out of 5.0 rating across 36 verified Google reviews.
+The page presents deployment examples and outcomes. Contact School Of Freelancing for project scope and references relevant to your requirements.
 
 How can I request a similar deployment or 1-on-1 training for my team?
 

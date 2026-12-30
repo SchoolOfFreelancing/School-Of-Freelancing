@@ -71,7 +71,7 @@ School Of Freelancing (founded in 2015 by Government-Verified Freelancer Karim (
 
 - [Frequently Asked Questions](https://schooloffreelancing.com/resource-center/faqs): Answers about live training programs, upfront payment methods, and technical project support.
 - [Student & Client Reviews](https://schooloffreelancing.com/resource-center/testimonials): Verified 5.0-star Google Business Profile testimonials from students and global clients.
-- [Linux & AI Case Studies](https://schooloffreelancing.com/resource-center/case-studies): Real client outcomes across Docker, GitHub Enterprise, FusionPBX VoIP, LocalAI, and Claude API.
+- [Linux & AI Case Studies](https://schooloffreelancing.com/resource-center/case-studies): A collection of case studies covering Docker, GitHub Enterprise, FusionPBX VoIP, LocalAI, and Claude API.
 - [Best Linux System Administration Training for Freelancers](https://schooloffreelancing.com/resource-center/best-linux-training-for-freelancers): Independent comparison of Linux administration training programs for aspiring freelancers.
 - [Guide: Deploy a Linux Server](https://schooloffreelancing.com/resource-center/linux-deployment): Step-by-step guide to deploying and hardening a production Ubuntu Linux server from scratch.
 - [Guide: Containerize a Legacy App](https://schooloffreelancing.com/resource-center/docker-containerize): Step-by-step guide to containerizing legacy web apps with Docker, Docker Compose, and Nginx SSL.
