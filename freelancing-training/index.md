@@ -1,13 +1,13 @@
 ---
-title: "Freelance skills training and courses | School Of Freelancing"
+title: "Linux & AI Freelance Training | School Of Freelancing"
 author: "School Of Freelancing"
 date: 2026-12-23
-description: "Learn Linux, cloud, and AI through live, hands-on courses on real servers to build your freelance career and technical expertise."
+description: "Learn Linux, AI, VoIP and SMS through live, hands-on freelancing training. Build practical skills and prepare for international freelance projects."
 canonical_url: "https://schooloffreelancing.com/freelancing-training"
 ---
 
 
-# Freelance skills training and courses | School Of Freelancing
+# Linux & AI Freelance Training | School Of Freelancing
 
 Source: https://schooloffreelancing.com/freelancing-training
 

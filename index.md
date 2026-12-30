@@ -1,7 +1,7 @@
 ---
 title: "Freelance training and tech support | School Of Freelancing"
 author: "Karim (Masum), School Of Freelancing"
-description: "Master the freelance economy with professional training and dedicated technology project support. We help individuals launch careers and businesses execute technical roadmaps globally."
+description: "Learn Linux, cloud, VoIP and AI through live freelancing training. Get expert technology project support for businesses worldwide."
 canonical_url: "https://schooloffreelancing.com/"
 ---
 
