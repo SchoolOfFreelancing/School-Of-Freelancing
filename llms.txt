@@ -109,3 +109,7 @@ School Of Freelancing (founded in 2015 by Government-Verified Freelancer Karim (
 - [Switzerland](https://schooloffreelancing.com/locations/en-ch): Timezone-aligned live freelancing training and remote enterprise IT support for Switzerland.
 - [United Kingdom](https://schooloffreelancing.com/locations/en-gb): Timezone-aligned live freelancing training and remote enterprise IT support for the United Kingdom.
 - [United States](https://schooloffreelancing.com/locations/en-us): Timezone-aligned live freelancing training and remote enterprise IT support for the United States.
+
+## Discovery Resources
+
+- [Markdown Sitemap](https://schooloffreelancing.com/sitemap.md): Complete canonical URL inventory in Markdown format.
