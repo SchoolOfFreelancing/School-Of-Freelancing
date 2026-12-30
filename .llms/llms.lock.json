@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-30T09:02:26.338Z",
+  "entries": {
+    "agent": {
+      "slug": "agent",
+      "format": "llms.txt",
+      "sourceUrl": "https://www.agentdomain.xyz/llms.txt",
+      "etag": "W/\"75b17ccde606df3ab1032d70612ad0eb\"",
+      "lastModified": null,
+      "fetchedAt": "2026-12-30T09:02:26.098Z",
+      "checksum": "e6a4b180ccd3dab793701bbe5ac11560051b17541656b31e3a88fab200f3ac1e",
+      "size": 28196,
+      "name": ".agent"
+    },
+    "ai": {
+      "slug": "ai",
+      "format": "llms-full.txt",
+      "sourceUrl": "https://iteroapp.ai/llms-full.txt",
+      "etag": "W/\"66443d4fc53c6d485780f9139e798aad\"",
+      "lastModified": "Wed, 30 Dec 2026 09:01:06 GMT",
+      "fetchedAt": "2026-12-30T09:02:26.338Z",
+      "checksum": "4e907b24055858f9627548bb2c82953e1447d04602f3dba02e50970de2c52e8b",
+      "size": 150243,
+      "name": "AI"
+    }
+  }
+}

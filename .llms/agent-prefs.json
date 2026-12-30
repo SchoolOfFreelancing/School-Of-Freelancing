@@ -1,0 +1,9 @@
+{
+  "agents": [
+    "claude-code",
+    "adal",
+    "codex",
+    "gemini-cli",
+    "github-copilot"
+  ]
+}

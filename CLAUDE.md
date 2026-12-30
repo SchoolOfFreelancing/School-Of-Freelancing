@@ -377,3 +377,12 @@ printf '[LIVE VERIFICATION OK] All sitemap routes and configured endpoint checks
 ```
 
 The public discovery inventory above should be updated when files or Worker-generated endpoints change. Test additional `.well-known` files when their public availability is part of the changed work. The `/api/ai` and `/mcp` handlers are stateful/service endpoints and require purpose-built request checks; do not treat a GET 200 as their health criterion. The message-signature directory may return 503 until its secrets are configured; if that endpoint is intentionally unconfigured in the target environment, change the expected status explicitly in the test rather than ignoring failures.
+
+<!-- llmstxt:start -->
+## Installed Documentation (llmstxt)
+
+When working with these technologies, read the corresponding skill for detailed reference:
+
+- .agent: .agents/skills/agent/SKILL.md
+- AI: .agents/skills/ai/SKILL.md
+<!-- llmstxt:end -->
