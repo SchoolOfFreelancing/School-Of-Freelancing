@@ -27,15 +27,15 @@ path = [
   "logo.jpg"
 ]
 precedence = "aggregate"
-SPDX-FileCopyrightText = "2015-2026 SOF (School Of Freelancing)"
+SPDX-FileCopyrightText = "2015-2027 SOF (School Of Freelancing)"
 SPDX-License-Identifier = "GPL-3.0-or-later"
 
 [[annotations]]
 path = "assets/images/og-localai-training.jpg"
-SPDX-FileCopyrightText = "Copyright (C) 2015-2026 SOF (School Of Freelancing)"
+SPDX-FileCopyrightText = "Copyright (C) 2015-2027 SOF (School Of Freelancing)"
 SPDX-License-Identifier = "GPL-3.0-or-later"
 
 [[annotations]]
 path = "COPYRIGHT.md"
-SPDX-FileCopyrightText = "2015-2026 SOF (School Of Freelancing)"
+SPDX-FileCopyrightText = "2015-2027 SOF (School Of Freelancing)"
 SPDX-License-Identifier = "GPL-3.0-or-later"

@@ -1,4 +1,4 @@
-// Copyright (C) 2015-2026 SOF (School Of Freelancing)
+// Copyright (C) 2015-2027 SOF (School Of Freelancing)
 // SPDX-License-Identifier: GPL-3.0-or-later
 (function () {
   if (window.location.pathname.startsWith("/ai-chat") || document.getElementById("sof-chat-btn")) return;

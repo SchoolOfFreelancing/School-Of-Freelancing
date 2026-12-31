@@ -1,4 +1,4 @@
-// Copyright (C) 2015-2026 SOF (School Of Freelancing)
+// Copyright (C) 2015-2027 SOF (School Of Freelancing)
 // SPDX-License-Identifier: GPL-3.0-or-later
 /* WebMCP tools exposed on every page of schooloffreelancing.com. */
 (function () {

@@ -2,7 +2,7 @@
 
 # Copyright and Licensing Manifest
 
-- **Copyright Holder:** 2015–2026 SOF (School Of Freelancing)
+- **Copyright Holder:** 2015–2027 SOF (School Of Freelancing)
 - **Primary License:** GNU General Public License v3.0 or later (`GPL-3.0-or-later`)
 - **Full License Text:** [`LICENSE`](LICENSE)
 - **Machine-Readable REUSE Manifest:** [`REUSE.toml`](REUSE.toml)
