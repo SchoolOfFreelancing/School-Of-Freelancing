@@ -5,6 +5,8 @@ description: "Step-by-step guide to containerizing legacy web applications with 
 canonical_url: "https://schooloffreelancing.com/resource-center/blog/docker-containerize"
 ---
 
+Published: November 25, 2026 · Updated: December 31, 2026
+
 # Containerize a Legacy Web Application with Docker
 
 Transform any web application into a containerized, production-ready deployment.

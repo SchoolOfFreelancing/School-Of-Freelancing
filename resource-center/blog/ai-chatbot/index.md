@@ -5,6 +5,8 @@ description: "Step-by-step guide to building an AI chatbot using Claude API: aut
 canonical_url: "https://schooloffreelancing.com/resource-center/blog/ai-chatbot"
 ---
 
+Published: November 25, 2026 · Updated: December 31, 2026
+
 # How to Create Your First AI Chatbot
 
 Build a production-ready AI chatbot using Claude API in under an hour.

@@ -1,6 +1,6 @@
 # School Of Freelancing - Compact Page Index
 
-> Canonical index of 88 indexable HTML pages across training, technical support, locations, and resources. Full Markdown content is in [llms-full.txt](https://schooloffreelancing.com/llms-full.txt).
+> Canonical index of 91 indexable HTML pages across training, technical support, locations, and resources. Full Markdown content is in [llms-full.txt](https://schooloffreelancing.com/llms-full.txt).
 
 ## Core pages
 

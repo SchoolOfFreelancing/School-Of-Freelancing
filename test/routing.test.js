@@ -389,6 +389,14 @@ test('HTTP and www requests permanently redirect to the HTTPS apex and preserve 
 
 test('legacy support, training, deleted resource, registration, and AMP URLs redirect to current canonicals', async () => {
   const redirects = [
+    ['/freelance-training', '/freelancing-training'],
+    ['/freelance-training/', '/freelancing-training'],
+    ['/training', '/freelancing-training'],
+    ['/training/', '/freelancing-training'],
+    ['/blog', '/resource-center/blog'],
+    ['/community', '/resource-center/community'],
+    ['/resource-center/qapage', '/resource-center/faqs'],
+    ['/resource-center/qapage/', '/resource-center/faqs'],
     ['/client-support', '/project-support'],
     ['/client-support/digitalocean-cloud-support?ref=old', '/project-support/digitalocean-cloud-support?ref=old'],
     ['/client-support/linux-server-services/', '/project-support/linux-server-support'],

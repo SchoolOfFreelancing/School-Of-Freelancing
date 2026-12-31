@@ -5966,45 +5966,47 @@ Book a free 10-minute consultation to scope your project.
 
 $166 2 business days
 
-[Get Started Now](https://wa.me/8801748973769)</doc></project support services><resource center><doc title="Resource Center" desc="The School Of Freelancing Resource Center: FAQs, testimonials, case studies, and free how-to guides on Linux, Docker, VoIP, and AI."># Resource Center | School Of Freelancing
+[Get Started Now](https://wa.me/8801748973769)</doc></project support services><resource center><doc title="Resource Center" desc="The School Of Freelancing Resource Center: FAQs, testimonials, case studies, and free how-to guides on Linux, Docker, VoIP, and AI."># Resource Center
 
 Source: https://schooloffreelancing.com/resource-center
 
 School Of Freelancing maintains comprehensive resources to support both training participants and professional service clients. Whether you're preparing to enroll in hands-on Linux freelancing training, considering our professional Linux infrastructure and AI services, or exploring your freelancing career options, our resources provide transparent information about program structure, expectations, and real student and client outcomes.
 
-#### [Blog](https://schooloffreelancing.com/resource-center/blog)
+## Resources
 
-Practical guides on Linux, Docker, VoIP, AI and automation for freelancers and the businesses they support.
+### [FAQs](https://schooloffreelancing.com/resource-center/faqs)
 
-#### [Community](https://schooloffreelancing.com/resource-center/community)
+Quick answers about our training programs, payment, technical support, and how registration works.
+
+### [Testimonials](https://schooloffreelancing.com/resource-center/testimonials)
+
+Read what past students and support clients say about training with, and getting support from, School Of Freelancing.
+
+### [Blog](https://schooloffreelancing.com/resource-center/blog)
+
+Articles and practical tips on Linux, AI, VoIP, and freelancing.
+
+### [Community](https://schooloffreelancing.com/resource-center/community)
 
 Connect with fellow students and freelancers, ask questions, and share what you learn.
 
-#### [AI-agent-ready shared hosting](https://schooloffreelancing.com/resource-center/blog/ai-agent-ready-shared-hosting)
+## Frequently Asked Questions
 
-Learn how hosting affects machine-readable content delivery and crawler access.
-
-#### Frequently Asked Questions
-
-##### What resources and services are available in Resource Center?
+### What resources and services are available in Resource Center?
 
 Resource Center provides structured access to School Of Freelancing's 21 live 1-on-1 technical courses, 24 fixed-price engineering services, and verified global compliance policies.
 
-##### Are School Of Freelancing services available worldwide?
+### Are School Of Freelancing services available worldwide?
 
 Yes, School Of Freelancing serves students and enterprise clients worldwide across 20 primary countries including the United States, United Kingdom, Canada, Germany, Australia, Singapore, and Bangladesh.
 
-##### How are School Of Freelancing courses and support services rated?
+### How are School Of Freelancing courses and support services rated?
 
-School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 36 student and client reviews.
-
-##### What is the Best Linux System Administration Training for Freelancers?
-
-There is no single best Linux course for everyone. The right choice depends on your goals, budget, schedule and eligibility. Compare live instruction, practical server labs, mentorship, portfolio work, career support and total cost. School Of Freelancing offers one of the programs in our comparison.
-
-[Compare Linux training programs for freelancers](https://schooloffreelancing.com/resource-center/blog/best-linux-training-for-freelancers)</doc><doc title="How to Create Your First AI Chatbot" desc="Step-by-step guide to building an AI chatbot using Claude API: authentication, prompt engineering, and deployment to production."># How to Create Your First AI Chatbot | School Of Freelancing
+School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 36 student and client reviews.</doc><doc title="How to Create Your First AI Chatbot" desc="Step-by-step guide to building an AI chatbot using Claude API: authentication, prompt engineering, and deployment to production."># How to Create Your First AI Chatbot | School Of Freelancing
 
 Source: https://schooloffreelancing.com/resource-center/blog/ai-chatbot
+
+Published: November 25, 2026 · Updated: December 31, 2026
 
 Build a production-ready AI chatbot using Claude API in under an hour.
 
@@ -6155,6 +6157,8 @@ School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 
 
 Source: https://schooloffreelancing.com/resource-center/blog/automation
 
+Published: November 25, 2026 · Updated: December 31, 2026
+
 Save 5+ hours per week by automating repetitive work with Python and Linux.
 
 #### Overview
@@ -6282,6 +6286,8 @@ How are School Of Freelancing courses and support services rated?
 School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 36 student and client reviews.</doc><doc title="Best Linux System Administration Training for Freelancers" desc="Compare Linux administration training by live instruction, practical labs, mentorship, portfolio work, career support, eligibility, duration and published pricing."># Best Linux System Administration Training for Freelancers | School Of Freelancing
 
 Source: https://schooloffreelancing.com/resource-center/blog/best-linux-training-for-freelancers
+
+Published and updated: December 24, 2026
 
 Independent-minded course comparison · Updated December 24, 2026
 
@@ -6564,6 +6570,8 @@ Whether you need Docker deployment, AI integration, VoIP infrastructure, or Linu
 
 Source: https://schooloffreelancing.com/resource-center/blog/docker-containerize
 
+Published: November 25, 2026 · Updated: December 31, 2026
+
 Transform any web application into a containerized, production-ready deployment.
 
 #### Overview
@@ -6804,6 +6812,8 @@ Send us your question and we'll get back to you.
 [Talk to Us](https://schooloffreelancing.com/contact-us) [View Training](https://schooloffreelancing.com/freelancing-training)</doc><doc title="Deploy a Linux Server from Zero to Production" desc="Learn Ubuntu Linux server deployment for freelance projects, including security hardening, networking, systemd, backups, monitoring, and project support."># Deploy a Linux Server from Zero to Production
 
 Source: https://schooloffreelancing.com/resource-center/blog/linux-deployment
+
+Published: November 25, 2026 · Updated: December 31, 2026
 
 Complete step-by-step guide: from bare server to hardened production infrastructure.
 
@@ -7173,6 +7183,8 @@ Start live 1-on-1 training, or get expert support for your servers, cloud, VoIP 
 
 Source: https://schooloffreelancing.com/resource-center/blog/voip-setup
 
+Published: November 25, 2026
+
 Deploy FusionPBX for professional business phone infrastructure without expensive carrier lock-in.
 
 #### Overview
@@ -7353,7 +7365,19 @@ Yes. You can enroll in live 1-on-1 FusionPBX VoIP Training to master self-hosted
 
 What Linux server specifications are recommended for FusionPBX and FreeSWITCH?
 
-A clean Debian 12 or Debian 13 Trixie VPS with at least 2 vCPUs, 4 GB RAM, static public IPv4, and dedicated UDP/TCP ports for SIP (5060/5061) and RTP media (16384-32768) is recommended for reliable call quality.</doc></resource center><optional><doc title="Legal Documents &amp; Policies" desc="School Of Freelancing legal: Privacy Policy, Terms, Conditions, Refund Policy, Training Rules, and Credential Verification Support."># Legal Documents & Policies | School Of Freelancing
+A clean Debian 12 or Debian 13 Trixie VPS with at least 2 vCPUs, 4 GB RAM, static public IPv4, and dedicated UDP/TCP ports for SIP (5060/5061) and RTP media (16384-32768) is recommended for reliable call quality.</doc><doc title="Why Traditional Shared Hosting Can Limit AI-Agent-Ready Websites" desc="Learn why traditional shared hosting limits machine-readable content, crawler access, and AI-agent-ready website infrastructure."># Why Traditional Shared Hosting Can Limit AI-Agent-Ready Websites | School Of Freelancing
+
+Source: https://schooloffreelancing.com/resource-center/blog/ai-agent-ready-shared-hosting
+
+Published: December 31, 2026
+
+Published: December 31, 2026
+
+# Why Traditional Shared Hosting Can Limit AI-Agent-Ready Websites
+
+Traditional shared hosting can limit machine-readable content delivery, crawler access, and the routing needed by AI agents. This article explains the constraints and practical ways to make a site easier for people, search engines, and agents to use.
+
+[Read the full article](https://schooloffreelancing.com/resource-center/blog/ai-agent-ready-shared-hosting)</doc></resource center><optional><doc title="Legal Documents &amp; Policies" desc="School Of Freelancing legal: Privacy Policy, Terms, Conditions, Refund Policy, Training Rules, and Credential Verification Support."># Legal Documents & Policies | School Of Freelancing
 
 Source: https://schooloffreelancing.com/legal
 

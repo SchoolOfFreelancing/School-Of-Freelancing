@@ -5,6 +5,8 @@ description: "Step-by-step guide to automating business tasks: email, file proce
 canonical_url: "https://schooloffreelancing.com/resource-center/blog/automation"
 ---
 
+Published: November 25, 2026 · Updated: December 31, 2026
+
 # Automate Your First Repetitive Task
 
 Save 5+ hours per week by automating repetitive work with Python and Linux.

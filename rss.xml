@@ -5,10 +5,17 @@
     <link>https://schooloffreelancing.com/</link>
     <description>Linux and AI freelancing training and professional technical support.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:26:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
     <generator>School Of Freelancing RSS Feed</generator>
     <ttl>60</ttl>
     <atom:link href="https://schooloffreelancing.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Why Traditional Shared Hosting Can Limit AI-Agent-Ready Websites</title>
+      <link>https://schooloffreelancing.com/resource-center/blog/ai-agent-ready-shared-hosting</link>
+      <description>How hosting affects machine-readable content delivery, crawler access, and AI-agent-ready website infrastructure.</description>
+      <guid isPermaLink="true">https://schooloffreelancing.com/resource-center/blog/ai-agent-ready-shared-hosting</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Freelance training and tech support | School Of Freelancing</title>
       <link>https://schooloffreelancing.com/</link>

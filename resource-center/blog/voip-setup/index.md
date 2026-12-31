@@ -5,6 +5,8 @@ description: "Complete guide to setting up FusionPBX/FreeSWITCH for a profession
 canonical_url: "https://schooloffreelancing.com/resource-center/blog/voip-setup"
 ---
 
+Published: November 25, 2026
+
 # Set Up Your Own VoIP Phone System
 
 Deploy FusionPBX for professional business phone infrastructure without expensive carrier lock-in.

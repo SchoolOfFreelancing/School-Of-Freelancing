@@ -26,7 +26,6 @@ Disallow: /cgi-bin/
 Disallow: /scripts/
 Disallow: /tmp/
 Disallow: /cdn-cgi/
-Disallow: /*.md$
 
 # ==============================================================================
 # Permitted crawlers — search engines, AI retrieval, live agents, AI training.

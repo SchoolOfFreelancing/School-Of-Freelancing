@@ -5,6 +5,8 @@ description: "Learn Ubuntu Linux server deployment for freelance projects, inclu
 canonical_url: "https://schooloffreelancing.com/resource-center/blog/linux-deployment"
 ---
 
+Published: November 25, 2026 · Updated: December 31, 2026
+
 # Deploy a Production-Ready Linux Server From Zero
 
 Complete step-by-step guide: from bare server to hardened production infrastructure.

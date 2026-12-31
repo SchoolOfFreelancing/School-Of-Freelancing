@@ -5980,6 +5980,22 @@ Quick answers about our training programs, payment, technical support, and how r
 
 Read what past students and support clients say about training with, and getting support from, School Of Freelancing.
 
+#### [Blog](https://schooloffreelancing.com/resource-center/blog)
+
+Practical articles on Linux, Docker, VoIP, AI, and freelancing.
+
+#### [Community](https://schooloffreelancing.com/resource-center/community)
+
+Connect with fellow students and freelancers, ask questions, and share what you learn.
+
+#### [AI-agent-ready shared hosting](https://schooloffreelancing.com/resource-center/blog/ai-agent-ready-shared-hosting)
+
+How hosting can affect machine-readable delivery, crawler access, and agent interoperability.
+
+#### [Legal Documents & Policies](https://schooloffreelancing.com/legal)
+
+Review credential verification, privacy, refund, terms, and training policies.
+
 #### [Case Studies](https://schooloffreelancing.com/resource-center/blog/case-studies)
 
 Real case studies from clients: Docker deployments, AI integrations, VoIP systems, and trading infrastructure.
