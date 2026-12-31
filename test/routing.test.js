@@ -327,6 +327,17 @@ test('static asset responses pass through and fetch failures return no-store 503
   assert.equal(failed.headers.get('Cache-Control'), 'no-store');
 });
 
+test('PDF files use the static asset passthrough without page metadata', async () => {
+  reset();
+  assetResponse = new Response('pdf bytes', { status: 200, headers: { 'Content-Type': 'application/pdf' } });
+  const response = await worker.fetch(request('/assets/docs/brochure.pdf'), env, ctx);
+  assert.equal(response.status, 200);
+  assert.equal(await response.text(), 'pdf bytes');
+  assert.deepEqual(assetCalls, ['/assets/docs/brochure.pdf']);
+  assert.equal(response.headers.has('Link'), false);
+  assert.equal(response.headers.has('Content-Signal'), false);
+});
+
 test('static asset timeout returns no-store 503', async () => {
   reset();
   const originalSetTimeout = globalThis.setTimeout;

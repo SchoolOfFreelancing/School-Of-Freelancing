@@ -426,8 +426,10 @@ function updateHeaders(originHeaders) {
 // ---------------------------------------------------------------------------
 // Asset resilience: timeout guard, page cache, stale fallback
 // ---------------------------------------------------------------------------
-const STATIC_ASSET_PATTERN =
-  /\.(css|js|mjs|woff2?|ttf|eot|otf|svg|png|jpe?g|gif|ico|webmanifest|webp|avif|map)$/i;
+// Requests with a filename extension are files, not HTML pages. Pass every
+// extension through to the asset binding so PDFs, archives, audio/video, and
+// future asset types avoid page headers and HTML cache handling too.
+const STATIC_ASSET_PATTERN = /\.[a-z0-9]+$/i;
 
 function isDiscoveryPath(pathname) {
   return (
@@ -1068,22 +1070,7 @@ export default {
       return mcpHandler(request, env, ctx);
     }
 
-    // 3. Static assets are a thin passthrough. No Cache API round trip.
-    if (isRead && STATIC_ASSET_PATTERN.test(url.pathname)) {
-      try {
-        return await fetchAssetWithTimeout(request, env);
-      } catch (err) {
-        return new Response("Static asset temporarily unavailable", {
-          status: 503,
-          headers: {
-            "Cache-Control": "no-store",
-            "Content-Type": "text/plain; charset=utf-8",
-          },
-        });
-      }
-    }
-
-    // 4. RFC 9264 application/linkset+json
+    // 3. RFC 9264 application/linkset+json
     if (
       url.hostname === SITE_HOST &&
       isRead &&
@@ -1107,7 +1094,7 @@ export default {
       }
     }
 
-    // 5. ARD media type application/ai-catalog+json
+    // 4. ARD media type application/ai-catalog+json
     if (
       url.hostname === SITE_HOST &&
       isRead &&
@@ -1134,7 +1121,7 @@ export default {
       }
     }
 
-    // 6. AI chat support endpoint.
+    // 5. AI chat support endpoint.
     //    FIX 4: restricted to AI_ALLOWED_HOSTS (apex + www only).
     //    FIX 5: message count, per-message and total size caps.
     if (
@@ -1245,7 +1232,7 @@ export default {
       }
     }
 
-    // 7. Crawler and AI discovery documents
+    // 6. Crawler and AI discovery documents
     if (isRead && hasOwn(CRAWLER_DOCUMENTS, url.pathname)) {
       try {
         const response = await fetchAssetWithTimeout(request, env, 5000);
@@ -1305,6 +1292,22 @@ export default {
           headers: {
             Location: url.origin + redirectTarget + url.search,
             "Cache-Control": "public, max-age=3600",
+          },
+        });
+      }
+    }
+
+    // Static files are a thin passthrough after special routes and URL
+    // normalization. This includes PDFs, archives, and future file types.
+    if (isRead && STATIC_ASSET_PATTERN.test(url.pathname)) {
+      try {
+        return await fetchAssetWithTimeout(request, env);
+      } catch (err) {
+        return new Response("Static asset temporarily unavailable", {
+          status: 503,
+          headers: {
+            "Cache-Control": "no-store",
+            "Content-Type": "text/plain; charset=utf-8",
           },
         });
       }
