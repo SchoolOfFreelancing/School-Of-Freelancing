@@ -20,7 +20,7 @@
 # ai-train: training or fine-tuning AI models.
 
 User-agent: *
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 Disallow: /cgi-bin/
 Disallow: /scripts/
