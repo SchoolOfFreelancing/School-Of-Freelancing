@@ -799,6 +799,8 @@ function resolveRedirect(url) {
     cleanPath = "/project-support" + cleanPath.slice("/client-support".length);
   } else if (cleanPath === "/resource-center/intro-video") {
     cleanPath = "/resource-center";
+  } else if (cleanPath === "/resource-center/qapage") {
+    cleanPath = "/resource-center/faqs";
   } else if (cleanPath === "/register") {
     cleanPath = "/contact-us";
   }
