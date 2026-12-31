@@ -1319,6 +1319,26 @@ export default {
       }
     }
 
+    // This PDF has no HTML source for the Markdown converter to transform.
+    // Give Markdown clients a useful link while preserving normal PDF delivery.
+    if (
+      isRead && wantsMarkdown(request) &&
+      url.pathname === "/assets/docs/linux-freelancing-training-brochure.pdf"
+    ) {
+      return new Response(
+        "# Linux Freelancing Training Brochure\n\n" +
+        "[Download the PDF brochure](https://schooloffreelancing.com/assets/docs/linux-freelancing-training-brochure.pdf)\n",
+        {
+          status: 200,
+          headers: {
+            "Content-Type": "text/markdown; charset=utf-8",
+            "Cache-Control": "public, max-age=300, must-revalidate",
+            "Vary": "Accept",
+          },
+        }
+      );
+    }
+
     // Static files are a thin passthrough after special routes and URL
     // normalization. This includes PDFs, archives, and future file types.
     if (isRead && STATIC_ASSET_PATTERN.test(url.pathname)) {

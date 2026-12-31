@@ -338,6 +338,17 @@ test('PDF files use the static asset passthrough without page metadata', async (
   assert.equal(response.headers.has('Content-Signal'), false);
 });
 
+test('brochure Markdown negotiation returns a non-empty PDF link', async () => {
+  reset();
+  const response = await worker.fetch(request('/assets/docs/linux-freelancing-training-brochure.pdf', {
+    headers: { Accept: 'text/markdown' },
+  }), env, ctx);
+  assert.equal(response.status, 200);
+  assert.match(response.headers.get('Content-Type'), /^text\/markdown/);
+  assert.match(await response.text(), /Download the PDF brochure/);
+  assert.deepEqual(assetCalls, []);
+});
+
 test('static asset timeout returns no-store 503', async () => {
   reset();
   const originalSetTimeout = globalThis.setTimeout;
