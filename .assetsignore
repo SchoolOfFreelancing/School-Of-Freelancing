@@ -60,3 +60,8 @@ docs/**
 
 .claude
 .cloudflare
+
+schemas
+schemas/**
+LICENSES
+LICENSES/**
