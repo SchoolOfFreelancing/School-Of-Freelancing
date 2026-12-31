@@ -391,6 +391,7 @@ test('legacy support, training, deleted resource, registration, and AMP URLs red
   const redirects = [
     ['/client-support', '/project-support'],
     ['/client-support/digitalocean-cloud-support?ref=old', '/project-support/digitalocean-cloud-support?ref=old'],
+    ['/client-support/linux-server-services/', '/project-support/linux-server-support'],
     ['/client-support/ubuntu-linux-support/amp/', '/project-support/ubuntu-linux-support'],
     ['/linux-freelancing-training.html', '/freelancing-training/linux-freelancing-training'],
     ['/resource-center/intro-video/', '/resource-center'],
