@@ -17,29 +17,32 @@ Quick answers about our training programs, payment, technical support, and how r
 
 Read what past students and support clients say about training with, and getting support from, School Of Freelancing.
 
-## [Case Studies](/resource-center/case-studies)
+## [Blog](/resource-center/blog)
 
-Real case studies from clients: Docker deployments, AI integrations, VoIP systems, and trading infrastructure.
+Practical guides on Linux, Docker, VoIP, AI and automation for freelancers and the businesses they support.
 
-## [Guide: Deploy a Linux Server](/resource-center/linux-deployment)
+## [Community](/resource-center/community)
 
-Step-by-step guide to deploying a production-ready Ubuntu Linux server, from installation to monitoring.
+Connect with fellow students and freelancers, ask questions, and share what you learn.
 
-## [Guide: Containerize a Legacy App](/resource-center/docker-containerize)
+## [FAQs](/resource-center/faqs)
 
-Step-by-step guide to containerizing legacy web applications with Docker and Docker Compose.
+Quick answers about our training programs, payment, technical support, and registration.
 
-## [Guide: Set Up a VoIP Phone System](/resource-center/voip-setup)
+## [Testimonials](/resource-center/testimonials)
 
-Complete guide to setting up FusionPBX/FreeSWITCH for a professional VoIP phone system.
+Read what past students and support clients say about School Of Freelancing.
 
-## [Guide: Create Your First AI Chatbot](/resource-center/ai-chatbot)
+## Blog articles
 
-Step-by-step guide to building an AI chatbot using the Claude API, from prompts to production.
-
-## [Guide: Automate a Repetitive Task](/resource-center/automation)
-
-Step-by-step guide to automating business tasks with Python and cron: email, files, and data entry.
+- [AI-agent-ready shared hosting](/resource-center/blog/ai-agent-ready-shared-hosting)
+- [Best Linux training for freelancers](/resource-center/blog/best-linux-training-for-freelancers)
+- [Linux server deployment](/resource-center/blog/linux-deployment)
+- [Docker containerization](/resource-center/blog/docker-containerize)
+- [VoIP setup](/resource-center/blog/voip-setup)
+- [AI chatbot guide](/resource-center/blog/ai-chatbot)
+- [Task automation](/resource-center/blog/automation)
+- [Case studies](/resource-center/blog/case-studies)
 
 ## Frequently Asked Questions
 
@@ -59,4 +62,4 @@ School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 
 
 There is no single best Linux course for everyone. The right choice depends on your goals, budget, schedule and eligibility. Compare live instruction, practical server labs, mentorship, portfolio work, career support and total cost. School Of Freelancing offers one of the programs in our comparison.
 
-[Compare Linux training programs for freelancers](/resource-center/best-linux-training-for-freelancers)
+[Compare Linux training programs for freelancers](/resource-center/blog/best-linux-training-for-freelancers)

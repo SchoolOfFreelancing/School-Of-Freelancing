@@ -127,12 +127,12 @@ The Resource Center index links to these child pages:
 - [FAQs](https://schooloffreelancing.com/resource-center/faqs)
 - [Testimonials](https://schooloffreelancing.com/resource-center/testimonials)
 - Intro video plays from the homepage hero.
-- [Case Studies](https://schooloffreelancing.com/resource-center/case-studies)
-- [Linux Server Deployment Guide](https://schooloffreelancing.com/resource-center/linux-deployment)
-- [Docker Containerization Guide](https://schooloffreelancing.com/resource-center/docker-containerize)
-- [VoIP Setup Guide](https://schooloffreelancing.com/resource-center/voip-setup)
-- [AI Chatbot Guide](https://schooloffreelancing.com/resource-center/ai-chatbot)
-- [Automation Guide](https://schooloffreelancing.com/resource-center/automation)
+- [Case Studies](https://schooloffreelancing.com/resource-center/blog/case-studies)
+- [Linux Server Deployment Guide](https://schooloffreelancing.com/resource-center/blog/linux-deployment)
+- [Docker Containerization Guide](https://schooloffreelancing.com/resource-center/blog/docker-containerize)
+- [VoIP Setup Guide](https://schooloffreelancing.com/resource-center/blog/voip-setup)
+- [AI Chatbot Guide](https://schooloffreelancing.com/resource-center/blog/ai-chatbot)
+- [Automation Guide](https://schooloffreelancing.com/resource-center/blog/automation)
 
 ## 4. Legal and policy pages in the sitemap
 

@@ -1,0 +1,8 @@
+# AI Discovery — How to Containerize a Legacy Web Application
+Canonical-URL: https://schooloffreelancing.com/resource-center/blog/docker-containerize
+Markdown-Version: https://schooloffreelancing.com/resource-center/blog/docker-containerize/index.md
+Description: Step-by-step guide to containerizing legacy web applications with Docker, Docker Compose: Dockerfile creation, multi-stage builds, and production.
+Indexability: indexable
+
+Organization: https://schooloffreelancing.com/#organization
+Sitemap: https://schooloffreelancing.com/sitemap.xml

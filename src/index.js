@@ -759,6 +759,16 @@ async function readRequestBodyWithinLimit(request, maxBytes) {
   return { tooLarge: false, bytes };
 }
 
+const LEGACY_RESOURCE_PATHS = new Map([
+  ["/resource-center/ai-chatbot", "/resource-center/blog/ai-chatbot"],
+  ["/resource-center/automation", "/resource-center/blog/automation"],
+  ["/resource-center/best-linux-training-for-freelancers", "/resource-center/blog/best-linux-training-for-freelancers"],
+  ["/resource-center/case-studies", "/resource-center/blog/case-studies"],
+  ["/resource-center/docker-containerize", "/resource-center/blog/docker-containerize"],
+  ["/resource-center/linux-deployment", "/resource-center/blog/linux-deployment"],
+  ["/resource-center/voip-setup", "/resource-center/blog/voip-setup"],
+]);
+
 const LEGACY_TRAINING_SLUGS = new Set([
   "bulk-sms-setup-training",
   "call-center-setup-training",
@@ -795,7 +805,10 @@ function resolveRedirect(url) {
     cleanPath = cleanPath.slice(0, -4) || "/";
   }
 
-  if (cleanPath === "/client-support" || cleanPath.startsWith("/client-support/")) {
+  const legacyResourcePath = LEGACY_RESOURCE_PATHS.get(cleanPath);
+  if (legacyResourcePath) {
+    cleanPath = legacyResourcePath;
+  } else if (cleanPath === "/client-support" || cleanPath.startsWith("/client-support/")) {
     cleanPath = "/project-support" + cleanPath.slice("/client-support".length);
     if (cleanPath === "/project-support/linux-server-services") {
       cleanPath = "/project-support/linux-server-support";

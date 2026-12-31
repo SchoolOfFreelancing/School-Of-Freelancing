@@ -70,16 +70,18 @@
 ## Resource center
 
 - [Resource Center](https://schooloffreelancing.com/resource-center)
-- [How to Create Your First AI Chatbot](https://schooloffreelancing.com/resource-center/ai-chatbot)
-- [Automate Your First Repetitive Task](https://schooloffreelancing.com/resource-center/automation)
-- [Best Linux System Administration Training for Freelancers](https://schooloffreelancing.com/resource-center/best-linux-training-for-freelancers)
-- [Linux & AI Case Studies](https://schooloffreelancing.com/resource-center/case-studies)
-- [How to Containerize a Legacy Web Application](https://schooloffreelancing.com/resource-center/docker-containerize)
+- [Blog](https://schooloffreelancing.com/resource-center/blog)
+- [Community](https://schooloffreelancing.com/resource-center/community)
+- [AI-agent-ready shared hosting](https://schooloffreelancing.com/resource-center/blog/ai-agent-ready-shared-hosting)
+- [How to Create Your First AI Chatbot](https://schooloffreelancing.com/resource-center/blog/ai-chatbot)
+- [Automate Your First Repetitive Task](https://schooloffreelancing.com/resource-center/blog/automation)
+- [Best Linux System Administration Training for Freelancers](https://schooloffreelancing.com/resource-center/blog/best-linux-training-for-freelancers)
+- [Linux & AI Case Studies](https://schooloffreelancing.com/resource-center/blog/case-studies)
+- [How to Containerize a Legacy Web Application](https://schooloffreelancing.com/resource-center/blog/docker-containerize)
 - [Frequently Asked Questions](https://schooloffreelancing.com/resource-center/faqs)
-- [Deploy a Linux Server from Zero to Production](https://schooloffreelancing.com/resource-center/linux-deployment)
+- [Deploy a Linux Server from Zero to Production](https://schooloffreelancing.com/resource-center/blog/linux-deployment)
 - [Student & Client Reviews](https://schooloffreelancing.com/resource-center/testimonials)
-- [Set Up Your Own VoIP Phone System](https://schooloffreelancing.com/resource-center/voip-setup)
-
+- [Set Up Your Own VoIP Phone System](https://schooloffreelancing.com/resource-center/blog/voip-setup)
 ## Optional
 
 - [Legal Documents & Policies](https://schooloffreelancing.com/legal)

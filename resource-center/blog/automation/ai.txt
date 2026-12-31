@@ -1,0 +1,8 @@
+# AI Discovery — Automate Your First Repetitive Task
+Canonical-URL: https://schooloffreelancing.com/resource-center/blog/automation
+Markdown-Version: https://schooloffreelancing.com/resource-center/blog/automation/index.md
+Description: Step-by-step guide to automating business tasks: email, file processing, data entry, plus scheduling with Python and cron on Linux.
+Indexability: indexable
+
+Organization: https://schooloffreelancing.com/#organization
+Sitemap: https://schooloffreelancing.com/sitemap.xml

@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://static.cloudflareinsights.com" crossorigin="">
+  <link rel="dns-prefetch" href="https://static.cloudflareinsights.com">
+  <title>How to Create Your First AI Chatbot | School Of Freelancing</title>
+  <meta name="description" content="Step-by-step guide to building an AI chatbot using Claude API: authentication, prompt engineering, and deployment to production.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://schooloffreelancing.com/resource-center/blog/ai-chatbot">
+  <link rel="ard" href="https://schooloffreelancing.com/.well-known/ard.json">
+  <link rel="alternate" hreflang="en" href="https://schooloffreelancing.com/resource-center/blog/ai-chatbot">
+  <link rel="alternate" hreflang="x-default" href="https://schooloffreelancing.com/resource-center/blog/ai-chatbot">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://schooloffreelancing.com/resource-center/blog/ai-chatbot">
+  <meta property="og:title" content="How to Create Your First AI Chatbot | School Of Freelancing">
+  <meta property="og:description" content="Step-by-step guide to building an AI chatbot using Claude API: authentication, prompt engineering, and deployment to production.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Create Your First AI Chatbot | School Of Freelancing">
+  <meta name="twitter:description" content="Step-by-step guide to building an AI chatbot using Claude API: authentication, prompt engineering, and deployment to production.">
+  <link href="/favicon.ico" rel="icon" sizes="any">
+  <link href="/assets/icons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png">
+  <link href="/assets/icons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png">
+  <link href="/assets/icons/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180">
+  <link href="/assets/icons/android-chrome-192x192.png" rel="icon" sizes="192x192" type="image/png">
+  <link href="/site.webmanifest" rel="manifest">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://schooloffreelancing.com/resource-center/blog/ai-chatbot#webpage",
+   "url": "https://schooloffreelancing.com/resource-center/blog/ai-chatbot",
+   "name": "How to Create Your First AI Chatbot",
+   "isPartOf": {
+    "@id": "https://schooloffreelancing.com/#website"
+   },
+   "about": {
+    "@id": "https://schooloffreelancing.com/#organization"
+   },
+   "publisher": {
+    "@id": "https://schooloffreelancing.com/#organization"
+   },
+   "inLanguage": "en",
+   "breadcrumb": {
+    "@id": "https://schooloffreelancing.com/resource-center/blog/ai-chatbot#breadcrumb"
+   },
+   "description": "Step-by-step guide to building an AI chatbot using Claude API: authentication, prompt engineering, and deployment to production."
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://schooloffreelancing.com/resource-center/blog/ai-chatbot#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://schooloffreelancing.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Resource Center",
+     "item": "https://schooloffreelancing.com/resource-center"
+    },
+    {
+     "@type": "ListItem",
+     "name": "Blog",
+     "item": "https://schooloffreelancing.com/resource-center/blog",
+     "position": 3
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "AI Chatbot Guide",
+     "item": "https://schooloffreelancing.com/resource-center/blog/ai-chatbot"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://schooloffreelancing.com/resource-center/blog/ai-chatbot#article",
+   "headline": "How to Create Your First AI Chatbot",
+   "author": {
+    "@id": "https://schooloffreelancing.com/#founder"
+   },
+   "publisher": {
+    "@id": "https://schooloffreelancing.com/#organization"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://schooloffreelancing.com/resource-center/blog/ai-chatbot#webpage"
+   },
+   "citation": [
+    "https://anthropic.com",
+    "https://modelcontextprotocol.io",
+    "https://owasp.org"
+   ]
+  }
+ ]
+}
+</script><!-- AI.TXT PREFETCH DISCOVERY -->
+  <!-- /AI.TXT PREFETCH DISCOVERY -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin="anonymous"><!-- AI.TXT DISCOVERY LINK -->
+  <link rel="alternate" type="text/plain" href="/ai.txt" title="AI-readable website discovery"><!-- /AI.TXT DISCOVERY LINK -->
+  <meta property="article:published_time" content="2015-02-02T00:00:00+00:00">
+  <meta property="article:modified_time" content="2026-12-31T00:00:00+00:00">
+  <link rel="alternate" type="text/plain" href="/resource-center/blog/ai-chatbot/ai.txt" title="AI-readable website discovery">
+  <link rel="alternate" type="text/markdown" href="/resource-center/blog/ai-chatbot/index.md" title="Markdown version for AI agents">
+  <script type="speculationrules">
+  {"prerender":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/legal/*"}},{"not":{"href_matches":"/*.xml"}},{"not":{"href_matches":"/*.txt"}},{"not":{"href_matches":"/*.json"}}]},"eagerness":"conservative"}]}
+  </script>
+  <meta property="og:image" content="https://schooloffreelancing.com/assets/images/og-home.jpg">
+  <meta name="twitter:image" content="https://schooloffreelancing.com/assets/images/og-home.jpg">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#050a24">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <script>
+  document.documentElement.classList.add("js")
+  </script>
+  <script src="/assets/js/glass.js?v=1.0.0" defer></script>
+  <script>
+window.clarity=window.clarity||function(){(window.clarity.q=window.clarity.q||[]).push(arguments)};(function(){var done=false;function load(){if(done)return;done=true;var c=document.createElement('script');c.async=true;c.src='https://www.clarity.ms/tag/xpbr03hkw6';document.head.appendChild(c);}['pointerdown','keydown','scroll','touchstart'].forEach(function(e){window.addEventListener(e,load,{once:true,passive:true})});setTimeout(load,5000)})();
+  </script>
+<link rel="stylesheet" href="/assets/css/accessibility.css?v=1.0.0">
+
+<style>
+
+:root{
+--rack:#ECEFF2;--rack2:#DEE3E8;--ink:#0C1118;--ink2:#18202A;--cobalt:#1F3BFF;--signal:#2BD576;--amber:#FFB020;
+--muted:#475160;--line:#C3CAD2;--onink:#C9D1DB;
+--f:'Bricolage Grotesque',system-ui,-apple-system,'Segoe UI',sans-serif;--m:'IBM Plex Mono',ui-monospace,Menlo,monospace
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:92px;scroll-padding-bottom:96px;text-size-adjust:100%}
+body{background:var(--rack);color:var(--ink);font-family:var(--f);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}ul,ol{list-style:none}img,svg{max-width:100%}
+h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1.08;text-wrap:balance}
+.wrap{width:min(1160px,100% - 48px);margin-inline:auto}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 26px;border-radius:4px;font:700 1rem/1.2 var(--f);border:2px solid var(--ink);cursor:pointer;text-align:center;transition:background .2s,color .2s,border-color .2s}
+.btn-w{background:#fff;border-color:#fff;color:var(--ink)}
+.btn-w:hover{background:var(--amber);border-color:var(--amber)}
+.btn-o{background:transparent;border-color:#fff;color:#fff}
+.btn-o:hover{background:#fff;color:var(--ink)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.1rem;letter-spacing:-.02em}
+.logo b{width:34px;height:34px;border-radius:6px;background:var(--cobalt);display:grid;place-items:center;flex:none}
+.logo svg{width:18px;height:18px;fill:#fff}
+.links{display:flex;gap:6px;align-items:center}
+.links a{display:block;padding:10px 16px;border-radius:999px;font-weight:600;font-size:.97rem;transition:background .2s,color .2s}
+.links a:hover{background:var(--ink)}
+.links a[aria-current="page"]{background:var(--rack2)}
+.links a.cta{margin-left:8px;padding:11px 22px;background:var(--cobalt)}
+.links a.cta:hover{background:var(--ink)}
+.burger{display:none;background:none;border:2px solid var(--ink);border-radius:999px;width:46px;height:46px;color:var(--ink);cursor:pointer;font-size:1.2rem}
+.burger[aria-expanded="true"]{background:var(--ink)}
+
+/* layout: content column + sticky engagement card */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:64px;align-items:start;padding-top:56px}
+.col>section{margin-top:80px}
+.col h2{font-size:clamp(1.8rem,3.6vw,2.6rem);margin-bottom:22px}
+.lead{font-size:1.12rem;max-width:38em}
+
+/* hero */
+.crumbs{font-size:.95rem;margin-bottom:34px}
+.crumbs ol{display:flex;flex-wrap:wrap;gap:4px 10px}
+.crumbs li:not(:last-child)::after{content:"/";content:"/" / "";margin-left:10px;color:var(--muted)}
+.hero .tag{font-weight:500;margin-bottom:14px}
+.hero h1{font-size:clamp(2.6rem,6vw,4.9rem);margin-bottom:22px}
+
+/* key facts */
+.specs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink)}
+.specs>div{display:flex;flex-direction:column-reverse;justify-content:flex-end;padding:14px 16px 0 0}
+.specs>div+div{padding-left:20px;border-left:1px solid var(--line)}
+.specs dd{font-size:1.4rem;font-weight:800;letter-spacing:-.03em;line-height:1.2;overflow-wrap:anywhere}
+.specs dt{font-size:.92rem}
+
+/* overview rows */
+.rows{margin-top:44px;border-top:2px solid var(--ink)}
+.rows>div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 28px;padding:22px 0;border-bottom:1px solid var(--line)}
+.rows h3{font-size:1.2rem}
+.rows p{max-width:40em}
+
+/* faq accordion */
+.acc>summary{display:flex;align-items:center;gap:16px;min-height:44px;padding:20px 0;cursor:pointer;list-style:none}
+.acc>summary::-webkit-details-marker{display:none}
+.acc>summary::after{content:"+";content:"+" / "";flex:none;width:28px;text-align:center;font:800 1.6rem/1 var(--f)}
+.acc[open]>summary::after{content:"\2212";content:"\2212" / ""}
+.faq{border-top:1px solid var(--line)}
+.faq:first-of-type{border-top:2px solid var(--ink)}
+.faq:last-of-type{border-bottom:1px solid var(--line)}
+.faq>summary{font-weight:700;font-size:1.08rem;justify-content:space-between}
+.faq>p{padding:0 44px 22px 0;max-width:46em}
+
+/* engagement card */
+.enroll{position:sticky;top:96px;background:var(--ink);color:#fff;border-radius:10px;padding:30px 28px 28px}
+.status{display:flex;align-items:center;gap:10px;font-weight:500;margin-bottom:18px}
+.led{width:9px;height:9px;border-radius:50%;background:var(--signal);box-shadow:0 0 8px var(--signal);flex:none}
+.price{display:flex;align-items:baseline;gap:10px;font-size:3.4rem;font-weight:800;letter-spacing:-.04em;line-height:1}
+.price small{font-size:.95rem;font-weight:500;letter-spacing:0}
+.enroll .feat{margin:22px 0 26px}
+.enroll .feat li{position:relative;padding:11px 0 11px 22px;border-bottom:1px solid #2A3440;font-size:.97rem}
+.enroll .feat li:last-child{border-bottom:0}
+.enroll .feat li::before{content:"";position:absolute;left:0;top:calc(11px + .72em);width:11px;height:2px;background:var(--signal)}
+.enroll .btn{display:flex;width:100%}
+.enroll .btn+.btn{margin-top:10px}
+.enroll .note{margin-top:18px;font-size:.9rem;text-align:center}
+
+/* final */
+.final{background:var(--cobalt);color:#fff;padding:96px 0;margin-top:96px}
+.final h2{font-size:clamp(2.3rem,5.6vw,4.4rem);max-width:12em;margin-bottom:16px}
+.final p{font-size:1.2rem;max-width:30em;margin-bottom:34px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+
+/* mobile engagement bar */
+.mbar{display:none}
+
+/* footer */
+footer{background:var(--ink);color:var(--onink);padding:64px 0 32px}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:44px}
+.fg p{font-size:.95rem;margin-bottom:14px}
+.fg h3{font-size:1.05rem;letter-spacing:-.01em;margin-bottom:16px;color:#fff}
+.fg li a{display:inline-block;padding:4px 0;font-size:.95rem}
+.fg li a:hover,.fg p a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.fg p a{text-decoration:underline;text-underline-offset:3px}
+footer .logo{color:#fff}
+.soc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.soc a{padding:7px 13px;border-radius:4px;border:1px solid #3A4552;font-size:.85rem}
+.soc a:hover{border-color:#fff;color:#fff}
+.copy{margin-top:44px;padding-top:22px;border-top:1px solid #2A3440;font-size:.88rem}
+
+/* accessibility */
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:4px}
+.enroll :focus-visible,.final :focus-visible,footer :focus-visible,.mbar :focus-visible{outline-color:#fff}
+.links a.cta:focus-visible{outline-color:var(--ink)}
+.skip{position:absolute;left:12px;top:-64px;z-index:100;padding:12px 18px;border-radius:4px;background:var(--ink);color:#fff;font-weight:700;transition:top .2s}
+.skip:focus{top:12px}
+main:focus{outline:none}
+@media (forced-colors:active){.btn{border:2px solid ButtonText}.led{forced-color-adjust:none}}
+
+@media (max-width:1000px){
+.layout{grid-template-columns:minmax(0,1fr);gap:72px;padding-top:40px}
+.enroll{position:static}
+.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;align-items:center;justify-content:space-between;gap:16px;padding:12px 24px;background:var(--ink);border-top:1px solid #2A3440}
+.mbar b{display:block;font-size:1.4rem;line-height:1.1}
+.mbar small{display:block;font-size:.85rem}
+body{padding-bottom:84px}
+.fg{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+.links{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;background:#fff;padding:10px 16px 16px;border-radius:0 0 16px 16px;box-shadow:0 18px 30px rgba(12,17,24,.16)}
+.links.open{display:flex}.burger{display:block}
+.links a{padding:14px 12px;border-radius:10px}
+.links a.cta{margin:8px 0 0;text-align:center}
+.col>section{margin-top:64px}
+.final{padding:72px 0;margin-top:72px}
+.fg{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+.specs{grid-template-columns:1fr 1fr}
+.specs>div{padding:14px 12px 0 0}
+.specs>div+div{padding-left:0;border-left:0}
+.specs>div:nth-child(even){padding-left:16px;border-left:1px solid var(--line)}
+.specs>div:nth-child(n+3){margin-top:6px}
+.specs dd{font-size:1.2rem}
+.rows>div{grid-template-columns:minmax(0,1fr)}
+.enroll{padding:26px 20px 24px}
+.faq>p{padding-right:0}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* The shared accessibility.css forces white text and links for the old dark theme.
+   ID-based selectors outrank it, so the colors below always win. */
+#main :where(h1,h2,h3,li,dt,dd,summary,strong,b,p,a[href]),
+#site-nav :where(a[href]){color:inherit!important;text-decoration:none!important}
+#main{color:var(--ink)}
+#main :is(.lead,.crumbs,.crumbs a,.specs dt,.rows p,.faq>p){color:var(--muted)!important}
+#main .crumbs [aria-current]{color:var(--ink)!important}
+#main :is(.faq>p,.enroll .note,.final p) a[href]{text-decoration:underline!important;text-underline-offset:3px}
+#main .faq>p a[href]:not(.btn){color:var(--cobalt)!important}
+#main .crumbs a:hover{text-decoration:underline!important;text-underline-offset:3px}
+#main .enroll,#main .final{color:#fff!important}
+#main .enroll .note,#main .enroll .price small{color:var(--onink)!important}
+#main .final p{color:rgba(255,255,255,.92)!important}
+#main .btn-w{color:var(--ink)!important}
+#main .btn-o{color:#fff!important}
+#main .btn-o:hover{color:var(--ink)!important}
+#site-nav .links a[href],#site-nav .logo{color:var(--ink)!important}
+#site-nav .links a[href]:hover,#site-nav .links a.cta[href]{color:#fff!important}
+#site-nav .burger[aria-expanded="true"]{color:#fff}
+#mbar,#mbar b{color:#fff!important}
+#mbar small{color:var(--onink)!important}
+#mbar .btn-w{color:var(--ink)!important;text-decoration:none!important}
+#site-footer,#site-footer p,#site-footer li,#site-footer a[href]{color:var(--onink)!important;text-decoration:none!important}
+#site-footer h3,#site-footer .logo,#site-footer strong,#site-footer a:hover{color:#fff!important}
+#site-footer p a[href]{text-decoration:underline!important;text-underline-offset:3px}
+#site-footer .soc a:hover{color:#fff!important}
+
+  #main .checks li{padding:16px 0;border-bottom:1px solid var(--line)}
+#main .checks{border-top:2px solid var(--ink)}
+#main .solo{display:block;max-width:920px}
+#main .body h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:56px 0 18px}
+#main .body h3{font-size:1.2rem;margin:28px 0 10px}
+#main .body p{margin:0 0 16px}
+#main .body ul{list-style:disc;padding-left:22px;margin:0 0 18px}
+#main .body li{margin:6px 0}
+#main .body .card{border-top:2px solid var(--ink);margin-top:48px;padding-top:8px}
+#main .body .card h2{margin-top:16px}
+#main .body pre{background:var(--ink)!important;border-radius:8px;padding:16px 18px;margin:0 0 18px;overflow-x:auto}
+#main .body pre,#main .body pre code{color:#e6edf3!important;font:400 .88rem/1.7 var(--m);background:var(--ink)!important}
+#main .body p code,#main .body li code{font:.9em var(--m);background:var(--rack2)!important;color:var(--ink)!important;padding:2px 5px;border-radius:4px}
+#main .body a[href]{color:var(--cobalt)!important;text-decoration:underline!important}
+#main .faq-body p{padding:0 44px 6px 0;color:var(--muted)!important}
+</style>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1LNS69YXG5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-1LNS69YXG5');
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+  <nav class="nav" id="site-nav" aria-label="Main navigation">
+    <div class="wrap bar">
+      <a href="/" class="logo" aria-label="School Of Freelancing Home"><b><svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true" focusable="false"><path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"></path></svg></b>School Of Freelancing</a>
+      <ul class="links" id="links" role="list">
+        <li><a href="/freelancing-training">Freelancing Training</a></li>
+        <li><a href="/project-support">Project Support</a></li>
+        <li><a href="/resource-center/testimonials">Testimonials</a></li>
+        <li><a href="/about-us">About Us</a></li>
+        <li><a href="/contact-us" class="cta">Contact Us</a></li>
+      </ul>
+      <button class="burger" id="burger" type="button" aria-label="Toggle menu" aria-controls="links" aria-expanded="false"><span aria-hidden="true">&#9776;</span></button>
+    </div>
+  </nav>
+<main id="main" tabindex="-1">
+<div class="wrap layout solo"><div class="col">
+<header class="hero"><nav class="crumbs" aria-label="Breadcrumb"><ol role="list"><li><a href="/">Home</a></li><li><a href="/resource-center">Resource Center</a></li><li><a href="/resource-center/blog">Blog</a></li><li><span aria-current="page">AI Chatbot Guide</span></li></ol></nav>
+<h1>How to Create Your First AI Chatbot</h1>
+<p class="lead">Build a production-ready AI chatbot using Claude API in under an hour.</p></header>
+<div class="body">
+    
+    <article class="section">
+      <div class="container detail-wrap">
+        <h2>Overview</h2>
+        <p>This guide shows how to build an AI chatbot using Claude API. You'll authenticate, design prompts, and deploy a working chatbot that answers customer questions intelligently.</p>
+        <h2>Prerequisites</h2>
+        <ul class="detail-list">
+          <li>Python 3.8+ installed</li>
+          <li>Claude API key (get at console.anthropic.com)</li>
+          <li>Basic Python programming knowledge</li>
+        </ul>
+        <h2>Step 1: Install Dependencies</h2>
+        <pre><code>pip install anthropic flask</code></pre>
+        <h2>Step 2: Create Your Chatbot</h2>
+        <p>Create <code>chatbot.py</code>:</p>
+        <pre><code>import anthropic
+
+client = anthropic.Anthropic(api_key="your-api-key")
+
+def chat(user_message):
+    response = client.messages.create(
+        model="claude-sonnet-5-6",
+        max_tokens=1024,
+        system="You are a helpful customer support assistant for an e-commerce store.",
+        messages=[
+            {"role": "user", "content": user_message}
+        ]
+    )
+    return response.content[0].text
+
+# Test it
+response = chat("What's your return policy?")
+print(response)</code></pre>
+        <h2>Step 3: Build a Web Interface</h2>
+        <p>Create <code>app.py</code>:</p>
+        <pre><code>from flask import Flask, request, jsonify
+from chatbot import chat
+
+app = Flask(__name__)
+
+@app.route('/chat', methods=['POST'])
+def handle_chat():
+    data = request.json
+    message = data.get('message', '')
+    response = chat(message)
+    return jsonify({'response': response})
+
+if __name__ == '__main__':
+    app.run(debug=False, host='0.0.0.0', port=5000)</code></pre>
+        <h2>Step 4: Create Frontend</h2>
+        <p>Create <code>index.html</code>:</p>
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;AI Chatbot&lt;/title&gt;
+    &lt;style&gt;
+        body { font-family: Arial; max-width: 600px; margin: 50px auto; }
+        .chat { border: 1px solid #ccc; padding: 20px; height: 400px; overflow-y: auto; }
+        .message { margin: 10px 0; padding: 10px; border-radius: 5px; }
+        .user { background: #e3f2fd; }
+        .bot { background: #f5f5f5; }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;AI Customer Support&lt;/h1&gt;
+    &lt;div class="chat" id="chat"&gt;&lt;/div&gt;
+    &lt;input type="text" id="message" placeholder="Ask a question..."&gt;
+    &lt;button onclick="sendMessage()"&gt;Send&lt;/button&gt;
+    &lt;script&gt;
+        async function sendMessage() {
+            const msg = document.getElementById('message').value;
+            document.getElementById('chat').innerHTML += '&lt;div class="message user"&gt;' + msg + '&lt;/div&gt;';
+
+            const response = await fetch('/chat', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ message: msg })
+            });
+            const data = await response.json();
+            document.getElementById('chat').innerHTML += '&lt;div class="message bot"&gt;' + data.response + '&lt;/div&gt;';
+            document.getElementById('message').value = '';
+        }
+    &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+        <h2>Step 5: Deploy to Production</h2>
+        <pre><code>gunicorn -w 4 -b 0.0.0.0:5000 app:app</code></pre>
+        <p>Use Docker to containerize and deploy on your Ubuntu server.</p>
+        <h2>Pro Tips</h2>
+        <ul class="detail-list">
+          <li><strong>Customize the system prompt</strong> for your specific use case</li>
+          <li><strong>Add conversation history</strong> for multi-turn conversations</li>
+          <li><strong>Implement rate limiting</strong> to control costs</li>
+          <li><strong>Monitor token usage</strong> to optimize expenses</li>
+        </ul>
+        <p>Learn advanced AI integration in our <a href="/freelancing-training/claude-training">Claude AI Training</a> program.</p>
+      </div>
+    </article>
+    <section class="section" aria-label="Technical Implementation Reference">
+      <div class="container">
+        <h2>Production Architecture Checklist &amp; Official References</h2>
+        <p>Every step in this production implementation guide follows upstream vendor standards, zero-trust firewall isolation, and automated verification practiced across 20+ countries by Principal Mentor Karim (Masum) (<a href="https://schooloffreelancing.com/legal/credential-verification">Government-Verified Freelancer Credential</a>). Before promoting any configuration to live client traffic, verify rollback snapshots, TLS certificate chains, systemd service recovery, and structured audit logs.</p>
+        <h3>Authoritative Standards &amp; Primary Documentation</h3>
+        <ul>
+          <li>
+            <a href="https://anthropic.com" target="_blank" rel="noopener noreferrer">Anthropic Claude API Official Documentation</a>
+          </li>
+          <li>
+            <a href="https://modelcontextprotocol.io" target="_blank" rel="noopener noreferrer">Model Context Protocol (MCP) Specification</a>
+          </li>
+          <li>
+            <a href="https://owasp.org" target="_blank" rel="noopener noreferrer">OWASP Top 10 for Large Language Model Applications</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section aria-labelledby="faq-title" class="section faq-section">
+      <div class="container detail-wrap">
+        <h2 id="faq-title">Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <details class="faq acc">
+            <summary>
+              <span class="faq-q" role="heading" aria-level="3">What resources and services are available in How to Create Your First AI Chatbot?</span>
+            </summary>
+            <div class="faq-body">
+              <p class="faq-direct">How to Create Your First AI Chatbot provides structured access to School Of Freelancing's 21 live 1-on-1 technical courses, 24 fixed-price engineering services, and verified global compliance policies.</p>
+            </div>
+          </details>
+          <details class="faq acc">
+            <summary>
+              <span class="faq-q" role="heading" aria-level="3">Are School Of Freelancing services available worldwide?</span>
+            </summary>
+            <div class="faq-body">
+              <p class="faq-direct">Yes, School Of Freelancing serves students and enterprise clients worldwide across 20 primary countries including the United States, United Kingdom, Canada, Germany, Australia, Singapore, and Bangladesh.</p>
+            </div>
+          </details>
+          <details class="faq acc">
+            <summary>
+              <span class="faq-q" role="heading" aria-level="3">How are School Of Freelancing courses and support services rated?</span>
+            </summary>
+            <div class="faq-body">
+              <p class="faq-direct">School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 36 student and client reviews.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </div>
+</div></div>
+</main>
+<footer id="site-footer">
+    <div class="wrap">
+      <div class="fg">
+        <div>
+          <a href="/" class="logo"><b><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"></path></svg></b>School Of Freelancing</a>
+          <p style="margin-top:16px">Linux &amp; AI-native training for freelancers and elite professional support for businesses. Founded in <time datetime="2015-02-02">2015</time> by <strong><a href="https://www.linkedin.com/in/anythinglinux/" target="_blank" rel="author noopener noreferrer">Karim (Masum)</a></strong>, Government-Verified Freelancer (Bangladesh).</p>
+          <div class="soc">
+            <a href="https://www.facebook.com/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer">Facebook</a> <a href="https://www.linkedin.com/company/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer">LinkedIn</a> <a href="https://www.youtube.com/@SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer">YouTube</a> <a href="https://x.com/SchoolOfFreelan" target="_blank" rel="me noopener noreferrer">X</a> <a rel="me noopener noreferrer" href="https://mastodon.social/@schooloffreelancing" target="_blank">Mastodon</a> <a href="https://github.com/SchoolOfFreelancing" target="_blank" rel="me noopener noreferrer">GitHub</a> <a href="https://gitlab.com/AnythingLinux/school-of-freelancing" target="_blank" rel="me noopener noreferrer">GitLab</a>
+          </div>
+        </div>
+        <nav aria-label="Footer: Freelancing Training">
+          <h3>Freelancing Training</h3>
+          <ul>
+            <li><a href="/freelancing-training/hermes-agent-training">Hermes Agent Training</a></li>
+            <li><a href="/freelancing-training/fusionpbx-training">FusionPBX VoIP Training</a></li>
+            <li><a href="/freelancing-training/telnyx-sms-api-training">Telnyx SMS API Training</a></li>
+            <li><a href="/freelancing-training/openai-training">OpenAI Developer Training</a></li>
+            <li><a href="/freelancing-training/claude-training">Claude Developer Training</a></li>
+            <li><a href="/freelancing-training/twilio-sms-api-training">Twilio Developer Training</a></li>
+            <li><a href="/freelancing-training">View All Training</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Footer: Project Support">
+          <h3>Project Support</h3>
+          <ul>
+            <li><a href="/project-support/telnyx-voip-setup">Telnyx SIP Trunking</a></li>
+            <li><a href="/project-support/odysseus-ai-setup">Odysseus AI Support</a></li>
+            <li><a href="/project-support/linux-server-support">Linux Server Support</a></li>
+            <li><a href="/project-support/ubuntu-linux-support">Ubuntu Linux Support</a></li>
+            <li><a href="/project-support/voice-ai-agent-setup">Voice AI Agent Setup</a></li>
+            <li><a href="/project-support/goautodial-voip-setup">GOautodial VoIP Support</a></li>
+            <li><a href="/project-support">View All Support</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Footer: Legal and Resources">
+          <h3>Legal &amp; Resources</h3>
+          <ul>
+            <li><a href="/resource-center/faqs">FAQs</a></li>
+            <li><a href="/locations">Locations</a></li>
+            <li><a href="/legal/refund-policy">Refund Policy</a></li>
+            <li><a href="/legal/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/resource-center">Resource Center</a></li>
+            <li><a href="/legal/terms-and-conditions">Terms &amp; Conditions</a></li>
+            <li><a href="/legal/credential-verification">Credential Verification</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="copy">© <time datetime="2015">2015</time>-<time datetime="2027">2027</time> by School Of Freelancing.</p>
+    </div>
+  </footer>
+
+  <script>
+  (function(){
+  var b=document.getElementById('burger'),l=document.getElementById('links');
+  function closeMenu(){l.classList.remove('open');b.setAttribute('aria-expanded','false')}
+  b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false')});
+  l.addEventListener('click',function(e){if(e.target.closest('a'))closeMenu()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&l.classList.contains('open')){closeMenu();b.focus()}});
+  })();
+  </script>
+<script>
+
+  (function () {
+    var loaded = false;
+    var events = ['pointerdown', 'keydown', 'touchstart', 'scroll'];
+    var fallbackTimer = window.setTimeout(loadChatWidget, 12000);
+
+    function loadChatWidget() {
+      if (loaded) return;
+      loaded = true;
+      window.clearTimeout(fallbackTimer);
+      events.forEach(function (eventName) {
+        window.removeEventListener(eventName, loadChatWidget);
+      });
+      var script = document.createElement('script');
+      script.src = '/assets/js/ai-chat-widget.js';
+      script.async = true;
+      document.body.appendChild(script);
+    }
+
+    events.forEach(function (eventName) {
+      window.addEventListener(eventName, loadChatWidget, { once: true, passive: true });
+    });
+  })();
+  </script>
+</body>
+</html>

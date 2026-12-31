@@ -69,16 +69,19 @@ School Of Freelancing (founded in 2015 by Government-Verified Freelancer Karim (
 
 ## Resource Center & Guides
 
+- [Resource Center](https://schooloffreelancing.com/resource-center): Browse guides, FAQs, reviews, and community links.
+- [Blog](https://schooloffreelancing.com/resource-center/blog): Practical guides on Linux, Docker, VoIP, AI, automation, and freelancing.
+- [Community](https://schooloffreelancing.com/resource-center/community): Join the Telegram group, contact a mentor, and follow updates.
 - [Frequently Asked Questions](https://schooloffreelancing.com/resource-center/faqs): Answers about live training programs, upfront payment methods, and technical project support.
-- [Student & Client Reviews](https://schooloffreelancing.com/resource-center/testimonials): Verified 5.0-star Google Business Profile testimonials from students and global clients.
-- [Linux & AI Case Studies](https://schooloffreelancing.com/resource-center/case-studies): A collection of case studies covering Docker, GitHub Enterprise, FusionPBX VoIP, LocalAI, and Claude API.
-- [Best Linux System Administration Training for Freelancers](https://schooloffreelancing.com/resource-center/best-linux-training-for-freelancers): Independent comparison of Linux administration training programs for aspiring freelancers.
-- [Guide: Deploy a Linux Server](https://schooloffreelancing.com/resource-center/linux-deployment): Step-by-step guide to deploying and hardening a production Ubuntu Linux server from scratch.
-- [Guide: Containerize a Legacy App](https://schooloffreelancing.com/resource-center/docker-containerize): Step-by-step guide to containerizing legacy web apps with Docker, Docker Compose, and Nginx SSL.
-- [Guide: Set Up a VoIP Phone System](https://schooloffreelancing.com/resource-center/voip-setup): Complete technical guide to deploying FusionPBX and FreeSWITCH with extensions, IVR, and SIP trunks.
-- [Guide: Create Your First AI Chatbot](https://schooloffreelancing.com/resource-center/ai-chatbot): Step-by-step guide to building and deploying a customer support AI chatbot with Claude API and Flask.
-- [Guide: Automate a Repetitive Task](https://schooloffreelancing.com/resource-center/automation): Step-by-step guide to automating daily business reports with Python and Linux cron jobs.
-
+- [Student & Client Reviews](https://schooloffreelancing.com/resource-center/testimonials): Verified student and client testimonials.
+- [AI-agent-ready shared hosting](https://schooloffreelancing.com/resource-center/blog/ai-agent-ready-shared-hosting): How hosting can affect machine-readable delivery and crawler access.
+- [Linux & AI Case Studies](https://schooloffreelancing.com/resource-center/blog/case-studies): Client work across Docker, GitHub Enterprise, VoIP, and AI systems.
+- [Best Linux System Administration Training for Freelancers](https://schooloffreelancing.com/resource-center/blog/best-linux-training-for-freelancers): Compare Linux administration training programs.
+- [Guide: Deploy a Linux Server](https://schooloffreelancing.com/resource-center/blog/linux-deployment): Deploy and harden a production Ubuntu Linux server.
+- [Guide: Containerize a Legacy App](https://schooloffreelancing.com/resource-center/blog/docker-containerize): Containerize a legacy web application with Docker.
+- [Guide: Set Up a VoIP Phone System](https://schooloffreelancing.com/resource-center/blog/voip-setup): Deploy FusionPBX and FreeSWITCH.
+- [Guide: Create Your First AI Chatbot](https://schooloffreelancing.com/resource-center/blog/ai-chatbot): Build and deploy a customer support chatbot.
+- [Guide: Automate a Repetitive Task](https://schooloffreelancing.com/resource-center/blog/automation): Automate business tasks with Python and cron.
 ## Legal & Policies
 
 - [Credential Verification Support](https://schooloffreelancing.com/legal/credential-verification): Official process for employers and clients to verify student training completion records.

@@ -1,8 +1,0 @@
-# AI Discovery — Deploy a Linux Server from Zero to Production
-Canonical-URL: https://schooloffreelancing.com/resource-center/linux-deployment
-Markdown-Version: https://schooloffreelancing.com/resource-center/linux-deployment/index.md
-Description: Learn Ubuntu Linux server deployment for freelance projects, including security hardening, networking, systemd, backups, monitoring, and project support.
-Indexability: indexable
-
-Organization: https://schooloffreelancing.com/#organization
-Sitemap: https://schooloffreelancing.com/sitemap.xml

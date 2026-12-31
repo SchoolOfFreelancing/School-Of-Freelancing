@@ -7899,37 +7899,17 @@ Source: https://schooloffreelancing.com/resource-center
 
 School Of Freelancing maintains comprehensive resources to support both training participants and professional service clients. Whether you're preparing to enroll in hands-on Linux freelancing training, considering our professional Linux infrastructure and AI services, or exploring your freelancing career options, our resources provide transparent information about program structure, expectations, and real student and client outcomes.
 
-#### [FAQs](https://schooloffreelancing.com/resource-center/faqs)
+#### [Blog](https://schooloffreelancing.com/resource-center/blog)
 
-Quick answers about our training programs, payment, technical support, and how registration works.
+Practical guides on Linux, Docker, VoIP, AI and automation for freelancers and the businesses they support.
 
-#### [Testimonials](https://schooloffreelancing.com/resource-center/testimonials)
+#### [Community](https://schooloffreelancing.com/resource-center/community)
 
-Read what past students and support clients say about training with, and getting support from, School Of Freelancing.
+Connect with fellow students and freelancers, ask questions, and share what you learn.
 
-#### [Case Studies](https://schooloffreelancing.com/resource-center/case-studies)
+#### [AI-agent-ready shared hosting](https://schooloffreelancing.com/resource-center/blog/ai-agent-ready-shared-hosting)
 
-Real case studies from clients: Docker deployments, AI integrations, VoIP systems, and trading infrastructure.
-
-#### [Guide: Deploy a Linux Server](https://schooloffreelancing.com/resource-center/linux-deployment)
-
-Step-by-step guide to deploying a production-ready Ubuntu Linux server, from installation to monitoring.
-
-#### [Guide: Containerize a Legacy App](https://schooloffreelancing.com/resource-center/docker-containerize)
-
-Step-by-step guide to containerizing legacy web applications with Docker and Docker Compose.
-
-#### [Guide: Set Up a VoIP Phone System](https://schooloffreelancing.com/resource-center/voip-setup)
-
-Complete guide to setting up FusionPBX/FreeSWITCH for a professional VoIP phone system.
-
-#### [Guide: Create Your First AI Chatbot](https://schooloffreelancing.com/resource-center/ai-chatbot)
-
-Step-by-step guide to building an AI chatbot using the Claude API, from prompts to production.
-
-#### [Guide: Automate a Repetitive Task](https://schooloffreelancing.com/resource-center/automation)
-
-Step-by-step guide to automating business tasks with Python and cron: email, files, and data entry.
+Learn how hosting affects machine-readable content delivery and crawler access.
 
 #### Frequently Asked Questions
 
@@ -7949,13 +7929,13 @@ School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 
 
 There is no single best Linux course for everyone. The right choice depends on your goals, budget, schedule and eligibility. Compare live instruction, practical server labs, mentorship, portfolio work, career support and total cost. School Of Freelancing offers one of the programs in our comparison.
 
-[Compare Linux training programs for freelancers](https://schooloffreelancing.com/resource-center/best-linux-training-for-freelancers)
+[Compare Linux training programs for freelancers](https://schooloffreelancing.com/resource-center/blog/best-linux-training-for-freelancers)
 
 ---
 
 ## How to Create Your First AI Chatbot | School Of Freelancing
 
-Source: https://schooloffreelancing.com/resource-center/ai-chatbot
+Source: https://schooloffreelancing.com/resource-center/blog/ai-chatbot
 
 Build a production-ready AI chatbot using Claude API in under an hour.
 
@@ -8025,7 +8005,7 @@ if __name__ == '__main__':
 
 Create index.html:
 
-See the complete `index.html` frontend template in the canonical guide: https://schooloffreelancing.com/resource-center/ai-chatbot
+See the complete `index.html` frontend template in the canonical guide: https://schooloffreelancing.com/resource-center/blog/ai-chatbot
 
 #### Step 5: Deploy to Production
 
@@ -8072,7 +8052,7 @@ School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 
 
 ## Automate Your First Repetitive Task
 
-Source: https://schooloffreelancing.com/resource-center/automation
+Source: https://schooloffreelancing.com/resource-center/blog/automation
 
 Save 5+ hours per week by automating repetitive work with Python and Linux.
 
@@ -8204,7 +8184,7 @@ School Of Freelancing maintains a verified 5.0 out of 5.0 average rating across 
 
 ## Best Linux System Administration Training for Freelancers | School Of Freelancing
 
-Source: https://schooloffreelancing.com/resource-center/best-linux-training-for-freelancers
+Source: https://schooloffreelancing.com/resource-center/blog/best-linux-training-for-freelancers
 
 Independent-minded course comparison · Updated December 24, 2026
 
@@ -8378,7 +8358,7 @@ Tell us your goals and we'll schedule a live 1-on-1 session around your time zon
 
 ## Linux & AI Case Studies | School Of Freelancing
 
-Source: https://schooloffreelancing.com/resource-center/case-studies
+Source: https://schooloffreelancing.com/resource-center/blog/case-studies
 
 How School Of Freelancing's training and services delivered measurable results for real businesses.
 
@@ -8493,7 +8473,7 @@ Whether you need Docker deployment, AI integration, VoIP infrastructure, or Linu
 
 ## How to Containerize a Legacy Web Application
 
-Source: https://schooloffreelancing.com/resource-center/docker-containerize
+Source: https://schooloffreelancing.com/resource-center/blog/docker-containerize
 
 Transform any web application into a containerized, production-ready deployment.
 
@@ -8742,7 +8722,7 @@ Send us your question and we'll get back to you.
 
 ## Deploy a Linux Server from Zero to Production
 
-Source: https://schooloffreelancing.com/resource-center/linux-deployment
+Source: https://schooloffreelancing.com/resource-center/blog/linux-deployment
 
 Complete step-by-step guide: from bare server to hardened production infrastructure.
 
@@ -9118,7 +9098,7 @@ Start live 1-on-1 training, or get expert support for your servers, cloud, VoIP 
 
 ## Set Up Your Own VoIP Phone System
 
-Source: https://schooloffreelancing.com/resource-center/voip-setup
+Source: https://schooloffreelancing.com/resource-center/blog/voip-setup
 
 Deploy FusionPBX for professional business phone infrastructure without expensive carrier lock-in.
 

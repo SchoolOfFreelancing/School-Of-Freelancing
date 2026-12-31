@@ -395,6 +395,13 @@ test('legacy support, training, deleted resource, registration, and AMP URLs red
     ['/client-support/ubuntu-linux-support/amp/', '/project-support/ubuntu-linux-support'],
     ['/linux-freelancing-training.html', '/freelancing-training/linux-freelancing-training'],
     ['/resource-center/intro-video/', '/resource-center'],
+    ['/resource-center/ai-chatbot', '/resource-center/blog/ai-chatbot'],
+    ['/resource-center/automation/', '/resource-center/blog/automation'],
+    ['/resource-center/best-linux-training-for-freelancers?source=legacy', '/resource-center/blog/best-linux-training-for-freelancers?source=legacy'],
+    ['/resource-center/case-studies', '/resource-center/blog/case-studies'],
+    ['/resource-center/docker-containerize/', '/resource-center/blog/docker-containerize'],
+    ['/resource-center/linux-deployment', '/resource-center/blog/linux-deployment'],
+    ['/resource-center/voip-setup/', '/resource-center/blog/voip-setup'],
     ['/register/', '/contact-us'],
     ['/amp', '/'],
   ];

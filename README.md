@@ -94,14 +94,14 @@ All courses are live 1-on-1 on real Linux cloud servers.
 
 ## Resource Center and Guides
 
-- [How to Create Your First AI Chatbot](https://schooloffreelancing.com/resource-center/ai-chatbot)
-- [Automate Your First Repetitive Task](https://schooloffreelancing.com/resource-center/automation)
-- [Linux &amp; AI Freelancing Case Studies](https://schooloffreelancing.com/resource-center/case-studies)
-- [How to Containerize a Legacy Web Application](https://schooloffreelancing.com/resource-center/docker-containerize)
+- [How to Create Your First AI Chatbot](https://schooloffreelancing.com/resource-center/blog/ai-chatbot)
+- [Automate Your First Repetitive Task](https://schooloffreelancing.com/resource-center/blog/automation)
+- [Linux &amp; AI Freelancing Case Studies](https://schooloffreelancing.com/resource-center/blog/case-studies)
+- [How to Containerize a Legacy Web Application](https://schooloffreelancing.com/resource-center/blog/docker-containerize)
 - [Frequently Asked Questions](https://schooloffreelancing.com/resource-center/faqs)
-- [Deploy a Linux Server from Zero to Production](https://schooloffreelancing.com/resource-center/linux-deployment)
+- [Deploy a Linux Server from Zero to Production](https://schooloffreelancing.com/resource-center/blog/linux-deployment)
 - [Student & Client Reviews](https://schooloffreelancing.com/resource-center/testimonials)
-- [Set Up Your Own VoIP Phone System](https://schooloffreelancing.com/resource-center/voip-setup)
+- [Set Up Your Own VoIP Phone System](https://schooloffreelancing.com/resource-center/blog/voip-setup)
 
 ## Country Hubs
 
