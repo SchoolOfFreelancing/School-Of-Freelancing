@@ -1,7 +1,7 @@
 ---
 title: "OpenAI: Freelancing Training | School Of Freelancing"
 author: "School Of Freelancing"
-description: "Learn OpenAI APIs, GPT apps, AI automation, RAG pipelines, autonomous agents with live mentorship to build your portfolio and win clients."
+description: "Learn OpenAI APIs, GPT apps, AI automation, RAG pipelines, and autonomous agents with live mentorship to build your portfolio and win clients."
 canonical_url: "https://schooloffreelancing.com/freelancing-training/openai-training"
 ---
 

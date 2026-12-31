@@ -1,7 +1,7 @@
 # AI Discovery — Linux Freelancing Training | School Of Freelancing
 Canonical-URL: https://schooloffreelancing.com/freelancing-training/linux-freelancing-training
 Markdown-Version: https://schooloffreelancing.com/freelancing-training/linux-freelancing-training/index.md
-Description: Learn Linux system administration in 100% live, freelancer-led training. Build a portfolio and win high-value international clients.
+Description: Learn Linux system administration in 100% live, freelancer-led training. Build a portfolio and learn to pursue international clients.
 Indexability: indexable
 
 Organization: https://schooloffreelancing.com/#organization

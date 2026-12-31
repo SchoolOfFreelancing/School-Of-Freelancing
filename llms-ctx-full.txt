@@ -7377,7 +7377,69 @@ Published: December 31, 2026
 
 Traditional shared hosting can limit machine-readable content delivery, crawler access, and the routing needed by AI agents. This article explains the constraints and practical ways to make a site easier for people, search engines, and agents to use.
 
-[Read the full article](https://schooloffreelancing.com/resource-center/blog/ai-agent-ready-shared-hosting)</doc></resource center><optional><doc title="Legal Documents &amp; Policies" desc="School Of Freelancing legal: Privacy Policy, Terms, Conditions, Refund Policy, Training Rules, and Credential Verification Support."># Legal Documents & Policies | School Of Freelancing
+[Read the full article](https://schooloffreelancing.com/resource-center/blog/ai-agent-ready-shared-hosting)<doc title="Blog | School Of Freelancing" desc="Practical guides from School Of Freelancing on Linux servers, Docker, VoIP, AI chatbots, automation, and choosing freelancing training."># Blog
+
+Practical guides on Linux, Docker, VoIP, AI and automation for freelancers and the businesses they support.
+
+## Articles
+
+- [Why traditional shared hosting can limit AI-agent-ready websites](/resource-center/blog/ai-agent-ready-shared-hosting)
+- [What is the Best Linux System Administration Training for Freelancers?](/resource-center/blog/best-linux-training-for-freelancers)
+- [Deploy a Linux server](/resource-center/blog/linux-deployment)
+- [Containerize a legacy app](/resource-center/blog/docker-containerize)
+- [Set up a VoIP phone system](/resource-center/blog/voip-setup)
+- [Create your first AI chatbot](/resource-center/blog/ai-chatbot)
+- [Automate a repetitive task](/resource-center/blog/automation)
+- [Linux and AI case studies](/resource-center/blog/case-studies)</doc><doc title="Community | School Of Freelancing" desc="Connect with fellow students and freelancers, ask questions, and share what you learn."># Community
+
+Connect with fellow students and freelancers, ask questions, and share what you learn.
+
+## Where to join
+
+- [Join the Telegram training group](https://t.me/SchoolOfFreelancingTraining)
+- [Message a mentor on WhatsApp](https://wa.me/8801748973769)
+- [Browse School Of Freelancing on GitHub](https://github.com/SchoolOfFreelancing)
+- [Watch the YouTube channel](https://www.youtube.com/@SchoolOfFreelancing)
+
+## Follow our updates
+
+- [LinkedIn](https://www.linkedin.com/company/SchoolOfFreelancing)
+- [Facebook](https://www.facebook.com/SchoolOfFreelancing)
+- [X](https://x.com/SchoolOfFreelan)
+- [Mastodon](https://mastodon.social/@schooloffreelancing)</doc><doc title="Blog | School Of Freelancing" desc="Practical guides from School Of Freelancing on Linux servers, Docker, VoIP, AI chatbots, automation, and choosing freelancing training.">Source: https://schooloffreelancing.com/resource-center/blog
+
+# Blog
+
+Practical guides on Linux, Docker, VoIP, AI and automation for freelancers and the businesses they support.
+
+## Articles
+
+- [Why traditional shared hosting can limit AI-agent-ready websites](/resource-center/blog/ai-agent-ready-shared-hosting)
+- [What is the Best Linux System Administration Training for Freelancers?](/resource-center/blog/best-linux-training-for-freelancers)
+- [Deploy a Linux server](/resource-center/blog/linux-deployment)
+- [Containerize a legacy app](/resource-center/blog/docker-containerize)
+- [Set up a VoIP phone system](/resource-center/blog/voip-setup)
+- [Create your first AI chatbot](/resource-center/blog/ai-chatbot)
+- [Automate a repetitive task](/resource-center/blog/automation)
+- [Linux and AI case studies](/resource-center/blog/case-studies)</doc><doc title="Community | School Of Freelancing" desc="Connect with fellow students and freelancers, ask questions, and share what you learn.">Source: https://schooloffreelancing.com/resource-center/community
+
+# Community
+
+Connect with fellow students and freelancers, ask questions, and share what you learn.
+
+## Where to join
+
+- [Join the Telegram training group](https://t.me/SchoolOfFreelancingTraining)
+- [Message a mentor on WhatsApp](https://wa.me/8801748973769)
+- [Browse School Of Freelancing on GitHub](https://github.com/SchoolOfFreelancing)
+- [Watch the YouTube channel](https://www.youtube.com/@SchoolOfFreelancing)
+
+## Follow our updates
+
+- [LinkedIn](https://www.linkedin.com/company/SchoolOfFreelancing)
+- [Facebook](https://www.facebook.com/SchoolOfFreelancing)
+- [X](https://x.com/SchoolOfFreelan)
+- [Mastodon](https://mastodon.social/@schooloffreelancing)</doc></doc></resource center><optional><doc title="Legal Documents &amp; Policies" desc="School Of Freelancing legal: Privacy Policy, Terms, Conditions, Refund Policy, Training Rules, and Credential Verification Support."># Legal Documents & Policies | School Of Freelancing
 
 Source: https://schooloffreelancing.com/legal
 

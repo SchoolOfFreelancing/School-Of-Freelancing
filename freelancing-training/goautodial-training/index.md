@@ -1,7 +1,7 @@
 ---
 title: "GOautodial - Freelancing Training"
 author: "School Of Freelancing"
-description: "Learn GOautodial, Asterisk, VICIdial call center setup, predictive dialers, SIP trunking, and CRM integration for freelancing."
+description: "Learn GOautodial, Asterisk, and VICIdial call center setup, predictive dialers, SIP trunking, and CRM integration for freelancing."
 canonical_url: "https://schooloffreelancing.com/freelancing-training/goautodial-training"
 ---
 

@@ -69,7 +69,6 @@ School Of Freelancing (founded in 2015 by Government-Verified Freelancer Karim (
 
 ## Resource Center & Guides
 
-- [Resource Center](https://schooloffreelancing.com/resource-center): Browse guides, FAQs, reviews, and community links.
 - [Blog](https://schooloffreelancing.com/resource-center/blog): Practical guides on Linux, Docker, VoIP, AI, automation, and freelancing.
 - [Community](https://schooloffreelancing.com/resource-center/community): Join the Telegram group, contact a mentor, and follow updates.
 - [Frequently Asked Questions](https://schooloffreelancing.com/resource-center/faqs): Answers about live training programs, upfront payment methods, and technical project support.

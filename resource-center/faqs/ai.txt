@@ -1,7 +1,7 @@
 # AI Discovery — Frequently Asked Questions | School Of Freelancing
 Canonical-URL: https://schooloffreelancing.com/resource-center/faqs
 Markdown-Version: https://schooloffreelancing.com/resource-center/faqs/index.md
-Description: Answers to common questions about School Of Freelancing's freelancing training and Linux/IT project support: pricing, payment, and remote support.
+Description: Read answers to common questions about School Of Freelancing live 1-on-1 courses, remote IT project support, upfront pricing, and payment methods.'s freelancing training and Linux/IT project support: pricing, payment, and remote support.
 Indexability: indexable
 
 Organization: https://schooloffreelancing.com/#organization

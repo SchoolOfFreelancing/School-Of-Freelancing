@@ -1,7 +1,7 @@
 ---
 title: "Blog | School Of Freelancing"
 date: 2026-12-31
-description: "Practical guides on Linux, Docker, VoIP, AI and automation for freelancers and the businesses they support."
+description: "Practical guides from School Of Freelancing on Linux servers, Docker, VoIP, AI chatbots, automation, and choosing freelancing training."
 canonical_url: "https://schooloffreelancing.com/resource-center/blog"
 ---
 

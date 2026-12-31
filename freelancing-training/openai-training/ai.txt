@@ -1,7 +1,7 @@
 # AI Discovery — OpenAI: Freelancing Training | School Of Freelancing
 Canonical-URL: https://schooloffreelancing.com/freelancing-training/openai-training
 Markdown-Version: https://schooloffreelancing.com/freelancing-training/openai-training/index.md
-Description: Learn OpenAI APIs, GPT apps, AI automation, RAG pipelines,, autonomous agents with live mentorship to build your portfolio and win clients.
+Description: Learn OpenAI APIs, GPT apps, AI automation, RAG pipelines, and autonomous agents with live mentorship to build your portfolio and win clients.
 Indexability: indexable
 
 Organization: https://schooloffreelancing.com/#organization

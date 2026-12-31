@@ -1,7 +1,7 @@
 # AI Discovery — Blog | School Of Freelancing
 Canonical-URL: https://schooloffreelancing.com/resource-center/blog
 Markdown-Version: https://schooloffreelancing.com/resource-center/blog/index.md
-Description: Practical guides on Linux, Docker, VoIP, AI, and automation for freelancers and businesses.
+Description: Practical guides from School Of Freelancing on Linux servers, Docker, VoIP, AI chatbots, automation, and choosing freelancing training.
 Indexability: indexable
 
 Organization: https://schooloffreelancing.com/#organization

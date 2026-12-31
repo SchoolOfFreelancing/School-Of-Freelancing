@@ -1,6 +1,6 @@
 ---
 title: "AI Support | School Of Freelancing"
-description: "Chat with School Of Freelancing about our live training and technical support services."
+description: "Chat live with School Of Freelancing AI support to ask about 1-on-1 technical courses, remote IT project support, pricing, and enrollment."
 canonical_url: "https://schooloffreelancing.com/ai-chat"
 ---
 

@@ -1,7 +1,7 @@
 # AI Discovery — GOautodial — Freelancing Training
 Canonical-URL: https://schooloffreelancing.com/freelancing-training/goautodial-training
 Markdown-Version: https://schooloffreelancing.com/freelancing-training/goautodial-training/index.md
-Description: Learn GOautodial, Asterisk,, VICIdial call center setup, predictive dialers, SIP trunking, and CRM integration for freelancing.
+Description: Learn GOautodial, Asterisk, and VICIdial call center setup, predictive dialers, SIP trunking, and CRM integration for freelancing.
 Indexability: indexable
 
 Organization: https://schooloffreelancing.com/#organization

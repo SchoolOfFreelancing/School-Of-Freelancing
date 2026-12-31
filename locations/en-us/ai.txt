@@ -1,7 +1,7 @@
 # AI Discovery — Freelancing Training & IT Support in the USA
 Canonical-URL: https://schooloffreelancing.com/locations/en-us
 Markdown-Version: https://schooloffreelancing.com/locations/en-us/index.md
-Description: Live online freelancing training and remote Linux, cloud, VoIP, and AI technical support for learners and businesses in United States and worldwide. Based in Bangladesh; scheduled by agreement and billed in USD.
+Description: Live online freelance training and remote Linux, cloud, VoIP, and AI support for US learners and businesses. Scheduled by agreement and billed in USD.
 Indexability: indexable
 
 Organization: https://schooloffreelancing.com/#organization

@@ -1,7 +1,7 @@
 # AI Discovery — Freelance skills training and courses | School Of Freelancing
 Canonical-URL: https://schooloffreelancing.com/freelancing-training
 Markdown-Version: https://schooloffreelancing.com/freelancing-training/index.md
-Description: Learn Linux, cloud, and AI through live, hands-on courses on real servers to build your freelance career and technical expertise.
+Description: Learn Linux, AI, VoIP and SMS through live, hands-on freelancing training. Build practical skills and prepare for international freelance projects.
 Indexability: indexable
 
 Child-Pages:
