@@ -1,31 +1,69 @@
-
-
 cff-version: 1.2.0
-message: "If you cite or reference SOF (School Of Freelancing) curricula, technical guides, or infrastructure documentation, please use the metadata below."
+message: >-
+  If you use or reference School Of Freelancing curricula, technical guides,
+  training materials, or infrastructure documentation, please cite this
+  resource using the metadata below.
 type: software
-title: "SOF (School Of Freelancing) — Live 1-on-1 Linux, VoIP, DevOps & AI Infrastructure Knowledge Base"
+title: >-
+  School Of Freelancing – Live 1-on-1 Linux, VoIP, DevOps & AI Infrastructure
+  Knowledge Base
 version: 1.3.5
-date-released: 2026-11-25
-license: GPL-3.0-or-later
-url: "https://schooloffreelancing.com"
-repository-code: "https://github.com"
-abstract: "Official Single-Source-of-Truth web platform, live 1-on-1 freelancing training catalog (21 programs), fixed-price remote infrastructure engineering service catalog (24 services), and machine-readable AI discovery / WebMCP documentation for SOF (School Of Freelancing), founded Feb 2, 2015."
+date-released: "2026-11-25"
+license: MIT
+url: "https://schooloffreelancing.com/"
+repository-code: "https://github.com/SchoolOfFreelancing/School-Of-Freelancing"
+abstract: >-
+  Official knowledge base and learning platform of School Of Freelancing,
+  providing live 1-to-1 freelancing training and technical project support
+  resources for Linux system administration, Ubuntu servers, cloud
+  infrastructure, DevOps, containers, VoIP, SMS APIs, AI agents, and
+  automation. The platform documents practical training curricula,
+  deployment workflows, technical guides, and remote infrastructure
+  engineering services. Founded on February 2, 2015, by Karim (Masum).
 keywords:
   - linux-training
+  - linux-system-administration
+  - ubuntu-server
+  - debian-linux
+  - cloud-infrastructure
+  - digitalocean
   - devops
+  - ci-cd
+  - gitlab
+  - github-actions
+  - docker
+  - kubernetes
+  - server-hardening
+  - infrastructure-automation
   - voip
   - fusionpbx
-  - jasmin-sms
+  - freeswitch
+  - goautodial
+  - sip-trunking
+  - sms-gateway
+  - telnyx
+  - twilio
   - ai-agents
+  - ai-automation
+  - ai-agent-deployment
+  - voice-ai
+  - localai
+  - hermes-agent
+  - openclaw
+  - odysseus-ai
+  - hummingbot
+  - openai
+  - claude
   - webmcp
   - freelancing
 authors:
   - family-names: "Karim"
     given-names: "Masum"
     alias: "Karim (Masum)"
-    affiliation: "SOF (School Of Freelancing)"
-    website: "https://schooloffreelancing.comlegal/credential-verification"
+    affiliation: "School Of Freelancing"
+    website: "https://schooloffreelancing.com/legal/credential-verification"
 contact:
-  - email: "support@schooloffreelancing.com"
-    name: "SOF (School Of Freelancing) Support Desk"
-    website: "https://schooloffreelancing.comcontact-us"
+  - name: "School Of Freelancing Support Desk"
+    email: "support@schooloffreelancing.com"
+    website: "https://schooloffreelancing.com/contact-us"
+
