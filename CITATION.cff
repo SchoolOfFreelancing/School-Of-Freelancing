@@ -72,11 +72,9 @@ keywords:
 authors:
   - family-names: "Karim"
     given-names: "Masum"
-    alias: "Karim (Masum)"
     orcid: "https://orcid.org/0009-0005-9106-0248"
     affiliation: "School Of Freelancing"
-    website: "https://schooloffreelancing.com/legal/credential-verification"
-
+  
 contact:
   - name: "SOF (School Of Freelancing) Support Desk"
     email: "support@schooloffreelancing.com"

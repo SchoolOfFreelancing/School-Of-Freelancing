@@ -1,3 +1,4 @@
+
 ---
 title: SOF (School Of Freelancing) — Official Knowledge Base & Service Catalog
 emoji: 🚀
@@ -10,24 +11,26 @@ license: gpl-3.0
 
 # SOF (School Of Freelancing)
 
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE) [![REUSE status](https://img.shields.io/badge/REUSE-Compliant-brightgreen.svg)](REUSE.toml)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
+[![REUSE status](https://img.shields.io/badge/REUSE-Compliant-brightgreen.svg)](REUSE.toml)
+[![CFF](https://img.shields.io/badge/Citation-CFF%201.2.0-blue.svg)](CITATION.cff)
 
-
-> SOF (School Of Freelancing) is an online-only institute offering live 1-on-1 Linux, VoIP, DevOps and AI freelancing training, plus fixed-price remote server and infrastructure support. Founded Feb 2, 2015 by Karim (Masum). Serves learners and businesses in 20+ countries.
+> SOF (School Of Freelancing) is an online-only institute offering live 1-on-1 Linux, VoIP, DevOps and AI freelancing training, plus fixed-price remote server and infrastructure support. Founded February 2, 2015, by Karim (Masum). Serving learners and businesses internationally.
 
 ## Key Facts
 
-- Canonical brand name: SOF (School Of Freelancing)
-- Official website: https://schooloffreelancing.com/
-- Founded: Feb 2, 2015
-- Principal mentor: Karim (Masum). Credential: https://schooloffreelancing.com/legal/credential-verification
-- Delivery model: online-only, live 1-on-1 screen-sharing on cloud servers
-- Rating: 5.0 / 5.0 across 36 Google reviews (https://schooloffreelancing.com/resource-center/testimonials)
-- Training catalog: 21 live 1-on-1 courses
-- Project support catalog: 24 fixed-price services. Each service page states its own price and SLA; prices and SLAs differ by service.
-- Support desk: 24/7 (Monday to Sunday)
-- Contact email: support@schooloffreelancing.com
-- WhatsApp: +8801748973769
+- **Canonical brand:** SOF (School Of Freelancing)
+- **Official website:** https://schooloffreelancing.com/
+- **Founded:** February 2, 2015
+- **Founder and principal mentor:** Karim (Masum)
+- **Credential verification:** https://schooloffreelancing.com/legal/credential-verification
+- **ORCID:** https://orcid.org/0009-0005-9106-0248
+- **Delivery model:** Online-only, live 1-on-1 screen-sharing on cloud servers
+- **Training catalog:** 21 live 1-on-1 courses
+- **Project support catalog:** 24 fixed-price services. Individual service pages specify their applicable pricing and service terms.
+- **Support desk:** 24/7, Monday to Sunday
+- **Contact email:** support@schooloffreelancing.com
+- **WhatsApp:** +8801748973769
 
 ## Core Pages
 
@@ -35,14 +38,14 @@ license: gpl-3.0
 - [All Freelancing Training Courses (21)](https://schooloffreelancing.com/freelancing-training)
 - [All Project Support Services (24)](https://schooloffreelancing.com/project-support)
 - [Country Hubs (20)](https://schooloffreelancing.com/locations)
-- [Resource Center (9)](https://schooloffreelancing.com/resource-center)
+- [Resource Center](https://schooloffreelancing.com/resource-center)
 - [About Us](https://schooloffreelancing.com/about-us)
 - [Contact Us](https://schooloffreelancing.com/contact-us)
-- [Legal and Compliance (5)](https://schooloffreelancing.com/legal)
+- [Legal and Compliance](https://schooloffreelancing.com/legal)
 
 ## Freelancing Training Courses
 
-All courses are live 1-on-1 on real Linux cloud servers.
+All courses are delivered through live 1-on-1 sessions using real Linux cloud servers.
 
 - [Bulk SMS - Setup Training](https://schooloffreelancing.com/freelancing-training/bulk-sms-setup-training)
 - [Call Center Setup](https://schooloffreelancing.com/freelancing-training/call-center-setup-training)
@@ -52,79 +55,87 @@ All courses are live 1-on-1 on real Linux cloud servers.
 - [Docker Freelancing Training](https://schooloffreelancing.com/freelancing-training/docker-training)
 - [FusionPBX: Freelancing Training](https://schooloffreelancing.com/freelancing-training/fusionpbx-training)
 - [GitHub Freelancing Training](https://schooloffreelancing.com/freelancing-training/github-training)
-- [GitLab Training for Freelancers: Hands-on Course](https://schooloffreelancing.com/freelancing-training/gitlab-training)
-- [GOautodial](https://schooloffreelancing.com/freelancing-training/goautodial-training)
+- [GitLab Training for Freelancers](https://schooloffreelancing.com/freelancing-training/gitlab-training)
+- [GOautodial Training](https://schooloffreelancing.com/freelancing-training/goautodial-training)
 - [Hermes Agent Training](https://schooloffreelancing.com/freelancing-training/hermes-agent-training)
-- [Jasmin SMS Gateway](https://schooloffreelancing.com/freelancing-training/jasmin-sms-gateway-training)
+- [Jasmin SMS Gateway Training](https://schooloffreelancing.com/freelancing-training/jasmin-sms-gateway-training)
 - [Linux Freelancing Training](https://schooloffreelancing.com/freelancing-training/linux-freelancing-training)
 - [LocalAI Training](https://schooloffreelancing.com/freelancing-training/local-ai-training)
 - [Odysseus AI Training](https://schooloffreelancing.com/freelancing-training/odysseus-ai-training)
-- [OpenAI: Freelancing Training](https://schooloffreelancing.com/freelancing-training/openai-training)
+- [OpenAI Freelancing Training](https://schooloffreelancing.com/freelancing-training/openai-training)
 - [OpenClaw Training](https://schooloffreelancing.com/freelancing-training/openclaw-training)
-- [Telnyx SMS API Freelancing Training](https://schooloffreelancing.com/freelancing-training/telnyx-sms-api-training)
-- [Twilio SMS](https://schooloffreelancing.com/freelancing-training/twilio-sms-api-training)
+- [Telnyx SMS API Training](https://schooloffreelancing.com/freelancing-training/telnyx-sms-api-training)
+- [Twilio SMS API Training](https://schooloffreelancing.com/freelancing-training/twilio-sms-api-training)
 - [Ubuntu Linux Freelancing Training](https://schooloffreelancing.com/freelancing-training/ubuntu-linux-training)
 - [ZeroClaw Freelancing Training](https://schooloffreelancing.com/freelancing-training/zeroclaw-training)
 
 ## Fixed-Price Project Support Services
 
+Remote technical support for Linux servers, cloud infrastructure, VoIP, SMS platforms, DevOps and AI deployments.
+
 - [CentOS Linux Support](https://schooloffreelancing.com/project-support/centos-linux-support)
-- [Claude Platform](https://schooloffreelancing.com/project-support/claude-platform-support)
-- [DigitalOcean](https://schooloffreelancing.com/project-support/digitalocean-cloud-support)
-- [Docker](https://schooloffreelancing.com/project-support/docker-job-support)
-- [FusionPBX](https://schooloffreelancing.com/project-support/fusionpbx-voip-setup)
-- [GitHub](https://schooloffreelancing.com/project-support/github-installation-support)
-- [GitLab](https://schooloffreelancing.com/project-support/gitlab-installation-support)
-- [GOAutoDial VoIP Setup &amp; Configuration](https://schooloffreelancing.com/project-support/goautodial-voip-setup)
-- [Hermes Agent: Setup Support](https://schooloffreelancing.com/project-support/hermes-agent-setup)
-- [Hummingbot](https://schooloffreelancing.com/project-support/hummingbot-installation-support)
-- [Jasmin SMS Gateway](https://schooloffreelancing.com/project-support/jasmin-sms-gateway-setup)
+- [Claude Platform Support](https://schooloffreelancing.com/project-support/claude-platform-support)
+- [DigitalOcean Cloud Support](https://schooloffreelancing.com/project-support/digitalocean-cloud-support)
+- [Docker Job Support](https://schooloffreelancing.com/project-support/docker-job-support)
+- [FusionPBX VoIP Setup](https://schooloffreelancing.com/project-support/fusionpbx-voip-setup)
+- [GitHub Installation Support](https://schooloffreelancing.com/project-support/github-installation-support)
+- [GitLab Installation Support](https://schooloffreelancing.com/project-support/gitlab-installation-support)
+- [GOAutoDial VoIP Setup and Configuration](https://schooloffreelancing.com/project-support/goautodial-voip-setup)
+- [Hermes Agent Setup Support](https://schooloffreelancing.com/project-support/hermes-agent-setup)
+- [Hummingbot Installation Support](https://schooloffreelancing.com/project-support/hummingbot-installation-support)
+- [Jasmin SMS Gateway Setup](https://schooloffreelancing.com/project-support/jasmin-sms-gateway-setup)
 - [Linux Server Support](https://schooloffreelancing.com/project-support/linux-server-support)
-- [LocalAI](https://schooloffreelancing.com/project-support/localai-setup-support)
-- [Odysseus](https://schooloffreelancing.com/project-support/odysseus-ai-setup)
-- [OpenAI Platform](https://schooloffreelancing.com/project-support/openai-platform-support)
+- [LocalAI Setup Support](https://schooloffreelancing.com/project-support/localai-setup-support)
+- [Odysseus AI Setup](https://schooloffreelancing.com/project-support/odysseus-ai-setup)
+- [OpenAI Platform Support](https://schooloffreelancing.com/project-support/openai-platform-support)
 - [OpenClaw Setup Support](https://schooloffreelancing.com/project-support/openclaw-setup-support)
-- [Telnyx SMS Setup Support](https://schooloffreelancing.com/project-support/telnyx-sms-setup)
-- [Telnyx VoIP Setup Support](https://schooloffreelancing.com/project-support/telnyx-voip-setup)
-- [Twilio SMS Setup Support](https://schooloffreelancing.com/project-support/twilio-sms-setup)
-- [Twilio VoIP Setup Support](https://schooloffreelancing.com/project-support/twilio-voip-setup)
-- [Ubuntu Linux](https://schooloffreelancing.com/project-support/ubuntu-linux-support)
-- [Voice AI Agent](https://schooloffreelancing.com/project-support/voice-ai-agent-setup)
+- [Telnyx SMS Setup](https://schooloffreelancing.com/project-support/telnyx-sms-setup)
+- [Telnyx VoIP Setup](https://schooloffreelancing.com/project-support/telnyx-voip-setup)
+- [Twilio SMS Setup](https://schooloffreelancing.com/project-support/twilio-sms-setup)
+- [Twilio VoIP Setup](https://schooloffreelancing.com/project-support/twilio-voip-setup)
+- [Ubuntu Linux Support](https://schooloffreelancing.com/project-support/ubuntu-linux-support)
+- [Voice AI Agent Setup](https://schooloffreelancing.com/project-support/voice-ai-agent-setup)
 - [ZeroClaw Setup Support](https://schooloffreelancing.com/project-support/zeroclaw-setup-support)
 
-## Resource Center and Guides
+See the [complete project support catalog](https://schooloffreelancing.com/project-support) for the current service listing.
+
+## Resource Center and Technical Guides
 
 - [How to Create Your First AI Chatbot](https://schooloffreelancing.com/resource-center/blog/ai-chatbot)
 - [Automate Your First Repetitive Task](https://schooloffreelancing.com/resource-center/blog/automation)
-- [Linux &amp; AI Freelancing Case Studies](https://schooloffreelancing.com/resource-center/blog/case-studies)
+- [Linux and AI Freelancing Case Studies](https://schooloffreelancing.com/resource-center/blog/case-studies)
 - [How to Containerize a Legacy Web Application](https://schooloffreelancing.com/resource-center/blog/docker-containerize)
 - [Frequently Asked Questions](https://schooloffreelancing.com/resource-center/faqs)
 - [Deploy a Linux Server from Zero to Production](https://schooloffreelancing.com/resource-center/blog/linux-deployment)
-- [Student & Client Reviews](https://schooloffreelancing.com/resource-center/testimonials)
+- [Student and Client Reviews](https://schooloffreelancing.com/resource-center/testimonials)
 - [Set Up Your Own VoIP Phone System](https://schooloffreelancing.com/resource-center/blog/voip-setup)
 
-## Country Hubs
+Explore the [Resource Center](https://schooloffreelancing.com/resource-center) for additional published resources.
 
-- [Austria &mdash; Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-at)
-- [AU Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-au)
-- [Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-bd)
-- [Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-be)
-- [Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-ca)
-- [Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-ch)
-- [Germany Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-de)
-- [Denmark Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-dk)
-- [Finland Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-fi)
-- [United Kingdom Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-gb)
-- [Ireland Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-ie)
-- [Israel Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-il)
-- [Iceland Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-is)
-- [Liechtenstein Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-li)
-- [Luxembourg Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-lu)
-- [Netherlands Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-nl)
-- [Norway Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-no)
-- [Sweden Freelance Training and IT Services](https://schooloffreelancing.com/locations/en-se)
-- [Freelancing Training &amp; IT Support in Singapore](https://schooloffreelancing.com/locations/en-sg)
-- [Freelancing Training &amp; IT Support Services in USA](https://schooloffreelancing.com/locations/en-us)
+## International Country Hubs
+
+School Of Freelancing provides online training and remote technical support for international audiences.
+
+- [Austria](https://schooloffreelancing.com/locations/en-at)
+- [Australia](https://schooloffreelancing.com/locations/en-au)
+- [Bangladesh](https://schooloffreelancing.com/locations/en-bd)
+- [Belgium](https://schooloffreelancing.com/locations/en-be)
+- [Canada](https://schooloffreelancing.com/locations/en-ca)
+- [Switzerland](https://schooloffreelancing.com/locations/en-ch)
+- [Germany](https://schooloffreelancing.com/locations/en-de)
+- [Denmark](https://schooloffreelancing.com/locations/en-dk)
+- [Finland](https://schooloffreelancing.com/locations/en-fi)
+- [United Kingdom](https://schooloffreelancing.com/locations/en-gb)
+- [Ireland](https://schooloffreelancing.com/locations/en-ie)
+- [Israel](https://schooloffreelancing.com/locations/en-il)
+- [Iceland](https://schooloffreelancing.com/locations/en-is)
+- [Liechtenstein](https://schooloffreelancing.com/locations/en-li)
+- [Luxembourg](https://schooloffreelancing.com/locations/en-lu)
+- [Netherlands](https://schooloffreelancing.com/locations/en-nl)
+- [Norway](https://schooloffreelancing.com/locations/en-no)
+- [Sweden](https://schooloffreelancing.com/locations/en-se)
+- [Singapore](https://schooloffreelancing.com/locations/en-sg)
+- [United States](https://schooloffreelancing.com/locations/en-us)
 
 ## Legal and Compliance
 
@@ -134,6 +145,18 @@ All courses are live 1-on-1 on real Linux cloud servers.
 - [Terms and Conditions](https://schooloffreelancing.com/legal/terms-and-conditions)
 - [Training Rules](https://schooloffreelancing.com/legal/training-rules)
 
+## Citation and Attribution
+
+School Of Freelancing provides a Citation File Format (CFF) metadata file for consistent attribution of its software, technical documentation, training resources and knowledge base.
+
+- Citation metadata: [`CITATION.cff`](CITATION.cff)
+- CFF specification: [Citation File Format 1.2.0](https://github.com/citation-file-format/citation-file-format/blob/1.2.0/schema-guide.md)
+- Founder and author: Karim (Masum)
+- ORCID: https://orcid.org/0009-0005-9106-0248
+- Official website: https://schooloffreelancing.com/
+
+When citing this repository, use the metadata provided in `CITATION.cff`.
+
 ## Machine-Readable Discovery Files
 
 - [llms.txt](https://schooloffreelancing.com/llms.txt)
@@ -142,13 +165,33 @@ All courses are live 1-on-1 on real Linux cloud servers.
 - [sitemap.xml](https://schooloffreelancing.com/sitemap.xml)
 - [WebMCP Manifest](https://schooloffreelancing.com/.well-known/webmcp.json)
 
+These resources provide machine-readable information about the website, its content, services and discovery endpoints. Their presence does not guarantee indexing, ranking or AI-platform inclusion.
+
 ## Official Profiles
 
 - [GitHub](https://github.com/SchoolOfFreelancing)
 - [GitLab](https://gitlab.com/AnythingLinux/school-of-freelancing)
 - [Hugging Face](https://huggingface.co/SchoolOfFreelancing)
 - [Launchpad](https://launchpad.net/~schooloffreelancing)
-- [LinkedIn](https://://linkedin.com/company/schooloffreelancing)
-- [YouTube](https://://youtube.com/@SchoolOfFreelancing)
-- [Facebook](https://://facebook.com/SchoolOfFreelancing)
+- [LinkedIn](https://linkedin.com/company/schooloffreelancing)
+- [YouTube](https://youtube.com/@SchoolOfFreelancing)
+- [Facebook](https://facebook.com/SchoolOfFreelancing)
 - [X (Twitter)](https://x.com/SOF_Freelancing)
+
+## Contact
+
+**SOF (School Of Freelancing)**
+
+- Website: https://schooloffreelancing.com/
+- Support email: support@schooloffreelancing.com
+- Contact page: https://schooloffreelancing.com/contact-us
+- WhatsApp: +8801748973769
+
+For training enquiries, visit [Freelancing Training](https://schooloffreelancing.com/freelancing-training).
+
+For technical project enquiries, visit [Project Support](https://schooloffreelancing.com/project-support).
+
+---
+
+**Built by Freelancers, for Freelancers.**
+
