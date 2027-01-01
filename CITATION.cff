@@ -1,37 +1,35 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
 
 cff-version: 1.2.0
-
-message: >-
-  If you use, cite, or reference School Of Freelancing curricula,
-  technical guides, training materials, or infrastructure documentation,
-  please use the citation metadata provided in this file.
-
-type: software
-
 title: >-
-  SOF (School Of Freelancing) – Live 1-on-1 Linux, VoIP, DevOps
-  & AI Infrastructure Knowledge Base
-
-version: "1.3.5"
-
-date-released: "2026-11-25"
-
-license: GPL-3.0-or-later
-
-url: "https://schooloffreelancing.com/"
-
-repository-code: "https://github.com/SchoolOfFreelancing/School-Of-Freelancing"
-
+  SOF (School Of Freelancing) – Live 1-on-1 Linux, VoIP,
+  DevOps & AI Infrastructure Knowledge Base
+message: >-
+  If you use, cite, or reference School Of Freelancing
+  curricula, technical guides, training materials, or
+  infrastructure documentation, please use the citation
+  metadata provided in this file.
+type: software
+authors:
+  - family-names: Karim
+    given-names: Masum
+    orcid: 'https://orcid.org/0009-0005-9106-0248'
+    affiliation: School Of Freelancing
+repository-code: >-
+  https://github.com/SchoolOfFreelancing/School-Of-Freelancing
+url: 'https://schooloffreelancing.com/'
 abstract: >-
-  Official single-source-of-truth web platform and knowledge base
-  of School Of Freelancing, providing live 1-to-1 freelancing training,
-  technical education resources, and fixed-price remote infrastructure
-  engineering support. The platform documents Linux system administration,
-  cloud infrastructure, DevOps, VoIP, SMS technologies, AI agents,
-  automation, deployment workflows, and technical project support.
-  Its published catalog includes 21 training programs and 24 technical
-  services. Founded on February 2, 2015.
-
+  Official single-source-of-truth web platform and knowledge
+  base of School Of Freelancing, providing live 1-to-1
+  freelancing training, technical education resources, and
+  fixed-price remote infrastructure engineering support. The
+  platform documents Linux system administration, cloud
+  infrastructure, DevOps, VoIP, SMS technologies, AI agents,
+  automation, deployment workflows, and technical project
+  support. Its published catalog includes 21 training
+  programs and 24 technical services. Founded on February 2,
+  2015.
 keywords:
   - linux-training
   - linux-system-administration
@@ -68,15 +66,7 @@ keywords:
   - claude
   - webmcp
   - freelancing
-
-authors:
-  - family-names: "Karim"
-    given-names: "Masum"
-    orcid: "https://orcid.org/0009-0005-9106-0248"
-    affiliation: "School Of Freelancing"
-  
-contact:
-  - name: "SOF (School Of Freelancing) Support Desk"
-    email: "support@schooloffreelancing.com"
-    website: "https://schooloffreelancing.com/contact-us"
-
+license: GPL-3.0-or-later
+commit: e4c67a2c-f674-4289-b78f-39242a849142
+version: 1.3.5
+date-released: '2026-11-25'
